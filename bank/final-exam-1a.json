@@ -41853,7 +41853,7 @@
   ],
   "answer": "Condensing steam releases extra heat into the skin.",
   "hint": "Both start at the same temperature. What extra process happens when steam touches skin?",
-  "explain": "Steam first condenses, releasing about 2.26 kJ per gram (ΔH_vap) into the skin, then cools like the water does. Same temperature means same 'hotness'; condensation RELEASES heat, it does not absorb it.",
+  "explain": "Steam first condenses, releasing 40.7 kJ for every mole (ΔH_vap) into the skin, then cools like the water does. Same temperature means same 'hotness'; condensation RELEASES heat, it does not absorb it.",
   "why": [
    "",
    "Specific heat isn't the reason. Steam also condenses.",
@@ -41869,7 +41869,7 @@
     "Condensing steam absorbs heat from the skin."
    ],
    "hint": "Both start at the same temperature. What extra process happens when steam touches skin?",
-   "explain": "Steam first <b>condenses</b>, releasing about 2.26 kJ per gram (ΔH<sub>vap</sub>) into the skin, then cools like the water does. Same temperature means same 'hotness'; condensation RELEASES heat, it does not absorb it.",
+   "explain": "Steam first <b>condenses</b>, releasing 40.7 kJ for every mole (ΔH<sub>vap</sub>) into the skin, then cools like the water does. Same temperature means same 'hotness'; condensation RELEASES heat, it does not absorb it.",
    "why": [
     "",
     "Specific heat isn't the reason. Steam also condenses.",
@@ -51327,7 +51327,7 @@
   }
  },
  {
-  "id": "finalexam-965f1cd9",
+  "id": "finalexam-5539a312",
   "skill": "finalexam.1a.liquids",
   "courses": [
    "1A"
@@ -51341,35 +51341,35 @@
   "type": "finalboss-mc",
   "difficulty": 1,
   "calc": true,
-  "prompt": "The heating curve for a 10.0 g sample of a pure substance is plotted against the heat added. What is the heat of vaporization of the substance?",
+  "prompt": "The heating curve for a 10.0 g sample of a pure substance (molar mass 50.0 g mol⁻¹) is plotted against the heat added. What is the molar heat of vaporization of the substance?",
   "choices": [
-   "0.80 kJ g⁻¹",
-   "0.15 kJ g⁻¹",
-   "1.3 kJ g⁻¹",
-   "0.50 kJ g⁻¹"
+   "40. kJ mol⁻¹",
+   "7.5 kJ mol⁻¹",
+   "65 kJ mol⁻¹",
+   "25 kJ mol⁻¹"
   ],
-  "answer": "0.80 kJ g⁻¹",
-  "hint": "Vaporization is the upper flat segment. Heat used = (heat at its end) − (heat at its start), then divide by the mass.",
-  "explain": "The boiling plateau at 110 °C runs from 5.0 kJ to 13.0 kJ: 8.0 kJ ÷ 10.0 g = 0.80 kJ g⁻¹. 0.15 kJ g⁻¹ is the heat of FUSION (the lower plateau, 1.0 → 2.5 kJ); 1.3 kJ g⁻¹ uses 13.0 kJ, the total heat added by the end of boiling, instead of just the plateau width.",
+  "answer": "40. kJ mol⁻¹",
+  "hint": "Vaporization is the upper flat segment. Heat used = (heat at its end) − (heat at its start). Change grams to moles, then ΔH = q ÷ n.",
+  "explain": "n = 10.0 g ÷ 50.0 g mol⁻¹ = 0.200 mol. The boiling plateau at 110 °C runs from 5.0 kJ to 13.0 kJ, so q = 8.0 kJ and ΔH_vap = q ÷ n = 8.0 kJ ÷ 0.200 mol = 40. kJ mol⁻¹. 7.5 kJ mol⁻¹ is the heat of FUSION (the lower plateau, 1.0 → 2.5 kJ); 65 kJ mol⁻¹ uses 13.0 kJ, the total heat added by the end of boiling, instead of just the plateau width.",
   "why": [
    "",
-   "0.15 kJ/g is the heat of fusion (the lower plateau).",
+   "7.5 kJ/mol is the heat of fusion (the lower plateau).",
    "This uses the total heat added. Measure only the plateau width.",
    "This uses the heat where boiling starts. Use the width of the boiling plateau, its end minus its start."
   ],
   "html": {
-   "prompt": "The heating curve for a 10.0 g sample of a pure substance is plotted against the heat added. What is the heat of vaporization of the substance?",
+   "prompt": "The heating curve for a 10.0 g sample of a pure substance (molar mass 50.0 g mol<sup>−1</sup>) is plotted against the heat added. What is the molar heat of vaporization of the substance?",
    "choices": [
-    "0.80 kJ g<sup>−1</sup>",
-    "0.15 kJ g<sup>−1</sup>",
-    "1.3 kJ g<sup>−1</sup>",
-    "0.50 kJ g<sup>−1</sup>"
+    "40. kJ mol<sup>−1</sup>",
+    "7.5 kJ mol<sup>−1</sup>",
+    "65 kJ mol<sup>−1</sup>",
+    "25 kJ mol<sup>−1</sup>"
    ],
-   "hint": "Vaporization is the upper flat segment. Heat used = (heat at its end) − (heat at its start), then divide by the mass.",
-   "explain": "The boiling plateau at 110 °C runs from 5.0 kJ to 13.0 kJ: 8.0 kJ ÷ 10.0 g = <b>0.80 kJ g<sup>−1</sup></b>. 0.15 kJ g<sup>−1</sup> is the heat of FUSION (the lower plateau, 1.0 → 2.5 kJ); 1.3 kJ g<sup>−1</sup> uses 13.0 kJ, the total heat added by the end of boiling, instead of just the plateau width.",
+   "hint": "Vaporization is the upper flat segment. Heat used = (heat at its end) − (heat at its start). Change grams to moles, then ΔH = q ÷ n.",
+   "explain": "n = 10.0 g ÷ 50.0 g mol<sup>−1</sup> = 0.200 mol. The boiling plateau at 110 °C runs from 5.0 kJ to 13.0 kJ, so q = 8.0 kJ and ΔH<sub>vap</sub> = q ÷ n = 8.0 kJ ÷ 0.200 mol = <b>40. kJ mol<sup>−1</sup></b>. 7.5 kJ mol<sup>−1</sup> is the heat of FUSION (the lower plateau, 1.0 → 2.5 kJ); 65 kJ mol<sup>−1</sup> uses 13.0 kJ, the total heat added by the end of boiling, instead of just the plateau width.",
    "why": [
     "",
-    "0.15 kJ/g is the heat of fusion (the lower plateau).",
+    "7.5 kJ/mol is the heat of fusion (the lower plateau).",
     "This uses the total heat added. Measure only the plateau width.",
     "This uses the heat where boiling starts. Use the width of the boiling plateau, its end minus its start."
    ]
@@ -76416,7 +76416,7 @@
   ],
   "answer": "36.7 °C",
   "hint": "Heat lost by the warm water = heat to melt the ice + heat to warm the melted ice from 0 °C to the final temperature.",
-  "explain": "Melting: 20.0 g × 334 J g⁻¹ = 6680 J. Then (100.0)(4.184)(60.0 − T) = 6680 + (20.0)(4.184)(T − 0). 25104 − 418.4T = 6680 + 83.68T, so 18424 = 502.08T and T = 36.7 °C. 50.0 °C ignores the heat of fusion, 44.0 °C forgets to warm the melted ice, and 63.3 °C has a sign error (it is hotter than the hot water).",
+  "explain": "Melting: n = 20.0 g ÷ 18.02 g mol⁻¹ = 1.110 mol, so q = n·ΔH_fus = (1.110 mol)(6.02 kJ mol⁻¹) = 6.68 kJ = 6680 J. Then (100.0)(4.184)(60.0 − T) = 6680 + (20.0)(4.184)(T − 0). 25104 − 418.4T = 6680 + 83.68T, so 18424 = 502.08T and T = 36.7 °C. 50.0 °C ignores the heat of fusion, 44.0 °C forgets to warm the melted ice, and 63.3 °C has a sign error (it is hotter than the hot water).",
   "why": [
    "",
    "This treats the ice as water at 0 °C and ignores the heat needed to melt it.",
@@ -76432,7 +76432,7 @@
     "63.3 °C"
    ],
    "hint": "Heat lost by the warm water = heat to melt the ice + heat to warm the melted ice from 0 °C to the final temperature.",
-   "explain": "Melting: 20.0 g × 334 J g<sup>−1</sup> = 6680 J. Then (100.0)(4.184)(60.0 − T) = 6680 + (20.0)(4.184)(T − 0). 25104 − 418.4T = 6680 + 83.68T, so 18424 = 502.08T and T = <b>36.7 °C</b>. 50.0 °C ignores the heat of fusion, 44.0 °C forgets to warm the melted ice, and 63.3 °C has a sign error (it is hotter than the hot water).",
+   "explain": "Melting: n = 20.0 g ÷ 18.02 g mol<sup>−1</sup> = 1.110 mol, so q = n·ΔH<sub>fus</sub> = (1.110 mol)(6.02 kJ mol<sup>−1</sup>) = 6.68 kJ = 6680 J. Then (100.0)(4.184)(60.0 − T) = 6680 + (20.0)(4.184)(T − 0). 25104 − 418.4T = 6680 + 83.68T, so 18424 = 502.08T and T = <b>36.7 °C</b>. 50.0 °C ignores the heat of fusion, 44.0 °C forgets to warm the melted ice, and 63.3 °C has a sign error (it is hotter than the hot water).",
    "why": [
     "",
     "This treats the ice as water at 0 °C and ignores the heat needed to melt it.",
@@ -76455,7 +76455,11 @@
       ],
       [
        "heat of fusion of ice",
-       "334 J g<sup>−1</sup>"
+       "6.02 kJ mol<sup>−1</sup>"
+      ],
+      [
+       "molar mass of water",
+       "18.02 g mol<sup>−1</sup>"
       ]
      ]
     }

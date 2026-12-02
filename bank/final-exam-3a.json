@@ -4583,7 +4583,7 @@
   }
  },
  {
-  "id": "finalexam-28f2b945",
+  "id": "finalexam-b3fde708",
   "skill": "finalexam.3a.energy",
   "courses": [
    "3A"
@@ -4598,36 +4598,36 @@
   "type": "mc",
   "difficulty": 2,
   "calc": true,
-  "prompt": "How much heat is involved when 5.00 g of steam condenses to liquid water at 100 °C? (heat of vaporization = 2260 J/g)",
+  "prompt": "How much heat is involved when 5.00 g of steam condenses to liquid water at 100 °C? (ΔH_vap = 40.7 kJ/mol; H₂O = 18.02 g/mol)",
   "choices": [
-   "1.13×10⁴ J released",
-   "1.13×10⁴ J absorbed",
-   "452 J released",
-   "2.09×10³ J released"
+   "11.3 kJ released",
+   "11.3 kJ absorbed",
+   "204 kJ released",
+   "2.09 kJ released"
   ],
-  "answer": "1.13×10⁴ J released",
-  "hint": "Use q = m × ΔH_vap. Condensation is the reverse of vaporization: does it absorb or release heat?",
-  "explain": "q = 5.00 g × 2260 J/g = 1.13×10⁴ J released. Vaporizing absorbs heat, so condensing releases it, which is why steam burns are so severe.",
+  "answer": "11.3 kJ released",
+  "hint": "ΔH_vap is per mole: change grams to moles, then q = n × ΔH_vap. Condensation is the reverse of vaporization: does it absorb or release heat?",
+  "explain": "n = 5.00 g ÷ 18.02 g/mol = 0.2775 mol; q = n × ΔH_vap = (0.2775 mol)(40.7 kJ/mol) = 11.3 kJ released. Vaporizing absorbs heat, so condensing releases it, which is why steam burns are so severe.",
   "why": [
    "",
    "Condensing is the reverse of vaporizing, so it releases heat instead of absorbing it.",
-   "This divides by the mass. Multiply mass × heat of vaporization.",
+   "This multiplies grams by ΔH_vap. ΔH_vap is per mole, so change 5.00 g to moles first.",
    "This uses q = mcΔT, but the temperature doesn't change during condensation."
   ],
   "html": {
-   "prompt": "How much heat is involved when 5.00 g of steam condenses to liquid water at 100 °C? (heat of vaporization = 2260 J/g)",
+   "prompt": "How much heat is involved when 5.00 g of steam condenses to liquid water at 100 °C? (ΔH<sub>vap</sub> = 40.7 kJ/mol; H<sub>2</sub>O = 18.02 g/mol)",
    "choices": [
-    "1.13×10<sup>4</sup> J released",
-    "1.13×10<sup>4</sup> J absorbed",
-    "452 J released",
-    "2.09×10<sup>3</sup> J released"
+    "11.3 kJ released",
+    "11.3 kJ absorbed",
+    "204 kJ released",
+    "2.09 kJ released"
    ],
-   "hint": "Use q = m × ΔH<sub>vap</sub>. Condensation is the reverse of vaporization: does it absorb or release heat?",
-   "explain": "q = 5.00 g × 2260 J/g = <b>1.13×10<sup>4</sup> J released</b>. Vaporizing absorbs heat, so condensing releases it, which is why steam burns are so severe.",
+   "hint": "ΔH<sub>vap</sub> is per mole: change grams to moles, then q = n × ΔH<sub>vap</sub>. Condensation is the reverse of vaporization: does it absorb or release heat?",
+   "explain": "n = 5.00 g ÷ 18.02 g/mol = 0.2775 mol; q = n × ΔH<sub>vap</sub> = (0.2775 mol)(40.7 kJ/mol) = <b>11.3 kJ released</b>. Vaporizing absorbs heat, so condensing releases it, which is why steam burns are so severe.",
    "why": [
     "",
     "Condensing is the reverse of vaporizing, so it releases heat instead of absorbing it.",
-    "This divides by the mass. Multiply mass × heat of vaporization.",
+    "This multiplies grams by ΔH<sub>vap</sub>. ΔH<sub>vap</sub> is per mole, so change 5.00 g to moles first.",
     "This uses q = mcΔT, but the temperature doesn't change during condensation."
    ]
   },
@@ -18985,7 +18985,7 @@
   }
  },
  {
-  "id": "finalexam-a387c900",
+  "id": "finalexam-d5527153",
   "skill": "finalexam.3a.energy",
   "courses": [
    "3A"
@@ -19000,7 +19000,7 @@
   "type": "finalboss-mc",
   "difficulty": 2,
   "calc": false,
-  "prompt": "For the heating curve of water shown, the heat for which segments is calculated with q = m·ΔH (heat of fusion or vaporization) rather than q = m·c·ΔT?",
+  "prompt": "For the heating curve of water shown, the heat for which segments is calculated with q = n·ΔH (n = moles; heat of fusion or vaporization in kJ/mol) rather than q = m·c·ΔT?",
   "choices": [
    "B and D",
    "A and C",
@@ -19009,7 +19009,7 @@
   ],
   "answer": "B and D",
   "hint": "q = m·c·ΔT needs a temperature change. Which segments have no temperature change at all?",
-  "explain": "On the flat segments the temperature is constant (ΔT = 0), so q = m·c·ΔT would give zero; the heat goes into the phase change and is found with q = m·ΔH: B and D. A, C and E are sloped, so each uses q = m·c·ΔT with the specific heat of that phase.",
+  "explain": "On the flat segments the temperature is constant (ΔT = 0), so q = m·c·ΔT would give zero; the heat goes into the phase change and is found with q = n·ΔH (moles × kJ/mol): B and D. A, C and E are sloped, so each uses q = m·c·ΔT with the specific heat of that phase.",
   "why": [
    "",
    "A and C are sloped, so they use q = m·c·ΔT.",
@@ -19017,7 +19017,7 @@
    "C is sloped, so it uses q = m·c·ΔT."
   ],
   "html": {
-   "prompt": "For the heating curve of water shown, the heat for which segments is calculated with q = m·ΔH (heat of fusion or vaporization) rather than q = m·c·ΔT?",
+   "prompt": "For the heating curve of water shown, the heat for which segments is calculated with q = n·ΔH (n = moles; heat of fusion or vaporization in kJ/mol) rather than q = m·c·ΔT?",
    "choices": [
     "B and D",
     "A and C",
@@ -19025,7 +19025,7 @@
     "C and D"
    ],
    "hint": "q = m·c·ΔT needs a temperature change. Which segments have no temperature change at all?",
-   "explain": "On the flat segments the temperature is constant (ΔT = 0), so q = m·c·ΔT would give zero; the heat goes into the phase change and is found with q = m·ΔH: <b>B and D</b>. A, C and E are sloped, so each uses q = m·c·ΔT with the specific heat of that phase.",
+   "explain": "On the flat segments the temperature is constant (ΔT = 0), so q = m·c·ΔT would give zero; the heat goes into the phase change and is found with q = n·ΔH (moles × kJ/mol): <b>B and D</b>. A, C and E are sloped, so each uses q = m·c·ΔT with the specific heat of that phase.",
    "why": [
     "",
     "A and C are sloped, so they use q = m·c·ΔT.",
@@ -19151,7 +19151,7 @@
   ],
   "answer": "Boiling separates molecules completely; melting only loosens them.",
   "hint": "Compare what happens to the attractions between water molecules during melting and during boiling.",
-  "explain": "Melting only loosens the attractions (334 J/g = 3.34 kJ here), but boiling must pull the molecules completely apart (2260 J/g = 22.6 kJ): vaporization takes far more energy than fusion. The same 10.0 g of water is present throughout, the temperature does not rise during either phase change, and both phase changes absorb heat.",
+  "explain": "Melting only loosens the attractions (0.555 mol × 6.02 kJ/mol = 3.34 kJ here), but boiling must pull the molecules completely apart (0.555 mol × 40.7 kJ/mol = 22.6 kJ): vaporization takes far more energy than fusion. The same 10.0 g of water is present throughout, the temperature does not rise during either phase change, and both phase changes absorb heat.",
   "why": [
    "",
    "The same 10.0 g of water is present the whole time.",
@@ -19167,7 +19167,7 @@
     "Boiling releases heat, while melting absorbs heat."
    ],
    "hint": "Compare what happens to the attractions between water molecules during melting and during boiling.",
-   "explain": "Melting only loosens the attractions (334 J/g = 3.34 kJ here), but boiling must pull the molecules completely apart (2260 J/g = 22.6 kJ): <b>vaporization takes far more energy than fusion</b>. The same 10.0 g of water is present throughout, the temperature does not rise during either phase change, and both phase changes absorb heat.",
+   "explain": "Melting only loosens the attractions (0.555 mol × 6.02 kJ/mol = 3.34 kJ here), but boiling must pull the molecules completely apart (0.555 mol × 40.7 kJ/mol = 22.6 kJ): <b>vaporization takes far more energy than fusion</b>. The same 10.0 g of water is present throughout, the temperature does not rise during either phase change, and both phase changes absorb heat.",
    "why": [
     "",
     "The same 10.0 g of water is present the whole time.",
@@ -19519,8 +19519,8 @@
    "10.3 kJ"
   ],
   "answer": "12.2 kJ",
-  "hint": "Two steps: melting at constant temperature (q = m·ΔH_fus), then warming liquid water (q = m·c·ΔT). Add them.",
-  "explain": "Melt: (25.0 g)(334 J/g) = 8350 J. Warm the liquid: (25.0 g)(4.184 J g⁻¹ °C⁻¹)(37.0 °C) = 3870 J. Total = 12.2 kJ. 3.87 kJ skips the melting step, and 10.3 kJ uses the specific heat of ice for the liquid water.",
+  "hint": "Two steps: melting at constant temperature (q = n·ΔH_fus, with n in moles), then warming liquid water (q = m·c·ΔT). Add them.",
+  "explain": "Melt: n = 25.0 g ÷ 18.02 g/mol = 1.387 mol; (1.387 mol)(6.02 kJ/mol) = 8.35 kJ. Warm the liquid: (25.0 g)(4.184 J g⁻¹ °C⁻¹)(37.0 °C) = 3870 J = 3.87 kJ. Total = 12.2 kJ. 3.87 kJ skips the melting step, and 10.3 kJ uses the specific heat of ice for the liquid water.",
   "why": [
    "",
    "This skips melting the ice.",
@@ -19535,8 +19535,8 @@
     "8.35 kJ",
     "10.3 kJ"
    ],
-   "hint": "Two steps: melting at constant temperature (q = m·ΔH<sub>fus</sub>), then warming liquid water (q = m·c·ΔT). Add them.",
-   "explain": "Melt: (25.0 g)(334 J/g) = 8350 J. Warm the liquid: (25.0 g)(4.184 J g⁻¹ °C⁻¹)(37.0 °C) = 3870 J. Total = <b>12.2 kJ</b>. 3.87 kJ skips the melting step, and 10.3 kJ uses the specific heat of ice for the liquid water.",
+   "hint": "Two steps: melting at constant temperature (q = n·ΔH<sub>fus</sub>, with n in moles), then warming liquid water (q = m·c·ΔT). Add them.",
+   "explain": "Melt: n = 25.0 g ÷ 18.02 g/mol = 1.387 mol; (1.387 mol)(6.02 kJ/mol) = 8.35 kJ. Warm the liquid: (25.0 g)(4.184 J g⁻¹ °C⁻¹)(37.0 °C) = 3870 J = 3.87 kJ. Total = <b>12.2 kJ</b>. 3.87 kJ skips the melting step, and 10.3 kJ uses the specific heat of ice for the liquid water.",
    "why": [
     "",
     "This skips melting the ice.",
@@ -19555,7 +19555,11 @@
      "rows": [
       [
        "Heat of fusion",
-       "334 J g<sup>−1</sup>"
+       "6.02 kJ mol<sup>−1</sup>"
+      ],
+      [
+       "Molar mass",
+       "18.02 g mol<sup>−1</sup>"
       ],
       [
        "Specific heat, ice",
