@@ -29,7 +29,7 @@ module.exports = async (page, ctx) => {
     await ctx.seed(++seed);
     const r = await page.evaluate(({ key, want }) => {
       const strip = s => String(s == null ? '' : s).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-      const out = [], seen = new Set(), shapes = {}, why = {}, bump = k => (why[k] = (why[k] || 0) + 1);
+      const out = [], seen = new Set(), shapes = {}, texts = {}, why = {}, bump = k => (why[k] = (why[k] || 0) + 1);
       const mode = TOPICS[key][1], orig = GEN[mode];
       let lastNew = 0;   /* stop a topic once 150 tries in a row add nothing new (keeps the nightly build quick) */
       for (let tries = 0; tries < 500 && out.length < (want || 30); tries++) {
@@ -58,7 +58,9 @@ module.exports = async (page, ctx) => {
         const ok = state.done && /\bgood\b/.test(document.getElementById('fb').className);
         if (!ok) { bump('checker said no'); continue; }
         const shape = strip(prompt).split(/[?.](\s|$)/)[0].replace(/[0-9.,×⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+/g, '#') + '|' + strip(q.answer).replace(/[0-9.,]+/g, '#');   // first sentence + answer
-        if ((shapes[shape] = (shapes[shape] || 0) + 1) > 4) { bump('same question shape'); continue; }
+        if (q.type === 'mc' && (shapes[shape] = (shapes[shape] || 0) + 1) > 4) { bump('same question shape'); continue; }   /* multiple choice only: number questions with new values are new questions */
+        const text = strip(prompt);   /* at most 2 items with identical visible text (e.g. "Which one is a strong acid?" with different choices) */
+        if ((texts[text] = (texts[text] || 0) + 1) > 2) { bump('same text'); continue; }
         const sig = prompt + '|' + q.answer;
         if (seen.has(sig)) { bump('duplicate'); continue; }
         seen.add(sig);
