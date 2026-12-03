@@ -63,13 +63,15 @@
     if (q.type === 'number') {
       var x = parseFloat(r.replace(/[×x]\s*10\^?/i, 'e').replace(/\s/g, '')), a = parseFloat(q.answer);
       if (!isFinite(x) || !isFinite(a)) return false;
-      var close = a === 0 ? Math.abs(x) < 1e-9 : Math.abs(x - a) / Math.abs(a) <= (q.tolerance || 0.01);
+      var close = a === 0 ? Math.abs(x) < 1e-9 : Math.abs(x - a) / Math.abs(a) <= tol(q);
       if (!close && q.sigfigs) close = Number(x.toPrecision(q.sigfigs)) === Number(a.toPrecision(q.sigfigs)); // 2.9e-3 for 0.00294 at 2 sig figs
       if (!close || !q.sigfigs) return close;
       return sigFigs(r) === q.sigfigs; // e.g. 740 to 3 sig figs must be typed 7.40e2, 7.40 × 10^2 or 740.
     }
     return null;
   }
+  // Relative tolerance: 0 means exact (whole-number answers like drops per minute); missing means 1%.
+  function tol(q) { return q.tolerance === 0 ? 1e-9 : (q.tolerance || 0.01); }
   // Count significant figures in what the student typed (the number part before any × 10^ / e).
   function sigFigs(text) {
     var m = String(text).trim().replace(/−/g, '-').split(/\s*(?:[×x*]\s*10\^?|e)/i)[0].replace(/^[+-]/, '');
@@ -84,7 +86,7 @@
     var r = String(response == null ? '' : response).trim(), x = parseFloat(r.replace(/[×x]\s*10\^?/i, 'e').replace(/\s/g, '')), a = parseFloat(q.answer);
     if (!isFinite(x) || !isFinite(a) || a === 0) return false;
     var got = sigFigs(r); if (!got || got === q.sigfigs) return false;
-    if (Math.abs(x - a) / Math.abs(a) > (q.tolerance || 0.01)) return false;
+    if (Math.abs(x - a) / Math.abs(a) > tol(q)) return false;
     var m = Math.min(got, q.sigfigs); return Number(x.toPrecision(m)) === Number(a.toPrecision(m));
   }
   // Why a given wrong choice is wrong (q.why is parallel to q.choices; '' for the right answer).

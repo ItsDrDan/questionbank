@@ -3,7 +3,7 @@
 One shared place for the questions and reference tables used across Dr. Dan's chemistry study games,
 so a game can borrow questions from another game, and a new game's questions show up everywhere they fit.
 
-Live at **https://itsdrdan.github.io/questionbank/** (once GitHub Pages is turned on).
+Live at **https://itsdrdan.github.io/questionbank/**.
 
 ## What's in here
 

@@ -50,7 +50,7 @@ module.exports = async (page, ctx) => {
           const h = window.__inline(el); el.remove();
           if (h) parts.push((sel === '.prompt' ? '<p>' : '<div>') + h + (sel === '.prompt' ? '</p>' : '</div>'));
         }
-        let prompt = parts.join('');
+        let prompt = parts.join('').replace(/🧪\s*EXP 12[ab](\s*pre-lab)?\s*/g, '');   // class-only lab tags mean nothing outside his course
         // grade the right answer with the game's own checker
         let given;
         state.taskOk = true;
@@ -64,7 +64,7 @@ module.exports = async (page, ctx) => {
         const ok = state.done && /\bgood\b/.test(document.getElementById('fb').className);
         if (!ok) { note('rejected by the game checker'); out.push({ rejected: true, prompt: q.prompt, given }); continue; }
         // lecture-slide pointers ("Lecture 27 slide 14.") mean nothing outside Dr. Dan's class
-        const hint = String(q.hint || '').replace(/^(Lecture \d+ )?[Ss]lide \d+[.:]\s*/, '').replace(/^[a-z]/, c => c.toUpperCase());
+        const hint = String(q.hint || '').replace(/^(Lecture \d+ )?[Ss]lide \d+[.:]\s*/, '').replace(/^(?!p(H|OH|K)\b)[a-z]/, c => c.toUpperCase());   // keep pH, pOH, pKa lowercase
         const explain = String(q.why || '').replace(/\s*\(Lecture \d+[^)]*\)/g, '');
         const item = { prompt, hint: keep(hint), explain: keep(explain), tag: q.item || '' };
         if (q.type === 'mc') {
@@ -76,7 +76,7 @@ module.exports = async (page, ctx) => {
           item.type = 'number'; item.answer = Number(t);
           item.dp = q.dp;
           item.sigfigs = t.replace('-', '').replace('.', '').replace(/^0+/, '').length || q.dp;   // decimal places as sig figs (6.82 → 3)
-          item.tolerance = Number((Math.pow(10, -q.dp) / Math.abs(item.answer)).toPrecision(2)); // the game allows ±1 in the last decimal place
+          item.tolerance = (Math.pow(10, -q.dp) / Math.abs(item.answer)) * 1.000001; // the game allows ±1 in the last decimal place (exact, not rounded down)
           item.prompt += '<p style="font-size:0.9em">Give <b>' + q.dp + ' decimal place' + (q.dp > 1 ? 's' : '') + '</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>';
         } else {
           item.type = 'number'; item.answer = Number(q.answer.toPrecision(q.sf)); item.sigfigs = q.sf; item.tolerance = 0.012;

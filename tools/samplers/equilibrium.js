@@ -29,7 +29,7 @@ module.exports = async (page, ctx) => {
     await ctx.seed(++seed);
     const r = await page.evaluate(({ key, want }) => {
       const strip = s => String(s == null ? '' : s).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-      const out = [], seen = new Set(), why = {}, bump = k => (why[k] = (why[k] || 0) + 1);
+      const out = [], seen = new Set(), shapes = {}, why = {}, bump = k => (why[k] = (why[k] || 0) + 1);
       const mode = TOPICS[key][1], orig = GEN[mode];
       for (let tries = 0; tries < 500 && out.length < (want || 30); tries++) {
         let q; try { q = topicQ(key); } catch (e) { bump('error: ' + e.message); continue; }
@@ -55,6 +55,8 @@ module.exports = async (page, ctx) => {
         check();
         const ok = state.done && /\bgood\b/.test(document.getElementById('fb').className);
         if (!ok) { bump('checker said no'); continue; }
+        const shape = strip(prompt).split(/[?.](\s|$)/)[0].replace(/[0-9.,×⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+/g, '#') + '|' + strip(q.answer).replace(/[0-9.,]+/g, '#');   // first sentence + answer
+        if ((shapes[shape] = (shapes[shape] || 0) + 1) > 4) { bump('same question shape'); continue; }
         const sig = prompt + '|' + q.answer;
         if (seen.has(sig)) { bump('duplicate'); continue; }
         seen.add(sig);
@@ -70,9 +72,9 @@ module.exports = async (page, ctx) => {
           const w = q.options.map(o => o === q.answer || !q.whys || !q.whys[o] ? '' : window.__inlineHTML(q.whys[o], fbHost));
           if (w.some(Boolean)) it.why = w;
         } else {
-          it.answer = Number(q.answer); it.tolerance = 0.012; it.sigfigs = q.sf;
+          it.answer = Number(Number(q.answer).toPrecision(q.loose ? 6 : q.sf));   // stored as shown, not 0.00474154856... it.tolerance = 0.012; it.sigfigs = q.sf;
           if (q.unit) it.unit = q.unit;
-          it.explain = (it.explain ? it.explain + ' ' : '') + '<p>Answer: <b>' + nf(q.answer, q.sf) + (q.unit ? ' ' + q.unit : '') + '</b></p>';
+          if (!q.loose) it.explain = (it.explain ? it.explain + ' ' : '') + '<p>Answer, to ' + q.sf + ' significant figures: <b>' + nf(q.answer, q.sf) + (q.unit ? ' ' + q.unit : '') + '</b></p>';
         }
         out.push(it);
       }
