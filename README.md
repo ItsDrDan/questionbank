@@ -68,7 +68,9 @@ checker before it is saved. Text answers that are formulas or symbols are graded
 and number answers with `sigfigs` must be typed with that many significant figures.
 
 Sampled so far: sig figs, metric, elements, polyatomic ions, naming & formulas (real ions and real covalent compounds only),
-moles, stoichiometry, gas laws, thermochemistry (Hess's law from OpenStax only).
+moles, stoichiometry, gas laws, thermochemistry (Hess's law from OpenStax only), and (Dec 2026) the CHEM 3A games
+Proton Swap! (acids and bases), Dose Right! (dosage math; orders and drug names are made up), Equilibrium Park! and
+Nuclear Glow Up!. Questions that need a live lab, a slider, tiles or nuclear-equation boxes stay in the games.
 
 To check one sampler: `node tools/sample.js <game>`.
 

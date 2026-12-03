@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-12-03",
  "note": "One entry per game mode. kind: generated = made by code each time; static = fixed list; mixed = both. bankSkills = matching questions in bank/.",
  "skills": [
   {
@@ -4890,6 +4890,643 @@
     "IMF.carbs",
     "IMF.colloid",
     "IMF.simfold"
+   ]
+  },
+  {
+   "id": "acidbase.id",
+   "game": "acidbase",
+   "mode": "id",
+   "title": "Acid or Base?",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-12"
+   ],
+   "kind": "mixed",
+   "answerTypes": [
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/acidbase/",
+   "bankSkills": [
+    "acidbase.id"
+   ]
+  },
+  {
+   "id": "acidbase.ph",
+   "game": "acidbase",
+   "mode": "ph",
+   "title": "pH Lab",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-12"
+   ],
+   "kind": "mixed",
+   "answerTypes": [
+    "multiple-choice",
+    "numeric (pH to set decimal places)"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/acidbase/",
+   "bankSkills": [
+    "acidbase.ph"
+   ]
+  },
+  {
+   "id": "acidbase.calc",
+   "game": "acidbase",
+   "mode": "calc",
+   "title": "pH Calculator",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-12"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "numeric (pH/pOH to set decimal places, concentrations to sig figs)",
+    "multiple-choice"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/acidbase/",
+   "bankSkills": [
+    "acidbase.calc"
+   ]
+  },
+  {
+   "id": "acidbase.pairs",
+   "game": "acidbase",
+   "mode": "pairs",
+   "title": "Proton Pairs",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-12"
+   ],
+   "kind": "mixed",
+   "answerTypes": [
+    "multiple-choice",
+    "label (Brønsted–Lowry role buttons)"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/acidbase/",
+   "bankSkills": [
+    "acidbase.pairs"
+   ]
+  },
+  {
+   "id": "acidbase.titrate",
+   "game": "acidbase",
+   "mode": "titrate",
+   "title": "Titration Lab",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-12"
+   ],
+   "kind": "mixed",
+   "answerTypes": [
+    "numeric",
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/acidbase/",
+   "bankSkills": [
+    "acidbase.titrate"
+   ]
+  },
+  {
+   "id": "acidbase.buffer",
+   "game": "acidbase",
+   "mode": "buffer",
+   "title": "Buffer Lab",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-12"
+   ],
+   "kind": "mixed",
+   "answerTypes": [
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/acidbase/",
+   "bankSkills": [
+    "acidbase.buffer"
+   ]
+  },
+  {
+   "id": "acidbase.quiz",
+   "game": "acidbase",
+   "mode": "quiz",
+   "title": "Skill Check",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-12"
+   ],
+   "kind": "mixed",
+   "answerTypes": [
+    "multiple-choice",
+    "numeric",
+    "label (Brønsted–Lowry role buttons)"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/acidbase/",
+   "bankSkills": [
+    "acidbase.id",
+    "acidbase.ph",
+    "acidbase.calc",
+    "acidbase.pairs",
+    "acidbase.titrate",
+    "acidbase.buffer"
+   ]
+  },
+  {
+   "id": "dosage.setup",
+   "game": "dosage",
+   "mode": "setup",
+   "title": "Factor Builder",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-1"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "factor tiles",
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/dosage/",
+   "bankSkills": [
+    "dosage.setup"
+   ]
+  },
+  {
+   "id": "dosage.syringe",
+   "game": "dosage",
+   "mode": "syringe",
+   "title": "Syringe Lab",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-1"
+   ],
+   "kind": "mixed",
+   "answerTypes": [
+    "syringe slider",
+    "multiple-choice",
+    "numeric"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/dosage/",
+   "bankSkills": [
+    "dosage.syringe"
+   ]
+  },
+  {
+   "id": "dosage.weight",
+   "game": "dosage",
+   "mode": "weight",
+   "title": "Weight Dosing",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-1"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "numeric",
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/dosage/",
+   "bankSkills": [
+    "dosage.weight"
+   ]
+  },
+  {
+   "id": "dosage.iv",
+   "game": "dosage",
+   "mode": "iv",
+   "title": "IV Pump",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-1"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "pump slider",
+    "numeric",
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/dosage/",
+   "bankSkills": [
+    "dosage.iv"
+   ]
+  },
+  {
+   "id": "dosage.percent",
+   "game": "dosage",
+   "mode": "percent",
+   "title": "IV Fluids & Dilution",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-9",
+    "3A-1"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "numeric",
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/dosage/",
+   "bankSkills": [
+    "dosage.percent"
+   ]
+  },
+  {
+   "id": "dosage.cases",
+   "game": "dosage",
+   "mode": "cases",
+   "title": "Patient Cases",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-1",
+    "3A-9"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "multi-step case"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/dosage/"
+  },
+  {
+   "id": "dosage.quiz",
+   "game": "dosage",
+   "mode": "quiz",
+   "title": "Skill Check",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-1",
+    "3A-9"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "numeric",
+    "multiple-choice",
+    "syringe slider"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/dosage/",
+   "bankSkills": [
+    "dosage.setup",
+    "dosage.syringe",
+    "dosage.weight",
+    "dosage.iv",
+    "dosage.percent"
+   ]
+  },
+  {
+   "id": "equilibrium.ride",
+   "game": "equilibrium",
+   "mode": "ride",
+   "title": "Ride Line",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-13"
+   ],
+   "kind": "static",
+   "answerTypes": [
+    "multiple-choice with a live park model"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/equilibrium/"
+  },
+  {
+   "id": "equilibrium.lab",
+   "game": "equilibrium",
+   "mode": "lab",
+   "title": "Particle Lab",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-13"
+   ],
+   "kind": "static",
+   "answerTypes": [
+    "multiple-choice with a live particle lab"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/equilibrium/"
+  },
+  {
+   "id": "equilibrium.shift",
+   "game": "equilibrium",
+   "mode": "shift",
+   "title": "Shift It!",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-13"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/equilibrium/",
+   "bankSkills": [
+    "equilibrium.le-chatelier-concentration",
+    "equilibrium.le-chatelier-temperature",
+    "equilibrium.le-chatelier-pressure-catalyst",
+    "equilibrium.equilibrium-in-real-life"
+   ]
+  },
+  {
+   "id": "equilibrium.ideas",
+   "game": "equilibrium",
+   "mode": "ideas",
+   "title": "Big Ideas & K",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-13",
+    "3A-12"
+   ],
+   "kind": "mixed",
+   "answerTypes": [
+    "multiple-choice",
+    "K-expression tiles"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/equilibrium/",
+   "bankSkills": [
+    "equilibrium.dynamic-equilibrium",
+    "equilibrium.k-expressions",
+    "equilibrium.size-of-k",
+    "equilibrium.acid-base-equilibrium"
+   ]
+  },
+  {
+   "id": "equilibrium.calc",
+   "game": "equilibrium",
+   "mode": "calc",
+   "title": "Calculate K",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-13"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "numeric",
+    "K-expression tiles"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/equilibrium/",
+   "bankSkills": [
+    "equilibrium.calculating-k"
+   ]
+  },
+  {
+   "id": "equilibrium.quiz",
+   "game": "equilibrium",
+   "mode": "quiz",
+   "title": "Skill Check",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-13"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "multiple-choice",
+    "numeric",
+    "K-expression tiles"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/equilibrium/",
+   "bankSkills": [
+    "equilibrium.dynamic-equilibrium",
+    "equilibrium.k-expressions",
+    "equilibrium.size-of-k",
+    "equilibrium.acid-base-equilibrium",
+    "equilibrium.le-chatelier-concentration",
+    "equilibrium.le-chatelier-temperature",
+    "equilibrium.le-chatelier-pressure-catalyst",
+    "equilibrium.equilibrium-in-real-life",
+    "equilibrium.calculating-k"
+   ]
+  },
+  {
+   "id": "nuclear.decay",
+   "game": "nuclear",
+   "mode": "decay",
+   "title": "Decay Lab",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-14"
+   ],
+   "kind": "static",
+   "answerTypes": [
+    "multiple-choice with a live decay lab"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/nuclear/"
+  },
+  {
+   "id": "nuclear.balance",
+   "game": "nuclear",
+   "mode": "balance",
+   "title": "Balance It!",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-14"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "nuclear equation boxes",
+    "multiple-choice"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/nuclear/",
+   "bankSkills": [
+    "nuclear.identifying-decay-type"
+   ]
+  },
+  {
+   "id": "nuclear.shield",
+   "game": "nuclear",
+   "mode": "shield",
+   "title": "Shield Lab",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-14"
+   ],
+   "kind": "mixed",
+   "answerTypes": [
+    "multiple-choice with a live shield lab"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/nuclear/",
+   "bankSkills": [
+    "nuclear.penetrating-power-shielding"
+   ]
+  },
+  {
+   "id": "nuclear.half",
+   "game": "nuclear",
+   "mode": "half",
+   "title": "Half-Life Lab",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-14"
+   ],
+   "kind": "mixed",
+   "answerTypes": [
+    "numeric",
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/nuclear/",
+   "bankSkills": [
+    "nuclear.half-life-calculations",
+    "nuclear.half-life-radiocarbon"
+   ]
+  },
+  {
+   "id": "nuclear.power",
+   "game": "nuclear",
+   "mode": "power",
+   "title": "Fission & Fusion",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-14"
+   ],
+   "kind": "static",
+   "answerTypes": [
+    "multiple-choice"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/nuclear/",
+   "bankSkills": [
+    "nuclear.fission-fusion"
+   ]
+  },
+  {
+   "id": "nuclear.ideas",
+   "game": "nuclear",
+   "mode": "ideas",
+   "title": "Radiation & You",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-14",
+    "3A-2"
+   ],
+   "kind": "mixed",
+   "answerTypes": [
+    "multiple-choice",
+    "numeric"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/nuclear/",
+   "bankSkills": [
+    "nuclear.types-of-radiation",
+    "nuclear.isotopes-nuclide-symbols",
+    "nuclear.radiation-units-dose",
+    "nuclear.radiation-health-medicine"
+   ]
+  },
+  {
+   "id": "nuclear.case",
+   "game": "nuclear",
+   "mode": "case",
+   "title": "Patient Cases",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-14"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "multi-step case"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/nuclear/"
+  },
+  {
+   "id": "nuclear.quiz",
+   "game": "nuclear",
+   "mode": "quiz",
+   "title": "Skill Check",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-14"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "multiple-choice",
+    "numeric",
+    "nuclear equation boxes"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/nuclear/",
+   "bankSkills": [
+    "nuclear.types-of-radiation",
+    "nuclear.isotopes-nuclide-symbols",
+    "nuclear.penetrating-power-shielding",
+    "nuclear.identifying-decay-type",
+    "nuclear.half-life-calculations",
+    "nuclear.half-life-radiocarbon",
+    "nuclear.radiation-units-dose",
+    "nuclear.fission-fusion",
+    "nuclear.radiation-health-medicine"
    ]
   }
  ]
