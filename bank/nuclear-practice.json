@@ -2774,10 +2774,8 @@
   "type": "number",
   "prompt": "<div>A 12.0-mg sample of fluorine-18 decays to 3.00 mg in 3.66 hours. What is its half-life?</div>",
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
-  "explain": "12.0 → 6.00 → 3.00 mg is 2 half-lives. 3.66 hours ÷ 2 = 1.83 hours. <p>Answer: <b>1.83 hours</b></p>",
+  "explain": "12.0 → 6.00 → 3.00 mg is 2 half-lives. 3.66 hours ÷ 2 = 1.83 hours. <p>Answer, to 3 significant figures: <b>1.83 hours</b></p>",
   "answer": 1.83,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "hours",
   "origin": "original",
   "from": {
@@ -2798,10 +2796,8 @@
   "type": "number",
   "prompt": "<div>After 10.5 years, 4.00 mg of cobalt-60 is left. Its half-life is 5.27 years. How many mg were there at the start?</div>",
   "hint": "n = 10.5 years ÷ 5.27 years. Work backward: double the mass n times.",
-  "explain": "n = 2. 4.00 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 16.0 mg. Check: halve 16.0 mg 2 times and you get 4.00 mg. <p>Answer: <b>16.0 mg</b></p>",
+  "explain": "n = 2. 4.00 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 16.0 mg. Check: halve 16.0 mg 2 times and you get 4.00 mg. <p>Answer, to 3 significant figures: <b>16.0 mg</b></p>",
   "answer": 16,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -2822,9 +2818,8 @@
   "type": "number",
   "prompt": "<div>A scrap of linen has 1/16 of the carbon-14 found in living things. The half-life of carbon-14 is 5730 years. How old is it?</div>",
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
-  "explain": "1/16 = (½)<sup style=\"font-size:13.3333px;line-height:20px\">4</sup>, so 4 half-lives. 4 × 5730 years = 22,920 years. <p>Answer: <b>22900 years</b></p>",
+  "explain": "1/16 = (½)<sup style=\"font-size:13.3333px;line-height:20px\">4</sup>, so 4 half-lives. 4 × 5730 years = 22,920 years.",
   "answer": 22920,
-  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -2834,7 +2829,7 @@
   }
  },
  {
-  "id": "nuclear-192d93ce",
+  "id": "nuclear-215dfa7b",
   "skill": "nuclear.half-life-calculations",
   "courses": [
    "3A"
@@ -2845,10 +2840,8 @@
   "type": "number",
   "prompt": "<div>The half-life of strontium-85 is 64.8 days. How long does it take a 0.800-mg sample to decay to 0.0500 mg?</div>",
   "hint": "Halve 0.800 mg until you reach 0.0500 mg and count the steps. Then multiply by 64.8 days.",
-  "explain": "0.800 → 0.400 → 0.200 → 0.100 → 0.0500 mg: 4 half-lives. 4 × 64.8 days = 259 days. <p>Answer: <b>259 days</b></p>",
-  "answer": 259.2,
-  "tolerance": 0.006,
-  "sigfigs": 3,
+  "explain": "0.800 → 0.400 → 0.200 → 0.100 → 0.0500 mg: 4 half-lives. 4 × 64.8 days = 259 days. <p>Answer, to 3 significant figures: <b>259 days</b></p>",
+  "answer": 259,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -2869,10 +2862,8 @@
   "type": "number",
   "prompt": "<div>The half-life of technetium-99m is 6.00 hours. How long does it take a 0.800-mg sample to decay to 0.200 mg?</div>",
   "hint": "Halve 0.800 mg until you reach 0.200 mg and count the steps. Then multiply by 6.00 hours.",
-  "explain": "0.800 → 0.400 → 0.200 mg: 2 half-lives. 2 × 6.00 hours = 12.0 hours. <p>Answer: <b>12.0 hours</b></p>",
+  "explain": "0.800 → 0.400 → 0.200 mg: 2 half-lives. 2 × 6.00 hours = 12.0 hours. <p>Answer, to 3 significant figures: <b>12.0 hours</b></p>",
   "answer": 12,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "hours",
   "origin": "original",
   "from": {
@@ -2893,10 +2884,8 @@
   "type": "number",
   "prompt": "<div>A 40.0-mg sample of phosphorus-32 decays to 2.50 mg in 57.2 days. What is its half-life?</div>",
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
-  "explain": "40.0 → 20.0 → 10.0 → 5.00 → 2.50 mg is 4 half-lives. 57.2 days ÷ 4 = 14.3 days. <p>Answer: <b>14.3 days</b></p>",
+  "explain": "40.0 → 20.0 → 10.0 → 5.00 → 2.50 mg is 4 half-lives. 57.2 days ÷ 4 = 14.3 days. <p>Answer, to 3 significant figures: <b>14.3 days</b></p>",
   "answer": 14.3,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -2917,10 +2906,8 @@
   "type": "number",
   "prompt": "<div>A 12.0-mg sample of iodine-131 decays to 3.00 mg in 16.0 days. What is its half-life?</div>",
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
-  "explain": "12.0 → 6.00 → 3.00 mg is 2 half-lives. 16.0 days ÷ 2 = 8.00 days. <p>Answer: <b>8.00 days</b></p>",
+  "explain": "12.0 → 6.00 → 3.00 mg is 2 half-lives. 16.0 days ÷ 2 = 8.00 days. <p>Answer, to 3 significant figures: <b>8.00 days</b></p>",
   "answer": 8,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -2941,10 +2928,8 @@
   "type": "number",
   "prompt": "<div>A 72.0-mg sample of thorium-234 decays to 9.00 mg in 72.3 days. What is its half-life?</div>",
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
-  "explain": "72.0 → 36.0 → 18.0 → 9.00 mg is 3 half-lives. 72.3 days ÷ 3 = 24.1 days. <p>Answer: <b>24.1 days</b></p>",
+  "explain": "72.0 → 36.0 → 18.0 → 9.00 mg is 3 half-lives. 72.3 days ÷ 3 = 24.1 days. <p>Answer, to 3 significant figures: <b>24.1 days</b></p>",
   "answer": 24.1,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -2965,9 +2950,8 @@
   "type": "number",
   "prompt": "<div>A bone tool has 1/4 of the carbon-14 found in living things. The half-life of carbon-14 is 5730 years. How old is it?</div>",
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
-  "explain": "1/4 = (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>, so 2 half-lives. 2 × 5730 years = 11,460 years. <p>Answer: <b>11500 years</b></p>",
+  "explain": "1/4 = (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>, so 2 half-lives. 2 × 5730 years = 11,460 years.",
   "answer": 11460,
-  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -2988,10 +2972,8 @@
   "type": "number",
   "prompt": "<div>A patient receives 16.0 mCi of technetium-99m (half-life 6.00 hours). What is the activity after 12.0 hours?</div>",
   "hint": "Curies (activity) halve each half-life, just like mass.",
-  "explain": "12.0 h ÷ 6.00 h = 2 half-lives. 16.0 mCi × (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 4.00 mCi. <p>Answer: <b>4.00 mCi</b></p>",
+  "explain": "12.0 h ÷ 6.00 h = 2 half-lives. 16.0 mCi × (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 4.00 mCi. <p>Answer, to 3 significant figures: <b>4.00 mCi</b></p>",
   "answer": 4,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -3012,10 +2994,8 @@
   "type": "number",
   "prompt": "<div>The half-life of technetium-99m is 6.00 hours. How long does it take a 96.0-mg sample to decay to 6.00 mg?</div>",
   "hint": "Halve 96.0 mg until you reach 6.00 mg and count the steps. Then multiply by 6.00 hours.",
-  "explain": "96.0 → 48.0 → 24.0 → 12.0 → 6.00 mg: 4 half-lives. 4 × 6.00 hours = 24.0 hours. <p>Answer: <b>24.0 hours</b></p>",
+  "explain": "96.0 → 48.0 → 24.0 → 12.0 → 6.00 mg: 4 half-lives. 4 × 6.00 hours = 24.0 hours. <p>Answer, to 3 significant figures: <b>24.0 hours</b></p>",
   "answer": 24,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "hours",
   "origin": "original",
   "from": {
@@ -3036,10 +3016,8 @@
   "type": "number",
   "prompt": "<div>The half-life of fluorine-18 is 1.83 hours. How long does it take a 80.0-mg sample to decay to 20.0 mg?</div>",
   "hint": "Halve 80.0 mg until you reach 20.0 mg and count the steps. Then multiply by 1.83 hours.",
-  "explain": "80.0 → 40.0 → 20.0 mg: 2 half-lives. 2 × 1.83 hours = 3.66 hours. <p>Answer: <b>3.66 hours</b></p>",
+  "explain": "80.0 → 40.0 → 20.0 mg: 2 half-lives. 2 × 1.83 hours = 3.66 hours. <p>Answer, to 3 significant figures: <b>3.66 hours</b></p>",
   "answer": 3.66,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "hours",
   "origin": "original",
   "from": {
@@ -3060,10 +3038,8 @@
   "type": "number",
   "prompt": "<div>A 16.0-mg sample of iridium-192 is used for a brachytherapy implant. Its half-life is 74.0 days. How many mg are left after 370. days?</div>",
   "hint": "n = 370. days ÷ 74.0 days. Then amount left = 16.0 mg × (½)ⁿ.",
-  "explain": "n = 370. days ÷ 74.0 days = 5 half-lives. 16.0 mg × (½)<sup style=\"font-size:13.3333px;line-height:20px\">5</sup> = 0.500 mg. <p>Answer: <b>0.500 mg</b></p>",
+  "explain": "n = 370. days ÷ 74.0 days = 5 half-lives. 16.0 mg × (½)<sup style=\"font-size:13.3333px;line-height:20px\">5</sup> = 0.500 mg. <p>Answer, to 3 significant figures: <b>0.500 mg</b></p>",
   "answer": 0.5,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3084,10 +3060,8 @@
   "type": "number",
   "prompt": "<div>A patient receives 20.0 mCi of technetium-99m (half-life 6.00 hours). What is the activity after 18.0 hours?</div>",
   "hint": "Curies (activity) halve each half-life, just like mass.",
-  "explain": "18.0 h ÷ 6.00 h = 3 half-lives. 20.0 mCi × (½)<sup style=\"font-size:13.3333px;line-height:20px\">3</sup> = 2.50 mCi. <p>Answer: <b>2.50 mCi</b></p>",
+  "explain": "18.0 h ÷ 6.00 h = 3 half-lives. 20.0 mCi × (½)<sup style=\"font-size:13.3333px;line-height:20px\">3</sup> = 2.50 mCi. <p>Answer, to 3 significant figures: <b>2.50 mCi</b></p>",
   "answer": 2.5,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -3108,10 +3082,8 @@
   "type": "number",
   "prompt": "<div>The half-life of strontium-90 is 28.8 years. How long does it take a 24.0-mg sample to decay to 3.00 mg?</div>",
   "hint": "Halve 24.0 mg until you reach 3.00 mg and count the steps. Then multiply by 28.8 years.",
-  "explain": "24.0 → 12.0 → 6.00 → 3.00 mg: 3 half-lives. 3 × 28.8 years = 86.4 years. <p>Answer: <b>86.4 years</b></p>",
+  "explain": "24.0 → 12.0 → 6.00 → 3.00 mg: 3 half-lives. 3 × 28.8 years = 86.4 years. <p>Answer, to 3 significant figures: <b>86.4 years</b></p>",
   "answer": 86.4,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -3132,10 +3104,8 @@
   "type": "number",
   "prompt": "<div>A 72.0-mg sample of cobalt-60 is used for radiation therapy. Its half-life is 5.27 years. How many mg are left after 15.8 years?</div>",
   "hint": "n = 15.8 years ÷ 5.27 years. Then amount left = 72.0 mg × (½)ⁿ.",
-  "explain": "n = 15.8 years ÷ 5.27 years = 3 half-lives. 72.0 mg × (½)<sup style=\"font-size:13.3333px;line-height:20px\">3</sup> = 9.00 mg. <p>Answer: <b>9.00 mg</b></p>",
+  "explain": "n = 15.8 years ÷ 5.27 years = 3 half-lives. 72.0 mg × (½)<sup style=\"font-size:13.3333px;line-height:20px\">3</sup> = 9.00 mg. <p>Answer, to 3 significant figures: <b>9.00 mg</b></p>",
   "answer": 9,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3156,10 +3126,8 @@
   "type": "number",
   "prompt": "<div>A 24.0-mg sample of technetium-99m is used for a liver scan. Its half-life is 6.00 hours. How many mg are left after 30.0 hours?</div>",
   "hint": "n = 30.0 hours ÷ 6.00 hours. Then amount left = 24.0 mg × (½)ⁿ.",
-  "explain": "n = 30.0 hours ÷ 6.00 hours = 5 half-lives. 24.0 mg × (½)<sup style=\"font-size:13.3333px;line-height:20px\">5</sup> = 0.750 mg. <p>Answer: <b>0.750 mg</b></p>",
+  "explain": "n = 30.0 hours ÷ 6.00 hours = 5 half-lives. 24.0 mg × (½)<sup style=\"font-size:13.3333px;line-height:20px\">5</sup> = 0.750 mg. <p>Answer, to 3 significant figures: <b>0.750 mg</b></p>",
   "answer": 0.75,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3180,10 +3148,8 @@
   "type": "number",
   "prompt": "<div>The half-life of iridium-192 is 74.0 days. How long does it take a 2.40-mg sample to decay to 0.600 mg?</div>",
   "hint": "Halve 2.40 mg until you reach 0.600 mg and count the steps. Then multiply by 74.0 days.",
-  "explain": "2.40 → 1.20 → 0.600 mg: 2 half-lives. 2 × 74.0 days = 148 days. <p>Answer: <b>148 days</b></p>",
+  "explain": "2.40 → 1.20 → 0.600 mg: 2 half-lives. 2 × 74.0 days = 148 days. <p>Answer, to 3 significant figures: <b>148 days</b></p>",
   "answer": 148,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -3204,10 +3170,8 @@
   "type": "number",
   "prompt": "<div>After 32.0 days, 12.0 mg of iodine-131 is left. Its half-life is 8.00 days. How many mg were there at the start?</div>",
   "hint": "n = 32.0 days ÷ 8.00 days. Work backward: double the mass n times.",
-  "explain": "n = 4. 12.0 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">4</sup> = 192 mg. Check: halve 192 mg 4 times and you get 12.0 mg. <p>Answer: <b>192 mg</b></p>",
+  "explain": "n = 4. 12.0 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">4</sup> = 192 mg. Check: halve 192 mg 4 times and you get 12.0 mg. <p>Answer, to 3 significant figures: <b>192 mg</b></p>",
   "answer": 192,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3228,10 +3192,8 @@
   "type": "number",
   "prompt": "<div>After 15.3 days, 0.800 mg of radon-222 is left. Its half-life is 3.82 days. How many mg were there at the start?</div>",
   "hint": "n = 15.3 days ÷ 3.82 days. Work backward: double the mass n times.",
-  "explain": "n = 4. 0.800 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">4</sup> = 12.8 mg. Check: halve 12.8 mg 4 times and you get 0.800 mg. <p>Answer: <b>12.8 mg</b></p>",
+  "explain": "n = 4. 0.800 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">4</sup> = 12.8 mg. Check: halve 12.8 mg 4 times and you get 0.800 mg. <p>Answer, to 3 significant figures: <b>12.8 mg</b></p>",
   "answer": 12.8,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3252,10 +3214,8 @@
   "type": "number",
   "prompt": "<div>A 64.0-mg sample of iodine-123 is used for a thyroid scan. Its half-life is 13.0 hours. How many mg are left after 26.0 hours?</div>",
   "hint": "n = 26.0 hours ÷ 13.0 hours. Then amount left = 64.0 mg × (½)ⁿ.",
-  "explain": "n = 26.0 hours ÷ 13.0 hours = 2 half-lives. 64.0 mg × (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 16.0 mg. <p>Answer: <b>16.0 mg</b></p>",
+  "explain": "n = 26.0 hours ÷ 13.0 hours = 2 half-lives. 64.0 mg × (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 16.0 mg. <p>Answer, to 3 significant figures: <b>16.0 mg</b></p>",
   "answer": 16,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3276,10 +3236,8 @@
   "type": "number",
   "prompt": "<div>The half-life of technetium-99m is 6.00 hours. How long does it take a 4.00-mg sample to decay to 1.00 mg?</div>",
   "hint": "Halve 4.00 mg until you reach 1.00 mg and count the steps. Then multiply by 6.00 hours.",
-  "explain": "4.00 → 2.00 → 1.00 mg: 2 half-lives. 2 × 6.00 hours = 12.0 hours. <p>Answer: <b>12.0 hours</b></p>",
+  "explain": "4.00 → 2.00 → 1.00 mg: 2 half-lives. 2 × 6.00 hours = 12.0 hours. <p>Answer, to 3 significant figures: <b>12.0 hours</b></p>",
   "answer": 12,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "hours",
   "origin": "original",
   "from": {
@@ -3300,9 +3258,8 @@
   "type": "number",
   "prompt": "<div>A scrap of linen has 1/4 of the carbon-14 found in living things. The half-life of carbon-14 is 5730 years. How old is it?</div>",
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
-  "explain": "1/4 = (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>, so 2 half-lives. 2 × 5730 years = 11,460 years. <p>Answer: <b>11500 years</b></p>",
+  "explain": "1/4 = (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>, so 2 half-lives. 2 × 5730 years = 11,460 years.",
   "answer": 11460,
-  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -3323,10 +3280,8 @@
   "type": "number",
   "prompt": "<div>A patient receives 40.0 mCi of technetium-99m (half-life 6.00 hours). What is the activity after 12.0 hours?</div>",
   "hint": "Curies (activity) halve each half-life, just like mass.",
-  "explain": "12.0 h ÷ 6.00 h = 2 half-lives. 40.0 mCi × (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 10.0 mCi. <p>Answer: <b>10.0 mCi</b></p>",
+  "explain": "12.0 h ÷ 6.00 h = 2 half-lives. 40.0 mCi × (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 10.0 mCi. <p>Answer, to 3 significant figures: <b>10.0 mCi</b></p>",
   "answer": 10,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -3347,10 +3302,8 @@
   "type": "number",
   "prompt": "<div>After 26.0 hours, 0.800 mg of iodine-123 is left. Its half-life is 13.0 hours. How many mg were there at the start?</div>",
   "hint": "n = 26.0 hours ÷ 13.0 hours. Work backward: double the mass n times.",
-  "explain": "n = 2. 0.800 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 3.20 mg. Check: halve 3.20 mg 2 times and you get 0.800 mg. <p>Answer: <b>3.20 mg</b></p>",
+  "explain": "n = 2. 0.800 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 3.20 mg. Check: halve 3.20 mg 2 times and you get 0.800 mg. <p>Answer, to 3 significant figures: <b>3.20 mg</b></p>",
   "answer": 3.2,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3371,9 +3324,8 @@
   "type": "number",
   "prompt": "<div>A wooden bowl has 1/4 of the carbon-14 found in living things. The half-life of carbon-14 is 5730 years. How old is it?</div>",
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
-  "explain": "1/4 = (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>, so 2 half-lives. 2 × 5730 years = 11,460 years. <p>Answer: <b>11500 years</b></p>",
+  "explain": "1/4 = (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>, so 2 half-lives. 2 × 5730 years = 11,460 years.",
   "answer": 11460,
-  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -3394,9 +3346,8 @@
   "type": "number",
   "prompt": "<div>A bone tool has 1/2 of the carbon-14 found in living things. The half-life of carbon-14 is 5730 years. How old is it?</div>",
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
-  "explain": "1/2 = (½)<sup style=\"font-size:13.3333px;line-height:20px\">1</sup>, so 1 half-lives. 1 × 5730 years = 5,730 years. <p>Answer: <b>5730 years</b></p>",
+  "explain": "1/2 = (½)<sup style=\"font-size:13.3333px;line-height:20px\">1</sup>, so 1 half-lives. 1 × 5730 years = 5,730 years.",
   "answer": 5730,
-  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -3417,9 +3368,8 @@
   "type": "number",
   "prompt": "<div>A piece of charcoal from an old campfire has 1/4 of the carbon-14 found in living things. The half-life of carbon-14 is 5730 years. How old is it?</div>",
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
-  "explain": "1/4 = (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>, so 2 half-lives. 2 × 5730 years = 11,460 years. <p>Answer: <b>11500 years</b></p>",
+  "explain": "1/4 = (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>, so 2 half-lives. 2 × 5730 years = 11,460 years.",
   "answer": 11460,
-  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -3440,10 +3390,8 @@
   "type": "number",
   "prompt": "<div>A 0.800-mg sample of technetium-99m decays to 0.0500 mg in 24.0 hours. What is its half-life?</div>",
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
-  "explain": "0.800 → 0.400 → 0.200 → 0.100 → 0.0500 mg is 4 half-lives. 24.0 hours ÷ 4 = 6.00 hours. <p>Answer: <b>6.00 hours</b></p>",
+  "explain": "0.800 → 0.400 → 0.200 → 0.100 → 0.0500 mg is 4 half-lives. 24.0 hours ÷ 4 = 6.00 hours. <p>Answer, to 3 significant figures: <b>6.00 hours</b></p>",
   "answer": 6,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "hours",
   "origin": "original",
   "from": {
@@ -3464,10 +3412,8 @@
   "type": "number",
   "prompt": "<div>After 7.64 days, 2.40 mg of radon-222 is left. Its half-life is 3.82 days. How many mg were there at the start?</div>",
   "hint": "n = 7.64 days ÷ 3.82 days. Work backward: double the mass n times.",
-  "explain": "n = 2. 2.40 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 9.60 mg. Check: halve 9.60 mg 2 times and you get 2.40 mg. <p>Answer: <b>9.60 mg</b></p>",
+  "explain": "n = 2. 2.40 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 9.60 mg. Check: halve 9.60 mg 2 times and you get 2.40 mg. <p>Answer, to 3 significant figures: <b>9.60 mg</b></p>",
   "answer": 9.6,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3488,10 +3434,8 @@
   "type": "number",
   "prompt": "<div>A 12.0-mg sample of strontium-90 is used for reactor waste. Its half-life is 28.8 years. How many mg are left after 57.6 years?</div>",
   "hint": "n = 57.6 years ÷ 28.8 years. Then amount left = 12.0 mg × (½)ⁿ.",
-  "explain": "n = 57.6 years ÷ 28.8 years = 2 half-lives. 12.0 mg × (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 3.00 mg. <p>Answer: <b>3.00 mg</b></p>",
+  "explain": "n = 57.6 years ÷ 28.8 years = 2 half-lives. 12.0 mg × (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 3.00 mg. <p>Answer, to 3 significant figures: <b>3.00 mg</b></p>",
   "answer": 3,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3512,10 +3456,8 @@
   "type": "number",
   "prompt": "<div>A 0.800-mg sample of cobalt-60 is used for radiation therapy. Its half-life is 5.27 years. How many mg are left after 10.5 years?</div>",
   "hint": "n = 10.5 years ÷ 5.27 years. Then amount left = 0.800 mg × (½)ⁿ.",
-  "explain": "n = 10.5 years ÷ 5.27 years = 2 half-lives. 0.800 mg × (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 0.200 mg. <p>Answer: <b>0.200 mg</b></p>",
+  "explain": "n = 10.5 years ÷ 5.27 years = 2 half-lives. 0.800 mg × (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 0.200 mg. <p>Answer, to 3 significant figures: <b>0.200 mg</b></p>",
   "answer": 0.2,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3536,10 +3478,8 @@
   "type": "number",
   "prompt": "<div>After 26.3 years, 4.00 mg of cobalt-60 is left. Its half-life is 5.27 years. How many mg were there at the start?</div>",
   "hint": "n = 26.3 years ÷ 5.27 years. Work backward: double the mass n times.",
-  "explain": "n = 5. 4.00 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">5</sup> = 128 mg. Check: halve 128 mg 5 times and you get 4.00 mg. <p>Answer: <b>128 mg</b></p>",
+  "explain": "n = 5. 4.00 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">5</sup> = 128 mg. Check: halve 128 mg 5 times and you get 4.00 mg. <p>Answer, to 3 significant figures: <b>128 mg</b></p>",
   "answer": 128,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3560,40 +3500,14 @@
   "type": "number",
   "prompt": "<div>A 64.0-mg sample of radon-222 decays to 16.0 mg in 7.64 days. What is its half-life?</div>",
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
-  "explain": "64.0 → 32.0 → 16.0 mg is 2 half-lives. 7.64 days ÷ 2 = 3.82 days. <p>Answer: <b>3.82 days</b></p>",
+  "explain": "64.0 → 32.0 → 16.0 mg is 2 half-lives. 7.64 days ÷ 2 = 3.82 days. <p>Answer, to 3 significant figures: <b>3.82 days</b></p>",
   "answer": 3.82,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:halfcalc",
    "index": 33
-  }
- },
- {
-  "id": "nuclear-1deca0ec",
-  "skill": "nuclear.half-life-calculations",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A patient receives 40.0 mCi of technetium-99m (half-life 6.00 hours). What is the activity after 24.0 hours?</div>",
-  "hint": "Curies (activity) halve each half-life, just like mass.",
-  "explain": "24.0 h ÷ 6.00 h = 4 half-lives. 40.0 mCi × (½)<sup style=\"font-size:13.3333px;line-height:20px\">4</sup> = 2.50 mCi. <p>Answer: <b>2.50 mCi</b></p>",
-  "answer": 2.5,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mCi",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:halfcalc",
-   "index": 34
   }
  },
  {
@@ -3608,16 +3522,14 @@
   "type": "number",
   "prompt": "<div>After 9.15 hours, 12.0 mg of fluorine-18 is left. Its half-life is 1.83 hours. How many mg were there at the start?</div>",
   "hint": "n = 9.15 hours ÷ 1.83 hours. Work backward: double the mass n times.",
-  "explain": "n = 5. 12.0 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">5</sup> = 384 mg. Check: halve 384 mg 5 times and you get 12.0 mg. <p>Answer: <b>384 mg</b></p>",
+  "explain": "n = 5. 12.0 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">5</sup> = 384 mg. Check: halve 384 mg 5 times and you get 12.0 mg. <p>Answer, to 3 significant figures: <b>384 mg</b></p>",
   "answer": 384,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:halfcalc",
-   "index": 35
+   "index": 34
   }
  },
  {
@@ -3632,44 +3544,18 @@
   "type": "number",
   "prompt": "<div>After 96.4 days, 12.0 mg of thorium-234 is left. Its half-life is 24.1 days. How many mg were there at the start?</div>",
   "hint": "n = 96.4 days ÷ 24.1 days. Work backward: double the mass n times.",
-  "explain": "n = 4. 12.0 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">4</sup> = 192 mg. Check: halve 192 mg 4 times and you get 12.0 mg. <p>Answer: <b>192 mg</b></p>",
+  "explain": "n = 4. 12.0 mg × 2<sup style=\"font-size:13.3333px;line-height:20px\">4</sup> = 192 mg. Check: halve 192 mg 4 times and you get 12.0 mg. <p>Answer, to 3 significant figures: <b>192 mg</b></p>",
   "answer": 192,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:halfcalc",
-   "index": 36
+   "index": 35
   }
  },
  {
-  "id": "nuclear-d46ea6a3",
-  "skill": "nuclear.half-life-calculations",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A patient receives 20.0 mCi of technetium-99m (half-life 6.00 hours). What is the activity after 12.0 hours?</div>",
-  "hint": "Curies (activity) halve each half-life, just like mass.",
-  "explain": "12.0 h ÷ 6.00 h = 2 half-lives. 20.0 mCi × (½)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = 5.00 mCi. <p>Answer: <b>5.00 mCi</b></p>",
-  "answer": 5,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mCi",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:halfcalc",
-   "index": 37
-  }
- },
- {
-  "id": "nuclear-c0bdd329",
+  "id": "nuclear-e5de1665",
   "skill": "nuclear.half-life-calculations",
   "courses": [
    "3A"
@@ -3680,16 +3566,14 @@
   "type": "number",
   "prompt": "<div>The half-life of radon-222 is 3.82 days. How long does it take a 40.0-mg sample to decay to 5.00 mg?</div>",
   "hint": "Halve 40.0 mg until you reach 5.00 mg and count the steps. Then multiply by 3.82 days.",
-  "explain": "40.0 → 20.0 → 10.0 → 5.00 mg: 3 half-lives. 3 × 3.82 days = 11.5 days. <p>Answer: <b>11.5 days</b></p>",
-  "answer": 11.459999999999999,
-  "tolerance": 0.006,
-  "sigfigs": 3,
+  "explain": "40.0 → 20.0 → 10.0 → 5.00 mg: 3 half-lives. 3 × 3.82 days = 11.5 days. <p>Answer, to 3 significant figures: <b>11.5 days</b></p>",
+  "answer": 11.5,
   "unit": "days",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:halfcalc",
-   "index": 38
+   "index": 36
   }
  },
  {
@@ -3704,11 +3588,53 @@
   "type": "number",
   "prompt": "<div>The half-life of iodine-131 is 8.00 days. How long does it take a 12.0-mg sample to decay to 0.750 mg?</div>",
   "hint": "Halve 12.0 mg until you reach 0.750 mg and count the steps. Then multiply by 8.00 days.",
-  "explain": "12.0 → 6.00 → 3.00 → 1.50 → 0.750 mg: 4 half-lives. 4 × 8.00 days = 32.0 days. <p>Answer: <b>32.0 days</b></p>",
+  "explain": "12.0 → 6.00 → 3.00 → 1.50 → 0.750 mg: 4 half-lives. 4 × 8.00 days = 32.0 days. <p>Answer, to 3 significant figures: <b>32.0 days</b></p>",
   "answer": 32,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "days",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:halfcalc",
+   "index": 37
+  }
+ },
+ {
+  "id": "nuclear-88f80220",
+  "skill": "nuclear.half-life-calculations",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>The half-life of iridium-192 is 74.0 days. How long does it take a 56.0-mg sample to decay to 7.00 mg?</div>",
+  "hint": "Halve 56.0 mg until you reach 7.00 mg and count the steps. Then multiply by 74.0 days.",
+  "explain": "56.0 → 28.0 → 14.0 → 7.00 mg: 3 half-lives. 3 × 74.0 days = 222 days. <p>Answer, to 3 significant figures: <b>222 days</b></p>",
+  "answer": 222,
+  "unit": "days",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:halfcalc",
+   "index": 38
+  }
+ },
+ {
+  "id": "nuclear-be0b6a10",
+  "skill": "nuclear.half-life-calculations",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>A 48.0-mg sample of cobalt-60 decays to 3.00 mg in 21.1 years. What is its half-life?</div>",
+  "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
+  "explain": "48.0 → 24.0 → 12.0 → 6.00 → 3.00 mg is 4 half-lives. 21.1 years ÷ 4 = 5.27 years. <p>Answer, to 3 significant figures: <b>5.27 years</b></p>",
+  "answer": 5.27,
+  "unit": "years",
   "origin": "original",
   "from": {
    "game": "nuclear",
@@ -3827,10 +3753,8 @@
   "type": "number",
   "prompt": "<div>A vial holds 30.0 mCi of technetium-99m in 12.0 mL of solution. How many mL should be drawn up for a 7.50-mCi dose? (For learning chemistry only; not medical advice.)</div>",
   "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
-  "explain": "30.0 mCi ÷ 12.0 mL = 2.50 mCi/mL. 7.50 mCi ÷ 2.50 mCi/mL = 3.00 mL. <p>Answer: <b>3.00 mL</b></p>",
+  "explain": "30.0 mCi ÷ 12.0 mL = 2.50 mCi/mL. 7.50 mCi ÷ 2.50 mCi/mL = 3.00 mL. <p>Answer, to 3 significant figures: <b>3.00 mL</b></p>",
   "answer": 3,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mL",
   "origin": "original",
   "from": {
@@ -3851,10 +3775,8 @@
   "type": "number",
   "prompt": "<div>A vial holds 40.0 mCi of technetium-99m in 8.00 mL of solution. How many mL should be drawn up for a 20.0-mCi dose? (For learning chemistry only; not medical advice.)</div>",
   "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
-  "explain": "40.0 mCi ÷ 8.00 mL = 5.00 mCi/mL. 20.0 mCi ÷ 5.00 mCi/mL = 4.00 mL. <p>Answer: <b>4.00 mL</b></p>",
+  "explain": "40.0 mCi ÷ 8.00 mL = 5.00 mCi/mL. 20.0 mCi ÷ 5.00 mCi/mL = 4.00 mL. <p>Answer, to 3 significant figures: <b>4.00 mL</b></p>",
   "answer": 4,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mL",
   "origin": "original",
   "from": {
@@ -3875,10 +3797,8 @@
   "type": "number",
   "prompt": "<div>A vial holds 25.0 mCi of technetium-99m in 5.00 mL of solution. How many mL should be drawn up for a 12.0-mCi dose? (For learning chemistry only; not medical advice.)</div>",
   "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
-  "explain": "25.0 mCi ÷ 5.00 mL = 5.00 mCi/mL. 12.0 mCi ÷ 5.00 mCi/mL = 2.40 mL. <p>Answer: <b>2.40 mL</b></p>",
+  "explain": "25.0 mCi ÷ 5.00 mL = 5.00 mCi/mL. 12.0 mCi ÷ 5.00 mCi/mL = 2.40 mL. <p>Answer, to 3 significant figures: <b>2.40 mL</b></p>",
   "answer": 2.4,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mL",
   "origin": "original",
   "from": {
@@ -3899,10 +3819,8 @@
   "type": "number",
   "prompt": "<div>A nuclear medicine technologist’s dosimeter shows 2.40 mSv for the year. The yearly limit for radiation workers is 50 mSv. What percent of the limit is that?</div>",
   "hint": "Percent = dose ÷ limit × 100%.",
-  "explain": "2.40 ÷ 50 × 100% = 4.80% of the limit. Dosimeters let workers prove they stay far below it. <p>Answer: <b>4.80 %</b></p>",
+  "explain": "2.40 ÷ 50 × 100% = 4.80% of the limit. Dosimeters let workers prove they stay far below it. <p>Answer, to 3 significant figures: <b>4.80 %</b></p>",
   "answer": 4.8,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "%",
   "origin": "original",
   "from": {
@@ -3923,10 +3841,8 @@
   "type": "number",
   "prompt": "<div>A vial holds 60.0 mCi of technetium-99m in 10.0 mL of solution. How many mL should be drawn up for a 15.0-mCi dose? (For learning chemistry only; not medical advice.)</div>",
   "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
-  "explain": "60.0 mCi ÷ 10.0 mL = 6.00 mCi/mL. 15.0 mCi ÷ 6.00 mCi/mL = 2.50 mL. <p>Answer: <b>2.50 mL</b></p>",
+  "explain": "60.0 mCi ÷ 10.0 mL = 6.00 mCi/mL. 15.0 mCi ÷ 6.00 mCi/mL = 2.50 mL. <p>Answer, to 3 significant figures: <b>2.50 mL</b></p>",
   "answer": 2.5,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mL",
   "origin": "original",
   "from": {
@@ -3947,40 +3863,14 @@
   "type": "number",
   "prompt": "<div>A fluorine-18 dose for a PET scan is labeled 185 MBq. What is its activity in millicuries (mCi)?</div>",
   "hint": "1 mCi = 37 MBq. Put MBq on the bottom so it cancels: MBq × (1 mCi / 37 MBq).",
-  "explain": "185 MBq × (1 mCi / 37 MBq) = 5.00 mCi. <p>Answer: <b>5.00 mCi</b></p>",
+  "explain": "185 MBq × (1 mCi / 37 MBq) = 5.00 mCi. <p>Answer, to 3 significant figures: <b>5.00 mCi</b></p>",
   "answer": 5,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
    "index": 5
-  }
- },
- {
-  "id": "nuclear-70ffb8c9",
-  "skill": "nuclear.radiation-units-dose",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A vial holds 30.0 mCi of technetium-99m in 12.0 mL of solution. How many mL should be drawn up for a 20.0-mCi dose? (For learning chemistry only; not medical advice.)</div>",
-  "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
-  "explain": "30.0 mCi ÷ 12.0 mL = 2.50 mCi/mL. 20.0 mCi ÷ 2.50 mCi/mL = 8.00 mL. <p>Answer: <b>8.00 mL</b></p>",
-  "answer": 8,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mL",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:dose",
-   "index": 6
   }
  },
  {
@@ -3995,16 +3885,14 @@
   "type": "number",
   "prompt": "<div>A dose of iodine-123 for a thyroid scan is labeled 5.00 mCi. What is its activity in megabecquerels (MBq)?</div>",
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
-  "explain": "5.00 mCi × (37 MBq / 1 mCi) = 185 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer: <b>185 MBq</b></p>",
+  "explain": "5.00 mCi × (37 MBq / 1 mCi) = 185 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>185 MBq</b></p>",
   "answer": 185,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 7
+   "index": 6
   }
  },
  {
@@ -4019,20 +3907,18 @@
   "type": "number",
   "prompt": "<div>A patient’s skin receives 512 rad. Express it in Gy.</div>",
   "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
-  "explain": "512 rad ÷ 100 = 5.12 Gy. <p>Answer: <b>5.12 Gy</b></p>",
+  "explain": "512 rad ÷ 100 = 5.12 Gy. <p>Answer, to 3 significant figures: <b>5.12 Gy</b></p>",
   "answer": 5.12,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "Gy",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 8
+   "index": 7
   }
  },
  {
-  "id": "nuclear-4a2ce146",
+  "id": "nuclear-50b71be9",
   "skill": "nuclear.radiation-units-dose",
   "courses": [
    "3A"
@@ -4043,20 +3929,18 @@
   "type": "number",
   "prompt": "<div>A child who weighs 55.0 lb needs a scan agent dosed at 0.150 mCi per kilogram of body mass. What activity should be given? (For learning chemistry only; not medical advice.)</div>",
   "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
-  "explain": "55.0 lb ÷ 2.2046 lb/kg = 24.95 kg (keep an extra digit until the end). 24.95 kg × 0.150 mCi/kg = 3.74 mCi. <p>Answer: <b>3.74 mCi</b></p>",
-  "answer": 3.7421754513290386,
-  "tolerance": 0.006,
-  "sigfigs": 3,
+  "explain": "55.0 lb ÷ 2.2046 lb/kg = 24.95 kg (keep an extra digit until the end). 24.95 kg × 0.150 mCi/kg = 3.74 mCi. <p>Answer, to 3 significant figures: <b>3.74 mCi</b></p>",
+  "answer": 3.74,
   "unit": "mCi",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 9
+   "index": 8
   }
  },
  {
-  "id": "nuclear-701ee6c3",
+  "id": "nuclear-e4155357",
   "skill": "nuclear.radiation-units-dose",
   "courses": [
    "3A"
@@ -4067,16 +3951,14 @@
   "type": "number",
   "prompt": "<div>A child who weighs 44.0 lb needs a scan agent dosed at 0.250 mCi per kilogram of body mass. What activity should be given? (For learning chemistry only; not medical advice.)</div>",
   "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
-  "explain": "44.0 lb ÷ 2.2046 lb/kg = 19.96 kg (keep an extra digit until the end). 19.96 kg × 0.250 mCi/kg = 4.99 mCi. <p>Answer: <b>4.99 mCi</b></p>",
-  "answer": 4.9895672684387185,
-  "tolerance": 0.006,
-  "sigfigs": 3,
+  "explain": "44.0 lb ÷ 2.2046 lb/kg = 19.96 kg (keep an extra digit until the end). 19.96 kg × 0.250 mCi/kg = 4.99 mCi. <p>Answer, to 3 significant figures: <b>4.99 mCi</b></p>",
+  "answer": 4.99,
   "unit": "mCi",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 10
+   "index": 9
   }
  },
  {
@@ -4091,16 +3973,14 @@
   "type": "number",
   "prompt": "<div>A dose of gallium-67 for an infection scan is labeled 4.00 mCi. What is its activity in megabecquerels (MBq)?</div>",
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
-  "explain": "4.00 mCi × (37 MBq / 1 mCi) = 148 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer: <b>148 MBq</b></p>",
+  "explain": "4.00 mCi × (37 MBq / 1 mCi) = 148 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>148 MBq</b></p>",
   "answer": 148,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 11
+   "index": 10
   }
  },
  {
@@ -4115,20 +3995,18 @@
   "type": "number",
   "prompt": "<div>A radiation therapy session delivers 2.25 Gy. Express it in rad.</div>",
   "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
-  "explain": "2.25 Gy × 100 = 225 rad. <p>Answer: <b>225 rad</b></p>",
+  "explain": "2.25 Gy × 100 = 225 rad. <p>Answer, to 3 significant figures: <b>225 rad</b></p>",
   "answer": 225,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "rad",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 12
+   "index": 11
   }
  },
  {
-  "id": "nuclear-86c1f2f7",
+  "id": "nuclear-c32126ed",
   "skill": "nuclear.radiation-units-dose",
   "courses": [
    "3A"
@@ -4139,40 +4017,14 @@
   "type": "number",
   "prompt": "<div>A child who weighs 66.0 lb needs a scan agent dosed at 0.150 mCi per kilogram of body mass. What activity should be given? (For learning chemistry only; not medical advice.)</div>",
   "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
-  "explain": "66.0 lb ÷ 2.2046 lb/kg = 29.94 kg (keep an extra digit until the end). 29.94 kg × 0.150 mCi/kg = 4.49 mCi. <p>Answer: <b>4.49 mCi</b></p>",
-  "answer": 4.4906105415948465,
-  "tolerance": 0.006,
-  "sigfigs": 3,
+  "explain": "66.0 lb ÷ 2.2046 lb/kg = 29.94 kg (keep an extra digit until the end). 29.94 kg × 0.150 mCi/kg = 4.49 mCi. <p>Answer, to 3 significant figures: <b>4.49 mCi</b></p>",
+  "answer": 4.49,
   "unit": "mCi",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 13
-  }
- },
- {
-  "id": "nuclear-8feb95f1",
-  "skill": "nuclear.radiation-units-dose",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A vial holds 40.0 mCi of technetium-99m in 8.00 mL of solution. How many mL should be drawn up for a 15.0-mCi dose? (For learning chemistry only; not medical advice.)</div>",
-  "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
-  "explain": "40.0 mCi ÷ 8.00 mL = 5.00 mCi/mL. 15.0 mCi ÷ 5.00 mCi/mL = 3.00 mL. <p>Answer: <b>3.00 mL</b></p>",
-  "answer": 3,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mL",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:dose",
-   "index": 14
+   "index": 12
   }
  },
  {
@@ -4187,20 +4039,18 @@
   "type": "number",
   "prompt": "<div>A dose of technetium-99m for a bone scan is labeled 12.0 mCi. What is its activity in megabecquerels (MBq)?</div>",
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
-  "explain": "12.0 mCi × (37 MBq / 1 mCi) = 444 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer: <b>444 MBq</b></p>",
+  "explain": "12.0 mCi × (37 MBq / 1 mCi) = 444 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>444 MBq</b></p>",
   "answer": 444,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 15
+   "index": 13
   }
  },
  {
-  "id": "nuclear-0b93a59d",
+  "id": "nuclear-82e90559",
   "skill": "nuclear.radiation-units-dose",
   "courses": [
    "3A"
@@ -4209,22 +4059,20 @@
    "3A-14"
   ],
   "type": "number",
-  "prompt": "<div>The EPA suggests fixing a home if radon in the air reaches 10.0 pCi per liter. Express this in becquerels per liter (Bq/L). (1 pCi = 0.037 Bq)</div>",
+  "prompt": "<div>A home radon test reads 10.0 pCi per liter of air (the EPA suggests fixing a home at 4.00 pCi per liter or more). Express this in becquerels per liter (Bq/L). (1 pCi = 0.037 Bq)</div>",
   "hint": "1 pCi = 0.037 Bq. Multiply pCi/L by 0.037 Bq/pCi.",
-  "explain": "10.0 pCi/L × 0.037 Bq/pCi = 0.370 Bq/L. One decay every 7 seconds or so in each liter of air. <p>Answer: <b>0.370 Bq/L</b></p>",
+  "explain": "10.0 pCi/L × 0.037 Bq/pCi = 0.370 Bq/L. That is about one decay every 3 seconds in each liter of air. <p>Answer, to 3 significant figures: <b>0.370 Bq/L</b></p>",
   "answer": 0.37,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "Bq/L",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 16
+   "index": 14
   }
  },
  {
-  "id": "nuclear-6faa9a7e",
+  "id": "nuclear-db2696bb",
   "skill": "nuclear.radiation-units-dose",
   "courses": [
    "3A"
@@ -4233,42 +4081,16 @@
    "3A-14"
   ],
   "type": "number",
-  "prompt": "<div>The EPA suggests fixing a home if radon in the air reaches 2.00 pCi per liter. Express this in becquerels per liter (Bq/L). (1 pCi = 0.037 Bq)</div>",
+  "prompt": "<div>A home radon test reads 2.00 pCi per liter of air (the EPA suggests fixing a home at 4.00 pCi per liter or more). Express this in becquerels per liter (Bq/L). (1 pCi = 0.037 Bq)</div>",
   "hint": "1 pCi = 0.037 Bq. Multiply pCi/L by 0.037 Bq/pCi.",
-  "explain": "2.00 pCi/L × 0.037 Bq/pCi = 0.0740 Bq/L. One decay every 7 seconds or so in each liter of air. <p>Answer: <b>0.0740 Bq/L</b></p>",
+  "explain": "2.00 pCi/L × 0.037 Bq/pCi = 0.0740 Bq/L. That is about one decay every 14 seconds in each liter of air. <p>Answer, to 3 significant figures: <b>0.0740 Bq/L</b></p>",
   "answer": 0.074,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "Bq/L",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 17
-  }
- },
- {
-  "id": "nuclear-59eee45f",
-  "skill": "nuclear.radiation-units-dose",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A vial holds 60.0 mCi of technetium-99m in 10.0 mL of solution. How many mL should be drawn up for a 7.50-mCi dose? (For learning chemistry only; not medical advice.)</div>",
-  "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
-  "explain": "60.0 mCi ÷ 10.0 mL = 6.00 mCi/mL. 7.50 mCi ÷ 6.00 mCi/mL = 1.25 mL. <p>Answer: <b>1.25 mL</b></p>",
-  "answer": 1.25,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mL",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:dose",
-   "index": 18
+   "index": 15
   }
  },
  {
@@ -4283,16 +4105,14 @@
   "type": "number",
   "prompt": "<div>A nuclear medicine technologist’s dosimeter shows 1.20 mSv for the year. The yearly limit for radiation workers is 50 mSv. What percent of the limit is that?</div>",
   "hint": "Percent = dose ÷ limit × 100%.",
-  "explain": "1.20 ÷ 50 × 100% = 2.40% of the limit. Dosimeters let workers prove they stay far below it. <p>Answer: <b>2.40 %</b></p>",
+  "explain": "1.20 ÷ 50 × 100% = 2.40% of the limit. Dosimeters let workers prove they stay far below it. <p>Answer, to 3 significant figures: <b>2.40 %</b></p>",
   "answer": 2.4,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "%",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 19
+   "index": 16
   }
  },
  {
@@ -4307,20 +4127,18 @@
   "type": "number",
   "prompt": "<div>A fluorine-18 dose for a PET scan is labeled 296 MBq. What is its activity in millicuries (mCi)?</div>",
   "hint": "1 mCi = 37 MBq. Put MBq on the bottom so it cancels: MBq × (1 mCi / 37 MBq).",
-  "explain": "296 MBq × (1 mCi / 37 MBq) = 8.00 mCi. <p>Answer: <b>8.00 mCi</b></p>",
+  "explain": "296 MBq × (1 mCi / 37 MBq) = 8.00 mCi. <p>Answer, to 3 significant figures: <b>8.00 mCi</b></p>",
   "answer": 8,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 20
+   "index": 17
   }
  },
  {
-  "id": "nuclear-2309086f",
+  "id": "nuclear-050920bd",
   "skill": "nuclear.radiation-units-dose",
   "courses": [
    "3A"
@@ -4331,16 +4149,14 @@
   "type": "number",
   "prompt": "<div>A nuclear medicine technologist’s dosimeter shows 0.850 mSv for the year. The yearly limit for radiation workers is 50 mSv. What percent of the limit is that?</div>",
   "hint": "Percent = dose ÷ limit × 100%.",
-  "explain": "0.850 ÷ 50 × 100% = 1.70% of the limit. Dosimeters let workers prove they stay far below it. <p>Answer: <b>1.70 %</b></p>",
-  "answer": 1.7000000000000002,
-  "tolerance": 0.006,
-  "sigfigs": 3,
+  "explain": "0.850 ÷ 50 × 100% = 1.70% of the limit. Dosimeters let workers prove they stay far below it. <p>Answer, to 3 significant figures: <b>1.70 %</b></p>",
+  "answer": 1.7,
   "unit": "%",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 21
+   "index": 18
   }
  },
  {
@@ -4355,16 +4171,14 @@
   "type": "number",
   "prompt": "<div>A dose of gallium-67 for an infection scan is labeled 5.00 mCi. What is its activity in megabecquerels (MBq)?</div>",
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
-  "explain": "5.00 mCi × (37 MBq / 1 mCi) = 185 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer: <b>185 MBq</b></p>",
+  "explain": "5.00 mCi × (37 MBq / 1 mCi) = 185 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>185 MBq</b></p>",
   "answer": 185,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 22
+   "index": 19
   }
  },
  {
@@ -4379,20 +4193,18 @@
   "type": "number",
   "prompt": "<div>A dose of technetium-99m for a bone scan is labeled 25.0 mCi. What is its activity in megabecquerels (MBq)?</div>",
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
-  "explain": "25.0 mCi × (37 MBq / 1 mCi) = 925 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer: <b>925 MBq</b></p>",
+  "explain": "25.0 mCi × (37 MBq / 1 mCi) = 925 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>925 MBq</b></p>",
   "answer": 925,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 23
+   "index": 20
   }
  },
  {
-  "id": "nuclear-baf63d9d",
+  "id": "nuclear-9949714e",
   "skill": "nuclear.radiation-units-dose",
   "courses": [
    "3A"
@@ -4401,22 +4213,20 @@
    "3A-14"
   ],
   "type": "number",
-  "prompt": "<div>The EPA suggests fixing a home if radon in the air reaches 8.00 pCi per liter. Express this in becquerels per liter (Bq/L). (1 pCi = 0.037 Bq)</div>",
+  "prompt": "<div>A home radon test reads 8.00 pCi per liter of air (the EPA suggests fixing a home at 4.00 pCi per liter or more). Express this in becquerels per liter (Bq/L). (1 pCi = 0.037 Bq)</div>",
   "hint": "1 pCi = 0.037 Bq. Multiply pCi/L by 0.037 Bq/pCi.",
-  "explain": "8.00 pCi/L × 0.037 Bq/pCi = 0.296 Bq/L. One decay every 7 seconds or so in each liter of air. <p>Answer: <b>0.296 Bq/L</b></p>",
+  "explain": "8.00 pCi/L × 0.037 Bq/pCi = 0.296 Bq/L. That is about one decay every 3 seconds in each liter of air. <p>Answer, to 3 significant figures: <b>0.296 Bq/L</b></p>",
   "answer": 0.296,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "Bq/L",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 24
+   "index": 21
   }
  },
  {
-  "id": "nuclear-93f9b6b6",
+  "id": "nuclear-223b8781",
   "skill": "nuclear.radiation-units-dose",
   "courses": [
    "3A"
@@ -4427,40 +4237,14 @@
   "type": "number",
   "prompt": "<div>A child who weighs 33.0 lb needs a scan agent dosed at 0.150 mCi per kilogram of body mass. What activity should be given? (For learning chemistry only; not medical advice.)</div>",
   "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
-  "explain": "33.0 lb ÷ 2.2046 lb/kg = 14.97 kg (keep an extra digit until the end). 14.97 kg × 0.150 mCi/kg = 2.25 mCi. <p>Answer: <b>2.25 mCi</b></p>",
-  "answer": 2.2453052707974233,
-  "tolerance": 0.006,
-  "sigfigs": 3,
+  "explain": "33.0 lb ÷ 2.2046 lb/kg = 14.97 kg (keep an extra digit until the end). 14.97 kg × 0.150 mCi/kg = 2.25 mCi. <p>Answer, to 3 significant figures: <b>2.25 mCi</b></p>",
+  "answer": 2.25,
   "unit": "mCi",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 25
-  }
- },
- {
-  "id": "nuclear-72ced2ac",
-  "skill": "nuclear.radiation-units-dose",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A vial holds 25.0 mCi of technetium-99m in 5.00 mL of solution. How many mL should be drawn up for a 10.0-mCi dose? (For learning chemistry only; not medical advice.)</div>",
-  "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
-  "explain": "25.0 mCi ÷ 5.00 mL = 5.00 mCi/mL. 10.0 mCi ÷ 5.00 mCi/mL = 2.00 mL. <p>Answer: <b>2.00 mL</b></p>",
-  "answer": 2,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mL",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:dose",
-   "index": 26
+   "index": 22
   }
  },
  {
@@ -4475,112 +4259,14 @@
   "type": "number",
   "prompt": "<div>A dose of gallium-67 for an infection scan is labeled 6.00 mCi. What is its activity in megabecquerels (MBq)?</div>",
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
-  "explain": "6.00 mCi × (37 MBq / 1 mCi) = 222 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer: <b>222 MBq</b></p>",
+  "explain": "6.00 mCi × (37 MBq / 1 mCi) = 222 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>222 MBq</b></p>",
   "answer": 222,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 27
-  }
- },
- {
-  "id": "nuclear-938e68cb",
-  "skill": "nuclear.radiation-units-dose",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A child who weighs 33.0 lb needs a scan agent dosed at 0.250 mCi per kilogram of body mass. What activity should be given? (For learning chemistry only; not medical advice.)</div>",
-  "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
-  "explain": "33.0 lb ÷ 2.2046 lb/kg = 14.97 kg (keep an extra digit until the end). 14.97 kg × 0.250 mCi/kg = 3.74 mCi. <p>Answer: <b>3.74 mCi</b></p>",
-  "answer": 3.742175451329039,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mCi",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:dose",
-   "index": 28
-  }
- },
- {
-  "id": "nuclear-0d682c0f",
-  "skill": "nuclear.radiation-units-dose",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A vial holds 50.0 mCi of technetium-99m in 20.0 mL of solution. How many mL should be drawn up for a 20.0-mCi dose? (For learning chemistry only; not medical advice.)</div>",
-  "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
-  "explain": "50.0 mCi ÷ 20.0 mL = 2.50 mCi/mL. 20.0 mCi ÷ 2.50 mCi/mL = 8.00 mL. <p>Answer: <b>8.00 mL</b></p>",
-  "answer": 8,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mL",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:dose",
-   "index": 29
-  }
- },
- {
-  "id": "nuclear-89a0ada1",
-  "skill": "nuclear.radiation-units-dose",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A vial holds 25.0 mCi of technetium-99m in 5.00 mL of solution. How many mL should be drawn up for a 20.0-mCi dose? (For learning chemistry only; not medical advice.)</div>",
-  "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
-  "explain": "25.0 mCi ÷ 5.00 mL = 5.00 mCi/mL. 20.0 mCi ÷ 5.00 mCi/mL = 4.00 mL. <p>Answer: <b>4.00 mL</b></p>",
-  "answer": 4,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mL",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:dose",
-   "index": 30
-  }
- },
- {
-  "id": "nuclear-8acf57b2",
-  "skill": "nuclear.radiation-units-dose",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A vial holds 50.0 mCi of technetium-99m in 20.0 mL of solution. How many mL should be drawn up for a 12.0-mCi dose? (For learning chemistry only; not medical advice.)</div>",
-  "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
-  "explain": "50.0 mCi ÷ 20.0 mL = 2.50 mCi/mL. 12.0 mCi ÷ 2.50 mCi/mL = 4.80 mL. <p>Answer: <b>4.80 mL</b></p>",
-  "answer": 4.8,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mL",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:dose",
-   "index": 31
+   "index": 23
   }
  },
  {
@@ -4595,88 +4281,14 @@
   "type": "number",
   "prompt": "<div>A dose of thallium-201 for a heart scan is labeled 8.00 mCi. What is its activity in megabecquerels (MBq)?</div>",
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
-  "explain": "8.00 mCi × (37 MBq / 1 mCi) = 296 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer: <b>296 MBq</b></p>",
+  "explain": "8.00 mCi × (37 MBq / 1 mCi) = 296 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>296 MBq</b></p>",
   "answer": 296,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 32
-  }
- },
- {
-  "id": "nuclear-19b9d6c0",
-  "skill": "nuclear.radiation-units-dose",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A fluorine-18 dose for a PET scan is labeled 370 MBq. What is its activity in millicuries (mCi)?</div>",
-  "hint": "1 mCi = 37 MBq. Put MBq on the bottom so it cancels: MBq × (1 mCi / 37 MBq).",
-  "explain": "370 MBq × (1 mCi / 37 MBq) = 10.0 mCi. <p>Answer: <b>10.0 mCi</b></p>",
-  "answer": 10,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mCi",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:dose",
-   "index": 33
-  }
- },
- {
-  "id": "nuclear-e6b1cf81",
-  "skill": "nuclear.radiation-units-dose",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A child who weighs 55.0 lb needs a scan agent dosed at 0.200 mCi per kilogram of body mass. What activity should be given? (For learning chemistry only; not medical advice.)</div>",
-  "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
-  "explain": "55.0 lb ÷ 2.2046 lb/kg = 24.95 kg (keep an extra digit until the end). 24.95 kg × 0.200 mCi/kg = 4.99 mCi. <p>Answer: <b>4.99 mCi</b></p>",
-  "answer": 4.989567268438719,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mCi",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:dose",
-   "index": 34
-  }
- },
- {
-  "id": "nuclear-a434e458",
-  "skill": "nuclear.radiation-units-dose",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A nuclear medicine technologist’s dosimeter shows 0.600 mSv for the year. The yearly limit for radiation workers is 50 mSv. What percent of the limit is that?</div>",
-  "hint": "Percent = dose ÷ limit × 100%.",
-  "explain": "0.600 ÷ 50 × 100% = 1.20% of the limit. Dosimeters let workers prove they stay far below it. <p>Answer: <b>1.20 %</b></p>",
-  "answer": 1.2,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "%",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:dose",
-   "index": 35
+   "index": 24
   }
  },
  {
@@ -4691,40 +4303,14 @@
   "type": "number",
   "prompt": "<div>A patient’s skin receives 375 rad. Express it in Gy.</div>",
   "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
-  "explain": "375 rad ÷ 100 = 3.75 Gy. <p>Answer: <b>3.75 Gy</b></p>",
+  "explain": "375 rad ÷ 100 = 3.75 Gy. <p>Answer, to 3 significant figures: <b>3.75 Gy</b></p>",
   "answer": 3.75,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "Gy",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 36
-  }
- },
- {
-  "id": "nuclear-8288a526",
-  "skill": "nuclear.radiation-units-dose",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-14"
-  ],
-  "type": "number",
-  "prompt": "<div>A fluorine-18 dose for a PET scan is labeled 444 MBq. What is its activity in millicuries (mCi)?</div>",
-  "hint": "1 mCi = 37 MBq. Put MBq on the bottom so it cancels: MBq × (1 mCi / 37 MBq).",
-  "explain": "444 MBq × (1 mCi / 37 MBq) = 12.0 mCi. <p>Answer: <b>12.0 mCi</b></p>",
-  "answer": 12,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mCi",
-  "origin": "original",
-  "from": {
-   "game": "nuclear",
-   "list": "sample:dose",
-   "index": 37
+   "index": 25
   }
  },
  {
@@ -4739,20 +4325,18 @@
   "type": "number",
   "prompt": "<div>A dose of technetium-99m for a bone scan is labeled 4.00 mCi. What is its activity in megabecquerels (MBq)?</div>",
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
-  "explain": "4.00 mCi × (37 MBq / 1 mCi) = 148 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer: <b>148 MBq</b></p>",
+  "explain": "4.00 mCi × (37 MBq / 1 mCi) = 148 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>148 MBq</b></p>",
   "answer": 148,
-  "tolerance": 0.006,
-  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
    "game": "nuclear",
    "list": "sample:dose",
-   "index": 38
+   "index": 26
   }
  },
  {
-  "id": "nuclear-18863e13",
+  "id": "nuclear-6d61b918",
   "skill": "nuclear.radiation-units-dose",
   "courses": [
    "3A"
@@ -4761,13 +4345,275 @@
    "3A-14"
   ],
   "type": "number",
-  "prompt": "<div>A vial holds 25.0 mCi of technetium-99m in 5.00 mL of solution. How many mL should be drawn up for a 15.0-mCi dose? (For learning chemistry only; not medical advice.)</div>",
-  "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
-  "explain": "25.0 mCi ÷ 5.00 mL = 5.00 mCi/mL. 15.0 mCi ÷ 5.00 mCi/mL = 3.00 mL. <p>Answer: <b>3.00 mL</b></p>",
-  "answer": 3,
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "unit": "mL",
+  "prompt": "<div>The EPA suggests fixing a home if radon in the air reaches 4.00 pCi per liter. Express this in becquerels per liter (Bq/L). (1 pCi = 0.037 Bq)</div>",
+  "hint": "1 pCi = 0.037 Bq. Multiply pCi/L by 0.037 Bq/pCi.",
+  "explain": "4.00 pCi/L × 0.037 Bq/pCi = 0.148 Bq/L. That is about one decay every 7 seconds in each liter of air. <p>Answer, to 3 significant figures: <b>0.148 Bq/L</b></p>",
+  "answer": 0.148,
+  "unit": "Bq/L",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:dose",
+   "index": 27
+  }
+ },
+ {
+  "id": "nuclear-d5780909",
+  "skill": "nuclear.radiation-units-dose",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>An adult who weighs 132 lb needs a scan agent dosed at 0.150 mCi per kilogram of body mass. What activity should be given? (For learning chemistry only; not medical advice.)</div>",
+  "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
+  "explain": "132 lb ÷ 2.2046 lb/kg = 59.87 kg (keep an extra digit until the end). 59.87 kg × 0.150 mCi/kg = 8.98 mCi. <p>Answer, to 3 significant figures: <b>8.98 mCi</b></p>",
+  "answer": 8.98,
+  "unit": "mCi",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:dose",
+   "index": 28
+  }
+ },
+ {
+  "id": "nuclear-941cf17f",
+  "skill": "nuclear.radiation-units-dose",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>A dose of iodine-123 for a thyroid scan is labeled 12.0 mCi. What is its activity in megabecquerels (MBq)?</div>",
+  "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
+  "explain": "12.0 mCi × (37 MBq / 1 mCi) = 444 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>444 MBq</b></p>",
+  "answer": 444,
+  "unit": "MBq",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:dose",
+   "index": 29
+  }
+ },
+ {
+  "id": "nuclear-0ee23b81",
+  "skill": "nuclear.radiation-units-dose",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>A mammogram gives an effective dose of about 0.420 mSv. Express it in mrem.</div>",
+  "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
+  "explain": "0.420 mSv × 100 = 42.0 mrem. <p>Answer, to 3 significant figures: <b>42.0 mrem</b></p>",
+  "answer": 42,
+  "unit": "mrem",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:dose",
+   "index": 30
+  }
+ },
+ {
+  "id": "nuclear-1dd54bb8",
+  "skill": "nuclear.radiation-units-dose",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>A radiation therapy session delivers 1.75 Gy. Express it in rad.</div>",
+  "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
+  "explain": "1.75 Gy × 100 = 175 rad. <p>Answer, to 3 significant figures: <b>175 rad</b></p>",
+  "answer": 175,
+  "unit": "rad",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:dose",
+   "index": 31
+  }
+ },
+ {
+  "id": "nuclear-daf9532b",
+  "skill": "nuclear.radiation-units-dose",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>A dose of gallium-67 for an infection scan is labeled 8.00 mCi. What is its activity in megabecquerels (MBq)?</div>",
+  "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
+  "explain": "8.00 mCi × (37 MBq / 1 mCi) = 296 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>296 MBq</b></p>",
+  "answer": 296,
+  "unit": "MBq",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:dose",
+   "index": 32
+  }
+ },
+ {
+  "id": "nuclear-91c173ac",
+  "skill": "nuclear.radiation-units-dose",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>An adult who weighs 165 lb needs a scan agent dosed at 0.200 mCi per kilogram of body mass. What activity should be given? (For learning chemistry only; not medical advice.)</div>",
+  "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
+  "explain": "165 lb ÷ 2.2046 lb/kg = 74.84 kg (keep an extra digit until the end). 74.84 kg × 0.200 mCi/kg = 15.0 mCi. <p>Answer, to 3 significant figures: <b>15.0 mCi</b></p>",
+  "answer": 15,
+  "unit": "mCi",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:dose",
+   "index": 33
+  }
+ },
+ {
+  "id": "nuclear-0989884b",
+  "skill": "nuclear.radiation-units-dose",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>A mammogram gives an effective dose of about 0.400 mSv. Express it in mrem.</div>",
+  "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
+  "explain": "0.400 mSv × 100 = 40.0 mrem. <p>Answer, to 3 significant figures: <b>40.0 mrem</b></p>",
+  "answer": 40,
+  "unit": "mrem",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:dose",
+   "index": 34
+  }
+ },
+ {
+  "id": "nuclear-0c149612",
+  "skill": "nuclear.radiation-units-dose",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>An adult who weighs 132 lb needs a scan agent dosed at 0.250 mCi per kilogram of body mass. What activity should be given? (For learning chemistry only; not medical advice.)</div>",
+  "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
+  "explain": "132 lb ÷ 2.2046 lb/kg = 59.87 kg (keep an extra digit until the end). 59.87 kg × 0.250 mCi/kg = 15.0 mCi. <p>Answer, to 3 significant figures: <b>15.0 mCi</b></p>",
+  "answer": 15,
+  "unit": "mCi",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:dose",
+   "index": 35
+  }
+ },
+ {
+  "id": "nuclear-fbad00a0",
+  "skill": "nuclear.radiation-units-dose",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>A dental hygienist’s dosimeter shows 0.125 mSv. Express it in mrem.</div>",
+  "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
+  "explain": "0.125 mSv × 100 = 12.5 mrem. <p>Answer, to 3 significant figures: <b>12.5 mrem</b></p>",
+  "answer": 12.5,
+  "unit": "mrem",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:dose",
+   "index": 36
+  }
+ },
+ {
+  "id": "nuclear-8dec338b",
+  "skill": "nuclear.radiation-units-dose",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>A dental hygienist’s dosimeter shows 0.375 mSv. Express it in mrem.</div>",
+  "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
+  "explain": "0.375 mSv × 100 = 37.5 mrem. <p>Answer, to 3 significant figures: <b>37.5 mrem</b></p>",
+  "answer": 37.5,
+  "unit": "mrem",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:dose",
+   "index": 37
+  }
+ },
+ {
+  "id": "nuclear-374be0f5",
+  "skill": "nuclear.radiation-units-dose",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>A dental hygienist’s dosimeter shows 0.850 mSv. Express it in mrem.</div>",
+  "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
+  "explain": "0.850 mSv × 100 = 85.0 mrem. <p>Answer, to 3 significant figures: <b>85.0 mrem</b></p>",
+  "answer": 85,
+  "unit": "mrem",
+  "origin": "original",
+  "from": {
+   "game": "nuclear",
+   "list": "sample:dose",
+   "index": 38
+  }
+ },
+ {
+  "id": "nuclear-50e74824",
+  "skill": "nuclear.radiation-units-dose",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14"
+  ],
+  "type": "number",
+  "prompt": "<div>A dose of thallium-201 for a heart scan is labeled 25.0 mCi. What is its activity in megabecquerels (MBq)?</div>",
+  "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
+  "explain": "25.0 mCi × (37 MBq / 1 mCi) = 925 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>925 MBq</b></p>",
+  "answer": 925,
+  "unit": "MBq",
   "origin": "original",
   "from": {
    "game": "nuclear",
