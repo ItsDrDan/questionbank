@@ -1,0 +1,35 @@
+{
+  "title": "ItsDrDan Question Bank",
+  "author": "Dr. Dan (ItsDrDan)",
+  "course": "All courses",
+  "description": "Shared question bank and reference tables used across the study games, rebuilt nightly from the games.",
+  "status": "working",
+  "display": false,
+  "kind": "not a study game: keep off the Study Hub and the FCC-Chem/tools catalog",
+  "provides": [
+    {
+      "what": "Shared question loader",
+      "where": "qb.js",
+      "use": "QB.get({course, chapters, types, n}), QB.check(item, answer), QB.data(name)"
+    },
+    {
+      "what": "Per-choice \"why\" feedback",
+      "where": "whys.js",
+      "use": "QB.why(q, choice)"
+    },
+    {
+      "what": "Reference tables: elements (Yellow Sheet masses, IE, EA, EN), polyatomic ions, ions, OpenStax ΔHf°, activity series, 123 Med Molecules, sugars",
+      "where": "data/*.json",
+      "use": "QB.data(\"polyatomic-ions\")"
+    },
+    {
+      "what": "Every game mode mapped to Study Hub chapters and bank skills",
+      "where": "skills.json"
+    },
+    {
+      "what": "Question samplers that turn a game's own question makers into bank items",
+      "where": "tools/samplers/<game>.js",
+      "use": "Add one per new game; it is picked up automatically"
+    }
+  ]
+}
