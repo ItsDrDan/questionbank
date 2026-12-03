@@ -22,12 +22,14 @@ module.exports = async (page, ctx) => {
   for (const mode of MODES) {
     await ctx.seed(++seed);
     const raw = await page.evaluate(({ mode, want, LAB_OK }) => {
-      const out = [], seen = new Set(), why = {};
+      const out = [], seen = new Set(), why = {}, sameText = {}, sameType = {};
       const note = k => (why[k] = (why[k] || 0) + 1);
       const keep = (h) => /class=/.test(h || '') ? window.__inlineHTML(h, document.getElementById('fb')) : (h || '');
       const gen = GEN[mode];
       state.mode = mode; state.quiz = null;
+      let lastNew = 0;   /* stop a mode once 200 tries in a row add nothing new */
       for (let tries = 0; tries < 700 && out.length < want; tries++) {
+        if (tries - lastNew > 200) { note('stopped early'); break; }
         let q; try { q = gen(); } catch (e) { note('error: ' + e.message); continue; }
         if (q.type === 'label') { note('label builder'); continue; }
         if (q.lab || q.task) {
@@ -63,6 +65,11 @@ module.exports = async (page, ctx) => {
         check();
         const ok = state.done && /\bgood\b/.test(document.getElementById('fb').className);
         if (!ok) { note('rejected by the game checker'); out.push({ rejected: true, prompt: q.prompt, given }); continue; }
+        // keep the bank varied: at most 2 items with identical visible text (red-cabbage tubes differ only by color)
+        // and at most 6 of one question type per mode (blood-gas cases, "which combination makes a buffer?")
+        const text = prompt.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+        if ((sameText[text] = (sameText[text] || 0) + 1) > 2) { note('same text'); continue; }
+        if (q.item && (sameType[q.item] = (sameType[q.item] || 0) + 1) > 6) { note('same question type'); continue; }
         // lecture-slide pointers ("Lecture 27 slide 14.") mean nothing outside Dr. Dan's class
         const hint = String(q.hint || '').replace(/^(Lecture \d+ )?[Ss]lide \d+[.:]\s*/, '').replace(/^(?!p(H|OH|K)\b)[a-z]/, c => c.toUpperCase());   // keep pH, pOH, pKa lowercase
         const explain = String(q.why || '').replace(/\s*\(Lecture \d+[^)]*\)/g, '');
@@ -85,7 +92,7 @@ module.exports = async (page, ctx) => {
         }
         const sig = item.prompt + '|' + JSON.stringify(item.answer);
         if (seen.has(sig)) { note('duplicate'); continue; }
-        seen.add(sig); out.push(item);
+        seen.add(sig); out.push(item); lastNew = tries;
       }
       return { out, why };
     }, { mode, want: 36, LAB_OK });

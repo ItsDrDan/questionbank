@@ -31,7 +31,9 @@ module.exports = async (page, ctx) => {
       const strip = s => String(s == null ? '' : s).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
       const out = [], seen = new Set(), shapes = {}, why = {}, bump = k => (why[k] = (why[k] || 0) + 1);
       const mode = TOPICS[key][1], orig = GEN[mode];
+      let lastNew = 0;   /* stop a topic once 150 tries in a row add nothing new (keeps the nightly build quick) */
       for (let tries = 0; tries < 500 && out.length < (want || 30); tries++) {
+        if (tries - lastNew > 150) { bump('stopped early'); break; }
         let q; try { q = topicQ(key); } catch (e) { bump('error: ' + e.message); continue; }
         if (!q) { bump('no question'); continue; }
         const bad = q.caseStart ? 'patient case' : q.type === 'nuc' ? 'equation boxes' : q.task ? 'lab task' : q.lab ? 'live lab picture' : q.type === 'build' ? 'build tiles' : q.then ? 'two-step'
@@ -76,7 +78,7 @@ module.exports = async (page, ctx) => {
           if (q.unit) it.unit = q.unit;
           if (!q.loose) it.explain = (it.explain ? it.explain + ' ' : '') + '<p>Answer, to ' + q.sf + ' significant figures: <b>' + nf(q.answer, q.sf) + (q.unit ? ' ' + q.unit : '') + '</b></p>';
         }
-        out.push(it);
+        out.push(it); lastNew = tries;
       }
       return { out, why };
     }, { key: t.key, want: t.want });
