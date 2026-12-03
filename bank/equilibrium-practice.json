@@ -165,39 +165,6 @@
   }
  },
  {
-  "id": "equilibrium-a83cfd74",
-  "skill": "equilibrium.dynamic-equilibrium",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-13"
-  ],
-  "type": "mc",
-  "prompt": "<div>A ⇌ B. At what time does the system <b style=\"font-weight:900\">first</b> reach equilibrium?</div><div><svg viewBox=\"0 0 420 200\" style=\"width:100%;max-width:460px;display:block;margin:0 auto;font-family:Nunito, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif;font-size:18px;display:block;margin:0px auto 0px auto;width:460px;max-width:100%;height:auto\" role=\"img\" aria-label=\"Concentration of A falls and B rises, then both level off\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"170\" x2=\"405\" y2=\"170\" stroke=\"#6b7a86\"></line><line x1=\"40\" y1=\"12\" x2=\"40\" y2=\"170\" stroke=\"#6b7a86\"></line> <line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"40\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">0</text><line x1=\"100\" y1=\"170\" x2=\"100\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"100\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">10</text><line x1=\"160\" y1=\"170\" x2=\"160\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"160\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">20</text><line x1=\"220\" y1=\"170\" x2=\"220\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"220\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">30</text><line x1=\"280\" y1=\"170\" x2=\"280\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"280\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">40</text><line x1=\"340\" y1=\"170\" x2=\"340\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"340\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">50</text><line x1=\"400\" y1=\"170\" x2=\"400\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"400\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">60</text><text x=\"400\" y=\"166\" font-size=\"11\" text-anchor=\"end\" fill=\"#4c5a65\">time (s)</text><text x=\"46\" y=\"20\" font-size=\"11\" fill=\"#4c5a65\">concentration</text> <path d=\"M40.0 50.0L46.0 52.4L52.0 54.7L58.0 56.9L64.0 59.1L70.0 61.2L76.0 63.3L82.0 65.3L88.0 67.3L94.0 69.2L100.0 71.0L106.0 72.8L112.0 74.5L118.0 76.1L124.0 77.7L130.0 79.3L136.0 80.7L142.0 82.1L148.0 83.5L154.0 84.8L160.0 86.0L166.0 87.2L172.0 88.3L178.0 89.3L184.0 90.3L190.0 91.3L196.0 92.1L202.0 92.9L208.0 93.7L214.0 94.4L220.0 95.0L226.0 95.6L232.0 96.1L238.0 96.5L244.0 96.9L250.0 97.3L256.0 97.5L262.0 97.7L268.0 97.9L274.0 98.0L280.0 98.0L286.0 98.0L292.0 98.0L298.0 98.0L304.0 98.0L310.0 98.0L316.0 98.0L322.0 98.0L328.0 98.0L334.0 98.0L340.0 98.0L346.0 98.0L352.0 98.0L358.0 98.0L364.0 98.0L370.0 98.0L376.0 98.0L382.0 98.0L388.0 98.0L394.0 98.0L400.0 98.0\" fill=\"none\" stroke=\"#b5562a\" stroke-width=\"3\"></path><path d=\"M40.0 170.0L46.0 167.0L52.0 164.2L58.0 161.3L64.0 158.6L70.0 155.9L76.0 153.3L82.0 150.8L88.0 148.4L94.0 146.0L100.0 143.8L106.0 141.5L112.0 139.4L118.0 137.3L124.0 135.3L130.0 133.4L136.0 131.6L142.0 129.8L148.0 128.2L154.0 126.5L160.0 125.0L166.0 123.5L172.0 122.1L178.0 120.8L184.0 119.6L190.0 118.4L196.0 117.3L202.0 116.3L208.0 115.4L214.0 114.5L220.0 113.8L226.0 113.0L232.0 112.4L238.0 111.8L244.0 111.3L250.0 110.9L256.0 110.6L262.0 110.3L268.0 110.2L274.0 110.0L280.0 110.0L286.0 110.0L292.0 110.0L298.0 110.0L304.0 110.0L310.0 110.0L316.0 110.0L322.0 110.0L328.0 110.0L334.0 110.0L340.0 110.0L346.0 110.0L352.0 110.0L358.0 110.0L364.0 110.0L370.0 110.0L376.0 110.0L382.0 110.0L388.0 110.0L394.0 110.0L400.0 110.0\" fill=\"none\" stroke=\"#2f7fbf\" stroke-width=\"3\"></path><text x=\"396\" y=\"92\" font-size=\"12\" font-weight=\"800\" text-anchor=\"end\" fill=\"#b5562a\">[A]</text><text x=\"396\" y=\"104\" font-size=\"12\" font-weight=\"800\" text-anchor=\"end\" fill=\"#2f7fbf\">[B]</text></svg></div>",
-  "hint": "Equilibrium starts when both lines go flat (stop changing).",
-  "explain": "Both concentrations stop changing at 40 s. From then on the forward and reverse rates are equal.",
-  "choices": [
-   "40 s",
-   "30 s",
-   "60 s",
-   "0 s"
-  ],
-  "answer": "40 s",
-  "why": [
-   "",
-   "At 30 s the lines are still changing, so the rates aren't equal yet.",
-   "The system is at equilibrium at 60 s, but it got there earlier, at 40 s.",
-   "At 0 s the lines are still changing, so the rates aren't equal yet."
-  ],
-  "origin": "original",
-  "from": {
-   "game": "equilibrium",
-   "list": "sample:dyn",
-   "index": 5
-  }
- },
- {
   "id": "equilibrium-628811b2",
   "skill": "equilibrium.dynamic-equilibrium",
   "courses": [
@@ -227,40 +194,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:dyn",
-   "index": 6
-  }
- },
- {
-  "id": "equilibrium-ead300da",
-  "skill": "equilibrium.dynamic-equilibrium",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-13"
-  ],
-  "type": "mc",
-  "prompt": "<div>A ⇌ B. At what time does the system <b style=\"font-weight:900\">first</b> reach equilibrium?</div><div><svg viewBox=\"0 0 420 200\" style=\"width:100%;max-width:460px;display:block;margin:0 auto;font-family:Nunito, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif;font-size:18px;display:block;margin:0px auto 0px auto;width:460px;max-width:100%;height:auto\" role=\"img\" aria-label=\"Concentration of A falls and B rises, then both level off\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"170\" x2=\"405\" y2=\"170\" stroke=\"#6b7a86\"></line><line x1=\"40\" y1=\"12\" x2=\"40\" y2=\"170\" stroke=\"#6b7a86\"></line> <line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"40\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">0</text><line x1=\"100\" y1=\"170\" x2=\"100\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"100\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">10</text><line x1=\"160\" y1=\"170\" x2=\"160\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"160\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">20</text><line x1=\"220\" y1=\"170\" x2=\"220\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"220\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">30</text><line x1=\"280\" y1=\"170\" x2=\"280\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"280\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">40</text><line x1=\"340\" y1=\"170\" x2=\"340\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"340\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">50</text><line x1=\"400\" y1=\"170\" x2=\"400\" y2=\"175\" stroke=\"#6b7a86\"></line><text x=\"400\" y=\"188\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4c5a65\">60</text><text x=\"400\" y=\"166\" font-size=\"11\" text-anchor=\"end\" fill=\"#4c5a65\">time (s)</text><text x=\"46\" y=\"20\" font-size=\"11\" fill=\"#4c5a65\">concentration</text> <path d=\"M40.0 50.0L46.0 57.0L52.0 63.7L58.0 70.0L64.0 75.9L70.0 81.5L76.0 86.7L82.0 91.6L88.0 96.1L94.0 100.2L100.0 104.0L106.0 107.4L112.0 110.5L118.0 113.2L124.0 115.5L130.0 117.5L136.0 119.1L142.0 120.4L148.0 121.3L154.0 121.8L160.0 122.0L166.0 122.0L172.0 122.0L178.0 122.0L184.0 122.0L190.0 122.0L196.0 122.0L202.0 122.0L208.0 122.0L214.0 122.0L220.0 122.0L226.0 122.0L232.0 122.0L238.0 122.0L244.0 122.0L250.0 122.0L256.0 122.0L262.0 122.0L268.0 122.0L274.0 122.0L280.0 122.0L286.0 122.0L292.0 122.0L298.0 122.0L304.0 122.0L310.0 122.0L316.0 122.0L322.0 122.0L328.0 122.0L334.0 122.0L340.0 122.0L346.0 122.0L352.0 122.0L358.0 122.0L364.0 122.0L370.0 122.0L376.0 122.0L382.0 122.0L388.0 122.0L394.0 122.0L400.0 122.0\" fill=\"none\" stroke=\"#b5562a\" stroke-width=\"3\"></path><path d=\"M40.0 170.0L46.0 161.2L52.0 152.9L58.0 145.0L64.0 137.6L70.0 130.6L76.0 124.1L82.0 118.0L88.0 112.4L94.0 107.2L100.0 102.5L106.0 98.2L112.0 94.4L118.0 91.0L124.0 88.1L130.0 85.6L136.0 83.6L142.0 82.0L148.0 80.9L154.0 80.2L160.0 80.0L166.0 80.0L172.0 80.0L178.0 80.0L184.0 80.0L190.0 80.0L196.0 80.0L202.0 80.0L208.0 80.0L214.0 80.0L220.0 80.0L226.0 80.0L232.0 80.0L238.0 80.0L244.0 80.0L250.0 80.0L256.0 80.0L262.0 80.0L268.0 80.0L274.0 80.0L280.0 80.0L286.0 80.0L292.0 80.0L298.0 80.0L304.0 80.0L310.0 80.0L316.0 80.0L322.0 80.0L328.0 80.0L334.0 80.0L340.0 80.0L346.0 80.0L352.0 80.0L358.0 80.0L364.0 80.0L370.0 80.0L376.0 80.0L382.0 80.0L388.0 80.0L394.0 80.0L400.0 80.0\" fill=\"none\" stroke=\"#2f7fbf\" stroke-width=\"3\"></path><text x=\"396\" y=\"116\" font-size=\"12\" font-weight=\"800\" text-anchor=\"end\" fill=\"#b5562a\">[A]</text><text x=\"396\" y=\"74\" font-size=\"12\" font-weight=\"800\" text-anchor=\"end\" fill=\"#2f7fbf\">[B]</text></svg></div>",
-  "hint": "Equilibrium starts when both lines go flat (stop changing).",
-  "explain": "Both concentrations stop changing at 20 s. From then on the forward and reverse rates are equal.",
-  "choices": [
-   "20 s",
-   "10 s",
-   "40 s",
-   "0 s"
-  ],
-  "answer": "20 s",
-  "why": [
-   "",
-   "At 10 s the lines are still changing, so the rates aren't equal yet.",
-   "The system is at equilibrium at 40 s, but it got there earlier, at 20 s.",
-   "At 0 s the lines are still changing, so the rates aren't equal yet."
-  ],
-  "origin": "original",
-  "from": {
-   "game": "equilibrium",
-   "list": "sample:dyn",
-   "index": 7
+   "index": 5
   }
  },
  {
@@ -293,7 +227,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:dyn",
-   "index": 8
+   "index": 6
   }
  },
  {
@@ -326,7 +260,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:dyn",
-   "index": 9
+   "index": 7
   }
  },
  {
@@ -359,7 +293,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:dyn",
-   "index": 10
+   "index": 8
   }
  },
  {
@@ -392,7 +326,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:dyn",
-   "index": 11
+   "index": 9
   }
  },
  {
@@ -425,7 +359,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:dyn",
-   "index": 12
+   "index": 10
   }
  },
  {
@@ -458,7 +392,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:dyn",
-   "index": 13
+   "index": 11
   }
  },
  {
@@ -1750,40 +1684,6 @@
   }
  },
  {
-  "id": "equilibrium-16c6df00",
-  "skill": "equilibrium.acid-base-equilibrium",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-13",
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which one is a <b style=\"font-weight:900\">strong</b> acid?</div>",
-  "hint": "Memorize the six strong acids: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄. Everything else is weak.",
-  "explain": "HI is on the strong-acid list (HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄): it ionizes almost completely.",
-  "choices": [
-   "HNO₂",
-   "H₂CO₃",
-   "HI",
-   "citric acid"
-  ],
-  "answer": "HI",
-  "why": [
-   "HNO₂ is a weak acid (K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> = 4.5 × 10⁻⁴, less than 1).",
-   "H₂CO₃ is a weak acid (K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> = 4.3 × 10⁻⁷, less than 1), found in soda and blood.",
-   "",
-   "citric acid is a weak acid (K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> = 7.4 × 10⁻⁴, less than 1), found in citrus fruit."
-  ],
-  "origin": "original",
-  "from": {
-   "game": "equilibrium",
-   "list": "sample:acid",
-   "index": 13
-  }
- },
- {
   "id": "equilibrium-729ca746",
   "skill": "equilibrium.acid-base-equilibrium",
   "courses": [
@@ -1814,75 +1714,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:acid",
-   "index": 14
-  }
- },
- {
-  "id": "equilibrium-28b0e28e",
-  "skill": "equilibrium.acid-base-equilibrium",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-13",
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which one is a <b style=\"font-weight:900\">strong</b> acid?</div>",
-  "hint": "Memorize the six strong acids: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄. Everything else is weak.",
-  "explain": "HNO₃ is on the strong-acid list (HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄): it ionizes almost completely.",
-  "choices": [
-   "HNO₃",
-   "HNO₂",
-   "HCN",
-   "CH₃COOH"
-  ],
-  "answer": "HNO₃",
-  "why": [
-   "",
-   "HNO₂ is a weak acid (K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> = 4.5 × 10⁻⁴, less than 1).",
-   "HCN is a weak acid (K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> = 4.9 × 10⁻¹⁰, less than 1).",
-   "CH₃COOH is a weak acid (K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> = 1.8 × 10⁻⁵, less than 1), found in vinegar."
-  ],
-  "origin": "original",
-  "from": {
-   "game": "equilibrium",
-   "list": "sample:acid",
-   "index": 15
-  }
- },
- {
-  "id": "equilibrium-720167d9",
-  "skill": "equilibrium.acid-base-equilibrium",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-13",
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which one is a <b style=\"font-weight:900\">strong</b> acid?</div>",
-  "hint": "Memorize the six strong acids: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄. Everything else is weak.",
-  "explain": "HCl is on the strong-acid list (HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄): it ionizes almost completely.",
-  "choices": [
-   "citric acid",
-   "HCOOH",
-   "CH₃COOH",
-   "HCl"
-  ],
-  "answer": "HCl",
-  "why": [
-   "citric acid is a weak acid (K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> = 7.4 × 10⁻⁴, less than 1), found in citrus fruit.",
-   "HCOOH is a weak acid (K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> = 1.8 × 10⁻⁴, less than 1), found in ant stings.",
-   "CH₃COOH is a weak acid (K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> = 1.8 × 10⁻⁵, less than 1), found in vinegar.",
-   ""
-  ],
-  "origin": "original",
-  "from": {
-   "game": "equilibrium",
-   "list": "sample:acid",
-   "index": 16
+   "index": 13
   }
  },
  {
@@ -1916,7 +1748,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:acid",
-   "index": 17
+   "index": 14
   }
  },
  {
@@ -1950,7 +1782,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:acid",
-   "index": 18
+   "index": 15
   }
  },
  {
@@ -1984,7 +1816,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:acid",
-   "index": 19
+   "index": 16
   }
  },
  {
@@ -2018,7 +1850,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:acid",
-   "index": 20
+   "index": 17
   }
  },
  {
@@ -2052,7 +1884,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:acid",
-   "index": 21
+   "index": 18
   }
  },
  {
@@ -2086,7 +1918,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:acid",
-   "index": 22
+   "index": 19
   }
  },
  {
@@ -2120,41 +1952,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:acid",
-   "index": 23
-  }
- },
- {
-  "id": "equilibrium-50f2602d",
-  "skill": "equilibrium.acid-base-equilibrium",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-13",
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which one is a <b style=\"font-weight:900\">strong</b> acid?</div>",
-  "hint": "Memorize the six strong acids: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄. Everything else is weak.",
-  "explain": "H₂SO₄ is on the strong-acid list (HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄): it ionizes almost completely.",
-  "choices": [
-   "CH₃COOH",
-   "H₂SO₄",
-   "HCOOH",
-   "H₃PO₄"
-  ],
-  "answer": "H₂SO₄",
-  "why": [
-   "CH₃COOH is a weak acid (K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> = 1.8 × 10⁻⁵, less than 1), found in vinegar.",
-   "",
-   "HCOOH is a weak acid (K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> = 1.8 × 10⁻⁴, less than 1), found in ant stings.",
-   "H₃PO₄ is a weak acid (K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> = 7.5 × 10⁻³, less than 1), found in cola."
-  ],
-  "origin": "original",
-  "from": {
-   "game": "equilibrium",
-   "list": "sample:acid",
-   "index": 24
+   "index": 20
   }
  },
  {
@@ -2188,7 +1986,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:acid",
-   "index": 25
+   "index": 21
   }
  },
  {
@@ -2222,7 +2020,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:acid",
-   "index": 26
+   "index": 22
   }
  },
  {
@@ -2256,7 +2054,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:acid",
-   "index": 27
+   "index": 23
   }
  },
  {
@@ -2290,7 +2088,7 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:acid",
-   "index": 28
+   "index": 24
   }
  },
  {
@@ -2319,6 +2117,142 @@
    "HCOOH has the smaller K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub>, so less of it ionizes.",
    "K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> alone tells you the strength: larger K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub>, stronger acid.",
    "Different K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> values mean different strengths."
+  ],
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:acid",
+   "index": 25
+  }
+ },
+ {
+  "id": "equilibrium-2e407672",
+  "skill": "equilibrium.acid-base-equilibrium",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13",
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<div>HCN has K<sub style=\"font-size:16.6667px;line-height:24.1667px\">a</sub> = 4.9 × 10⁻¹⁰. What kind of acid is it?</div>",
+  "hint": "Strong acid: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">a</sub> &gt; 1. Weak acid: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">a</sub> &lt; 1.",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> &lt; 1, so the reactants are favored: most of the acid stays as HA molecules. That is a weak acid.",
+  "choices": [
+   "Weak acid: it mostly stays as molecules",
+   "A base, because K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> is small",
+   "Neutral: neither an acid nor a base",
+   "Strong acid: it ionizes almost completely"
+  ],
+  "answer": "Weak acid: it mostly stays as molecules",
+  "why": [
+   "",
+   "K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> describes an acid. A small K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> means a weak acid, not a base.",
+   "Anything with a K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> donates H⁺, so it is an acid.",
+   "K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> &lt; 1 means most of the acid stays as molecules, so it is weak."
+  ],
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:acid",
+   "index": 26
+  }
+ },
+ {
+  "id": "equilibrium-300bc389",
+  "skill": "equilibrium.acid-base-equilibrium",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13",
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<div>H₂CO₃ (soda and blood) has K<sub style=\"font-size:16.6667px;line-height:24.1667px\">a</sub> = 4.3 × 10⁻⁷. What kind of acid is it?</div>",
+  "hint": "Strong acid: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">a</sub> &gt; 1. Weak acid: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">a</sub> &lt; 1.",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> &lt; 1, so the reactants are favored: most of the acid stays as HA molecules. That is a weak acid.",
+  "choices": [
+   "A base, because K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> is small",
+   "Weak acid: it mostly stays as molecules",
+   "Strong acid: it ionizes almost completely",
+   "Neutral: neither an acid nor a base"
+  ],
+  "answer": "Weak acid: it mostly stays as molecules",
+  "why": [
+   "K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> describes an acid. A small K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> means a weak acid, not a base.",
+   "",
+   "K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> &lt; 1 means most of the acid stays as molecules, so it is weak.",
+   "Anything with a K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> donates H⁺, so it is an acid."
+  ],
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:acid",
+   "index": 27
+  }
+ },
+ {
+  "id": "equilibrium-aa63e5d4",
+  "skill": "equilibrium.acid-base-equilibrium",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13",
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<div>HI has K<sub style=\"font-size:16.6667px;line-height:24.1667px\">a</sub> ≈ 3.0 × 10⁹. What kind of acid is it?</div>",
+  "hint": "Strong acid: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">a</sub> &gt; 1. Weak acid: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">a</sub> &lt; 1.",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> &gt; 1, so the products (H₃O⁺ and the anion) are favored: a strong acid ionizes almost completely.",
+  "choices": [
+   "A base, because K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> is small",
+   "Strong acid: it ionizes almost completely",
+   "Neutral: neither an acid nor a base",
+   "Weak acid: it mostly stays as molecules"
+  ],
+  "answer": "Strong acid: it ionizes almost completely",
+  "why": [
+   "K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> describes an acid. A small K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> means a weak acid, not a base.",
+   "",
+   "Anything with a K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> donates H⁺, so it is an acid.",
+   "K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> &gt; 1 means it ionizes almost completely, so it is strong."
+  ],
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:acid",
+   "index": 28
+  }
+ },
+ {
+  "id": "equilibrium-0f25b7ce",
+  "skill": "equilibrium.acid-base-equilibrium",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13",
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which is the <b style=\"font-weight:900\">stronger</b> acid: HNO₂ (K<sub style=\"font-size:16.6667px;line-height:24.1667px\">a</sub> = 4.5 × 10⁻⁴) or H₃PO₄ (K<sub style=\"font-size:16.6667px;line-height:24.1667px\">a</sub> = 7.5 × 10⁻³)?</div>",
+  "hint": "Larger K<sub style=\"font-size:13.3333px;line-height:19.3333px\">a</sub> = more products (H₃O⁺) at equilibrium = stronger acid.",
+  "explain": "H₃PO₄ has the larger K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub>, so more of it ionizes: it is the stronger acid.",
+  "choices": [
+   "You need the pH to tell",
+   "They are equally strong",
+   "HNO₂",
+   "H₃PO₄"
+  ],
+  "answer": "H₃PO₄",
+  "why": [
+   "K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> alone tells you the strength: larger K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub>, stronger acid.",
+   "Different K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub> values mean different strengths.",
+   "HNO₂ has the smaller K<sub style=\"font-size:13.3333px;line-height:20px\">a</sub>, so less of it ionizes.",
+   ""
   ],
   "origin": "original",
   "from": {
@@ -4947,6 +4881,90 @@
   }
  },
  {
+  "id": "equilibrium-a1f80601",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">CaCO₃(s) ⇌ CaO(s) + CO₂(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Heating limestone in a lime kiln</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO₂] = 0.620 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = [CO₂]. Pure solids and liquids are left out. Then plug in and raise each concentration to its coefficient. Round to 3 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = [CO₂] Pure solids and liquids are left out.<br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = (0.620) = <b style=\"font-weight:700\">0.620</b> <p>Answer, to 3 significant figures: <b>0.620</b></p>",
+  "answer": 0.62,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 4
+  }
+ },
+ {
+  "id": "equilibrium-1f2f5bfb",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">H₂(g) + I₂(g) ⇌ 2 HI(g)</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H₂] = 9.30 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[I₂] = 1.7 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[HI] = 0.670 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HI]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[H₂][I₂]</span></span>. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HI]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[H₂][I₂]</span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.670)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">(9.30)(1.7)</span></span> = <b style=\"font-weight:700\">0.028</b> <p>Answer, to 2 significant figures: <b>0.028</b></p>",
+  "answer": 0.028,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 5
+  }
+ },
+ {
+  "id": "equilibrium-5f8b7526",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">CO(g) + 3 H₂(g) ⇌ CH₄(g) + H₂O(g)</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO] = 6.60 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H₂] = 0.56 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CH₄] = 0.0710 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H₂O] = 0.0420 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[CH₄][H₂O]</span><span style=\"display:block;padding:0px 4px\">[CO][H₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">3</sup></span></span>. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[CH₄][H₂O]</span><span style=\"display:block;padding:0px 4px\">[CO][H₂]<sup style=\"font-size:13.3333px;line-height:20px\">3</sup></span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.0710)(0.0420)</span><span style=\"display:block;padding:0px 4px\">(6.60)(0.56)<sup style=\"font-size:13.3333px;line-height:20px\">3</sup></span></span> = <b style=\"font-weight:700\">0.0026</b> <p>Answer, to 2 significant figures: <b>0.0026</b></p>",
+  "answer": 0.0026,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 6
+  }
+ },
+ {
+  "id": "equilibrium-c4c42cd3",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Haber process (makes fertilizer)</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[N₂] = 0.57 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H₂] = 0.650 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[NH₃] = 0.95 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NH₃]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂][H₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">3</sup></span></span>. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NH₃]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂][H₂]<sup style=\"font-size:13.3333px;line-height:20px\">3</sup></span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.95)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">(0.57)(0.650)<sup style=\"font-size:13.3333px;line-height:20px\">3</sup></span></span> = <b style=\"font-weight:700\">5.8</b> <p>Answer, to 2 significant figures: <b>5.8</b></p>",
+  "answer": 5.8,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 7
+  }
+ },
+ {
   "id": "equilibrium-ac2b89e6",
   "skill": "equilibrium.calculating-k",
   "courses": [
@@ -4965,7 +4983,28 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:calc",
-   "index": 4
+   "index": 8
+  }
+ },
+ {
+  "id": "equilibrium-44f2ca67",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">CO₂(g) + H₂O(l) ⇌ H₂CO₃(aq)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">A sealed bottle of soda</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO₂] = 0.25 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H₂CO₃] = 0.890 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[H₂CO₃]</span><span style=\"display:block;padding:0px 4px\">[CO₂]</span></span>. Pure solids and liquids are left out. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[H₂CO₃]</span><span style=\"display:block;padding:0px 4px\">[CO₂]</span></span> Pure solids and liquids are left out.<br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.890)</span><span style=\"display:block;padding:0px 4px\">(0.25)</span></span> = <b style=\"font-weight:700\">3.6</b> <p>Answer, to 2 significant figures: <b>3.6</b></p>",
+  "answer": 3.6,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 9
   }
  },
  {
@@ -4987,7 +5026,49 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:calc",
-   "index": 5
+   "index": 10
+  }
+ },
+ {
+  "id": "equilibrium-7397717d",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">CO(g) + 3 H₂(g) ⇌ CH₄(g) + H₂O(g)</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO] = 0.41 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H₂] = 0.061 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CH₄] = 0.200 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H₂O] = 0.530 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[CH₄][H₂O]</span><span style=\"display:block;padding:0px 4px\">[CO][H₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">3</sup></span></span>. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[CH₄][H₂O]</span><span style=\"display:block;padding:0px 4px\">[CO][H₂]<sup style=\"font-size:13.3333px;line-height:20px\">3</sup></span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.200)(0.530)</span><span style=\"display:block;padding:0px 4px\">(0.41)(0.061)<sup style=\"font-size:13.3333px;line-height:20px\">3</sup></span></span> = <b style=\"font-weight:700\">1100</b> <p>Answer, to 2 significant figures: <b>1100</b></p>",
+  "answer": 1100,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 11
+  }
+ },
+ {
+  "id": "equilibrium-fd3adb3d",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">CaCO₃(s) ⇌ CaO(s) + CO₂(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Heating limestone in a lime kiln</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO₂] = 0.570 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = [CO₂]. Pure solids and liquids are left out. Then plug in and raise each concentration to its coefficient. Round to 3 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = [CO₂] Pure solids and liquids are left out.<br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = (0.570) = <b style=\"font-weight:700\">0.570</b> <p>Answer, to 3 significant figures: <b>0.570</b></p>",
+  "answer": 0.57,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 12
   }
  },
  {
@@ -5009,7 +5090,70 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:calc",
-   "index": 6
+   "index": 13
+  }
+ },
+ {
+  "id": "equilibrium-886e174d",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Making sulfuric acid</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[SO₂] = 0.22 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[O₂] = 0.410 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[SO₃] = 1.2 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[SO₃]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[SO₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup>[O₂]</span></span>. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[SO₃]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[SO₂]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>[O₂]</span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(1.2)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">(0.22)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>(0.410)</span></span> = <b style=\"font-weight:700\">73</b> <p>Answer, to 2 significant figures: <b>73</b></p>",
+  "answer": 73,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 14
+  }
+ },
+ {
+  "id": "equilibrium-d9d9c780",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">CO₂(aq) + H₂O(l) ⇌ H⁺(aq) + HCO₃⁻(aq)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">The bicarbonate buffer in your blood</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO₂] = 0.56 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H⁺] = 0.0210 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[HCO₃⁻] = 0.670 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[H⁺][HCO₃⁻]</span><span style=\"display:block;padding:0px 4px\">[CO₂]</span></span>. Pure solids and liquids are left out. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[H⁺][HCO₃⁻]</span><span style=\"display:block;padding:0px 4px\">[CO₂]</span></span> Pure solids and liquids are left out.<br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.0210)(0.670)</span><span style=\"display:block;padding:0px 4px\">(0.56)</span></span> = <b style=\"font-weight:700\">0.025</b> <p>Answer, to 2 significant figures: <b>0.025</b></p>",
+  "answer": 0.025,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 15
+  }
+ },
+ {
+  "id": "equilibrium-13c3c40c",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">N₂O₄(g) ⇌ 2 NO₂(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Brown NO₂ gas in a sealed flask</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[N₂O₄] = 0.76 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[NO₂] = 0.87 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NO₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂O₄]</span></span>. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NO₂]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂O₄]</span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.87)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">(0.76)</span></span> = <b style=\"font-weight:700\">1.0</b> <p>Answer, to 2 significant figures: <b>1.0</b></p>",
+  "answer": 1,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 16
   }
  },
  {
@@ -5031,7 +5175,222 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:calc",
-   "index": 7
+   "index": 17
+  }
+ },
+ {
+  "id": "equilibrium-b20279d6",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub> = <b style=\"font-weight:900\">41</b>. Use the equilibrium concentrations to find <b style=\"font-weight:900\">[Hb]</b>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">Hb(aq) + O₂(g) ⇌ HbO₂(aq)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Oxygen transport in your blood</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[O₂] = 0.061 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[HbO₂] = 0.68 M</span></div></div>",
+  "hint": "Write K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HbO₂]</span><span style=\"display:block;padding:0px 4px\">[Hb][O₂]</span></span>, plug in what you know, and solve for [Hb]. Round to 2 sig figs.",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HbO₂]</span><span style=\"display:block;padding:0px 4px\">[Hb][O₂]</span></span><br>Rearranged: [Hb] = (product terms) ÷ (K × other reactant terms) = <b style=\"font-weight:700\">0.27 M</b> <p>Answer, to 2 significant figures: <b>0.27 M</b></p>",
+  "answer": 0.27,
+  "unit": "M",
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 18
+  }
+ },
+ {
+  "id": "equilibrium-cd9c3040",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub> = <b style=\"font-weight:900\">0.79</b>. Use the equilibrium concentrations to find <b style=\"font-weight:900\">[O₂]</b>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 CO(g) + O₂(g) ⇌ 2 CO₂(g)</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO] = 0.83 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO₂] = 0.13 M</span></div></div>",
+  "hint": "Write K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[CO₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[CO]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup>[O₂]</span></span>, plug in what you know, and solve for [O₂]. Round to 2 sig figs.",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[CO₂]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[CO]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>[O₂]</span></span><br>Rearranged: [O₂] = (product terms) ÷ (K × other reactant terms) = <b style=\"font-weight:700\">0.031 M</b> <p>Answer, to 2 significant figures: <b>0.031 M</b></p>",
+  "answer": 0.031,
+  "unit": "M",
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 19
+  }
+ },
+ {
+  "id": "equilibrium-567319d6",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">CO₂(aq) + H₂O(l) ⇌ H⁺(aq) + HCO₃⁻(aq)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">The bicarbonate buffer in your blood</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO₂] = 0.056 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H⁺] = 0.530 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[HCO₃⁻] = 8.10 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[H⁺][HCO₃⁻]</span><span style=\"display:block;padding:0px 4px\">[CO₂]</span></span>. Pure solids and liquids are left out. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[H⁺][HCO₃⁻]</span><span style=\"display:block;padding:0px 4px\">[CO₂]</span></span> Pure solids and liquids are left out.<br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.530)(8.10)</span><span style=\"display:block;padding:0px 4px\">(0.056)</span></span> = <b style=\"font-weight:700\">77</b> <p>Answer, to 2 significant figures: <b>77</b></p>",
+  "answer": 77,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 20
+  }
+ },
+ {
+  "id": "equilibrium-6187e827",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub> = <b style=\"font-weight:900\">8.6</b>. Use the equilibrium concentrations to find <b style=\"font-weight:900\">[H⁺]</b>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">CO₂(aq) + H₂O(l) ⇌ H⁺(aq) + HCO₃⁻(aq)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">The bicarbonate buffer in your blood</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO₂] = 0.043 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[HCO₃⁻] = 0.770 M</span></div></div>",
+  "hint": "Write K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[H⁺][HCO₃⁻]</span><span style=\"display:block;padding:0px 4px\">[CO₂]</span></span>, plug in what you know, and solve for [H⁺]. Pure solids and liquids are left out. Round to 2 sig figs.",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[H⁺][HCO₃⁻]</span><span style=\"display:block;padding:0px 4px\">[CO₂]</span></span> Pure solids and liquids are left out.<br>Rearranged: [H⁺] = K × (reactant terms) ÷ (other product terms) = <b style=\"font-weight:700\">0.48 M</b> <p>Answer, to 2 significant figures: <b>0.48 M</b></p>",
+  "answer": 0.48,
+  "unit": "M",
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 21
+  }
+ },
+ {
+  "id": "equilibrium-21d7c5c5",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">CaCO₃(s) ⇌ CaO(s) + CO₂(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Heating limestone in a lime kiln</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO₂] = 0.0260 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = [CO₂]. Pure solids and liquids are left out. Then plug in and raise each concentration to its coefficient. Round to 3 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = [CO₂] Pure solids and liquids are left out.<br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = (0.0260) = <b style=\"font-weight:700\">0.0260</b> <p>Answer, to 3 significant figures: <b>0.0260</b></p>",
+  "answer": 0.026,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 22
+  }
+ },
+ {
+  "id": "equilibrium-4b3217d0",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">N₂O₄(g) ⇌ 2 NO₂(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Brown NO₂ gas in a sealed flask</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[N₂O₄] = 0.46 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[NO₂] = 0.210 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NO₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂O₄]</span></span>. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NO₂]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂O₄]</span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.210)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">(0.46)</span></span> = <b style=\"font-weight:700\">0.096</b> <p>Answer, to 2 significant figures: <b>0.096</b></p>",
+  "answer": 0.096,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 23
+  }
+ },
+ {
+  "id": "equilibrium-60339f83",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub> = <b style=\"font-weight:900\">0.30</b>. Use the equilibrium concentrations to find <b style=\"font-weight:900\">[NO₂]</b>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">N₂O₄(g) ⇌ 2 NO₂(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Brown NO₂ gas in a sealed flask</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[N₂O₄] = 2.00 M</span></div></div>",
+  "hint": "Write K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NO₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂O₄]</span></span>, plug in what you know, and solve for [NO₂]. Its exponent is 2, so take the <b style=\"font-weight:900\">square root</b> at the end. Round to 2 sig figs.",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NO₂]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂O₄]</span></span><br>Rearranged: [NO₂]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = K × (reactant terms) ÷ (other product terms) = 0.60 → [NO₂] = √0.60 = <b style=\"font-weight:700\">0.77 M</b> <p>Answer, to 2 significant figures: <b>0.77 M</b></p>",
+  "answer": 0.77,
+  "unit": "M",
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 24
+  }
+ },
+ {
+  "id": "equilibrium-4486e77d",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">Hb(aq) + O₂(g) ⇌ HbO₂(aq)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Oxygen transport in your blood</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[Hb] = 7.10 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[O₂] = 8.10 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[HbO₂] = 0.41 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HbO₂]</span><span style=\"display:block;padding:0px 4px\">[Hb][O₂]</span></span>. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HbO₂]</span><span style=\"display:block;padding:0px 4px\">[Hb][O₂]</span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.41)</span><span style=\"display:block;padding:0px 4px\">(7.10)(8.10)</span></span> = <b style=\"font-weight:700\">0.0071</b> <p>Answer, to 2 significant figures: <b>0.0071</b></p>",
+  "answer": 0.0071,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 25
+  }
+ },
+ {
+  "id": "equilibrium-c187a7f8",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Haber process (makes fertilizer)</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[N₂] = 1.70 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H₂] = 0.029 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[NH₃] = 0.150 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NH₃]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂][H₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">3</sup></span></span>. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NH₃]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂][H₂]<sup style=\"font-size:13.3333px;line-height:20px\">3</sup></span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.150)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">(1.70)(0.029)<sup style=\"font-size:13.3333px;line-height:20px\">3</sup></span></span> = <b style=\"font-weight:700\">540</b> <p>Answer, to 2 significant figures: <b>540</b></p>",
+  "answer": 540,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 26
+  }
+ },
+ {
+  "id": "equilibrium-45e27e62",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub> = <b style=\"font-weight:900\">21.4</b>. Use the equilibrium concentrations to find <b style=\"font-weight:900\">[H₂CO₃]</b>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">CO₂(g) + H₂O(l) ⇌ H₂CO₃(aq)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">A sealed bottle of soda</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO₂] = 0.042 M</span></div></div>",
+  "hint": "Write K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[H₂CO₃]</span><span style=\"display:block;padding:0px 4px\">[CO₂]</span></span>, plug in what you know, and solve for [H₂CO₃]. Pure solids and liquids are left out. Round to 2 sig figs.",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[H₂CO₃]</span><span style=\"display:block;padding:0px 4px\">[CO₂]</span></span> Pure solids and liquids are left out.<br>Rearranged: [H₂CO₃] = K × (reactant terms) ÷ (other product terms) = <b style=\"font-weight:700\">0.90 M</b> <p>Answer, to 2 significant figures: <b>0.90 M</b></p>",
+  "answer": 0.9,
+  "unit": "M",
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 27
   }
  },
  {
@@ -5053,11 +5412,11 @@
   "from": {
    "game": "equilibrium",
    "list": "sample:calc",
-   "index": 8
+   "index": 28
   }
  },
  {
-  "id": "equilibrium-bada2947",
+  "id": "equilibrium-be2aade8",
   "skill": "equilibrium.calculating-k",
   "courses": [
    "3A"
@@ -5066,20 +5425,19 @@
    "3A-13"
   ],
   "type": "number",
-  "prompt": "<div>K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub> = <b style=\"font-weight:900\">1.9 × 10⁻⁴</b>. Use the equilibrium concentrations to find <b style=\"font-weight:900\">[N₂O₄]</b>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">N₂O₄(g) ⇌ 2 NO₂(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Brown NO₂ gas in a sealed flask</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[NO₂] = 0.038 M</span></div></div>",
-  "hint": "Write K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NO₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂O₄]</span></span>, plug in what you know, and solve for [N₂O₄]. Round to 2 sig figs.",
-  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NO₂]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂O₄]</span></span><br>Rearranged: [N₂O₄] = (product terms) ÷ (K × other reactant terms) = <b style=\"font-weight:700\">7.6 M</b> <p>Answer, to 2 significant figures: <b>7.6 M</b></p>",
-  "answer": 7.6,
-  "unit": "M",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">NH₄HS(s) ⇌ NH₃(g) + H₂S(g)</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[NH₃] = 0.70 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H₂S] = 0.94 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = [NH₃][H₂S]. Pure solids and liquids are left out. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = [NH₃][H₂S] Pure solids and liquids are left out.<br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = (0.70)(0.94) = <b style=\"font-weight:700\">0.66</b> <p>Answer, to 2 significant figures: <b>0.66</b></p>",
+  "answer": 0.66,
   "origin": "original",
   "from": {
    "game": "equilibrium",
    "list": "sample:calc",
-   "index": 9
+   "index": 29
   }
  },
  {
-  "id": "equilibrium-58768551",
+  "id": "equilibrium-4a11d098",
   "skill": "equilibrium.calculating-k",
   "courses": [
    "3A"
@@ -5088,20 +5446,19 @@
    "3A-13"
   ],
   "type": "number",
-  "prompt": "<div>K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub> = <b style=\"font-weight:900\">1.9 × 10⁻⁵</b>. Use the equilibrium concentrations to find <b style=\"font-weight:900\">[SO₂]</b>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Making sulfuric acid</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[O₂] = 0.540 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[SO₃] = 0.0300 M</span></div></div>",
-  "hint": "Write K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[SO₃]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[SO₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup>[O₂]</span></span>, plug in what you know, and solve for [SO₂]. Its exponent is 2, so take the <b style=\"font-weight:900\">square root</b> at the end. Round to 2 sig figs.",
-  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[SO₃]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[SO₂]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>[O₂]</span></span><br>Rearranged: [SO₂]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = (product terms) ÷ (K × other reactant terms) = 88 → [SO₂] = √88 = <b style=\"font-weight:700\">9.4 M</b> <p>Answer, to 2 significant figures: <b>9.4 M</b></p>",
-  "answer": 9.4,
-  "unit": "M",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">Hb(aq) + O₂(g) ⇌ HbO₂(aq)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Oxygen transport in your blood</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[Hb] = 0.730 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[O₂] = 0.190 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[HbO₂] = 0.340 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HbO₂]</span><span style=\"display:block;padding:0px 4px\">[Hb][O₂]</span></span>. Then plug in and raise each concentration to its coefficient. Round to 3 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HbO₂]</span><span style=\"display:block;padding:0px 4px\">[Hb][O₂]</span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.340)</span><span style=\"display:block;padding:0px 4px\">(0.730)(0.190)</span></span> = <b style=\"font-weight:700\">2.45</b> <p>Answer, to 3 significant figures: <b>2.45</b></p>",
+  "answer": 2.45,
   "origin": "original",
   "from": {
    "game": "equilibrium",
    "list": "sample:calc",
-   "index": 10
+   "index": 30
   }
  },
  {
-  "id": "equilibrium-e6dd16d7",
+  "id": "equilibrium-18baa18b",
   "skill": "equilibrium.calculating-k",
   "courses": [
    "3A"
@@ -5110,16 +5467,187 @@
    "3A-13"
   ],
   "type": "number",
-  "prompt": "<div>K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub> = <b style=\"font-weight:900\">9.5 × 10⁵</b>. Use the equilibrium concentrations to find <b style=\"font-weight:900\">[SO₃]</b>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Making sulfuric acid</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[SO₂] = 0.0110 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[O₂] = 0.74 M</span></div></div>",
-  "hint": "Write K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[SO₃]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[SO₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup>[O₂]</span></span>, plug in what you know, and solve for [SO₃]. Its exponent is 2, so take the <b style=\"font-weight:900\">square root</b> at the end. Round to 2 sig figs.",
-  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[SO₃]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[SO₂]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>[O₂]</span></span><br>Rearranged: [SO₃]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = K × (reactant terms) ÷ (other product terms) = 85 → [SO₃] = √85 = <b style=\"font-weight:700\">9.2 M</b> <p>Answer, to 2 significant figures: <b>9.2 M</b></p>",
-  "answer": 9.2,
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">NH₄HS(s) ⇌ NH₃(g) + H₂S(g)</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[NH₃] = 5.40 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H₂S] = 0.210 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = [NH₃][H₂S]. Pure solids and liquids are left out. Then plug in and raise each concentration to its coefficient. Round to 3 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = [NH₃][H₂S] Pure solids and liquids are left out.<br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = (5.40)(0.210) = <b style=\"font-weight:700\">1.13</b> <p>Answer, to 3 significant figures: <b>1.13</b></p>",
+  "answer": 1.13,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 31
+  }
+ },
+ {
+  "id": "equilibrium-38890842",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">H₂(g) + I₂(g) ⇌ 2 HI(g)</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H₂] = 0.710 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[I₂] = 6.20 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[HI] = 0.400 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HI]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[H₂][I₂]</span></span>. Then plug in and raise each concentration to its coefficient. Round to 3 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HI]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[H₂][I₂]</span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.400)<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">(0.710)(6.20)</span></span> = <b style=\"font-weight:700\">0.0363</b> <p>Answer, to 3 significant figures: <b>0.0363</b></p>",
+  "answer": 0.0363,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 32
+  }
+ },
+ {
+  "id": "equilibrium-9da96c06",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">CaCO₃(s) ⇌ CaO(s) + CO₂(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Heating limestone in a lime kiln</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO₂] = 0.890 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = [CO₂]. Pure solids and liquids are left out. Then plug in and raise each concentration to its coefficient. Round to 3 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = [CO₂] Pure solids and liquids are left out.<br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = (0.890) = <b style=\"font-weight:700\">0.890</b> <p>Answer, to 3 significant figures: <b>0.890</b></p>",
+  "answer": 0.89,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 33
+  }
+ },
+ {
+  "id": "equilibrium-dbbeb19c",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub> = <b style=\"font-weight:900\">294</b>. Use the equilibrium concentrations to find <b style=\"font-weight:900\">[CO₂]</b>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 CO(g) + O₂(g) ⇌ 2 CO₂(g)</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[CO] = 0.730 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[O₂] = 0.270 M</span></div></div>",
+  "hint": "Write K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[CO₂]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[CO]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup>[O₂]</span></span>, plug in what you know, and solve for [CO₂]. Its exponent is 2, so take the <b style=\"font-weight:900\">square root</b> at the end. Round to 3 sig figs.",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[CO₂]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[CO]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup>[O₂]</span></span><br>Rearranged: [CO₂]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = K × (reactant terms) ÷ (other product terms) = 42.3 → [CO₂] = √42.3 = <b style=\"font-weight:700\">6.50 M</b> <p>Answer, to 3 significant figures: <b>6.50 M</b></p>",
+  "answer": 6.5,
   "unit": "M",
   "origin": "original",
   "from": {
    "game": "equilibrium",
    "list": "sample:calc",
-   "index": 11
+   "index": 34
+  }
+ },
+ {
+  "id": "equilibrium-5f578346",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub> = <b style=\"font-weight:900\">13.4</b>. Use the equilibrium concentrations to find <b style=\"font-weight:900\">[NO]</b>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">N₂(g) + O₂(g) ⇌ 2 NO(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Forms NO in hot car engines</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[N₂] = 0.90 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[O₂] = 6.0 M</span></div></div>",
+  "hint": "Write K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NO]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂][O₂]</span></span>, plug in what you know, and solve for [NO]. Its exponent is 2, so take the <b style=\"font-weight:900\">square root</b> at the end. Round to 2 sig figs.",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NO]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂][O₂]</span></span><br>Rearranged: [NO]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup> = K × (reactant terms) ÷ (other product terms) = 72 → [NO] = √72 = <b style=\"font-weight:700\">8.5 M</b> <p>Answer, to 2 significant figures: <b>8.5 M</b></p>",
+  "answer": 8.5,
+  "unit": "M",
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 35
+  }
+ },
+ {
+  "id": "equilibrium-b62fbc86",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">Hb(aq) + O₂(g) ⇌ HbO₂(aq)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Oxygen transport in your blood</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[Hb] = 0.340 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[O₂] = 0.14 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[HbO₂] = 0.94 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HbO₂]</span><span style=\"display:block;padding:0px 4px\">[Hb][O₂]</span></span>. Then plug in and raise each concentration to its coefficient. Round to 2 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HbO₂]</span><span style=\"display:block;padding:0px 4px\">[Hb][O₂]</span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(0.94)</span><span style=\"display:block;padding:0px 4px\">(0.340)(0.14)</span></span> = <b style=\"font-weight:700\">20.</b> <p>Answer, to 2 significant figures: <b>20.</b></p>",
+  "answer": 20,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 36
+  }
+ },
+ {
+  "id": "equilibrium-573c36c2",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub> = <b style=\"font-weight:900\">2560</b>. Use the equilibrium concentrations to find <b style=\"font-weight:900\">[O₂]</b>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">N₂(g) + O₂(g) ⇌ 2 NO(g)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Forms NO in hot car engines</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[N₂] = 0.340 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[NO] = 8.30 M</span></div></div>",
+  "hint": "Write K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NO]<sup style=\"font-size:13.3333px;line-height:19.3333px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂][O₂]</span></span>, plug in what you know, and solve for [O₂]. Round to 3 sig figs.",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[NO]<sup style=\"font-size:13.3333px;line-height:20px\">2</sup></span><span style=\"display:block;padding:0px 4px\">[N₂][O₂]</span></span><br>Rearranged: [O₂] = (product terms) ÷ (K × other reactant terms) = <b style=\"font-weight:700\">0.0791 M</b> <p>Answer, to 3 significant figures: <b>0.0791 M</b></p>",
+  "answer": 0.0791,
+  "unit": "M",
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 37
+  }
+ },
+ {
+  "id": "equilibrium-1dbd8467",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub> = <b style=\"font-weight:900\">0.30</b>. Use the equilibrium concentrations to find <b style=\"font-weight:900\">[NH₃]</b>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">NH₄HS(s) ⇌ NH₃(g) + H₂S(g)</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[H₂S] = 4.8 M</span></div></div>",
+  "hint": "Write K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = [NH₃][H₂S], plug in what you know, and solve for [NH₃]. Pure solids and liquids are left out. Round to 2 sig figs.",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = [NH₃][H₂S] Pure solids and liquids are left out.<br>Rearranged: [NH₃] = K × (reactant terms) ÷ (other product terms) = <b style=\"font-weight:700\">0.063 M</b> <p>Answer, to 2 significant figures: <b>0.063 M</b></p>",
+  "answer": 0.063,
+  "unit": "M",
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 38
+  }
+ },
+ {
+  "id": "equilibrium-118d72e4",
+  "skill": "equilibrium.calculating-k",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13"
+  ],
+  "type": "number",
+  "prompt": "<div>These are the <b style=\"font-weight:900\">equilibrium</b> concentrations. Calculate K<sub style=\"font-size:16.6667px;line-height:24.1667px\">c</sub>.</div><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">Hb(aq) + O₂(g) ⇌ HbO₂(aq)<span style=\"color:rgb(79, 90, 116);font-size:14.5px;font-weight:700;line-height:21.025px;display:block;margin:2px 0px 0px 0px\">Oxygen transport in your blood</span></div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[Hb] = 9.20 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[O₂] = 0.650 M</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">[HbO₂] = 1.30 M</span></div></div>",
+  "hint": "Write the expression first: K<sub style=\"font-size:13.3333px;line-height:19.3333px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HbO₂]</span><span style=\"display:block;padding:0px 4px\">[Hb][O₂]</span></span>. Then plug in and raise each concentration to its coefficient. Round to 3 sig figs (the fewest in the data).",
+  "explain": "K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">[HbO₂]</span><span style=\"display:block;padding:0px 4px\">[Hb][O₂]</span></span><br>K<sub style=\"font-size:13.3333px;line-height:20px\">c</sub> = <span style=\"display:inline-flex;margin:0px 4px 0px 4px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">(1.30)</span><span style=\"display:block;padding:0px 4px\">(9.20)(0.650)</span></span> = <b style=\"font-weight:700\">0.217</b> <p>Answer, to 3 significant figures: <b>0.217</b></p>",
+  "answer": 0.217,
+  "origin": "original",
+  "from": {
+   "game": "equilibrium",
+   "list": "sample:calc",
+   "index": 39
   }
  }
 ]
