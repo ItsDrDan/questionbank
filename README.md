@@ -67,10 +67,10 @@ the game changes, and question ids stay stable for stats). Every sampled answer 
 checker before it is saved. Text answers that are formulas or symbols are graded case-sensitively (`caseSensitive`),
 and number answers with `sigfigs` must be typed with that many significant figures.
 
-Sampled so far: sig figs, metric, elements, polyatomic ions, naming & formulas (real ions and real covalent compounds only),
-moles, stoichiometry, gas laws, thermochemistry (Hess's law from OpenStax only), and (Dec 2026) the CHEM 3A games
-Proton Swap! (acids and bases), Dose Right! (dosage math; orders and drug names are made up), Equilibrium Park! and
-Nuclear Glow Up!. Questions that need a live lab, a slider, tiles or nuclear-equation boxes stay in the games.
+Sampled so far (30 games, one sampler each in tools/samplers/): acidbase, algebratrainer, aminoacids, bondingtheories, carbohydrates, chem1bready, dosage, elements, enzymes, equilibrium, functionalgroups, gaslaws, IMF, ionicformula, lewisstructures, lipids, metabolism, metric, moles, nuclear, nucleicacids, organic, organicreactions, pHcharge, polyatomic, redox, sigfig, stereochemistry, stoichiometry, thermochemistry.
+Naming & formulas uses real ions and real covalent compounds only; thermochemistry's Hess's law items come from OpenStax only;
+Dose Right!'s orders and drug names are made up. Questions that need a live lab, a slider, tiles or nuclear-equation
+boxes stay in the games. skills.json maps every game mode on the Study Hub to its bank skills (all 34 games, Dec 2026).
 
 To check one sampler: `node tools/sample.js <game>`.
 
