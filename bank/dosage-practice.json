@@ -297,39 +297,6 @@
   }
  },
  {
-  "id": "dosage-8ba055a2",
-  "skill": "dosage.setup",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-1"
-  ],
-  "type": "mc",
-  "prompt": "Order: <b>50.0 mg</b>. The vial is <b>20.0 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Noah's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">50.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">20.0 mg</span><span style=\"display:block;padding:0px 4px\">1 mL</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">1.00 × 10³ mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "choices": [
-   "It needs a time factor",
-   "The vial strength is upside down",
-   "It needs the patient weight",
-   "There is no mistake"
-  ],
-  "answer": "The vial strength is upside down",
-  "why": [
-   "This asks for one volume, so no time unit is involved.",
-   "",
-   "The order is already a fixed mg amount, so weight is not part of this setup.",
-   "The units or value do not work. The setup below is the correct one."
-  ],
-  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "To cancel mg, the vial strength must be written as 1 mL over its mg.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">50.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">20.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">2.50 mL</b></div>",
-  "origin": "original",
-  "from": {
-   "game": "dosage",
-   "list": "sample:setup",
-   "index": 9
-  }
- },
- {
   "id": "dosage-54cd1054",
   "skill": "dosage.setup",
   "courses": [
@@ -359,7 +326,7 @@
   "from": {
    "game": "dosage",
    "list": "sample:setup",
-   "index": 10
+   "index": 9
   }
  },
  {
@@ -392,11 +359,11 @@
   "from": {
    "game": "dosage",
    "list": "sample:setup",
-   "index": 11
+   "index": 10
   }
  },
  {
-  "id": "dosage-ed2ece05",
+  "id": "dosage-6b23f9c0",
   "skill": "dosage.setup",
   "courses": [
    "3A"
@@ -405,22 +372,55 @@
    "3A-1"
   ],
   "type": "mc",
-  "prompt": "Order: <b>0.500 g</b>. The vial is <b>250. mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Elena's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.500 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">250. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">0.00200 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "prompt": "Order: <b>0.200 g</b>. The vial is <b>100. mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Noah's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.200 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">100. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">0.00200 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
   "choices": [
    "Skipped the g to mg step",
    "There is no mistake",
-   "The vial strength is flipped",
-   "It needs lb to kg"
+   "It needs lb to kg",
+   "The vial strength is flipped"
   ],
   "answer": "Skipped the g to mg step",
   "why": [
    "",
    "The units or value do not work. The setup below is the correct one.",
-   "The strength has mg on the bottom, which is the side needed to cancel mg.",
-   "The order is a fixed amount and does not depend on weight."
+   "The order is a fixed amount and does not depend on weight.",
+   "The strength has mg on the bottom, which is the side needed to cancel mg."
   ],
   "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "Grams do not cancel with mg. Convert the order to mg first.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.500 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1000 mg</span><span style=\"display:block;padding:0px 4px\">1 g</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">250. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">2.00 mL</b></div>",
+  "explain": "Grams do not cancel with mg. Convert the order to mg first.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.200 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1000 mg</span><span style=\"display:block;padding:0px 4px\">1 g</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">100. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">2.00 mL</b></div>",
+  "origin": "original",
+  "from": {
+   "game": "dosage",
+   "list": "sample:setup",
+   "index": 11
+  }
+ },
+ {
+  "id": "dosage-3b4ade18",
+  "skill": "dosage.setup",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-1"
+  ],
+  "type": "mc",
+  "prompt": "Order: <b>40.0 mg</b>. The vial is <b>20.0 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Tou's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">40.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">20.0 mg</span><span style=\"display:block;padding:0px 4px\">1 mL</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">800. mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "choices": [
+   "It needs a time factor",
+   "It needs the patient weight",
+   "There is no mistake",
+   "The vial strength is upside down"
+  ],
+  "answer": "The vial strength is upside down",
+  "why": [
+   "This asks for one volume, so no time unit is involved.",
+   "The order is already a fixed mg amount, so weight is not part of this setup.",
+   "The units or value do not work. The setup below is the correct one.",
+   ""
+  ],
+  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
+  "explain": "To cancel mg, the vial strength must be written as 1 mL over its mg.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">40.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">20.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">2.00 mL</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -528,7 +528,7 @@
   }
  },
  {
-  "id": "dosage-b5a181b7",
+  "id": "dosage-ed148c73",
   "skill": "dosage.setup",
   "courses": [
    "3A"
@@ -537,22 +537,22 @@
    "3A-1"
   ],
   "type": "mc",
-  "prompt": "Order: <b>0.250 g</b>. The vial is <b>250. mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Simran's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.250 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">250. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">0.00100 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "prompt": "Order: <b>10.0 mg</b>. The vial is <b>20.0 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Elena's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">10.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">20.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">0.500 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
   "choices": [
-   "It needs lb to kg",
    "There is no mistake",
-   "Skipped the g to mg step",
-   "The vial strength is flipped"
+   "It needs the patient weight",
+   "The vial strength is upside down",
+   "It needs a time factor"
   ],
-  "answer": "Skipped the g to mg step",
+  "answer": "There is no mistake",
   "why": [
-   "The order is a fixed amount and does not depend on weight.",
-   "The units or value do not work. The setup below is the correct one.",
    "",
-   "The strength has mg on the bottom, which is the side needed to cancel mg."
+   "The order is already a fixed mg amount, so weight is not part of this setup.",
+   "The strength has mg on the bottom, so mg cancels and mL remains.",
+   "This asks for one volume, so no time unit is involved."
   ],
   "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "Grams do not cancel with mg. Convert the order to mg first.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.250 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1000 mg</span><span style=\"display:block;padding:0px 4px\">1 g</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">250. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">1.00 mL</b></div>",
+  "explain": "Every unit cancels and the value is right. <div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">10.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">20.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">0.500 mL</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -561,7 +561,7 @@
   }
  },
  {
-  "id": "dosage-56fe2559",
+  "id": "dosage-75cbc316",
   "skill": "dosage.setup",
   "courses": [
    "3A"
@@ -570,22 +570,22 @@
    "3A-1"
   ],
   "type": "mc",
-  "prompt": "Order: <b>62.5 mg</b>. The vial is <b>25.0 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Marcus's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">62.5 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">25.0 mg</span><span style=\"display:block;padding:0px 4px\">1 mL</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">1560 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "prompt": "Order: <b>40.0 mg</b>. The vial is <b>20.0 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Jasmine's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">40.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">20.0 mg</span><span style=\"display:block;padding:0px 4px\">1 mL</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">800. mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
   "choices": [
    "It needs a time factor",
    "There is no mistake",
-   "It needs the patient weight",
-   "The vial strength is upside down"
+   "The vial strength is upside down",
+   "It needs the patient weight"
   ],
   "answer": "The vial strength is upside down",
   "why": [
    "This asks for one volume, so no time unit is involved.",
    "The units or value do not work. The setup below is the correct one.",
-   "The order is already a fixed mg amount, so weight is not part of this setup.",
-   ""
+   "",
+   "The order is already a fixed mg amount, so weight is not part of this setup."
   ],
   "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "To cancel mg, the vial strength must be written as 1 mL over its mg.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">62.5 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">25.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">2.50 mL</b></div>",
+  "explain": "To cancel mg, the vial strength must be written as 1 mL over its mg.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">40.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">20.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">2.00 mL</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -594,7 +594,7 @@
   }
  },
  {
-  "id": "dosage-b831e620",
+  "id": "dosage-89836f1c",
   "skill": "dosage.setup",
   "courses": [
    "3A"
@@ -603,22 +603,22 @@
    "3A-1"
   ],
   "type": "mc",
-  "prompt": "Order: <b>200. mg</b>. The vial is <b>50.0 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Ana's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">200. mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">50.0 mg</span><span style=\"display:block;padding:0px 4px\">1 mL</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">1.00 × 10⁴ mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "prompt": "Order: <b>1.00 g</b>. The vial is <b>250. mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Mai's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">1.00 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">250. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">0.00400 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
   "choices": [
-   "It needs a time factor",
-   "The vial strength is upside down",
-   "There is no mistake",
-   "It needs the patient weight"
+   "It needs lb to kg",
+   "Skipped the g to mg step",
+   "The vial strength is flipped",
+   "There is no mistake"
   ],
-  "answer": "The vial strength is upside down",
+  "answer": "Skipped the g to mg step",
   "why": [
-   "This asks for one volume, so no time unit is involved.",
+   "The order is a fixed amount and does not depend on weight.",
    "",
-   "The units or value do not work. The setup below is the correct one.",
-   "The order is already a fixed mg amount, so weight is not part of this setup."
+   "The strength has mg on the bottom, which is the side needed to cancel mg.",
+   "The units or value do not work. The setup below is the correct one."
   ],
   "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "To cancel mg, the vial strength must be written as 1 mL over its mg.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">200. mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">50.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">4.00 mL</b></div>",
+  "explain": "Grams do not cancel with mg. Convert the order to mg first.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">1.00 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1000 mg</span><span style=\"display:block;padding:0px 4px\">1 g</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">250. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">4.00 mL</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -627,7 +627,7 @@
   }
  },
  {
-  "id": "dosage-278509ae",
+  "id": "dosage-0d0f16f5",
   "skill": "dosage.setup",
   "courses": [
    "3A"
@@ -636,126 +636,27 @@
    "3A-1"
   ],
   "type": "mc",
-  "prompt": "Order: <b>125 mg</b>. The vial is <b>50.0 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Luis's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">125 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">50.0 mg</span><span style=\"display:block;padding:0px 4px\">1 mL</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">6250 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "choices": [
-   "There is no mistake",
-   "It needs the patient weight",
-   "The vial strength is upside down",
-   "It needs a time factor"
-  ],
-  "answer": "The vial strength is upside down",
-  "why": [
-   "The units or value do not work. The setup below is the correct one.",
-   "The order is already a fixed mg amount, so weight is not part of this setup.",
-   "",
-   "This asks for one volume, so no time unit is involved."
-  ],
-  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "To cancel mg, the vial strength must be written as 1 mL over its mg.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">125 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">50.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">2.50 mL</b></div>",
-  "origin": "original",
-  "from": {
-   "game": "dosage",
-   "list": "sample:setup",
-   "index": 19
-  }
- },
- {
-  "id": "dosage-e50d81b4",
-  "skill": "dosage.setup",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-1"
-  ],
-  "type": "mc",
-  "prompt": "Order: <b>125 mg</b>. The vial is <b>50.0 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Marcus's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">125 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">50.0 mg</span><span style=\"display:block;padding:0px 4px\">1 mL</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">6250 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "choices": [
-   "It needs the patient weight",
-   "There is no mistake",
-   "The vial strength is upside down",
-   "It needs a time factor"
-  ],
-  "answer": "The vial strength is upside down",
-  "why": [
-   "The order is already a fixed mg amount, so weight is not part of this setup.",
-   "The units or value do not work. The setup below is the correct one.",
-   "",
-   "This asks for one volume, so no time unit is involved."
-  ],
-  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "To cancel mg, the vial strength must be written as 1 mL over its mg.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">125 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">50.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">2.50 mL</b></div>",
-  "origin": "original",
-  "from": {
-   "game": "dosage",
-   "list": "sample:setup",
-   "index": 20
-  }
- },
- {
-  "id": "dosage-4a157139",
-  "skill": "dosage.setup",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-1"
-  ],
-  "type": "mc",
-  "prompt": "Order: <b>0.400 g</b>. The vial is <b>100. mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Jasmine's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.400 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">100. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">0.00400 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "prompt": "Order: <b>0.200 g</b>. The vial is <b>50.0 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Mai's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.200 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">50.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">0.00400 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
   "choices": [
    "Skipped the g to mg step",
-   "The vial strength is flipped",
    "It needs lb to kg",
-   "There is no mistake"
-  ],
-  "answer": "Skipped the g to mg step",
-  "why": [
-   "",
-   "The strength has mg on the bottom, which is the side needed to cancel mg.",
-   "The order is a fixed amount and does not depend on weight.",
-   "The units or value do not work. The setup below is the correct one."
-  ],
-  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "Grams do not cancel with mg. Convert the order to mg first.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.400 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1000 mg</span><span style=\"display:block;padding:0px 4px\">1 g</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">100. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">4.00 mL</b></div>",
-  "origin": "original",
-  "from": {
-   "game": "dosage",
-   "list": "sample:setup",
-   "index": 21
-  }
- },
- {
-  "id": "dosage-434a83d4",
-  "skill": "dosage.setup",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-1"
-  ],
-  "type": "mc",
-  "prompt": "Order: <b>0.375 g</b>. The vial is <b>125 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Jasmine's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.375 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">125 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">0.00300 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "choices": [
-   "Skipped the g to mg step",
    "There is no mistake",
-   "It needs lb to kg",
    "The vial strength is flipped"
   ],
   "answer": "Skipped the g to mg step",
   "why": [
    "",
-   "The units or value do not work. The setup below is the correct one.",
    "The order is a fixed amount and does not depend on weight.",
+   "The units or value do not work. The setup below is the correct one.",
    "The strength has mg on the bottom, which is the side needed to cancel mg."
   ],
   "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "Grams do not cancel with mg. Convert the order to mg first.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.375 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1000 mg</span><span style=\"display:block;padding:0px 4px\">1 g</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">125 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">3.00 mL</b></div>",
+  "explain": "Grams do not cancel with mg. Convert the order to mg first.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.200 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1000 mg</span><span style=\"display:block;padding:0px 4px\">1 g</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">50.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">4.00 mL</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
    "list": "sample:setup",
-   "index": 22
+   "index": 19
   }
  },
  {
@@ -784,6 +685,105 @@
   ],
   "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
   "explain": "Grams do not cancel with mg. Convert the order to mg first.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">0.125 g <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1000 mg</span><span style=\"display:block;padding:0px 4px\">1 g</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">125 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">1.00 mL</b></div>",
+  "origin": "original",
+  "from": {
+   "game": "dosage",
+   "list": "sample:setup",
+   "index": 20
+  }
+ },
+ {
+  "id": "dosage-c9914084",
+  "skill": "dosage.setup",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-1"
+  ],
+  "type": "mc",
+  "prompt": "Order: <b>96.0 mg</b>. The vial is <b>32.0 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Tou's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">96.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">32.0 mg</span><span style=\"display:block;padding:0px 4px\">1 mL</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">3070 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "choices": [
+   "There is no mistake",
+   "The vial strength is upside down",
+   "It needs the patient weight",
+   "It needs a time factor"
+  ],
+  "answer": "The vial strength is upside down",
+  "why": [
+   "The units or value do not work. The setup below is the correct one.",
+   "",
+   "The order is already a fixed mg amount, so weight is not part of this setup.",
+   "This asks for one volume, so no time unit is involved."
+  ],
+  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
+  "explain": "To cancel mg, the vial strength must be written as 1 mL over its mg.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">96.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">32.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">3.00 mL</b></div>",
+  "origin": "original",
+  "from": {
+   "game": "dosage",
+   "list": "sample:setup",
+   "index": 21
+  }
+ },
+ {
+  "id": "dosage-4aad11fe",
+  "skill": "dosage.setup",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-1"
+  ],
+  "type": "mc",
+  "prompt": "Order: <b>96.0 mg</b>. The vial is <b>32.0 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Mai's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">96.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">32.0 mg</span><span style=\"display:block;padding:0px 4px\">1 mL</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">3070 mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "choices": [
+   "The vial strength is upside down",
+   "It needs a time factor",
+   "There is no mistake",
+   "It needs the patient weight"
+  ],
+  "answer": "The vial strength is upside down",
+  "why": [
+   "",
+   "This asks for one volume, so no time unit is involved.",
+   "The units or value do not work. The setup below is the correct one.",
+   "The order is already a fixed mg amount, so weight is not part of this setup."
+  ],
+  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
+  "explain": "To cancel mg, the vial strength must be written as 1 mL over its mg.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">96.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">32.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">3.00 mL</b></div>",
+  "origin": "original",
+  "from": {
+   "game": "dosage",
+   "list": "sample:setup",
+   "index": 22
+  }
+ },
+ {
+  "id": "dosage-cdf7720f",
+  "skill": "dosage.setup",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-1"
+  ],
+  "type": "mc",
+  "prompt": "Order: <b>10.0 mg</b>. The vial is <b>20.0 mg/mL</b>. Find the volume. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Marcus's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">10.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">20.0 mg</span><span style=\"display:block;padding:0px 4px\">1 mL</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">200. mL</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "choices": [
+   "It needs the patient weight",
+   "There is no mistake",
+   "The vial strength is upside down",
+   "It needs a time factor"
+  ],
+  "answer": "The vial strength is upside down",
+  "why": [
+   "The order is already a fixed mg amount, so weight is not part of this setup.",
+   "The units or value do not work. The setup below is the correct one.",
+   "",
+   "This asks for one volume, so no time unit is involved."
+  ],
+  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
+  "explain": "To cancel mg, the vial strength must be written as 1 mL over its mg.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">10.0 mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 mL</span><span style=\"display:block;padding:0px 4px\">20.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">0.500 mL</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -943,7 +943,7 @@
   }
  },
  {
-  "id": "dosage-8001622f",
+  "id": "dosage-5904761f",
   "skill": "dosage.syringe",
   "courses": [
    "3A"
@@ -952,7 +952,7 @@
    "3A-1"
   ],
   "type": "mc",
-  "prompt": "<b>Safe charting.</b> Write this dose safely for a medication record:<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "prompt": "<b>Safe charting.</b> The order is for “point seven five milligrams.” Write this dose safely for a medication record:<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
   "choices": [
    "0.750 mg",
    "0.75 mg",
@@ -1344,7 +1344,7 @@
   }
  },
  {
-  "id": "dosage-7747ac6f",
+  "id": "dosage-ec33cc93",
   "skill": "dosage.syringe",
   "courses": [
    "3A"
@@ -1353,7 +1353,7 @@
    "3A-1"
   ],
   "type": "mc",
-  "prompt": "<b>Safe charting.</b> Which is the safe way to write this dose?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "prompt": "<b>Safe charting.</b> Which is the safe way to write a dose of “two hundred micrograms”?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
   "choices": [
    "200mcg",
    "200 mg",
@@ -1441,7 +1441,7 @@
   }
  },
  {
-  "id": "dosage-003b5250",
+  "id": "dosage-6ee85d7d",
   "skill": "dosage.syringe",
   "courses": [
    "3A"
@@ -1450,7 +1450,7 @@
    "3A-1"
   ],
   "type": "mc",
-  "prompt": "<b>Safe charting.</b> Which is the safe way to write this dose?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "prompt": "<b>Safe charting.</b> Which is the safe way to write a dose of “one hundred micrograms”?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
   "choices": [
    "100 mg",
    "100 µg",
@@ -1928,7 +1928,7 @@
   }
  },
  {
-  "id": "dosage-b6920a3e",
+  "id": "dosage-d3dcfcd1",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -1937,13 +1937,13 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "A patient weighs <b>140 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 63.5,
+  "prompt": "A patient weighs <b>143 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 64.9,
   "unit": "kg",
   "tolerance": 0.006,
   "sigfigs": 3,
   "hint": "Use 1 kg = 2.2046 lb. Put lb on the bottom so it cancels.",
-  "explain": "<div><b style=\"font-weight:700\">63.5 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">140 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">63.5 kg</b></div>",
+  "explain": "<div><b style=\"font-weight:700\">64.9 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">143 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">64.9 kg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2007,7 +2007,7 @@
   }
  },
  {
-  "id": "dosage-7640fa8b",
+  "id": "dosage-267e7c4e",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2016,13 +2016,13 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "A patient weighs <b>144 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 65.3,
+  "prompt": "A patient weighs <b>147 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 66.7,
   "unit": "kg",
   "tolerance": 0.006,
   "sigfigs": 3,
   "hint": "Use 1 kg = 2.2046 lb. Put lb on the bottom so it cancels.",
-  "explain": "<div><b style=\"font-weight:700\">65.3 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">144 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">65.3 kg</b></div>",
+  "explain": "<div><b style=\"font-weight:700\">66.7 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">147 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">66.7 kg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2055,7 +2055,7 @@
   }
  },
  {
-  "id": "dosage-00c209ae",
+  "id": "dosage-9aad569b",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2064,13 +2064,13 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "A patient weighs <b>116 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 52.6,
+  "prompt": "A patient weighs <b>177 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 80.3,
   "unit": "kg",
   "tolerance": 0.006,
   "sigfigs": 3,
   "hint": "Use 1 kg = 2.2046 lb. Put lb on the bottom so it cancels.",
-  "explain": "<div><b style=\"font-weight:700\">52.6 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">116 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">52.6 kg</b></div>",
+  "explain": "<div><b style=\"font-weight:700\">80.3 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">177 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">80.3 kg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2079,7 +2079,7 @@
   }
  },
  {
-  "id": "dosage-9670b608",
+  "id": "dosage-e0000670",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2088,13 +2088,13 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Velquine is ordered at <b>30.0 mg/kg/day</b>, divided into <b>3 equal doses</b>. The child weighs <b>16.7 kg</b>. How many mg per dose?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 167,
-  "unit": "mg/dose",
+  "prompt": "A patient weighs <b>155 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 70.3,
+  "unit": "kg",
   "tolerance": 0.006,
   "sigfigs": 3,
-  "hint": "Find the total mg per day first. Then use 1 day / 3 doses.",
-  "explain": "<div><b style=\"font-weight:700\">167 mg/dose</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">16.7 kg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">30.0 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·day</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">3 doses</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">167 mg/dose</b></div>",
+  "hint": "Use 1 kg = 2.2046 lb. Put lb on the bottom so it cancels.",
+  "explain": "<div><b style=\"font-weight:700\">70.3 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">155 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">70.3 kg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2103,7 +2103,7 @@
   }
  },
  {
-  "id": "dosage-45f816c3",
+  "id": "dosage-2afa183a",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2112,13 +2112,13 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "A patient weighs <b>134 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 60.8,
-  "unit": "kg",
+  "prompt": "Morvatil is ordered at <b>20.0 mg/kg/day</b>, divided into <b>4 equal doses</b>. The child weighs <b>27.4 kg</b>. How many mg per dose?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 137,
+  "unit": "mg/dose",
   "tolerance": 0.006,
   "sigfigs": 3,
-  "hint": "Use 1 kg = 2.2046 lb. Put lb on the bottom so it cancels.",
-  "explain": "<div><b style=\"font-weight:700\">60.8 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">134 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">60.8 kg</b></div>",
+  "hint": "Find the total mg per day first. Then use 1 day / 4 doses.",
+  "explain": "<div><b style=\"font-weight:700\">137 mg/dose</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">27.4 kg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">20.0 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·day</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">4 doses</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">137 mg/dose</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2127,7 +2127,7 @@
   }
  },
  {
-  "id": "dosage-9d7d1d67",
+  "id": "dosage-f14ef4cb",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2136,13 +2136,13 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Brixolin is ordered at <b>60.0 mg/kg/day</b>, divided into <b>3 equal doses</b>. The child weighs <b>18.1 kg</b>. How many mg per dose?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 362,
-  "unit": "mg/dose",
+  "prompt": "Morvatil is ordered at <b>4.00 mg/kg</b>. The patient weighs <b>131 lb</b>. What dose, in mg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 238,
+  "unit": "mg",
   "tolerance": 0.006,
   "sigfigs": 3,
-  "hint": "Find the total mg per day first. Then use 1 day / 3 doses.",
-  "explain": "<div><b style=\"font-weight:700\">362 mg/dose</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">18.1 kg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">60.0 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·day</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">3 doses</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">362 mg/dose</b></div>",
+  "hint": "Start with the weight, the term that stands alone. Change lb to kg with 1 kg / 2.2046 lb. Then multiply by 4.00 mg / 1 kg.",
+  "explain": "<div><b style=\"font-weight:700\">238 mg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">131 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">238 mg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2151,7 +2151,7 @@
   }
  },
  {
-  "id": "dosage-911a84bd",
+  "id": "dosage-52305438",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2160,13 +2160,13 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Brixolin is ordered at <b>7.50 mg/kg</b>. The patient weighs <b>169 lb</b>. What dose, in mg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 575,
-  "unit": "mg",
+  "prompt": "A patient weighs <b>131 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 59.4,
+  "unit": "kg",
   "tolerance": 0.006,
   "sigfigs": 3,
-  "hint": "Start with the weight, the term that stands alone. Change lb to kg with 1 kg / 2.2046 lb. Then multiply by 7.50 mg / 1 kg.",
-  "explain": "<div><b style=\"font-weight:700\">575 mg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">169 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">7.50 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">575 mg</b></div>",
+  "hint": "Use 1 kg = 2.2046 lb. Put lb on the bottom so it cancels.",
+  "explain": "<div><b style=\"font-weight:700\">59.4 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">131 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">59.4 kg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2175,7 +2175,7 @@
   }
  },
  {
-  "id": "dosage-0c1b00bf",
+  "id": "dosage-ec101db1",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2183,14 +2183,23 @@
   "chapters": [
    "3A-1"
   ],
-  "type": "number",
-  "prompt": "Sorenext is ordered at <b>2.00 mg/kg</b>. The patient weighs <b>199 lb</b>. What dose, in mg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 181,
-  "unit": "mg",
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "hint": "Start with the weight, the term that stands alone. Change lb to kg with 1 kg / 2.2046 lb. Then multiply by 2.00 mg / 1 kg.",
-  "explain": "<div><b style=\"font-weight:700\">181 mg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">199 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">181 mg</b></div>",
+  "type": "mc",
+  "prompt": "A patient weighs <b>207 lb</b>. The order is <b>4.00 mg/kg</b>. Find the dose in mg. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Mai's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">207 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.2046 lb</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">1830 mg</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "choices": [
+   "The lb to kg factor is upside down",
+   "There is no mistake",
+   "It needs a mL factor",
+   "The order should use grams"
+  ],
+  "answer": "The lb to kg factor is upside down",
+  "why": [
+   "",
+   "The units or value do not work. The setup below is the correct one.",
+   "The question asks for mg, so the setup ends at mg.",
+   "The order and the answer both use mg, so no gram step is needed."
+  ],
+  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
+  "explain": "The old unit, lb, belongs on the bottom. A weight in kg is a smaller number than the same weight in lb.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">207 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">376 mg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2199,7 +2208,7 @@
   }
  },
  {
-  "id": "dosage-c16dfe4f",
+  "id": "dosage-fc3469e6",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2207,14 +2216,23 @@
   "chapters": [
    "3A-1"
   ],
-  "type": "number",
-  "prompt": "Lumarel is ordered at <b>2.50 mg/kg</b> for a <b>87.5 kg</b> patient. On hand: <b>100. mg per 5.00 mL</b>. What volume, in mL?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 10.9,
-  "unit": "mL",
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "hint": "Find the dose in mg first. Then use the label with mg on the bottom: 5.00 mL / 100. mg.",
-  "explain": "<div><b style=\"font-weight:700\">10.9 mL</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">87.5 kg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.50 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">5.00 mL</span><span style=\"display:block;padding:0px 4px\">100. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">10.9 mL</b></div>",
+  "type": "mc",
+  "prompt": "A patient weighs <b>163 lb</b>. The order is <b>5.00 mg/kg</b>. Find the dose in mg. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Elena's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">163 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.2046 lb</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">5.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">1.80 × 10³ mg</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "choices": [
+   "The lb to kg factor is upside down",
+   "The order should use grams",
+   "There is no mistake",
+   "It needs a mL factor"
+  ],
+  "answer": "The lb to kg factor is upside down",
+  "why": [
+   "",
+   "The order and the answer both use mg, so no gram step is needed.",
+   "The units or value do not work. The setup below is the correct one.",
+   "The question asks for mg, so the setup ends at mg."
+  ],
+  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
+  "explain": "The old unit, lb, belongs on the bottom. A weight in kg is a smaller number than the same weight in lb.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">163 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">5.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">370. mg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2223,7 +2241,7 @@
   }
  },
  {
-  "id": "dosage-745e4cd0",
+  "id": "dosage-aa112b7c",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2231,14 +2249,23 @@
   "chapters": [
    "3A-1"
   ],
-  "type": "number",
-  "prompt": "Velquine is ordered at <b>15.0 mg/kg/day</b>, divided into <b>4 equal doses</b>. The child weighs <b>16.1 kg</b>. How many mg per dose?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 60.4,
-  "unit": "mg/dose",
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "hint": "Find the total mg per day first. Then use 1 day / 4 doses.",
-  "explain": "<div><b style=\"font-weight:700\">60.4 mg/dose</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">16.1 kg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">15.0 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·day</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">4 doses</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">60.4 mg/dose</b></div>",
+  "type": "mc",
+  "prompt": "A patient weighs <b>168 lb</b>. The order is <b>5.00 mg/kg</b>. Find the dose in mg. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Simran's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">168 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">5.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">381 mg</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "choices": [
+   "The lb to kg factor is upside down",
+   "It needs a mL factor",
+   "There is no mistake",
+   "The order should use grams"
+  ],
+  "answer": "There is no mistake",
+  "why": [
+   "The factor has lb on the bottom, so lb cancels correctly.",
+   "The question asks for mg, so the setup ends at mg.",
+   "",
+   "The order and the answer both use mg, so no gram step is needed."
+  ],
+  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
+  "explain": "Every unit cancels and the value is right. <div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">168 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">5.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">381 mg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2247,7 +2274,7 @@
   }
  },
  {
-  "id": "dosage-7a617c14",
+  "id": "dosage-cbf463eb",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2256,13 +2283,13 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Quilbane is ordered at <b>5.00 mg/kg per dose</b>, <b>2 times a day</b>. The patient weighs <b>146 lb</b>. A bottle holds <b>8.00 × 10³</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 12.1,
+  "prompt": "Sorenext is ordered at <b>5.00 mg/kg per dose</b>, <b>3 times a day</b>. The patient weighs <b>117 lb</b>. A bottle holds <b>8.00 × 10³</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 10,
   "unit": "days",
   "tolerance": 0.006,
   "sigfigs": 3,
   "hint": "This has two stand-alone terms, so use two setups. Setup 1: weight → mg per day. Keep the unrounded value. Setup 2: bottle mg × (1 day / mg per day).",
-  "explain": "<div><b style=\"font-weight:700\">12.1 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">146 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">5.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">662.3 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">8.00 × 10³ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">662.3 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">12.1 days</b></div>",
+  "explain": "<div><b style=\"font-weight:700\">10.0 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">117 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">5.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">3 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">796.1 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">8.00 × 10³ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">796.1 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">10.0 days</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2271,7 +2298,7 @@
   }
  },
  {
-  "id": "dosage-430bc3fb",
+  "id": "dosage-025e9128",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2279,23 +2306,14 @@
   "chapters": [
    "3A-1"
   ],
-  "type": "mc",
-  "prompt": "Order: <b>40.0 mg/kg/day</b> in <b>3 equal doses</b> for a <b>38.8 kg</b> child. Find the mg per dose. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Elena's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">38.8 kg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">40.0 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·day</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">3 doses</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">517 mg/dose</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "choices": [
-   "Used the daily total as one dose",
-   "The weight still needs lb to kg",
-   "There is no mistake",
-   "The answer needs mL"
-  ],
-  "answer": "There is no mistake",
-  "why": [
-   "The work includes 1 day / 3 doses, so the total is split correctly.",
-   "The weight is already given in kg.",
-   "",
-   "The question asks for mg per dose, so the setup ends there."
-  ],
-  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "Every unit cancels and the value is right. <div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">38.8 kg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">40.0 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·day</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">3 doses</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">517 mg/dose</b></div>",
+  "type": "number",
+  "prompt": "Sorenext is ordered at <b>2.00 mg/kg</b> for a <b>60.7 kg</b> patient. On hand: <b>100. mg per 5.00 mL</b>. What volume, in mL?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 6.07,
+  "unit": "mL",
+  "tolerance": 0.006,
+  "sigfigs": 3,
+  "hint": "Find the dose in mg first. Then use the label with mg on the bottom: 5.00 mL / 100. mg.",
+  "explain": "<div><b style=\"font-weight:700\">6.07 mL</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">60.7 kg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">5.00 mL</span><span style=\"display:block;padding:0px 4px\">100. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">6.07 mL</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2304,7 +2322,7 @@
   }
  },
  {
-  "id": "dosage-a55d020d",
+  "id": "dosage-ba2b55d3",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2312,21 +2330,14 @@
   "chapters": [
    "3A-1"
   ],
-  "type": "mc",
-  "prompt": "The made-up label for Brixolin lists a range of <b>20–40 mg/kg/day</b>. A <b>59.9 kg</b> patient is ordered <b>600 mg, 3 times a day</b>. How does the order compare?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "choices": [
-   "Within the safe range",
-   "Below the safe range",
-   "Above the safe range"
-  ],
-  "answer": "Within the safe range",
-  "why": [
-   "",
-   "1.80 × 10³ mg/day is not below 1.20 × 10³ mg/day.",
-   "1.80 × 10³ mg/day is not above 2.40 × 10³ mg/day."
-  ],
-  "hint": "Range: multiply 20 and 40 by the weight. Ordered per day: 600 mg × 3.",
-  "explain": "Range: <b style=\"font-weight:700\">1.20 × 10³–2.40 × 10³ mg/day</b>. Ordered: 600 × 3 = <b style=\"font-weight:700\">1.80 × 10³ mg/day</b>. That is <b style=\"font-weight:700\">within</b> the range.",
+  "type": "number",
+  "prompt": "Lumarel is ordered at <b>4.00 mg/kg per dose</b>, <b>3 times a day</b>. The patient weighs <b>171 lb</b>. A bottle holds <b>1.20 × 10⁴</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 12.9,
+  "unit": "days",
+  "tolerance": 0.006,
+  "sigfigs": 3,
+  "hint": "This has two stand-alone terms, so use two setups. Setup 1: weight → mg per day. Keep the unrounded value. Setup 2: bottle mg × (1 day / mg per day).",
+  "explain": "<div><b style=\"font-weight:700\">12.9 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">171 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">3 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">930.8 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">1.20 × 10⁴ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">930.8 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">12.9 days</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2335,7 +2346,7 @@
   }
  },
  {
-  "id": "dosage-f6b3f6ca",
+  "id": "dosage-6fcd08cb",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2343,14 +2354,23 @@
   "chapters": [
    "3A-1"
   ],
-  "type": "number",
-  "prompt": "Brixolin is ordered at <b>2.50 mg/kg per dose</b>, <b>3 times a day</b>. The patient weighs <b>212 lb</b>. A bottle holds <b>8.00 × 10³</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 11.1,
-  "unit": "days",
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "hint": "This has two stand-alone terms, so use two setups. Setup 1: weight → mg per day. Keep the unrounded value. Setup 2: bottle mg × (1 day / mg per day).",
-  "explain": "<div><b style=\"font-weight:700\">11.1 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">212 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.50 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">3 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">721.2 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">8.00 × 10³ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">721.2 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">11.1 days</b></div>",
+  "type": "mc",
+  "prompt": "<b>Does it make sense?</b> A patient weighs <b>166 lb</b>. Which weight in kg is reasonable?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "choices": [
+   "366 kg",
+   "166 kg",
+   "7.53 kg",
+   "75.3 kg"
+  ],
+  "answer": "75.3 kg",
+  "why": [
+   "That multiplied by 2.2046. The kg value must be smaller than the lb value.",
+   "That only changes the unit. The number must change too.",
+   "That is about ten times too small. The kg value is a little less than half the lb value.",
+   ""
+  ],
+  "hint": "A weight in kg is a little less than half the weight in lb. Half of 166 is 83.",
+  "explain": "A weight in kg is a little less than half the weight in lb: 166 lb ÷ 2.2046 = <b style=\"font-weight:700\">75.3 kg</b>.",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2359,7 +2379,7 @@
   }
  },
  {
-  "id": "dosage-bd7181c1",
+  "id": "dosage-03dd75b8",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2368,22 +2388,22 @@
    "3A-1"
   ],
   "type": "mc",
-  "prompt": "A patient weighs <b>190 lb</b>. The order is <b>4.00 mg/kg</b>. Find the dose in mg. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Tou's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">190 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.2046 lb</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">1680 mg</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "prompt": "A patient weighs <b>137 lb</b>. The order is <b>2.00 mg/kg</b>. Find the dose in mg. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Pao's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">137 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.2046 lb</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">604 mg</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
   "choices": [
-   "The order should use grams",
+   "It needs a mL factor",
    "There is no mistake",
-   "The lb to kg factor is upside down",
-   "It needs a mL factor"
+   "The order should use grams",
+   "The lb to kg factor is upside down"
   ],
   "answer": "The lb to kg factor is upside down",
   "why": [
-   "The order and the answer both use mg, so no gram step is needed.",
+   "The question asks for mg, so the setup ends at mg.",
    "The units or value do not work. The setup below is the correct one.",
-   "",
-   "The question asks for mg, so the setup ends at mg."
+   "The order and the answer both use mg, so no gram step is needed.",
+   ""
   ],
   "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "The old unit, lb, belongs on the bottom. A weight in kg is a smaller number than the same weight in lb.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">190 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">345 mg</b></div>",
+  "explain": "The old unit, lb, belongs on the bottom. A weight in kg is a smaller number than the same weight in lb.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">137 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">124 mg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2392,7 +2412,7 @@
   }
  },
  {
-  "id": "dosage-c99981a7",
+  "id": "dosage-b733777d",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2401,22 +2421,22 @@
    "3A-1"
   ],
   "type": "mc",
-  "prompt": "Sorenext is ordered at <b>4.00 mg/kg</b> for a <b>128 lb</b> patient. Find the dose in mg. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Mai's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">128 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">512 mg</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "prompt": "A patient weighs <b>209 lb</b>. The order is <b>4.00 mg/kg</b>. Find the dose in mg. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Luis's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">209 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.2046 lb</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">1840 mg</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
   "choices": [
-   "Skipped the lb to kg step",
-   "It needs to be divided by doses per day",
-   "The mg/kg factor is upside down",
-   "There is no mistake"
+   "It needs a mL factor",
+   "The order should use grams",
+   "There is no mistake",
+   "The lb to kg factor is upside down"
   ],
-  "answer": "Skipped the lb to kg step",
+  "answer": "The lb to kg factor is upside down",
   "why": [
-   "",
-   "The order gives one dose in mg/kg and has no daily total to divide.",
-   "The factor has mg on top and kg on the bottom, which leads to an answer in mg.",
-   "The units or value do not work. The setup below is the correct one."
+   "The question asks for mg, so the setup ends at mg.",
+   "The order and the answer both use mg, so no gram step is needed.",
+   "The units or value do not work. The setup below is the correct one.",
+   ""
   ],
   "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "Pounds cannot cancel with kg, so the weight must be converted first.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">128 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">232 mg</b></div>",
+  "explain": "The old unit, lb, belongs on the bottom. A weight in kg is a smaller number than the same weight in lb.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">209 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">379 mg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2425,7 +2445,7 @@
   }
  },
  {
-  "id": "dosage-515566fd",
+  "id": "dosage-d6cf6694",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2434,22 +2454,22 @@
    "3A-1"
   ],
   "type": "mc",
-  "prompt": "Brixolin is ordered at <b>5.00 mg/kg</b> for a <b>119 lb</b> patient. Find the dose in mg. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Noah's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">119 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">5.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">270. mg</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "prompt": "Velquine is ordered at <b>4.00 mg/kg</b> for a <b>144 lb</b> patient. Find the dose in mg. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Marcus's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">144 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">576 mg</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
   "choices": [
-   "The mg/kg factor is upside down",
-   "There is no mistake",
+   "It needs to be divided by doses per day",
    "Skipped the lb to kg step",
-   "It needs to be divided by doses per day"
+   "The mg/kg factor is upside down",
+   "There is no mistake"
   ],
-  "answer": "There is no mistake",
+  "answer": "Skipped the lb to kg step",
   "why": [
-   "The factor has mg on top and kg on the bottom, which leads to an answer in mg.",
+   "The order gives one dose in mg/kg and has no daily total to divide.",
    "",
-   "The work includes 1 kg / 2.2046 lb, so the weight is in kg before the mg/kg factor.",
-   "The order gives one dose in mg/kg and has no daily total to divide."
+   "The factor has mg on top and kg on the bottom, which leads to an answer in mg.",
+   "The units or value do not work. The setup below is the correct one."
   ],
   "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
-  "explain": "Every unit cancels and the value is right. <div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">119 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">5.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">270. mg</b></div>",
+  "explain": "Pounds cannot cancel with kg, so the weight must be converted first.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">144 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">261 mg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2458,7 +2478,7 @@
   }
  },
  {
-  "id": "dosage-1c408c12",
+  "id": "dosage-5f6ba35f",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2467,13 +2487,13 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Morvatil is ordered at <b>2.00 mg/kg</b> for a <b>91.4 kg</b> patient. On hand: <b>100. mg per 5.00 mL</b>. What volume, in mL?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 9.14,
-  "unit": "mL",
+  "prompt": "Lumarel is ordered at <b>4.00 mg/kg per dose</b>, <b>2 times a day</b>. The patient weighs <b>151 lb</b>. A bottle holds <b>1.50 × 10⁴</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 27.4,
+  "unit": "days",
   "tolerance": 0.006,
   "sigfigs": 3,
-  "hint": "Find the dose in mg first. Then use the label with mg on the bottom: 5.00 mL / 100. mg.",
-  "explain": "<div><b style=\"font-weight:700\">9.14 mL</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">91.4 kg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">5.00 mL</span><span style=\"display:block;padding:0px 4px\">100. mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">9.14 mL</b></div>",
+  "hint": "This has two stand-alone terms, so use two setups. Setup 1: weight → mg per day. Keep the unrounded value. Setup 2: bottle mg × (1 day / mg per day).",
+  "explain": "<div><b style=\"font-weight:700\">27.4 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">151 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">547.9 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">1.50 × 10⁴ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">547.9 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">27.4 days</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2482,7 +2502,7 @@
   }
  },
  {
-  "id": "dosage-d3d4dc14",
+  "id": "dosage-ffc413b3",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2491,13 +2511,13 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Quilbane is ordered at <b>4.00 mg/kg per dose</b>, <b>3 times a day</b>. The patient weighs <b>217 lb</b>. A bottle holds <b>5.00 × 10³</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 4.23,
+  "prompt": "Quilbane is ordered at <b>2.50 mg/kg per dose</b>, <b>2 times a day</b>. The patient weighs <b>127 lb</b>. A bottle holds <b>8.00 × 10³</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 27.8,
   "unit": "days",
   "tolerance": 0.006,
   "sigfigs": 3,
   "hint": "This has two stand-alone terms, so use two setups. Setup 1: weight → mg per day. Keep the unrounded value. Setup 2: bottle mg × (1 day / mg per day).",
-  "explain": "<div><b style=\"font-weight:700\">4.23 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">217 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">3 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">1181 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">5.00 × 10³ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">1181 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">4.23 days</b></div>",
+  "explain": "<div><b style=\"font-weight:700\">27.8 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">127 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.50 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">288.0 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">8.00 × 10³ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">288.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">27.8 days</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
@@ -2506,7 +2526,7 @@
   }
  },
  {
-  "id": "dosage-ac1011e5",
+  "id": "dosage-c7b6c826",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2515,66 +2535,18 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Lumarel is ordered at <b>4.00 mg/kg per dose</b>, <b>2 times a day</b>. The patient weighs <b>148 lb</b>. A bottle holds <b>1.50 × 10⁴</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 27.9,
-  "unit": "days",
+  "prompt": "A patient weighs <b>153 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 69.4,
+  "unit": "kg",
   "tolerance": 0.006,
   "sigfigs": 3,
-  "hint": "This has two stand-alone terms, so use two setups. Setup 1: weight → mg per day. Keep the unrounded value. Setup 2: bottle mg × (1 day / mg per day).",
-  "explain": "<div><b style=\"font-weight:700\">27.9 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">148 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">537.1 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">1.50 × 10⁴ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">537.1 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">27.9 days</b></div>",
+  "hint": "Use 1 kg = 2.2046 lb. Put lb on the bottom so it cancels.",
+  "explain": "<div><b style=\"font-weight:700\">69.4 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">153 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">69.4 kg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
    "list": "sample:weight",
    "index": 22
-  }
- },
- {
-  "id": "dosage-f57a425b",
-  "skill": "dosage.weight",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-1"
-  ],
-  "type": "number",
-  "prompt": "Quilbane is ordered at <b>2.50 mg/kg per dose</b>, <b>2 times a day</b>. The patient weighs <b>123 lb</b>. A bottle holds <b>8.00 × 10³</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 28.7,
-  "unit": "days",
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "hint": "This has two stand-alone terms, so use two setups. Setup 1: weight → mg per day. Keep the unrounded value. Setup 2: bottle mg × (1 day / mg per day).",
-  "explain": "<div><b style=\"font-weight:700\">28.7 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">123 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.50 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">279.0 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">8.00 × 10³ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">279.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">28.7 days</b></div>",
-  "origin": "original",
-  "from": {
-   "game": "dosage",
-   "list": "sample:weight",
-   "index": 23
-  }
- },
- {
-  "id": "dosage-4454c804",
-  "skill": "dosage.weight",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-1"
-  ],
-  "type": "number",
-  "prompt": "A patient weighs <b>150 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 68,
-  "unit": "kg",
-  "tolerance": 0.006,
-  "sigfigs": 3,
-  "hint": "Use 1 kg = 2.2046 lb. Put lb on the bottom so it cancels.",
-  "explain": "<div><b style=\"font-weight:700\">68.0 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">150 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">68.0 kg</b></div>",
-  "origin": "original",
-  "from": {
-   "game": "dosage",
-   "list": "sample:weight",
-   "index": 24
   }
  },
  {
@@ -2598,7 +2570,7 @@
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 25
+   "index": 23
   }
  },
  {
@@ -2629,7 +2601,7 @@
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 26
+   "index": 24
   }
  },
  {
@@ -2662,11 +2634,11 @@
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 27
+   "index": 25
   }
  },
  {
-  "id": "dosage-ef1892eb",
+  "id": "dosage-c845f1bf",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2675,27 +2647,27 @@
    "3A-1"
   ],
   "type": "mc",
-  "prompt": "<b>Does it make sense?</b> A patient weighs <b>130 lb</b>. Which weight in kg is reasonable?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "prompt": "<b>Does it make sense?</b> A patient weighs <b>134 lb</b>. Which weight in kg is reasonable?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
   "choices": [
-   "130 kg",
-   "287 kg",
-   "59.0 kg",
-   "5.90 kg"
+   "134 kg",
+   "295 kg",
+   "60.8 kg",
+   "6.08 kg"
   ],
-  "answer": "59.0 kg",
+  "answer": "60.8 kg",
   "why": [
    "That only changes the unit. The number must change too.",
    "That multiplied by 2.2046. The kg value must be smaller than the lb value.",
    "",
    "That is about ten times too small. The kg value is a little less than half the lb value."
   ],
-  "hint": "A weight in kg is a little less than half the weight in lb. Half of 130 is 65.",
-  "explain": "A weight in kg is a little less than half the weight in lb: 130 lb ÷ 2.2046 = <b style=\"font-weight:700\">59.0 kg</b>.",
+  "hint": "A weight in kg is a little less than half the weight in lb. Half of 134 is 67.",
+  "explain": "A weight in kg is a little less than half the weight in lb: 134 lb ÷ 2.2046 = <b style=\"font-weight:700\">60.8 kg</b>.",
   "origin": "original",
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 28
+   "index": 26
   }
  },
  {
@@ -2719,11 +2691,11 @@
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 29
+   "index": 27
   }
  },
  {
-  "id": "dosage-f9e5f75a",
+  "id": "dosage-67a7b403",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2732,18 +2704,18 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Morvatil is ordered at <b>7.50 mg/kg</b>. The patient weighs <b>146 lb</b>. What dose, in mg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 497,
+  "prompt": "Morvatil is ordered at <b>7.50 mg/kg</b>. The patient weighs <b>149 lb</b>. What dose, in mg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 507,
   "unit": "mg",
   "tolerance": 0.006,
   "sigfigs": 3,
   "hint": "Start with the weight, the term that stands alone. Change lb to kg with 1 kg / 2.2046 lb. Then multiply by 7.50 mg / 1 kg.",
-  "explain": "<div><b style=\"font-weight:700\">497 mg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">146 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">7.50 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">497 mg</b></div>",
+  "explain": "<div><b style=\"font-weight:700\">507 mg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">149 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">7.50 mg</span><span style=\"display:block;padding:0px 4px\">1 kg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">507 mg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 30
+   "index": 28
   }
  },
  {
@@ -2767,11 +2739,11 @@
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 31
+   "index": 29
   }
  },
  {
-  "id": "dosage-d41e21ad",
+  "id": "dosage-43b3e87c",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2780,18 +2752,18 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Morvatil is ordered at <b>4.00 mg/kg per dose</b>, <b>3 times a day</b>. The patient weighs <b>140 lb</b>. A bottle holds <b>1.00 × 10⁴</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 13.1,
+  "prompt": "Morvatil is ordered at <b>4.00 mg/kg per dose</b>, <b>3 times a day</b>. The patient weighs <b>143 lb</b>. A bottle holds <b>1.00 × 10⁴</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 12.8,
   "unit": "days",
   "tolerance": 0.006,
   "sigfigs": 3,
   "hint": "This has two stand-alone terms, so use two setups. Setup 1: weight → mg per day. Keep the unrounded value. Setup 2: bottle mg × (1 day / mg per day).",
-  "explain": "<div><b style=\"font-weight:700\">13.1 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">140 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">3 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">762.0 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">1.00 × 10⁴ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">762.0 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">13.1 days</b></div>",
+  "explain": "<div><b style=\"font-weight:700\">12.8 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">143 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">3 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">778.4 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">1.00 × 10⁴ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">778.4 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">12.8 days</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 32
+   "index": 30
   }
  },
  {
@@ -2815,11 +2787,11 @@
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 33
+   "index": 31
   }
  },
  {
-  "id": "dosage-c389dcc4",
+  "id": "dosage-f5313e08",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2828,18 +2800,18 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "A patient weighs <b>99 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 44.9,
+  "prompt": "A patient weighs <b>104 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 47.2,
   "unit": "kg",
   "tolerance": 0.006,
   "sigfigs": 3,
   "hint": "Use 1 kg = 2.2046 lb. Put lb on the bottom so it cancels.",
-  "explain": "<div><b style=\"font-weight:700\">44.9 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">99 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">44.9 kg</b></div>",
+  "explain": "<div><b style=\"font-weight:700\">47.2 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">104 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">47.2 kg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 34
+   "index": 32
   }
  },
  {
@@ -2870,11 +2842,11 @@
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 35
+   "index": 33
   }
  },
  {
-  "id": "dosage-fa0caab8",
+  "id": "dosage-b7c6db89",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2883,22 +2855,22 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Velquine is ordered at <b>2.00 mg/kg per dose</b>, <b>3 times a day</b>. The patient weighs <b>139 lb</b>. A bottle holds <b>1.20 × 10⁴</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 31.7,
+  "prompt": "Velquine is ordered at <b>2.00 mg/kg per dose</b>, <b>3 times a day</b>. The patient weighs <b>143 lb</b>. A bottle holds <b>1.20 × 10⁴</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 30.8,
   "unit": "days",
   "tolerance": 0.006,
   "sigfigs": 3,
   "hint": "This has two stand-alone terms, so use two setups. Setup 1: weight → mg per day. Keep the unrounded value. Setup 2: bottle mg × (1 day / mg per day).",
-  "explain": "<div><b style=\"font-weight:700\">31.7 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">139 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">3 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">378.3 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">1.20 × 10⁴ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">378.3 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">31.7 days</b></div>",
+  "explain": "<div><b style=\"font-weight:700\">30.8 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">143 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">3 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">389.2 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">1.20 × 10⁴ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">389.2 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">30.8 days</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 36
+   "index": 34
   }
  },
  {
-  "id": "dosage-3c5f42e4",
+  "id": "dosage-d5e47179",
   "skill": "dosage.weight",
   "courses": [
    "3A"
@@ -2907,18 +2879,18 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "A patient weighs <b>164 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
-  "answer": 74.4,
+  "prompt": "A patient weighs <b>167 lb</b>. What is the weight in kg?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 75.8,
   "unit": "kg",
   "tolerance": 0.006,
   "sigfigs": 3,
   "hint": "Use 1 kg = 2.2046 lb. Put lb on the bottom so it cancels.",
-  "explain": "<div><b style=\"font-weight:700\">74.4 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">164 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">74.4 kg</b></div>",
+  "explain": "<div><b style=\"font-weight:700\">75.8 kg</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">167 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">75.8 kg</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 37
+   "index": 35
   }
  },
  {
@@ -2949,7 +2921,7 @@
   "from": {
    "game": "dosage",
    "list": "sample:weight",
-   "index": 38
+   "index": 36
   }
  },
  {
@@ -2976,6 +2948,63 @@
   ],
   "hint": "Range: multiply 10 and 20 by the weight. Ordered per day: 675 mg × 2.",
   "explain": "Range: <b style=\"font-weight:700\">526–1050 mg/day</b>. Ordered: 675 × 2 = <b style=\"font-weight:700\">1350 mg/day</b>. That is <b style=\"font-weight:700\">above</b> the range.",
+  "origin": "original",
+  "from": {
+   "game": "dosage",
+   "list": "sample:weight",
+   "index": 37
+  }
+ },
+ {
+  "id": "dosage-a3ddc15a",
+  "skill": "dosage.weight",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-1"
+  ],
+  "type": "mc",
+  "prompt": "Order: <b>40.0 mg/kg/day</b> in <b>2 equal doses</b> for a <b>28.3 kg</b> child. Find the mg per dose. <b>Find the mistake, if there is one.</b><div><div style=\"background-color:rgb(247, 251, 255);border-top:2px solid rgb(207, 225, 239);border-right:2px solid rgb(207, 225, 239);border-bottom:2px solid rgb(207, 225, 239);border-left:2px solid rgb(207, 225, 239);border-radius:14px;padding:10px 12px;margin:10px 0px 10px 0px;overflow-x:auto\"><b style=\"color:rgb(43, 118, 176);font-size:14px;font-weight:700;line-height:20.3px;display:block;margin:0px 0px 4px 0px\">Mai's work</b><div style=\"font-size:15px;line-height:21.75px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">28.3 kg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">40.0 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">1130 mg/dose</b></div></div></div><p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "choices": [
+   "There is no mistake",
+   "The answer needs mL",
+   "The weight still needs lb to kg",
+   "Used the daily total as one dose"
+  ],
+  "answer": "Used the daily total as one dose",
+  "why": [
+   "The units or value do not work. The setup below is the correct one.",
+   "The question asks for mg per dose, so the setup ends there.",
+   "The weight is already given in kg.",
+   ""
+  ],
+  "hint": "Follow the units one factor at a time. Does each unit cancel? Does the final unit match the question, and is the size reasonable?",
+  "explain": "The mg/kg/day order gives a daily total. It must be divided among the doses.<div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">28.3 kg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">40.0 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·day</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">2 doses</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">566 mg/dose</b></div>",
+  "origin": "original",
+  "from": {
+   "game": "dosage",
+   "list": "sample:weight",
+   "index": 38
+  }
+ },
+ {
+  "id": "dosage-c8e30933",
+  "skill": "dosage.weight",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-1"
+  ],
+  "type": "number",
+  "prompt": "Brixolin is ordered at <b>4.00 mg/kg per dose</b>, <b>2 times a day</b>. The patient weighs <b>213 lb</b>. A bottle holds <b>1.50 × 10⁴</b> mg. How many days will it last?<p style=\"font-size:0.85em;color:#51606b\">Math practice only. Orders and limits are made up, and so are most drug names.</p>",
+  "answer": 19.4,
+  "unit": "days",
+  "tolerance": 0.006,
+  "sigfigs": 3,
+  "hint": "This has two stand-alone terms, so use two setups. Setup 1: weight → mg per day. Keep the unrounded value. Setup 2: bottle mg × (1 day / mg per day).",
+  "explain": "<div><b style=\"font-weight:700\">19.4 days</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">213 lb <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 kg</span><span style=\"display:block;padding:0px 4px\">2.2046 lb</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">4.00 mg</span><span style=\"display:block;padding:0px 4px\">1 kg·dose</span></span> <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">2 doses</span><span style=\"display:block;padding:0px 4px\">1 day</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">772.9 mg/day</b></div><div style=\"font-size:15px;line-height:22.5px;display:flex;margin:7px 0px 7px 0px;gap:6px;flex-wrap:wrap;align-items:center\">1.50 × 10⁴ mg <span style=\"font-weight:900;display:block\">×</span> <span style=\"text-align:center;display:flex;flex-direction:column;vertical-align:middle\"><span style=\"display:block;border-bottom:2px solid rgb(31, 42, 68);padding:0px 4px\">1 day</span><span style=\"display:block;padding:0px 4px\">772.9 mg</span></span> <span style=\"font-weight:900;display:block\">=</span> <b style=\"font-weight:700;display:block\">19.4 days</b></div>",
   "origin": "original",
   "from": {
    "game": "dosage",
