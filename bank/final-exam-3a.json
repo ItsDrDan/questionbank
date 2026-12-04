@@ -353,7 +353,7 @@
    "2.3 g mL⁻¹"
   ],
   "answer": "7.8 g mL⁻¹",
-  "hint": "The volume of the metal is the volume of water it displaces. Density = mass / volume.",
+  "hint": "The volume of the metal is the volume of water it displaces. Density = mass/volume.",
   "explain": "V = 25.8 − 20.0 = 5.8 mL (2 sig figs). d = 45.2 g / 5.8 mL = 7.8 g mL⁻¹. Dividing by 25.8 mL uses the total level instead of the change.",
   "why": [
    "",
@@ -369,7 +369,7 @@
     "0.13 g mL⁻¹",
     "2.3 g mL⁻¹"
    ],
-   "hint": "The volume of the metal is the volume of water it displaces. Density = mass / volume.",
+   "hint": "The volume of the metal is the volume of water it displaces. <span class=\"qeq\">Density = <span class=\"frac\"><span class=\"nu\">mass</span><span class=\"fs\">/</span><span class=\"de\">volume</span></span>.</span> ",
    "explain": "V = 25.8 − 20.0 = 5.8 mL (2 sig figs). d = 45.2 g / 5.8 mL = <b>7.8 g mL⁻¹</b>. Dividing by 25.8 mL uses the total level instead of the change.",
    "why": [
     "",
@@ -409,7 +409,7 @@
   ],
   "answer": "63.4 mL",
   "hint": "Rearrange density = mass/volume to solve for volume.",
-  "explain": "V = m / d = 50.0 g / 0.789 g mL⁻¹ = 63.4 mL. Multiplying by the density (39.5 mL) puts the units in g²/mL, a sign the setup is wrong.",
+  "explain": "V = m/d = 50.0 g / 0.789 g mL⁻¹ = 63.4 mL. Multiplying by the density (39.5 mL) puts the units in g²/mL, a sign the setup is wrong.",
   "why": [
    "",
    "This multiplies by the density. The units become g²/mL, which is a sign the setup is wrong.",
@@ -424,8 +424,8 @@
     "0.0158 mL",
     "50.8 mL"
    ],
-   "hint": "Rearrange density = mass/volume to solve for volume.",
-   "explain": "V = m / d = 50.0 g / 0.789 g mL⁻¹ = <b>63.4 mL</b>. Multiplying by the density (39.5 mL) puts the units in g<sup>2</sup>/mL, a sign the setup is wrong.",
+   "hint": "Rearrange <span class=\"qeq\">density = <span class=\"frac\"><span class=\"nu\">mass</span><span class=\"fs\">/</span><span class=\"de\">volume</span></span></span> to solve for volume.",
+   "explain": "V = <span class=\"frac\"><span class=\"nu\">m</span><span class=\"fs\">/</span><span class=\"de\">d</span></span> = 50.0 g / 0.789 g mL⁻¹ = <b>63.4 mL</b>. Multiplying by the density (39.5 mL) puts the units in g<sup>2</sup>/mL, a sign the setup is wrong.",
    "why": [
     "",
     "This multiplies by the density. The units become g²/mL, which is a sign the setup is wrong.",
@@ -463,7 +463,7 @@
    "66.6 °C"
   ],
   "answer": "37.0 °C",
-  "hint": "Use °C = (°F − 32) / 1.8. Subtract first, then divide.",
+  "hint": "Use °C = °F − 32/1.8. Subtract first, then divide.",
   "explain": "°C = (98.6 − 32) / 1.8 = 66.6 / 1.8 = 37.0 °C. Multiplying by 1.8 instead of dividing gives 120. °C, hotter than boiling water, and stopping at 66.6 °C forgets to divide by 1.8.",
   "why": [
    "",
@@ -479,7 +479,7 @@
     "54.8 °C",
     "66.6 °C"
    ],
-   "hint": "Use °C = (°F − 32) / 1.8. Subtract first, then divide.",
+   "hint": "Use <span class=\"qeq\">°C = <span class=\"frac\"><span class=\"nu\">°F − 32</span><span class=\"fs\">/</span><span class=\"de\">1.8</span></span>.</span> Subtract first, then divide.",
    "explain": "°C = (98.6 − 32) / 1.8 = 66.6 / 1.8 = <b>37.0 °C</b>. Multiplying by 1.8 instead of dividing gives 120. °C, hotter than boiling water, and stopping at 66.6 °C forgets to divide by 1.8.",
    "why": [
     "",
@@ -1920,7 +1920,7 @@
     "3.06×10<sup>6</sup> m",
     "2.94×10<sup>16</sup> m"
    ],
-   "hint": "Use c = λν, so λ = c/ν. Convert MHz to s<sup>−1</sup> first.",
+   "hint": "Use c = λν, so <span class=\"qeq\">λ = <span class=\"frac\"><span class=\"nu\">c</span><span class=\"fs\">/</span><span class=\"de\">ν</span></span>.</span> Convert MHz to s<sup>−1</sup> first.",
    "explain": "ν = 98.1×10<sup>6</sup> s<sup>−1</sup>. λ = (2.998×10<sup>8</sup> m s⁻¹)/(9.81×10<sup>7</sup> s<sup>−1</sup>) = <b>3.06 m</b>. Radio waves have long wavelengths, so a sub-meter or micro-scale answer should be a red flag. 3.06×10<sup>6</sup> m forgets the MHz conversion.",
    "why": [
     "",
@@ -4441,7 +4441,7 @@
    "0.0302 J g⁻¹ °C⁻¹"
   ],
   "answer": "0.443 J g⁻¹ °C⁻¹",
-  "hint": "Rearrange q = m·c·ΔT to c = q / (m·ΔT). Use the temperature change, not a single temperature.",
+  "hint": "Rearrange q = m·c·ΔT to c = q/m·ΔT. Use the temperature change, not a single temperature.",
   "explain": "ΔT = 20.0 °C. c = 133 J / (15.0 g × 20.0 °C) = 0.443 J g⁻¹ °C⁻¹ (close to iron). Using 45.0 °C instead of ΔT gives 0.197; adding 273 to ΔT (a temperature change is the same size in °C and K) gives 0.0302.",
   "why": [
    "",
@@ -4457,7 +4457,7 @@
     "0.355 J g⁻¹ °C⁻¹",
     "0.0302 J g⁻¹ °C⁻¹"
    ],
-   "hint": "Rearrange q = m·c·ΔT to c = q / (m·ΔT). Use the temperature change, not a single temperature.",
+   "hint": "Rearrange q = m·c·ΔT to <span class=\"qeq\">c = <span class=\"frac\"><span class=\"nu\">q</span><span class=\"fs\">/</span><span class=\"de\">m·ΔT</span></span>.</span> Use the temperature change, not a single temperature.",
    "explain": "ΔT = 20.0 °C. c = 133 J / (15.0 g × 20.0 °C) = <b>0.443 J g⁻¹ °C⁻¹</b> (close to iron). Using 45.0 °C instead of ΔT gives 0.197; adding 273 to ΔT (a temperature change is the same size in °C and K) gives 0.0302.",
    "why": [
     "",
@@ -4496,7 +4496,7 @@
    "20.0 °C"
   ],
   "answer": "25.0 °C",
-  "hint": "Find ΔT = q/(m·c) with q in joules, then add ΔT to the starting temperature, since heat was absorbed.",
+  "hint": "Find ΔT = q/m·c with q in joules, then add ΔT to the starting temperature, since heat was absorbed.",
   "explain": "ΔT = 2090 J / (100.0 g × 4.184 J g⁻¹ °C⁻¹) = 5.00 °C. T_final = 20.0 + 5.00 = 25.0 °C. 5.0 °C is only the change, not the final temperature.",
   "why": [
    "",
@@ -4512,7 +4512,7 @@
     "5.0 °C",
     "20.0 °C"
    ],
-   "hint": "Find ΔT = q/(m·c) with q in joules, then add ΔT to the starting temperature, since heat was absorbed.",
+   "hint": "Find <span class=\"qeq\">ΔT = <span class=\"frac\"><span class=\"nu\">q</span><span class=\"fs\">/</span><span class=\"de\">m·c</span></span></span> with q in joules, then add ΔT to the starting temperature, since heat was absorbed.",
    "explain": "ΔT = 2090 J / (100.0 g × 4.184 J g⁻¹ °C⁻¹) = 5.00 °C. T<sub>final</sub> = 20.0 + 5.00 = <b>25.0 °C</b>. 5.0 °C is only the change, not the final temperature.",
    "why": [
     "",
@@ -5062,7 +5062,7 @@
     "2.31 L",
     "1.25 L"
    ],
-   "hint": "Charles's law: V<sub>1</sub>/T<sub>1</sub> = V<sub>2</sub>/T<sub>2</sub>, with temperatures in kelvins.",
+   "hint": "Charles's law: <span class=\"qeq\"><span class=\"frac\"><span class=\"nu\">V<sub>1</sub></span><span class=\"fs\">/</span><span class=\"de\">T<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"nu\">V<sub>2</sub></span><span class=\"fs\">/</span><span class=\"de\">T<sub>2</sub></span></span>,</span> with temperatures in kelvins.",
    "explain": "T<sub>1</sub> = 298.15 K, T<sub>2</sub> = 323.15 K. V<sub>2</sub> = 2.50 L × 323.15/298.15 = <b>2.71 L</b>. Using Celsius temperatures would double the volume to 5.00 L, which is wrong.",
    "why": [
     "",
@@ -5117,7 +5117,7 @@
     "1.24 atm",
     "1.50 atm"
    ],
-   "hint": "Fixed volume and amount of gas: P<sub>1</sub>/T<sub>1</sub> = P<sub>2</sub>/T<sub>2</sub> (Gay-Lussac's law). Convert to kelvins.",
+   "hint": "Fixed volume and amount of gas: <span class=\"qeq\"><span class=\"frac\"><span class=\"nu\">P<sub>1</sub></span><span class=\"fs\">/</span><span class=\"de\">T<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"nu\">P<sub>2</sub></span><span class=\"fs\">/</span><span class=\"de\">T<sub>2</sub></span></span></span> (Gay-Lussac's law). Convert to kelvins.",
    "explain": "P<sub>2</sub> = 1.50 atm × (358.15 K / 295.15 K) = <b>1.82 atm</b>. Using °C gives 5.80 atm, far too high.",
    "why": [
     "",
@@ -5172,7 +5172,7 @@
     "3.00 L",
     "4.00 L"
    ],
-   "hint": "Use the combined gas law, P<sub>1</sub>V<sub>1</sub>/T<sub>1</sub> = P<sub>2</sub>V<sub>2</sub>/T<sub>2</sub>, with temperatures in kelvins.",
+   "hint": "Use the combined gas law, <span class=\"qeq\"><span class=\"frac\"><span class=\"nu\">P<sub>1</sub>V<sub>1</sub></span><span class=\"fs\">/</span><span class=\"de\">T<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"nu\">P<sub>2</sub>V<sub>2</sub></span><span class=\"fs\">/</span><span class=\"de\">T<sub>2</sub></span></span>,</span> with temperatures in kelvins.",
    "explain": "V<sub>2</sub> = 2.00 L × (1.00/0.500) × (400.15 K/300.15 K) = <b>5.33 L</b>. Both the lower pressure and the higher temperature make the volume larger; 4.00 L applies only the pressure change and ignores the temperature rise.",
    "why": [
     "",
@@ -5228,7 +5228,7 @@
     "0.0605 mol"
    ],
    "hint": "Use PV = nRT with R = 0.08206 L atm mol⁻¹ K⁻¹ and T in kelvins.",
-   "explain": "n = PV/RT = (15.0 atm)(10.0 L) / (0.08206 × 298.15 K) = <b>6.13 mol</b>. Using 25.0 instead of 298.15 K gives 73.1 mol.",
+   "explain": "n = <span class=\"frac\"><span class=\"nu\">PV</span><span class=\"fs\">/</span><span class=\"de\">RT</span></span> = (15.0 atm)(10.0 L) / (0.08206 × 298.15 K) = <b>6.13 mol</b>. Using 25.0 instead of 298.15 K gives 73.1 mol.",
    "why": [
     "",
     "This uses 25.0 °C as the temperature. Gas laws need kelvins (298.15 K).",
@@ -5283,7 +5283,7 @@
     "499 atm"
    ],
    "hint": "Convert grams of He to moles first, then use PV = nRT with T in kelvins.",
-   "explain": "n = 8.00 g / 4.003 g mol⁻¹ = 2.00 mol. P = nRT/V = (2.00)(0.08206)(300.15)/10.0 = <b>4.92 atm</b>. Using 8.00 as the moles gives 19.7 atm; 49.3 atm forgets to divide by the 10.0 L volume.",
+   "explain": "n = 8.00 g / 4.003 g mol⁻¹ = 2.00 mol. P = <span class=\"frac\"><span class=\"nu\">nRT</span><span class=\"fs\">/</span><span class=\"de\">V</span></span> = (2.00)(0.08206)(300.15)/10.0 = <b>4.92 atm</b>. Using 8.00 as the moles gives 19.7 atm; 49.3 atm forgets to divide by the 10.0 L volume.",
    "why": [
     "",
     "This uses 8.00 g as if it were 8.00 mol. Convert grams to moles first.",
@@ -5447,7 +5447,7 @@
     "9.0 L",
     "8.0 L"
    ],
-   "hint": "Avogadro's law: V<sub>1</sub>/n<sub>1</sub> = V<sub>2</sub>/n<sub>2</sub>. Find the new total number of moles first.",
+   "hint": "Avogadro's law: <span class=\"qeq\"><span class=\"frac\"><span class=\"nu\">V<sub>1</sub></span><span class=\"fs\">/</span><span class=\"de\">n<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"nu\">V<sub>2</sub></span><span class=\"fs\">/</span><span class=\"de\">n<sub>2</sub></span></span>.</span> Find the new total number of moles first.",
    "explain": "n<sub>2</sub> = 0.50 + 0.25 = 0.75 mol. V<sub>2</sub> = 12.0 L × (0.75/0.50) = <b>18 L</b> (two significant figures, set by the 0.50 and 0.75 mol). Using 0.25 mol as n<sub>2</sub> gives 6.0 L, which ignores the helium already present; 9.0 L multiplies 12.0 L by the new 0.75 mol without dividing by the original 0.50 mol.",
    "why": [
     "",
@@ -5502,7 +5502,7 @@
     "0.191 L",
     "51.2 L"
    ],
-   "hint": "Convert grams to moles, mmHg to atm and °C to K, then use V = nRT/P.",
+   "hint": "Convert grams to moles, mmHg to atm and °C to K, then use <span class=\"qeq\">V = <span class=\"frac\"><span class=\"nu\">nRT</span><span class=\"fs\">/</span><span class=\"de\">P</span></span>.</span> ",
    "explain": "n = 2.00/32.00 = 0.0625 mol; P = 755/760 = 0.993 atm; T = 310.15 K. V = (0.0625)(0.08206)(310.15)/0.993 = <b>1.60 L</b>. 51.2 L uses grams as if they were moles; 0.00211 L leaves the pressure in mmHg.",
    "why": [
     "",
@@ -5871,7 +5871,7 @@
    "0.100 M"
   ],
   "answer": "0.400 M",
-  "hint": "Molarity = moles of solute / liters of solution. Convert grams to moles and mL to L.",
+  "hint": "Molarity = moles of solute/liters of solution. Convert grams to moles and mL to L.",
   "explain": "4.00 g ÷ 40.00 g mol⁻¹ = 0.100 mol; 250. mL = 0.250 L. M = 0.100/0.250 = 0.400 M. 0.100 M forgets to divide by the volume.",
   "why": [
    "",
@@ -5887,7 +5887,7 @@
     "4.00×10<sup>−4</sup> M",
     "0.100 M"
    ],
-   "hint": "Molarity = moles of solute / liters of solution. Convert grams to moles and mL to L.",
+   "hint": "<span class=\"qeq\">Molarity = <span class=\"frac\"><span class=\"nu\">moles of solute</span><span class=\"fs\">/</span><span class=\"de\">liters of solution</span></span>.</span> Convert grams to moles and mL to L.",
    "explain": "4.00 g ÷ 40.00 g mol⁻¹ = 0.100 mol; 250. mL = 0.250 L. M = 0.100/0.250 = <b>0.400 M</b>. 0.100 M forgets to divide by the volume.",
    "why": [
     "",
@@ -8535,7 +8535,7 @@
   }
  },
  {
-  "id": "finalexam-294823f6",
+  "id": "finalexam-90d3610b",
   "skill": "finalexam.3a.equilibrium",
   "courses": [
    "3A"
@@ -8552,14 +8552,14 @@
   "calc": false,
   "prompt": "What is the equilibrium constant expression for the reaction shown?",
   "choices": [
-   "K = [NH₃]² / ([N₂][H₂]³)",
-   "K = [N₂][H₂]³ / [NH₃]²",
-   "K = 2[NH₃] / ([N₂] · 3[H₂])",
-   "K = [NH₃]² / ([N₂] + [H₂]³)"
+   "K = [NH₃]²/[N₂][H₂]³",
+   "K = [N₂][H₂]³/[NH₃]²",
+   "K = 2[NH₃]/[N₂] · 3[H₂]",
+   "K = [NH₃]²/[N₂] + [H₂]³"
   ],
-  "answer": "K = [NH₃]² / ([N₂][H₂]³)",
+  "answer": "K = [NH₃]²/[N₂][H₂]³",
   "hint": "Products over reactants, each concentration raised to the power of its coefficient.",
-  "explain": "K = [NH₃]²/([N₂][H₂]³). Coefficients become exponents, not multipliers, and reactant concentrations are multiplied, not added.",
+  "explain": "K = [NH₃]²/[N₂][H₂]³. Coefficients become exponents, not multipliers, and reactant concentrations are multiplied, not added.",
   "why": [
    "",
    "This is upside down. Products go on top.",
@@ -8569,13 +8569,13 @@
   "html": {
    "prompt": "What is the equilibrium constant expression for the reaction shown?",
    "choices": [
-    "K = [NH<sub>3</sub>]<sup>2</sup> / ([N<sub>2</sub>][H<sub>2</sub>]<sup>3</sup>)",
-    "K = [N<sub>2</sub>][H<sub>2</sub>]<sup>3</sup> / [NH<sub>3</sub>]<sup>2</sup>",
-    "K = 2[NH<sub>3</sub>] / ([N<sub>2</sub>] · 3[H<sub>2</sub>])",
-    "K = [NH<sub>3</sub>]<sup>2</sup> / ([N<sub>2</sub>] + [H<sub>2</sub>]<sup>3</sup>)"
+    "K = <span class=\"frac\"><span class=\"nu\">[NH<sub>3</sub>]<sup>2</sup></span><span class=\"fs\">/</span><span class=\"de\">[N<sub>2</sub>][H<sub>2</sub>]<sup>3</sup></span></span>",
+    "K = <span class=\"frac\"><span class=\"nu\">[N<sub>2</sub>][H<sub>2</sub>]<sup>3</sup></span><span class=\"fs\">/</span><span class=\"de\">[NH<sub>3</sub>]<sup>2</sup></span></span>",
+    "K = <span class=\"frac\"><span class=\"nu\">2[NH<sub>3</sub>]</span><span class=\"fs\">/</span><span class=\"de\">[N<sub>2</sub>] · 3[H<sub>2</sub>]</span></span>",
+    "K = <span class=\"frac\"><span class=\"nu\">[NH<sub>3</sub>]<sup>2</sup></span><span class=\"fs\">/</span><span class=\"de\">[N<sub>2</sub>] + [H<sub>2</sub>]<sup>3</sup></span></span>"
    ],
    "hint": "Products over reactants, each concentration raised to the power of its coefficient.",
-   "explain": "<b>K = [NH<sub>3</sub>]<sup>2</sup>/([N<sub>2</sub>][H<sub>2</sub>]<sup>3</sup>)</b>. Coefficients become exponents, not multipliers, and reactant concentrations are multiplied, not added.",
+   "explain": "<b>K = <span class=\"frac\"><span class=\"nu\">[NH<sub>3</sub>]<sup>2</sup></span><span class=\"fs\">/</span><span class=\"de\">[N<sub>2</sub>][H<sub>2</sub>]<sup>3</sup></span></span></b>. Coefficients become exponents, not multipliers, and reactant concentrations are multiplied, not added.",
    "why": [
     "",
     "This is upside down. Products go on top.",
@@ -8616,9 +8616,9 @@
   "prompt": "Calcium carbonate decomposes as shown. What is the equilibrium constant expression for this reaction?",
   "choices": [
    "K = [CO₂]",
-   "K = [CaO][CO₂] / [CaCO₃]",
-   "K = [CaCO₃] / ([CaO][CO₂])",
-   "K = 1 / [CO₂]"
+   "K = [CaO][CO₂]/[CaCO₃]",
+   "K = [CaCO₃]/[CaO][CO₂]",
+   "K = 1/[CO₂]"
   ],
   "answer": "K = [CO₂]",
   "hint": "Pure solids and pure liquids are left out of equilibrium expressions.",
@@ -8633,9 +8633,9 @@
    "prompt": "Calcium carbonate decomposes as shown. What is the equilibrium constant expression for this reaction?",
    "choices": [
     "K = [CO<sub>2</sub>]",
-    "K = [CaO][CO<sub>2</sub>] / [CaCO<sub>3</sub>]",
-    "K = [CaCO<sub>3</sub>] / ([CaO][CO<sub>2</sub>])",
-    "K = 1 / [CO<sub>2</sub>]"
+    "K = <span class=\"frac\"><span class=\"nu\">[CaO][CO<sub>2</sub>]</span><span class=\"fs\">/</span><span class=\"de\">[CaCO<sub>3</sub>]</span></span>",
+    "K = <span class=\"frac\"><span class=\"nu\">[CaCO<sub>3</sub>]</span><span class=\"fs\">/</span><span class=\"de\">[CaO][CO<sub>2</sub>]</span></span>",
+    "K = <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">[CO<sub>2</sub>]</span></span>"
    ],
    "hint": "Pure solids and pure liquids are left out of equilibrium expressions.",
    "explain": "CaCO<sub>3</sub> and CaO are solids, so only the gas appears: <b>K = [CO<sub>2</sub>]</b>.",
@@ -10431,7 +10431,7 @@
     "0.0410 atm"
    ],
    "hint": "Each gas in a mixture acts as if it were alone in the tank, so PV = nRT works for one gas using only its moles. Use kelvins.",
-   "explain": "Use only the O<sub>2</sub>: P = nRT/V = (0.100 mol)(0.08206 L·atm/mol·K)(298 K) / 5.00 L = <b>0.489 atm</b>. 2.45 atm is the total pressure (0.500 mol) and 1.96 atm is helium's share; leaving T as 25 °C gives the tiny 0.0410 atm. (The two-step way also works: P<sub>total</sub> × 0.100/0.500.)",
+   "explain": "Use only the O<sub>2</sub>: P = <span class=\"frac\"><span class=\"nu\">nRT</span><span class=\"fs\">/</span><span class=\"de\">V</span></span> = (0.100 mol)(0.08206 L·atm/mol·K)(298 K) / 5.00 L = <b>0.489 atm</b>. 2.45 atm is the total pressure (0.500 mol) and 1.96 atm is helium's share; leaving T as 25 °C gives the tiny 0.0410 atm. (The two-step way also works: P<sub>total</sub> × 0.100/0.500.)",
    "why": [
     "",
     "1.96 atm is helium's partial pressure.",
@@ -10879,7 +10879,7 @@
   }
  },
  {
-  "id": "finalexam-d8376e12",
+  "id": "finalexam-451f557d",
   "skill": "finalexam.3a.moles",
   "courses": [
    "3A"
@@ -11241,7 +11241,7 @@
   ],
   "answer": "200. mL",
   "hint": "The key word is diluted: M₁V₁ = M₂V₂. This time the unknown is V₂.",
-  "explain": "V₂ = M₁V₁ / M₂ = (8.00 M)(15.0 mL) / 0.600 M = 200. mL. A dilute solution must have a larger volume, so 1.13 mL (ratio flipped) cannot be right. 185 mL is the water you would add, not the final volume.",
+  "explain": "V₂ = M₁V₁/M₂ = (8.00 M)(15.0 mL) / 0.600 M = 200. mL. A dilute solution must have a larger volume, so 1.13 mL (ratio flipped) cannot be right. 185 mL is the water you would add, not the final volume.",
   "why": [
    "",
    "This flips the ratio. A diluted solution must have a larger volume.",
@@ -11257,7 +11257,7 @@
     "185 mL"
    ],
    "hint": "The key word is diluted: M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub>. This time the unknown is V<sub>2</sub>.",
-   "explain": "V<sub>2</sub> = M<sub>1</sub>V<sub>1</sub> / M<sub>2</sub> = (8.00 M)(15.0 mL) / 0.600 M = <b>200. mL</b>. A dilute solution must have a larger volume, so 1.13 mL (ratio flipped) cannot be right. 185 mL is the water you would add, not the final volume.",
+   "explain": "V<sub>2</sub> = <span class=\"frac\"><span class=\"nu\">M<sub>1</sub>V<sub>1</sub></span><span class=\"fs\">/</span><span class=\"de\">M<sub>2</sub></span></span> = (8.00 M)(15.0 mL) / 0.600 M = <b>200. mL</b>. A dilute solution must have a larger volume, so 1.13 mL (ratio flipped) cannot be right. 185 mL is the water you would add, not the final volume.",
    "why": [
     "",
     "This flips the ratio. A diluted solution must have a larger volume.",
@@ -19604,7 +19604,7 @@
   ],
   "answer": "gold",
   "hint": "Rearrange q = m·c·ΔT: with the same q and m, ΔT is inversely proportional to c.",
-  "explain": "ΔT = q / (m·c). The smallest specific heat gives the biggest temperature change: gold (0.129). Water, with the largest specific heat, warms the least, which is why it is used to keep temperatures steady.",
+  "explain": "ΔT = q/m·c. The smallest specific heat gives the biggest temperature change: gold (0.129). Water, with the largest specific heat, warms the least, which is why it is used to keep temperatures steady.",
   "why": [
    "",
    "Water has the largest specific heat, so it warms the least.",
@@ -19620,7 +19620,7 @@
     "iron"
    ],
    "hint": "Rearrange q = m·c·ΔT: with the same q and m, ΔT is inversely proportional to c.",
-   "explain": "ΔT = q / (m·c). The smallest specific heat gives the biggest temperature change: <b>gold</b> (0.129). Water, with the largest specific heat, warms the least, which is why it is used to keep temperatures steady.",
+   "explain": "ΔT = <span class=\"frac\"><span class=\"nu\">q</span><span class=\"fs\">/</span><span class=\"de\">m·c</span></span>. The smallest specific heat gives the biggest temperature change: <b>gold</b> (0.129). Water, with the largest specific heat, warms the least, which is why it is used to keep temperatures steady.",
    "why": [
     "",
     "Water has the largest specific heat, so it warms the least.",
@@ -20277,7 +20277,7 @@
   }
  },
  {
-  "id": "finalexam-2f8e3dee",
+  "id": "finalexam-067ea363",
   "skill": "finalexam.3a.moles",
   "courses": [
    "3A"
@@ -22219,7 +22219,7 @@
   ],
   "answer": "CO(g) + 2 H₂(g) ⇌ CH₃OH(g)",
   "hint": "Products go on top, reactants on the bottom, coefficients become exponents, and pure liquids and solids are left out.",
-  "explain": "CH₃OH is on top, so it is the product; [H₂]² means a coefficient of 2: CO(g) + 2 H₂(g) ⇌ CH₃OH(g). The reverse reaction gives the inverted expression; with CH₃OH(l) the liquid would be left out (K = 1/([CO][H₂]²)); doubling the equation squares every term.",
+  "explain": "CH₃OH is on top, so it is the product; [H₂]² means a coefficient of 2: CO(g) + 2 H₂(g) ⇌ CH₃OH(g). The reverse reaction gives the inverted expression; with CH₃OH(l) the liquid would be left out (K = 1/[CO][H₂]²); doubling the equation squares every term.",
   "why": [
    "",
    "The reverse reaction would give the upside-down expression.",
@@ -22235,7 +22235,7 @@
     "2 CO(g) + 4 H<sub>2</sub>(g) ⇌ 2 CH<sub>3</sub>OH(g)"
    ],
    "hint": "Products go on top, reactants on the bottom, coefficients become exponents, and pure liquids and solids are left out.",
-   "explain": "CH<sub>3</sub>OH is on top, so it is the product; [H<sub>2</sub>]<sup>2</sup> means a coefficient of 2: <b>CO(g) + 2 H<sub>2</sub>(g) ⇌ CH<sub>3</sub>OH(g)</b>. The reverse reaction gives the inverted expression; with CH<sub>3</sub>OH(l) the liquid would be left out (K = 1/([CO][H<sub>2</sub>]<sup>2</sup>)); doubling the equation squares every term.",
+   "explain": "CH<sub>3</sub>OH is on top, so it is the product; [H<sub>2</sub>]<sup>2</sup> means a coefficient of 2: <b>CO(g) + 2 H<sub>2</sub>(g) ⇌ CH<sub>3</sub>OH(g)</b>. The reverse reaction gives the inverted expression; with CH<sub>3</sub>OH(l) the liquid would be left out (K = <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">[CO][H<sub>2</sub>]<sup>2</sup></span></span>); doubling the equation squares every term.",
    "why": [
     "",
     "The reverse reaction would give the upside-down expression.",
@@ -22258,7 +22258,7 @@
   }
  },
  {
-  "id": "finalexam-29b130bb",
+  "id": "finalexam-17edeae7",
   "skill": "finalexam.3a.equilibrium",
   "courses": [
    "3A"
@@ -22275,14 +22275,14 @@
   "calc": false,
   "prompt": "In water, ammonia forms ammonium and hydroxide ions as shown. Which expression correctly gives K?",
   "choices": [
-   "K = [NH⁺₄][OH⁻] / [NH₃]",
-   "K = [NH⁺₄][OH⁻] / ([NH₃][H₂O])",
-   "K = [NH₃] / ([NH⁺₄][OH⁻])",
-   "K = [NH₃][H₂O] / ([NH⁺₄][OH⁻])"
+   "K = [NH⁺₄][OH⁻]/[NH₃]",
+   "K = [NH⁺₄][OH⁻]/[NH₃][H₂O]",
+   "K = [NH₃]/[NH⁺₄][OH⁻]",
+   "K = [NH₃][H₂O]/[NH⁺₄][OH⁻]"
   ],
-  "answer": "K = [NH⁺₄][OH⁻] / [NH₃]",
+  "answer": "K = [NH⁺₄][OH⁻]/[NH₃]",
   "hint": "Pure liquids and solids are left out of K expressions. Check the physical state of each substance.",
-  "explain": "Water is a pure liquid (l), so it is left out: K = [NH⁺₄][OH⁻] / [NH₃]. Including [H₂O] is the most common mistake.",
+  "explain": "Water is a pure liquid (l), so it is left out: K = [NH⁺₄][OH⁻]/[NH₃]. Including [H₂O] is the most common mistake.",
   "why": [
    "",
    "Water is a pure liquid, so it's left out of K.",
@@ -22292,13 +22292,13 @@
   "html": {
    "prompt": "In water, ammonia forms ammonium and hydroxide ions as shown. Which expression correctly gives K?",
    "choices": [
-    "K = <span class=\"nw\">[NH<span class=\"ss\"><sup>+</sup><sub>4</sub></span>][OH</span><sup>−</sup>] / [NH<sub>3</sub>]",
-    "K = <span class=\"nw\">[NH<span class=\"ss\"><sup>+</sup><sub>4</sub></span>][OH</span><sup>−</sup>] / ([NH<sub>3</sub>][H<sub>2</sub>O])",
-    "K = [NH<sub>3</sub>] / <span class=\"nw\">([NH<span class=\"ss\"><sup>+</sup><sub>4</sub></span>][OH</span><sup>−</sup>])",
-    "K = [NH<sub>3</sub>][H<sub>2</sub>O] / <span class=\"nw\">([NH<span class=\"ss\"><sup>+</sup><sub>4</sub></span>][OH</span><sup>−</sup>])"
+    "K = <span class=\"frac\"><span class=\"nu\"><span class=\"nw\">[NH<span class=\"ss\"><sup>+</sup><sub>4</sub></span>][OH</span><sup>−</sup>]</span><span class=\"fs\">/</span><span class=\"de\">[NH<sub>3</sub>]</span></span>",
+    "K = <span class=\"frac\"><span class=\"nu\"><span class=\"nw\">[NH<span class=\"ss\"><sup>+</sup><sub>4</sub></span>][OH</span><sup>−</sup>]</span><span class=\"fs\">/</span><span class=\"de\">[NH<sub>3</sub>][H<sub>2</sub>O]</span></span>",
+    "K = <span class=\"frac\"><span class=\"nu\">[NH<sub>3</sub>]</span><span class=\"fs\">/</span><span class=\"de\"><span class=\"nw\">[NH<span class=\"ss\"><sup>+</sup><sub>4</sub></span>][OH</span><sup>−</sup>]</span></span>",
+    "K = <span class=\"frac\"><span class=\"nu\">[NH<sub>3</sub>][H<sub>2</sub>O]</span><span class=\"fs\">/</span><span class=\"de\"><span class=\"nw\">[NH<span class=\"ss\"><sup>+</sup><sub>4</sub></span>][OH</span><sup>−</sup>]</span></span>"
    ],
    "hint": "Pure liquids and solids are left out of K expressions. Check the physical state of each substance.",
-   "explain": "Water is a pure liquid (l), so it is left out: <b>K = <span class=\"nw\">[NH<span class=\"ss\"><sup>+</sup><sub>4</sub></span>][OH</span><sup>−</sup>] / [NH<sub>3</sub>]</b>. Including [H<sub>2</sub>O] is the most common mistake.",
+   "explain": "Water is a pure liquid (l), so it is left out: <b>K = <span class=\"frac\"><span class=\"nu\"><span class=\"nw\">[NH<span class=\"ss\"><sup>+</sup><sub>4</sub></span>][OH</span><sup>−</sup>]</span><span class=\"fs\">/</span><span class=\"de\">[NH<sub>3</sub>]</span></span></b>. Including [H<sub>2</sub>O] is the most common mistake.",
    "why": [
     "",
     "Water is a pure liquid, so it's left out of K.",
@@ -22345,7 +22345,7 @@
   ],
   "answer": "32",
   "hint": "Write the K expression first (products over reactants, coefficients as exponents), then substitute the equilibrium concentrations.",
-  "explain": "K = [HI]² / ([H₂][I₂]) = (0.80)² / [(0.10)(0.20)] = 0.64 / 0.020 = 32. 40 forgets to square [HI]; 0.031 is reactants over products.",
+  "explain": "K = [HI]²/[H₂][I₂] = (0.80)² / [(0.10)(0.20)] = 0.64 / 0.020 = 32. 40 forgets to square [HI]; 0.031 is reactants over products.",
   "why": [
    "",
    "This forgets to square [HI].",
@@ -22361,7 +22361,7 @@
     "2.1"
    ],
    "hint": "Write the K expression first (products over reactants, coefficients as exponents), then substitute the equilibrium concentrations.",
-   "explain": "K = [HI]<sup>2</sup> / ([H<sub>2</sub>][I<sub>2</sub>]) = (0.80)<sup>2</sup> / [(0.10)(0.20)] = 0.64 / 0.020 = <b>32</b>. 40 forgets to square [HI]; 0.031 is reactants over products.",
+   "explain": "K = <span class=\"frac\"><span class=\"nu\">[HI]<sup>2</sup></span><span class=\"fs\">/</span><span class=\"de\">[H<sub>2</sub>][I<sub>2</sub>]</span></span> = (0.80)<sup>2</sup> / [(0.10)(0.20)] = 0.64 / 0.020 = <b>32</b>. 40 forgets to square [HI]; 0.031 is reactants over products.",
    "why": [
     "",
     "This forgets to square [HI].",
@@ -25420,7 +25420,7 @@
     "III",
     "II"
    ],
-   "hint": "Photon energy is proportional to frequency and inversely proportional to wavelength: E = hc/λ. Shorter wavelength means more energy.",
+   "hint": "Photon energy is proportional to frequency and inversely proportional to wavelength: <span class=\"qeq\">E = <span class=\"frac\"><span class=\"nu\">hc</span><span class=\"fs\">/</span><span class=\"de\">λ</span></span>.</span> Shorter wavelength means more energy.",
    "explain": "Line <b>I</b> has the shortest wavelength (about 410 nm, violet), so each photon carries the most energy. The red line IV (656 nm) looks brightest and most \"intense\" in a lab tube, but red light has the longest wavelength and the lowest energy per photon.",
    "why": [
     "",
@@ -32045,7 +32045,7 @@
     "0.522 M"
    ],
    "hint": "Moles of acid do not change on dilution: M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub>. The final volume is the total volume after adding water.",
-   "explain": "M<sub>2</sub> = M<sub>1</sub>V<sub>1</sub>/V<sub>2</sub> = (12.0 M)(10.0 mL)/(240. mL) = <b>0.500 M</b>. Putting V2 over M1V1 (upside down) gives 2.00 M; 0.522 M comes from using 230 mL (subtracting the acid volume) as the final volume, but 240. mL is already the total.",
+   "explain": "M<sub>2</sub> = <span class=\"frac\"><span class=\"nu\">M<sub>1</sub>V<sub>1</sub></span><span class=\"fs\">/</span><span class=\"de\">V<sub>2</sub></span></span> = (12.0 M)(10.0 mL)/(240. mL) = <b>0.500 M</b>. Putting V2 over M1V1 (upside down) gives 2.00 M; 0.522 M comes from using 230 mL (subtracting the acid volume) as the final volume, but 240. mL is already the total.",
    "why": [
     "",
     "This puts V₂ over M₁V₁, which is upside down. Solve M₁V₁ = M₂V₂ for M₂ again.",
@@ -32238,7 +32238,7 @@
     "Avogadro's law; constant pressure"
    ],
    "hint": "Identify the two variables on the axes and the shape of the curve. Pressure and volume are inversely related when T and n are fixed.",
-   "explain": "Pressure falls as volume rises along a curve (P ∝ 1/V): <b>Boyle's law at constant temperature</b> (and constant moles). Charles's law relates volume to temperature and gives a straight line; Gay-Lussac's law relates pressure to temperature at fixed volume.",
+   "explain": "Pressure falls as volume rises along a curve (P ∝ <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">V</span></span>): <b>Boyle's law at constant temperature</b> (and constant moles). Charles's law relates volume to temperature and gives a straight line; Gay-Lussac's law relates pressure to temperature at fixed volume.",
    "why": [
     "",
     "Charles's law relates volume and temperature, and it gives a straight line.",
@@ -32845,8 +32845,8 @@
     "II",
     "I"
    ],
-   "hint": "Rearrange the ideal gas law: n = PV/RT. Compare PV/T for each trial; R is the same for all.",
-   "explain": "n ∝ PV/T. I: (1.00)(2.00)/300 = 0.00667; II: (2.00)(1.00)/300 = 0.00667; III: (1.00)(3.00)/600 = 0.00500; IV: (2.00)(4.00)/300 = 0.0267. Container <b>IV</b> has the most gas (0.325 mol). III has the largest volume and temperature but the hot gas is spread thin; I and II contain the same amount.",
+   "hint": "Rearrange the ideal gas law: <span class=\"qeq\">n = <span class=\"frac\"><span class=\"nu\">PV</span><span class=\"fs\">/</span><span class=\"de\">RT</span></span>.</span> Compare <span class=\"frac\"><span class=\"nu\">PV</span><span class=\"fs\">/</span><span class=\"de\">T</span></span> for each trial; R is the same for all.",
+   "explain": "n ∝ <span class=\"frac\"><span class=\"nu\">PV</span><span class=\"fs\">/</span><span class=\"de\">T</span></span>. I: (1.00)(2.00)/300 = 0.00667; II: (2.00)(1.00)/300 = 0.00667; III: (1.00)(3.00)/600 = 0.00500; IV: (2.00)(4.00)/300 = 0.0267. Container <b>IV</b> has the most gas (0.325 mol). III has the largest volume and temperature but the hot gas is spread thin; I and II contain the same amount.",
    "why": [
     "",
     "III's hot gas is spread thin. Compare PV ÷ T.",
@@ -37364,7 +37364,7 @@
     "0.0870 g/mL"
    ],
    "hint": "Density = mass &divide; volume. Write the units in the fraction too.",
-   "explain": "d = m/V = 17.4 g &divide; 20.0 mL = <b>0.870 g/mL</b>. Check: the mass in grams is less than the volume in mL, so the density should be less than 1 g/mL, and it is.",
+   "explain": "d = <span class=\"frac\"><span class=\"nu\">m</span><span class=\"fs\">/</span><span class=\"de\">V</span></span> = 17.4 g &divide; 20.0 mL = <b>0.870 g/mL</b>. Check: the mass in grams is less than the volume in mL, so the density should be less than 1 g/mL, and it is.",
    "why": [
     "",
     "This is volume divided by mass (20.0 &divide; 17.4); the fraction is upside down.",
@@ -37418,8 +37418,8 @@
     "Steel",
     "Gold"
    ],
-   "hint": "Calculate d = m/V, then find the matching density in the list.",
-   "explain": "d = m/V = 56.5 g &divide; 5.00 cm<sup>3</sup> = <b>11.3 g/cm<sup>3</sup>, lead</b>. Because density is intensive, it works as an identifying property no matter how big the sample is.",
+   "hint": "Calculate <span class=\"qeq\">d = <span class=\"frac\"><span class=\"nu\">m</span><span class=\"fs\">/</span><span class=\"de\">V</span></span>,</span> then find the matching density in the list.",
+   "explain": "d = <span class=\"frac\"><span class=\"nu\">m</span><span class=\"fs\">/</span><span class=\"de\">V</span></span> = 56.5 g &divide; 5.00 cm<sup>3</sup> = <b>11.3 g/cm<sup>3</sup>, lead</b>. Because density is intensive, it works as an identifying property no matter how big the sample is.",
    "why": [
     "",
     "Aluminum (2.70 g/cm<sup>3</sup>) is much less dense than the value you get from m/V here.",
@@ -41348,13 +41348,13 @@
     "6.59 &times; 10<sup>14</sup> J",
     "1.46 &times; 10<sup>&minus;27</sup> J"
    ],
-   "hint": "Convert nm to m, then either find &nu; first or use the combined equation E = hc/&lambda;.",
-   "explain": "&lambda; = 4.55 &times; 10<sup>&minus;7</sup> m. E = hc/&lambda; = (6.626 &times; 10<sup>&minus;34</sup>)(3.00 &times; 10<sup>8</sup>)/(4.55 &times; 10<sup>&minus;7</sup>) = <b>4.37 &times; 10<sup>&minus;19</sup> J</b>. This is context only: the energy of one photon, not a dose.",
+   "hint": "Convert nm to m, then either find &nu; first or use the combined equation <span class=\"qeq\">E = <span class=\"frac\"><span class=\"nu\">hc</span><span class=\"fs\">/</span><span class=\"de\">&lambda;</span></span>.</span> ",
+   "explain": "&lambda; = 4.55 &times; 10<sup>&minus;7</sup> m. E = <span class=\"frac\"><span class=\"nu\">hc</span><span class=\"fs\">/</span><span class=\"de\">&lambda;</span></span> = (6.626 &times; 10<sup>&minus;34</sup>)(3.00 &times; 10<sup>8</sup>)/(4.55 &times; 10<sup>&minus;7</sup>) = <b>4.37 &times; 10<sup>&minus;19</sup> J</b>. This is context only: the energy of one photon, not a dose.",
    "why": [
     "",
     "This leaves the wavelength in nanometers, so the energy is a billion (10<sup>9</sup>) times too small.",
-    "This is the frequency, c/&lambda;, with joules written after it. One more step, E = h&nu;, turns the frequency into an energy.",
-    "This divides h by &lambda; and leaves out the speed of light. The combined equation is E = hc/&lambda;."
+    "This is the frequency, <span class=\"frac\"><span class=\"nu\">c</span><span class=\"fs\">/</span><span class=\"de\">&lambda;</span></span>, with joules written after it. One more step, E = h&nu;, turns the frequency into an energy.",
+    "This divides h by &lambda; and leaves out the speed of light. The combined equation is E = <span class=\"frac\"><span class=\"nu\">hc</span><span class=\"fs\">/</span><span class=\"de\">&lambda;</span></span>."
    ]
   },
   "from": {
@@ -41459,10 +41459,10 @@
     "The frequency of the light rises, so each photon is stronger."
    ],
    "hint": "What sets the energy of a single photon? Did that quantity change?",
-   "explain": "A brighter light sends out <b>more photons</b>, but each photon's energy depends only on its wavelength (E = hc/&lambda;), which is unchanged because the color is the same.",
+   "explain": "A brighter light sends out <b>more photons</b>, but each photon's energy depends only on its wavelength (E = <span class=\"frac\"><span class=\"nu\">hc</span><span class=\"fs\">/</span><span class=\"de\">&lambda;</span></span>), which is unchanged because the color is the same.",
    "why": [
     "",
-    "The energy of a single photon is set by its wavelength, E = hc/λ, and a brighter setting does not change the color.",
+    "The energy of a single photon is set by its wavelength, E = <span class=\"frac\"><span class=\"nu\">hc</span><span class=\"fs\">/</span><span class=\"de\">λ</span></span>, and a brighter setting does not change the color.",
     "Changing the wavelength would change the color; the color stayed the same.",
     "A higher frequency would mean a shorter wavelength and a different color, but the color stayed the same."
    ]
@@ -41568,8 +41568,8 @@
     "335 times",
     "5.38 times"
    ],
-   "hint": "Write E = hc/&lambda; for each photon and divide one by the other. What cancels?",
-   "explain": "E<sub>UV</sub>/E<sub>Na</sub> = (hc/254 nm)/(hc/589 nm) = 589/254 = <b>2.32</b>. Shorter wavelength, more energy: each UV-C photon carries a bit more than twice the energy, enough to damage the DNA of microbes.",
+   "hint": "Write <span class=\"qeq\">E = <span class=\"frac\"><span class=\"nu\">hc</span><span class=\"fs\">/</span><span class=\"de\">&lambda;</span></span></span> for each photon and divide one by the other. What cancels?",
+   "explain": "<span class=\"frac\"><span class=\"nu\">E<sub>UV</sub></span><span class=\"fs\">/</span><span class=\"de\">E<sub>Na</sub></span></span> = (hc/254 nm)/(hc/589 nm) = 589/254 = <b>2.32</b>. Shorter wavelength, more energy: each UV-C photon carries a bit more than twice the energy, enough to damage the DNA of microbes.",
    "why": [
     "",
     "This is 254/589, the ratio the wrong way up; it says the UV-C photon has <i>less</i> energy, but its shorter wavelength means it has more.",
@@ -51234,12 +51234,12 @@
    "50.1 g"
   ],
   "answer": "100. g",
-  "hint": "m = q / (c&Delta;T), with q in joules.",
+  "hint": "m = q/c&Delta;T, with q in joules.",
   "explain": "m = 7750 J &divide; (4.184 &times; 18.5 °C) = 100. g. (Context only.)",
   "why": [
    "",
    "This leaves q in kJ. Specific heat is in joules, so convert 7.75 kJ to 7750 J first.",
-   "This multiplies q by c. Solve q = mc&Delta;T for m: m = q / (c&Delta;T).",
+   "This multiplies q by c. Solve q = mc&Delta;T for m: m = q/c&Delta;T.",
    "This uses the final temperature as &Delta;T. &Delta;T = 37.0 &minus; 18.5."
   ],
   "html": {
@@ -51250,12 +51250,12 @@
     "1.75 &times; 10<sup>3</sup> g",
     "50.1 g"
    ],
-   "hint": "m = q / (c&Delta;T), with q in joules.",
+   "hint": "<span class=\"qeq\">m = <span class=\"frac\"><span class=\"nu\">q</span><span class=\"fs\">/</span><span class=\"de\">c&Delta;T</span></span>,</span> with q in joules.",
    "explain": "m = 7750 J &divide; (4.184 &times; 18.5 °C) = <b>100. g</b>. (Context only.)",
    "why": [
     "",
     "This leaves q in kJ. Specific heat is in joules, so convert 7.75 kJ to 7750 J first.",
-    "This multiplies q by c. Solve q = mc&Delta;T for m: m = q / (c&Delta;T).",
+    "This multiplies q by c. Solve q = mc&Delta;T for m: m = <span class=\"frac\"><span class=\"nu\">q</span><span class=\"fs\">/</span><span class=\"de\">c&Delta;T</span></span>.",
     "This uses the final temperature as &Delta;T. &Delta;T = 37.0 &minus; 18.5."
    ]
   },
@@ -51289,7 +51289,7 @@
    "Aluminum"
   ],
   "answer": "Silver",
-  "hint": "Calculate c = q / (m&Delta;T), then find it in the table.",
+  "hint": "Calculate c = q/m&Delta;T, then find it in the table.",
   "explain": "c = 312 J &divide; (52.4 g &times; 25.3 °C) = 0.235 J/(g·°C): silver.",
   "why": [
    "",
@@ -51305,7 +51305,7 @@
     "Iron",
     "Aluminum"
    ],
-   "hint": "Calculate c = q / (m&Delta;T), then find it in the table.",
+   "hint": "Calculate <span class=\"qeq\">c = <span class=\"frac\"><span class=\"nu\">q</span><span class=\"fs\">/</span><span class=\"de\">m&Delta;T</span></span>,</span> then find it in the table.",
    "explain": "c = 312 J &divide; (52.4 g &times; 25.3 °C) = 0.235 J/(g·°C): <b>silver</b>.",
    "why": [
     "",
@@ -53015,8 +53015,8 @@
     "Pressure depends only on force, so the heels must push harder.",
     "A smaller area gives a smaller pressure, so the lawn is softer under heels."
    ],
-   "hint": "Use P = F/A.",
-   "explain": "Pressure is force per area, P = F/A. The person’s weight (the force) is the same in both shoes, but the narrow heels push on a much smaller area, so the <b>pressure is greater</b> and the heels sink in.",
+   "hint": "Use <span class=\"qeq\">P = <span class=\"frac\"><span class=\"nu\">F</span><span class=\"fs\">/</span><span class=\"de\">A</span></span>.</span> ",
+   "explain": "Pressure is force per area, P = <span class=\"frac\"><span class=\"nu\">F</span><span class=\"fs\">/</span><span class=\"de\">A</span></span>. The person’s weight (the force) is the same in both shoes, but the narrow heels push on a much smaller area, so the <b>pressure is greater</b> and the heels sink in.",
    "why": [
     "",
     "The person's weight, the force, is the same in either pair of shoes.",
@@ -53346,7 +53346,7 @@
     "0.157 mol"
    ],
    "hint": "Line up the units with R = 0.082058 L&middot;atm/(mol&middot;K).",
-   "explain": "P = 0.9711 atm, V = 0.285 L, T = 21.5 + 273.15 = 294.7 K. n = PV/RT = <b>0.0114 mol</b>.",
+   "explain": "P = 0.9711 atm, V = 0.285 L, T = 21.5 + 273.15 = 294.7 K. n = <span class=\"frac\"><span class=\"nu\">PV</span><span class=\"fs\">/</span><span class=\"de\">RT</span></span> = <b>0.0114 mol</b>.",
    "why": [
     "",
     "This puts mmHg into PV = nRT with R = 0.082058, so the answer is 760 times too large.",
@@ -53515,7 +53515,7 @@
    "why": [
     "",
     "This uses 27.5 °C in PV = nRT; convert to kelvins.",
-    "This divides moles by grams. Molar mass is grams per mole: M = m/n.",
+    "This divides moles by grams. Molar mass is grams per mole: M = <span class=\"frac\"><span class=\"nu\">m</span><span class=\"fs\">/</span><span class=\"de\">n</span></span>.",
     "This is the density, mass divided by volume (g/L), not the molar mass."
    ]
   },
@@ -53620,13 +53620,13 @@
     "2.09 L",
     "0.575 L"
    ],
-   "hint": "Not at STP: after the mole ratio, use V = nRT/P.",
+   "hint": "Not at STP: after the mole ratio, use <span class=\"qeq\">V = <span class=\"frac\"><span class=\"nu\">nRT</span><span class=\"fs\">/</span><span class=\"de\">P</span></span>.</span> ",
    "explain": "3.65 g &divide; 44.097 = 0.08277 mol C<sub>3</sub>H<sub>8</sub>; &times; 3 = 0.2483 mol CO<sub>2</sub>. T = 27.5 + 273.15 = 300.7 K. V = (0.2483)(0.082058)(300.7) / 0.975 = <b>6.28 L</b>.",
    "why": [
     "",
-    "This uses 22.4 L/mol, which is only for STP. These conditions are not STP, so use V = nRT/P.",
+    "This uses 22.4 L/mol, which is only for STP. These conditions are not STP, so use V = <span class=\"frac\"><span class=\"nu\">nRT</span><span class=\"fs\">/</span><span class=\"de\">P</span></span>.",
     "This skips the mole ratio and finds the volume of the propane's moles; each mole of propane makes 3 mol CO<sub>2</sub>.",
-    "This uses the Celsius temperature in V = nRT/P."
+    "This uses the Celsius temperature in V = <span class=\"frac\"><span class=\"nu\">nRT</span><span class=\"fs\">/</span><span class=\"de\">P</span></span>."
    ]
   },
   "from": {
@@ -53785,12 +53785,12 @@
     "0.0230 L",
     "0.386 L"
    ],
-   "hint": "g &rarr; mol &rarr; 1 : 1 &rarr; V = nRT/P.",
+   "hint": "g &rarr; mol &rarr; 1 : 1 &rarr; V = <span class=\"frac\"><span class=\"nu\">nRT</span><span class=\"fs\">/</span><span class=\"de\">P</span></span>.",
    "explain": "0.750 &divide; 100.09 = 0.007493 mol CO<sub>2</sub>. T = 37.0 + 273.15 = 310.2 K. V = (0.007493)(0.082058)(310.2) / 0.988 = <b>0.193 L</b>.",
    "why": [
     "",
     "This uses 22.4 L/mol, but 37.0 °C is not STP.",
-    "This uses the Celsius temperature, 37.0, in V = nRT/P. Gas laws need Kelvin: add 273.15.",
+    "This uses the Celsius temperature, 37.0, in V = <span class=\"frac\"><span class=\"nu\">nRT</span><span class=\"fs\">/</span><span class=\"de\">P</span></span>. Gas laws need Kelvin: add 273.15.",
     "This uses the 2 from HCl; CaCO<sub>3</sub> and CO<sub>2</sub> are 1 : 1."
    ]
   },
@@ -54471,7 +54471,7 @@
     "10.7 mg/L",
     "4.35 mg/L"
    ],
-   "hint": "Henry's law is direct: S<sub>1</sub>/P<sub>1</sub> = S<sub>2</sub>/P<sub>2</sub>.",
+   "hint": "Henry's law is direct: <span class=\"qeq\"><span class=\"frac\"><span class=\"nu\">S<sub>1</sub></span><span class=\"fs\">/</span><span class=\"de\">P<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"nu\">S<sub>2</sub></span><span class=\"fs\">/</span><span class=\"de\">P<sub>2</sub></span></span>.</span> ",
    "explain": "S<sub>2</sub> = 4.35 mg/L &times; 2.45 atm / 0.132 atm = <b>80.7 mg/L</b>.",
    "why": [
     "",
@@ -54896,7 +54896,7 @@
   ],
   "answer": "Molarity uses liters of solution, and the solution is not exactly 1.000 L.",
   "hint": "Look at the denominator of molarity.",
-  "explain": "M = mol / L of solution, and the solution is not exactly 1.000 L.",
+  "explain": "M = mol/L of solution, and the solution is not exactly 1.000 L.",
   "why": [
    "",
    "Kilograms of solvent is molality, not molarity.",
@@ -54912,7 +54912,7 @@
     "The moles of KCl decrease as it dissolves."
    ],
    "hint": "Look at the denominator of molarity.",
-   "explain": "M = mol / L of <b>solution</b>, and the solution is not exactly 1.000 L.",
+   "explain": "M = <span class=\"frac\"><span class=\"nu\">mol</span><span class=\"fs\">/</span><span class=\"de\">L of <b>solution</b></span></span>, and the solution is not exactly 1.000 L.",
    "why": [
     "",
     "Kilograms of solvent is molality, not molarity.",
@@ -56825,7 +56825,7 @@
   "why": [
    "",
    "This multiplies by K_w; the product [H₃O⁺][OH^&minus;] equals K_w, so divide.",
-   "This divides the wrong way (concentration / K_w), giving an impossible value.",
+   "This divides the wrong way (concentration/K_w), giving an impossible value.",
    "1.0 &times; 10^&minus;7 M is [OH^&minus;] in pure water; an acidic juice has less."
   ],
   "html": {
@@ -56841,7 +56841,7 @@
    "why": [
     "",
     "This multiplies by K<sub>w</sub>; the product [H<sub>3</sub>O<sup>+</sup>][OH<sup>&minus;</sup>] equals K<sub>w</sub>, so divide.",
-    "This divides the wrong way (concentration / K<sub>w</sub>), giving an impossible value.",
+    "This divides the wrong way (<span class=\"frac\"><span class=\"nu\">concentration</span><span class=\"fs\">/</span><span class=\"de\">K<sub>w</sub></span></span>), giving an impossible value.",
     "1.0 &times; 10<sup>&minus;7</sup> M is [OH<sup>&minus;</sup>] in pure water; an acidic juice has less."
    ]
   },
@@ -58399,7 +58399,7 @@
   }
  },
  {
-  "id": "finalexam-8d35eb6c",
+  "id": "finalexam-a682111c",
   "skill": "finalexam.3a.equilibrium",
   "courses": [
    "3A"
@@ -58416,14 +58416,14 @@
   "calc": false,
   "prompt": "Write the equilibrium constant expression for this reaction: 2 H₂(g) + O₂(g) &rlarr; 2 H₂O(l)",
   "choices": [
-   "K = 1 / ([H₂]²[O₂])",
-   "K = [H₂O]² / ([H₂]²[O₂])",
+   "K = 1/[H₂]²[O₂]",
+   "K = [H₂O]²/[H₂]²[O₂]",
    "K = [H₂]²[O₂]",
-   "K = 1 / ([H₂][O₂])"
+   "K = 1/[H₂][O₂]"
   ],
-  "answer": "K = 1 / ([H₂]²[O₂])",
+  "answer": "K = 1/[H₂]²[O₂]",
   "hint": "Which species are left out? What is left on top when every product is a liquid?",
-  "explain": "Pure liquids such as H₂O(l) are left out of K, so no product term remains on top. Each reactant is raised to the power of its coefficient: K = 1 / ([H₂]²[O₂]). Writing [H₂O]² on top is the main trap, because a pure liquid has no changing concentration.",
+  "explain": "Pure liquids such as H₂O(l) are left out of K, so no product term remains on top. Each reactant is raised to the power of its coefficient: K = 1/[H₂]²[O₂]. Writing [H₂O]² on top is the main trap, because a pure liquid has no changing concentration.",
   "why": [
    "",
    "H₂O(l) is a pure liquid, so it is left out of K.",
@@ -58433,13 +58433,13 @@
   "html": {
    "prompt": "Write the equilibrium constant expression for this reaction: <span class=\"qeq\">2 H<sub>2</sub>(g) + O<sub>2</sub>(g) &rlarr; 2 H<sub>2</sub>O(l)</span>",
    "choices": [
-    "K = 1 / ([H<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>])",
-    "K = [H<sub>2</sub>O]<sup>2</sup> / ([H<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>])",
+    "K = <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">[H<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>]</span></span>",
+    "K = <span class=\"frac\"><span class=\"nu\">[H<sub>2</sub>O]<sup>2</sup></span><span class=\"fs\">/</span><span class=\"de\">[H<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>]</span></span>",
     "K = [H<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>]",
-    "K = 1 / ([H<sub>2</sub>][O<sub>2</sub>])"
+    "K = <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">[H<sub>2</sub>][O<sub>2</sub>]</span></span>"
    ],
    "hint": "Which species are left out? What is left on top when every product is a liquid?",
-   "explain": "Pure liquids such as H<sub>2</sub>O(l) are left out of K, so no product term remains on top. Each reactant is raised to the power of its coefficient: <b>K = 1 / ([H<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>])</b>. Writing [H<sub>2</sub>O]<sup>2</sup> on top is the main trap, because a pure liquid has no changing concentration.",
+   "explain": "Pure liquids such as H<sub>2</sub>O(l) are left out of K, so no product term remains on top. Each reactant is raised to the power of its coefficient: <b>K = <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">[H<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>]</span></span></b>. Writing [H<sub>2</sub>O]<sup>2</sup> on top is the main trap, because a pure liquid has no changing concentration.",
    "why": [
     "",
     "H<sub>2</sub>O(l) is a pure liquid, so it is left out of K.",
@@ -58481,9 +58481,9 @@
   "explain": "Only the CO₂ is not a solid, and it is a product: MgCO₃(s) &rlarr; MgO(s) + CO₂(g).",
   "why": [
    "",
-   "Here K = [CO]² / [CO₂]; carbon is a solid, but CO is a gas product.",
-   "Here K = [H₂CO₃] / [CO₂]; only the liquid water is left out.",
-   "Here CO₂ is a reactant, so K = 1 / [CO₂]."
+   "Here K = [CO]²/[CO₂]; carbon is a solid, but CO is a gas product.",
+   "Here K = [H₂CO₃]/[CO₂]; only the liquid water is left out.",
+   "Here CO₂ is a reactant, so K = 1/[CO₂]."
   ],
   "html": {
    "prompt": "Which reaction has the equilibrium constant expression K = [CO<sub>2</sub>]?",
@@ -58497,9 +58497,9 @@
    "explain": "Only the CO<sub>2</sub> is not a solid, and it is a product: <b>MgCO<sub>3</sub>(s) &rlarr; MgO(s) + CO<sub>2</sub>(g)</b>.",
    "why": [
     "",
-    "Here K = [CO]<sup>2</sup> / [CO<sub>2</sub>]; carbon is a solid, but CO is a gas product.",
-    "Here K = [H<sub>2</sub>CO<sub>3</sub>] / [CO<sub>2</sub>]; only the liquid water is left out.",
-    "Here CO<sub>2</sub> is a reactant, so K = 1 / [CO<sub>2</sub>]."
+    "Here K = <span class=\"frac\"><span class=\"nu\">[CO]<sup>2</sup></span><span class=\"fs\">/</span><span class=\"de\">[CO<sub>2</sub>]</span></span>; carbon is a solid, but CO is a gas product.",
+    "Here K = <span class=\"frac\"><span class=\"nu\">[H<sub>2</sub>CO<sub>3</sub>]</span><span class=\"fs\">/</span><span class=\"de\">[CO<sub>2</sub>]</span></span>; only the liquid water is left out.",
+    "Here CO<sub>2</sub> is a reactant, so K = <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">[CO<sub>2</sub>]</span></span>."
    ]
   },
   "from": {
@@ -58588,7 +58588,7 @@
   ],
   "answer": "0.356",
   "hint": "Leave out the solid, then square the CO term.",
-  "explain": "C(s) is a pure solid, so it is left out: K = [CO]² / [CO₂]. K = (0.115)² / 0.0371 = 0.356. Forgetting to square [CO] gives 3.10, and flipping the fraction gives 2.81.",
+  "explain": "C(s) is a pure solid, so it is left out: K = [CO]²/[CO₂]. K = (0.115)² / 0.0371 = 0.356. Forgetting to square [CO] gives 3.10, and flipping the fraction gives 2.81.",
   "why": [
    "",
    "This is reactants over products, the inverse of K.",
@@ -58604,7 +58604,7 @@
     "6.20"
    ],
    "hint": "Leave out the solid, then square the CO term.",
-   "explain": "C(s) is a pure solid, so it is left out: K = [CO]<sup>2</sup> / [CO<sub>2</sub>]. K = (0.115)<sup>2</sup> / 0.0371 = <b>0.356</b>. Forgetting to square [CO] gives 3.10, and flipping the fraction gives 2.81.",
+   "explain": "C(s) is a pure solid, so it is left out: K = <span class=\"frac\"><span class=\"nu\">[CO]<sup>2</sup></span><span class=\"fs\">/</span><span class=\"de\">[CO<sub>2</sub>]</span></span>. K = (0.115)<sup>2</sup> / 0.0371 = <b>0.356</b>. Forgetting to square [CO] gives 3.10, and flipping the fraction gives 2.81.",
    "why": [
     "",
     "This is reactants over products, the inverse of K.",
@@ -58662,7 +58662,7 @@
    "explain": "Reversing a reaction swaps products and reactants, so the new K is the reciprocal of the old one: K<sub>reverse</sub> = 1 / 0.0384 = <b>26.0</b>. K stays the same only if the reaction is unchanged, it is never negative, and 1 &minus; K (0.962) has no meaning here.",
    "why": [
     "",
-    "Reversing the reaction flips products and reactants, so K becomes 1/K; it does not stay the same.",
+    "Reversing the reaction flips products and reactants, so K becomes <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">K</span></span>; it does not stay the same.",
     "K is never negative. (Reversing a reaction flips the sign of &Delta;H, not of K.)",
     "The reverse K is the reciprocal (1 divided by K), not 1 minus K."
    ]
@@ -58863,7 +58863,7 @@
   ],
   "answer": "No shift, because a pure solid does not appear in K",
   "hint": "Is C(s) part of the K expression?",
-  "explain": "A pure solid has no concentration term in K = [CO]² / [CO₂], so adding more C(s) changes neither Q nor K, and there is no shift. The rule &ldquo;add a substance, shift away from it&rdquo; applies only to gases and dissolved species.",
+  "explain": "A pure solid has no concentration term in K = [CO]²/[CO₂], so adding more C(s) changes neither Q nor K, and there is no shift. The rule &ldquo;add a substance, shift away from it&rdquo; applies only to gases and dissolved species.",
   "why": [
    "",
    "Add &rarr; away applies to gases and dissolved species; a pure solid has no concentration term in K.",
@@ -58879,7 +58879,7 @@
     "Shifts right, and K increases with more carbon"
    ],
    "hint": "Is C(s) part of the K expression?",
-   "explain": "A pure solid has no concentration term in K = [CO]<sup>2</sup> / [CO<sub>2</sub>], so adding more C(s) changes neither Q nor K, and there is <b>no shift</b>. The rule &ldquo;add a substance, shift away from it&rdquo; applies only to gases and dissolved species.",
+   "explain": "A pure solid has no concentration term in K = <span class=\"frac\"><span class=\"nu\">[CO]<sup>2</sup></span><span class=\"fs\">/</span><span class=\"de\">[CO<sub>2</sub>]</span></span>, so adding more C(s) changes neither Q nor K, and there is <b>no shift</b>. The rule &ldquo;add a substance, shift away from it&rdquo; applies only to gases and dissolved species.",
    "why": [
     "",
     "Add &rarr; away applies to gases and dissolved species; a pure solid has no concentration term in K.",
@@ -60638,7 +60638,7 @@
     "6.0 &mu;Sv/h",
     "24 &mu;Sv/h"
    ],
-   "hint": "Dose rate &prop; 1/distance<sup>2</sup>.",
+   "hint": "<span class=\"qeq\">Dose rate &prop; <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">distance<sup>2</sup></span></span>.</span> ",
    "explain": "Dose rate falls with the square of the distance. Moving from 1.0 m to 4.0 m is 4 times farther, so the rate drops by 4<sup>2</sup> = 16: 48 &mu;Sv/h &divide; 16 = <b>3.0 &mu;Sv/h</b>.",
    "why": [
     "",
