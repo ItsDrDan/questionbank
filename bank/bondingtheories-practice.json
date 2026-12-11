@@ -1241,78 +1241,6 @@
   }
  },
  {
-  "id": "bondingtheories-a6186f26",
-  "skill": "bondingtheories.table",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-7",
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>How many <b style=\"font-weight:900\">unhybridized p</b> orbitals does an sp<sup style=\"font-size:12.768px;line-height:0px\">2</sup> atom have left?</div>",
-  "answer": "1",
-  "hint": "The superscript tells you how many p orbitals were used.",
-  "explain": "sp²: 1 unhybridized p left.",
-  "origin": "original",
-  "choices": [
-   "0",
-   "1",
-   "2",
-   "3"
-  ],
-  "why": [
-   "sp² mixes 2 p orbitals: 3 − 2 = 1 left.",
-   "",
-   "sp² mixes 2 p orbitals: 3 − 2 = 1 left.",
-   "Some p orbitals were mixed in. Subtract them from 3."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:table",
-   "index": 0
-  }
- },
- {
-  "id": "bondingtheories-4203b1c4",
-  "skill": "bondingtheories.table",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-7",
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>What ideal angle do sp hybrid orbitals make with each other?</div>",
-  "answer": "180°",
-  "hint": "More groups → smaller angle.",
-  "explain": "sp: 180°.",
-  "origin": "original",
-  "choices": [
-   "109.5°",
-   "120°",
-   "180°",
-   "90°"
-  ],
-  "why": [
-   "109.5° goes with sp³ (4 groups).",
-   "120° goes with sp² (3 groups).",
-   "",
-   "90° is the angle between pure p orbitals (and in octahedral sp³d²), not sp."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:table",
-   "index": 1
-  }
- },
- {
   "id": "bondingtheories-125af1f9",
   "skill": "bondingtheories.table",
   "courses": [
@@ -1331,125 +1259,19 @@
   "explain": "3 groups → sp².",
   "origin": "original",
   "choices": [
-   "sp<sup style=\"font-size:11.648px;line-height:0px\">3</sup>",
    "sp<sup style=\"font-size:11.648px;line-height:0px\">2</sup>",
+   "sp<sup style=\"font-size:11.648px;line-height:0px\">3</sup>",
    "sp"
   ],
   "why": [
-   "sp³ makes 4 hybrids, for 4 groups.",
    "",
+   "sp³ makes 4 hybrids, for 4 groups.",
    "sp makes 2 hybrids, for 2 groups."
   ],
   "from": {
    "game": "bondingtheories",
    "list": "sample:table",
-   "index": 2
-  }
- },
- {
-  "id": "bondingtheories-4aa342b9",
-  "skill": "bondingtheories.table",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-7",
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>What ideal angle do sp<sup style=\"font-size:12.768px;line-height:0px\">3</sup> hybrid orbitals make with each other?</div>",
-  "answer": "109.5°",
-  "hint": "More groups → smaller angle.",
-  "explain": "sp³: 109.5°.",
-  "origin": "original",
-  "choices": [
-   "109.5°",
-   "90°",
-   "120°",
-   "180°"
-  ],
-  "why": [
-   "",
-   "90° is the angle between pure p orbitals (and in octahedral sp³d²), not sp³.",
-   "120° goes with sp² (3 groups).",
-   "180° goes with sp (2 groups)."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:table",
-   "index": 3
-  }
- },
- {
-  "id": "bondingtheories-57cc14db",
-  "skill": "bondingtheories.table",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-7",
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>An atom is sp<sup style=\"font-size:12.768px;line-height:0px\">3</sup> hybridized. What is its electron-group geometry?</div>",
-  "answer": "Tetrahedral",
-  "hint": "Count the hybrids: the superscripts add up (s = 1).",
-  "explain": "sp³ → 4 groups → Tetrahedral.",
-  "origin": "original",
-  "choices": [
-   "Trigonal planar",
-   "Linear",
-   "Tetrahedral",
-   "Trigonal pyramidal"
-  ],
-  "why": [
-   "Trigonal planar goes with 3 groups (sp²).",
-   "Linear goes with 2 groups (sp).",
-   "",
-   "Electron-group geometry (OpenStax: electron-pair geometry) counts every group. The molecular shape (OpenStax: molecular structure) names only where the atoms are, so lone pairs change the shape name. This question asks for the electron-group geometry."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:table",
-   "index": 4
-  }
- },
- {
-  "id": "bondingtheories-d5a2f1f2",
-  "skill": "bondingtheories.table",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-7",
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>A central atom has <b style=\"font-weight:900\">2</b> electron groups. What is its hybridization?</div>",
-  "answer": "sp",
-  "hint": "Add the superscripts (s counts as 1).",
-  "explain": "2 groups → sp.",
-  "origin": "original",
-  "choices": [
-   "sp",
-   "sp<sup style=\"font-size:11.648px;line-height:0px\">3</sup>",
-   "sp<sup style=\"font-size:11.648px;line-height:0px\">2</sup>"
-  ],
-  "why": [
-   "",
-   "sp³ makes 4 hybrids, for 4 groups.",
-   "sp² makes 3 hybrids, for 3 groups."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:table",
-   "index": 5
+   "index": 0
   }
  },
  {
@@ -1485,11 +1307,11 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:table",
-   "index": 6
+   "index": 1
   }
  },
  {
-  "id": "bondingtheories-8dd982de",
+  "id": "bondingtheories-d5a2f1f2",
   "skill": "bondingtheories.table",
   "courses": [
    "1A",
@@ -1501,27 +1323,131 @@
    "1B-ready"
   ],
   "type": "mc",
-  "prompt": "<div>What ideal angle do sp<sup style=\"font-size:12.768px;line-height:0px\">2</sup> hybrid orbitals make with each other?</div>",
-  "answer": "120°",
-  "hint": "More groups → smaller angle.",
-  "explain": "sp²: 120°.",
+  "prompt": "<div>A central atom has <b style=\"font-weight:900\">2</b> electron groups. What is its hybridization?</div>",
+  "answer": "sp",
+  "hint": "Add the superscripts (s counts as 1).",
+  "explain": "2 groups → sp.",
   "origin": "original",
   "choices": [
-   "90°",
-   "109.5°",
-   "120°",
-   "180°"
+   "sp",
+   "sp<sup style=\"font-size:11.648px;line-height:0px\">2</sup>",
+   "sp<sup style=\"font-size:11.648px;line-height:0px\">3</sup>"
   ],
   "why": [
-   "90° is the angle between pure p orbitals (and in octahedral sp³d²), not sp².",
-   "109.5° goes with sp³ (4 groups).",
    "",
-   "180° goes with sp (2 groups)."
+   "sp² makes 3 hybrids, for 3 groups.",
+   "sp³ makes 4 hybrids, for 4 groups."
   ],
   "from": {
    "game": "bondingtheories",
    "list": "sample:table",
-   "index": 7
+   "index": 2
+  }
+ },
+ {
+  "id": "bondingtheories-a6186f26",
+  "skill": "bondingtheories.table",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-7",
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>How many <b style=\"font-weight:900\">unhybridized p</b> orbitals does an sp<sup style=\"font-size:12.768px;line-height:0px\">2</sup> atom have left?</div>",
+  "answer": "1",
+  "hint": "The superscript tells you how many p orbitals were used.",
+  "explain": "sp²: 1 unhybridized p left.",
+  "origin": "original",
+  "choices": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "why": [
+   "sp² mixes 2 p orbitals: 3 − 2 = 1 left.",
+   "",
+   "sp² mixes 2 p orbitals: 3 − 2 = 1 left.",
+   "Some p orbitals were mixed in. Subtract them from 3."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:table",
+   "index": 3
+  }
+ },
+ {
+  "id": "bondingtheories-e2e43b91",
+  "skill": "bondingtheories.table",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-7",
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>An atom is sp<sup style=\"font-size:12.768px;line-height:0px\">2</sup> hybridized. What is its electron-group geometry?</div>",
+  "answer": "Trigonal planar",
+  "hint": "Count the hybrids: the superscripts add up (s = 1).",
+  "explain": "sp² → 3 groups → Trigonal planar.",
+  "origin": "original",
+  "choices": [
+   "Tetrahedral",
+   "Trigonal planar",
+   "Linear",
+   "Bent"
+  ],
+  "why": [
+   "Tetrahedral goes with 4 groups (sp³).",
+   "",
+   "Linear goes with 2 groups (sp).",
+   "Electron-group geometry (OpenStax: electron-pair geometry) counts every group. The molecular shape (OpenStax: molecular structure) names only where the atoms are, so lone pairs change the shape name. This question asks for the electron-group geometry."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:table",
+   "index": 4
+  }
+ },
+ {
+  "id": "bondingtheories-497ecda5",
+  "skill": "bondingtheories.table",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-7",
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>An atom is sp hybridized. What is its electron-group geometry?</div>",
+  "answer": "Linear",
+  "hint": "Count the hybrids: the superscripts add up (s = 1).",
+  "explain": "sp → 2 groups → Linear.",
+  "origin": "original",
+  "choices": [
+   "Linear",
+   "Tetrahedral",
+   "Trigonal planar"
+  ],
+  "why": [
+   "",
+   "Tetrahedral goes with 4 groups (sp³).",
+   "Trigonal planar goes with 3 groups (sp²)."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:table",
+   "index": 5
   }
  },
  {
@@ -1557,77 +1483,7 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:table",
-   "index": 8
-  }
- },
- {
-  "id": "bondingtheories-e2e43b91",
-  "skill": "bondingtheories.table",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-7",
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>An atom is sp<sup style=\"font-size:12.768px;line-height:0px\">2</sup> hybridized. What is its electron-group geometry?</div>",
-  "answer": "Trigonal planar",
-  "hint": "Count the hybrids: the superscripts add up (s = 1).",
-  "explain": "sp² → 3 groups → Trigonal planar.",
-  "origin": "original",
-  "choices": [
-   "Bent",
-   "Trigonal planar",
-   "Linear",
-   "Tetrahedral"
-  ],
-  "why": [
-   "Electron-group geometry (OpenStax: electron-pair geometry) counts every group. The molecular shape (OpenStax: molecular structure) names only where the atoms are, so lone pairs change the shape name. This question asks for the electron-group geometry.",
-   "",
-   "Linear goes with 2 groups (sp).",
-   "Tetrahedral goes with 4 groups (sp³)."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:table",
-   "index": 9
-  }
- },
- {
-  "id": "bondingtheories-497ecda5",
-  "skill": "bondingtheories.table",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-7",
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>An atom is sp hybridized. What is its electron-group geometry?</div>",
-  "answer": "Linear",
-  "hint": "Count the hybrids: the superscripts add up (s = 1).",
-  "explain": "sp → 2 groups → Linear.",
-  "origin": "original",
-  "choices": [
-   "Trigonal planar",
-   "Linear",
-   "Tetrahedral"
-  ],
-  "why": [
-   "Trigonal planar goes with 3 groups (sp²).",
-   "",
-   "Tetrahedral goes with 4 groups (sp³)."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:table",
-   "index": 10
+   "index": 6
   }
  },
  {
@@ -1649,14 +1505,158 @@
   "explain": "4 groups → sp³.",
   "origin": "original",
   "choices": [
-   "sp<sup style=\"font-size:11.648px;line-height:0px\">2</sup>",
    "sp",
-   "sp<sup style=\"font-size:11.648px;line-height:0px\">3</sup>"
+   "sp<sup style=\"font-size:11.648px;line-height:0px\">3</sup>",
+   "sp<sup style=\"font-size:11.648px;line-height:0px\">2</sup>"
   ],
   "why": [
-   "sp² makes 3 hybrids, for 3 groups.",
    "sp makes 2 hybrids, for 2 groups.",
+   "",
+   "sp² makes 3 hybrids, for 3 groups."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:table",
+   "index": 7
+  }
+ },
+ {
+  "id": "bondingtheories-4aa342b9",
+  "skill": "bondingtheories.table",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-7",
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>What ideal angle do sp<sup style=\"font-size:12.768px;line-height:0px\">3</sup> hybrid orbitals make with each other?</div>",
+  "answer": "109.5°",
+  "hint": "More groups → smaller angle.",
+  "explain": "sp³: 109.5°.",
+  "origin": "original",
+  "choices": [
+   "120°",
+   "90°",
+   "180°",
+   "109.5°"
+  ],
+  "why": [
+   "120° goes with sp² (3 groups).",
+   "90° is the angle between pure p orbitals (and in octahedral sp³d²), not sp³.",
+   "180° goes with sp (2 groups).",
    ""
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:table",
+   "index": 8
+  }
+ },
+ {
+  "id": "bondingtheories-8dd982de",
+  "skill": "bondingtheories.table",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-7",
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>What ideal angle do sp<sup style=\"font-size:12.768px;line-height:0px\">2</sup> hybrid orbitals make with each other?</div>",
+  "answer": "120°",
+  "hint": "More groups → smaller angle.",
+  "explain": "sp²: 120°.",
+  "origin": "original",
+  "choices": [
+   "180°",
+   "120°",
+   "109.5°",
+   "90°"
+  ],
+  "why": [
+   "180° goes with sp (2 groups).",
+   "",
+   "109.5° goes with sp³ (4 groups).",
+   "90° is the angle between pure p orbitals (and in octahedral sp³d²), not sp²."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:table",
+   "index": 9
+  }
+ },
+ {
+  "id": "bondingtheories-4203b1c4",
+  "skill": "bondingtheories.table",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-7",
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>What ideal angle do sp hybrid orbitals make with each other?</div>",
+  "answer": "180°",
+  "hint": "More groups → smaller angle.",
+  "explain": "sp: 180°.",
+  "origin": "original",
+  "choices": [
+   "180°",
+   "109.5°",
+   "120°",
+   "90°"
+  ],
+  "why": [
+   "",
+   "109.5° goes with sp³ (4 groups).",
+   "120° goes with sp² (3 groups).",
+   "90° is the angle between pure p orbitals (and in octahedral sp³d²), not sp."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:table",
+   "index": 10
+  }
+ },
+ {
+  "id": "bondingtheories-57cc14db",
+  "skill": "bondingtheories.table",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-7",
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>An atom is sp<sup style=\"font-size:12.768px;line-height:0px\">3</sup> hybridized. What is its electron-group geometry?</div>",
+  "answer": "Tetrahedral",
+  "hint": "Count the hybrids: the superscripts add up (s = 1).",
+  "explain": "sp³ → 4 groups → Tetrahedral.",
+  "origin": "original",
+  "choices": [
+   "Tetrahedral",
+   "Linear",
+   "Trigonal planar",
+   "Trigonal pyramidal"
+  ],
+  "why": [
+   "",
+   "Linear goes with 2 groups (sp).",
+   "Trigonal planar goes with 3 groups (sp²).",
+   "Electron-group geometry (OpenStax: electron-pair geometry) counts every group. The molecular shape (OpenStax: molecular structure) names only where the atoms are, so lone pairs change the shape name. This question asks for the electron-group geometry."
   ],
   "from": {
    "game": "bondingtheories",
@@ -3434,6 +3434,41 @@
   }
  },
  {
+  "id": "bondingtheories-33c0f9c0",
+  "skill": "bondingtheories.rotation",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which bond allows free rotation at room temperature?</div>",
+  "answer": "The C–C single bond in ethane",
+  "hint": "Turning around a σ bond keeps the head-on overlap. Turning around a double bond would twist the side-by-side p orbitals apart and break the π bond.",
+  "explain": "A single bond is only σ, and σ overlap stays the same as the ends spin.",
+  "origin": "original",
+  "choices": [
+   "The C=C double bond in ethene",
+   "Both rotate freely at room temperature",
+   "The C–C single bond in ethane",
+   "Neither one can rotate; all bonds are locked"
+  ],
+  "why": [
+   "The π part of a double bond locks the rotation.",
+   "The double bond’s π overlap would be broken by twisting.",
+   "",
+   "Single (σ-only) bonds rotate freely."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:rotation",
+   "index": 0
+  }
+ },
+ {
   "id": "bondingtheories-cb45f2b9",
   "skill": "bondingtheories.rotation",
   "courses": [
@@ -3451,21 +3486,21 @@
   "explain": "At 90° the p orbitals don’t overlap at all, so the π bond is broken.",
   "origin": "original",
   "choices": [
-   "They overlap even more, making the π bond stronger",
+   "They end up perpendicular, so there is no π overlap",
    "Nothing changes; the π bond stays intact",
    "They turn into hybrid orbitals",
-   "They end up perpendicular, so there is no π overlap"
+   "They overlap even more, making the π bond stronger"
   ],
   "why": [
-   "Overlap is best when the p orbitals are parallel. Twisting reduces it.",
+   "",
    "The π overlap depends on the p orbitals being parallel. At 90° it’s gone.",
    "Twisting doesn’t change hybridization. It just pulls the p orbitals out of alignment.",
-   ""
+   "Overlap is best when the p orbitals are parallel. Twisting reduces it."
   ],
   "from": {
    "game": "bondingtheories",
    "list": "sample:rotation",
-   "index": 0
+   "index": 1
   }
  },
  {
@@ -3486,51 +3521,16 @@
   "explain": "π overlap needs the two p orbitals parallel. A twist destroys it, which costs a lot of energy.",
   "origin": "original",
   "choices": [
-   "Twisting would stretch and break the σ bond",
-   "The carbon atoms are too heavy to rotate",
    "Twisting breaks the side-by-side π overlap",
-   "The H atoms on the two ends bump into each other"
+   "The H atoms on the two ends bump into each other",
+   "The carbon atoms are too heavy to rotate",
+   "Twisting would stretch and break the σ bond"
   ],
   "why": [
-   "A σ bond is symmetric around the axis, so spinning doesn’t change its overlap. The π bond is the problem.",
+   "",
+   "The hydrogens are not the reason. The side-by-side π overlap would be lost.",
    "Mass is not the issue: C–C single bonds rotate freely.",
-   "",
-   "The hydrogens are not the reason. The side-by-side π overlap would be lost."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:rotation",
-   "index": 1
-  }
- },
- {
-  "id": "bondingtheories-33c0f9c0",
-  "skill": "bondingtheories.rotation",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which bond allows free rotation at room temperature?</div>",
-  "answer": "The C–C single bond in ethane",
-  "hint": "Turning around a σ bond keeps the head-on overlap. Turning around a double bond would twist the side-by-side p orbitals apart and break the π bond.",
-  "explain": "A single bond is only σ, and σ overlap stays the same as the ends spin.",
-  "origin": "original",
-  "choices": [
-   "Neither one can rotate; all bonds are locked",
-   "The C–C single bond in ethane",
-   "Both rotate freely at room temperature",
-   "The C=C double bond in ethene"
-  ],
-  "why": [
-   "Single (σ-only) bonds rotate freely.",
-   "",
-   "The double bond’s π overlap would be broken by twisting.",
-   "The π part of a double bond locks the rotation."
+   "A σ bond is symmetric around the axis, so spinning doesn’t change its overlap. The π bond is the problem."
   ],
   "from": {
    "game": "bondingtheories",
@@ -3661,15 +3661,15 @@
   "explain": "One σ in each bond plus one π shared by both: (2 + 1) ÷ 2 = 1½.",
   "origin": "original",
   "choices": [
+   "1",
    "1½",
    "2",
-   "1",
    "1⅓"
   ],
   "why": [
+   "The π electrons add half a bond to each O–O link.",
    "",
    "Only one π bond is shared by the two O–O bonds.",
-   "The π electrons add half a bond to each O–O link.",
    "1⅓ is for three equivalent bonds (CO₃²⁻, NO₃⁻). O₃ has two."
   ],
   "from": {
@@ -3696,15 +3696,15 @@
   "explain": "No single Lewis structure is right. The π electrons are spread over the whole ion.",
   "origin": "original",
   "choices": [
-   "The double bond rapidly flips from one O to another",
-   "The π electrons are spread over all three C–O bonds",
    "There are no π bonds in carbonate, only σ bonds",
+   "The π electrons are spread over all three C–O bonds",
+   "The double bond rapidly flips from one O to another",
    "There are three C=O double bonds, one to each O atom"
   ],
   "why": [
-   "The ion is not switching back and forth. It is one structure, a blend of the resonance forms.",
-   "",
    "There is one π bond’s worth of electrons, spread over all three C–O bonds.",
+   "",
+   "The ion is not switching back and forth. It is one structure, a blend of the resonance forms.",
    "That would put 12 electrons around C, more than an octet. Each C–O bond is about 1⅓."
   ],
   "from": {
@@ -5360,6 +5360,37 @@
   }
  },
  {
+  "id": "bondingtheories-2ad51e9b",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for O<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "σ2p below π2p (O₂ through Ne₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   ""
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 0
+  }
+ },
+ {
   "id": "bondingtheories-61e02ea5",
   "skill": "bondingtheories.ordering",
   "courses": [
@@ -5387,131 +5418,7 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:ordering",
-   "index": 0
-  }
- },
- {
-  "id": "bondingtheories-abe24974",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for F<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">−</sup> use?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "σ2p below π2p (O₂ through Ne₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
-   ""
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
    "index": 1
-  }
- },
- {
-  "id": "bondingtheories-894b1e8a",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for B<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">+</sup> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 2
-  }
- },
- {
-  "id": "bondingtheories-1d8d9959",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for Be<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 3
-  }
- },
- {
-  "id": "bondingtheories-cb0893f9",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for Li<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 4
   }
  },
  {
@@ -5542,286 +5449,7 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:ordering",
-   "index": 5
-  }
- },
- {
-  "id": "bondingtheories-c5171998",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for N<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 6
-  }
- },
- {
-  "id": "bondingtheories-67aa60a7",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for C<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">2−</sup> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 7
-  }
- },
- {
-  "id": "bondingtheories-fe838d42",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for O<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">+</sup> use?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "σ2p below π2p (O₂ through Ne₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
-   ""
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 8
-  }
- },
- {
-  "id": "bondingtheories-1c30b3c6",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for Ne<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "σ2p below π2p (O₂ through Ne₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
-   ""
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 9
-  }
- },
- {
-  "id": "bondingtheories-2ad51e9b",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for O<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "σ2p below π2p (O₂ through Ne₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
-   ""
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 10
-  }
- },
- {
-  "id": "bondingtheories-b210ec61",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for N<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">2−</sup> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 11
-  }
- },
- {
-  "id": "bondingtheories-09a70d85",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for N<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">−</sup> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 12
-  }
- },
- {
-  "id": "bondingtheories-30a5017f",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for O<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">−</sup> use?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "σ2p below π2p (O₂ through Ne₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
-   ""
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 13
-  }
- },
- {
-  "id": "bondingtheories-96e4f2ad",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for O<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">2−</sup> use?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "σ2p below π2p (O₂ through Ne₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
-   ""
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 14
+   "index": 2
   }
  },
  {
@@ -5852,7 +5480,317 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:ordering",
-   "index": 15
+   "index": 3
+  }
+ },
+ {
+  "id": "bondingtheories-67aa60a7",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for C<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">2−</sup> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 4
+  }
+ },
+ {
+  "id": "bondingtheories-1c30b3c6",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for Ne<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "σ2p below π2p (O₂ through Ne₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   ""
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 5
+  }
+ },
+ {
+  "id": "bondingtheories-894b1e8a",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for B<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">+</sup> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 6
+  }
+ },
+ {
+  "id": "bondingtheories-fe838d42",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for O<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">+</sup> use?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "σ2p below π2p (O₂ through Ne₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   ""
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 7
+  }
+ },
+ {
+  "id": "bondingtheories-b210ec61",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for N<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">2−</sup> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 8
+  }
+ },
+ {
+  "id": "bondingtheories-1d8d9959",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for Be<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 9
+  }
+ },
+ {
+  "id": "bondingtheories-abe24974",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for F<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">−</sup> use?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "σ2p below π2p (O₂ through Ne₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   ""
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 10
+  }
+ },
+ {
+  "id": "bondingtheories-cb0893f9",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for Li<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 11
+  }
+ },
+ {
+  "id": "bondingtheories-c5171998",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for N<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 12
+  }
+ },
+ {
+  "id": "bondingtheories-09a70d85",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for N<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">−</sup> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 13
   }
  },
  {
@@ -5883,7 +5821,38 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:ordering",
-   "index": 16
+   "index": 14
+  }
+ },
+ {
+  "id": "bondingtheories-30a5017f",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for O<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">−</sup> use?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "σ2p below π2p (O₂ through Ne₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   ""
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 15
   }
  },
  {
@@ -5910,6 +5879,37 @@
   "why": [
    "",
    "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 16
+  }
+ },
+ {
+  "id": "bondingtheories-96e4f2ad",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for O<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">2−</sup> use?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "σ2p below π2p (O₂ through Ne₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   ""
   ],
   "from": {
    "game": "bondingtheories",
@@ -9207,7 +9207,7 @@
   }
  },
  {
-  "id": "bondingtheories-fdfdaee5",
+  "id": "bondingtheories-38097a00",
   "skill": "bondingtheories.moorder",
   "courses": [
    "1A",
@@ -9218,22 +9218,22 @@
    "1B-ready"
   ],
   "type": "mc",
-  "prompt": "<div>Which list puts the valence MOs of N<sub style=\"font-size:12.768px;line-height:0px\">2</sub> in order of <b style=\"font-weight:900\">increasing energy</b>?</div>",
+  "prompt": "<div>Which list puts the valence MOs of C<sub style=\"font-size:12.768px;line-height:0px\">2</sub> in order of <b style=\"font-weight:900\">increasing energy</b>?</div>",
   "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
   "hint": "First decide which group the element is in: Li–N or O–Ne.",
   "explain": "σ2s &lt; σ*2s &lt; π2p &lt; σ2p &lt; π*2p &lt; σ*2p.",
   "origin": "original",
   "choices": [
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
    "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
   ],
   "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
    "The highest MO is σ*2p: end-on antibonding overlap is the most destabilized. π*2p sits below it.",
-   "σ*2s comes from the 2s orbitals, so it sits below every MO made from 2p.",
-   ""
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   "σ*2s comes from the 2s orbitals, so it sits below every MO made from 2p."
   ],
   "from": {
    "game": "bondingtheories",
@@ -9242,7 +9242,7 @@
   }
  },
  {
-  "id": "bondingtheories-b0996241",
+  "id": "bondingtheories-2d9b45d7",
   "skill": "bondingtheories.moorder",
   "courses": [
    "1A",
@@ -9253,22 +9253,22 @@
    "1B-ready"
   ],
   "type": "mc",
-  "prompt": "<div>Which list puts the valence MOs of O<sub style=\"font-size:12.768px;line-height:0px\">2</sub> in order of <b style=\"font-weight:900\">increasing energy</b>?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+  "prompt": "<div>Which list puts the valence MOs of Li<sub style=\"font-size:12.768px;line-height:0px\">2</sub> in order of <b style=\"font-weight:900\">increasing energy</b>?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
   "hint": "First decide which group the element is in: Li–N or O–Ne.",
-  "explain": "σ2s &lt; σ*2s &lt; σ2p &lt; π2p &lt; π*2p &lt; σ*2p.",
+  "explain": "σ2s &lt; σ*2s &lt; π2p &lt; σ2p &lt; π*2p &lt; σ*2p.",
   "origin": "original",
   "choices": [
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
    "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
   ],
   "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
    "σ*2s comes from the 2s orbitals, so it sits below every MO made from 2p.",
+   "The highest MO is σ*2p: end-on antibonding overlap is the most destabilized. π*2p sits below it.",
    "",
-   "The highest MO is σ*2p: end-on antibonding overlap is the most destabilized. π*2p sits below it."
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
   ],
   "from": {
    "game": "bondingtheories",
@@ -9295,15 +9295,15 @@
   "origin": "original",
   "choices": [
    "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
    "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
   ],
   "why": [
    "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
    "The highest MO is σ*2p: end-on antibonding overlap is the most destabilized. π*2p sits below it.",
-   "σ*2s comes from the 2s orbitals, so it sits below every MO made from 2p."
+   "σ*2s comes from the 2s orbitals, so it sits below every MO made from 2p.",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
   ],
   "from": {
    "game": "bondingtheories",
@@ -9312,7 +9312,7 @@
   }
  },
  {
-  "id": "bondingtheories-38097a00",
+  "id": "bondingtheories-b0996241",
   "skill": "bondingtheories.moorder",
   "courses": [
    "1A",
@@ -9323,20 +9323,20 @@
    "1B-ready"
   ],
   "type": "mc",
-  "prompt": "<div>Which list puts the valence MOs of C<sub style=\"font-size:12.768px;line-height:0px\">2</sub> in order of <b style=\"font-weight:900\">increasing energy</b>?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+  "prompt": "<div>Which list puts the valence MOs of O<sub style=\"font-size:12.768px;line-height:0px\">2</sub> in order of <b style=\"font-weight:900\">increasing energy</b>?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
   "hint": "First decide which group the element is in: Li–N or O–Ne.",
-  "explain": "σ2s &lt; σ*2s &lt; π2p &lt; σ2p &lt; π*2p &lt; σ*2p.",
+  "explain": "σ2s &lt; σ*2s &lt; σ2p &lt; π2p &lt; π*2p &lt; σ*2p.",
   "origin": "original",
   "choices": [
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
   ],
   "why": [
-   "The highest MO is σ*2p: end-on antibonding overlap is the most destabilized. π*2p sits below it.",
    "σ*2s comes from the 2s orbitals, so it sits below every MO made from 2p.",
+   "The highest MO is σ*2p: end-on antibonding overlap is the most destabilized. π*2p sits below it.",
    "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
    ""
   ],
@@ -9344,6 +9344,76 @@
    "game": "bondingtheories",
    "list": "sample:moorder",
    "index": 3
+  }
+ },
+ {
+  "id": "bondingtheories-c30190b9",
+  "skill": "bondingtheories.moorder",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which list puts the valence MOs of F<sub style=\"font-size:12.768px;line-height:0px\">2</sub> in order of <b style=\"font-weight:900\">increasing energy</b>?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+  "hint": "First decide which group the element is in: Li–N or O–Ne.",
+  "explain": "σ2s &lt; σ*2s &lt; σ2p &lt; π2p &lt; π*2p &lt; σ*2p.",
+  "origin": "original",
+  "choices": [
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
+  ],
+  "why": [
+   "",
+   "The highest MO is σ*2p: end-on antibonding overlap is the most destabilized. π*2p sits below it.",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   "σ*2s comes from the 2s orbitals, so it sits below every MO made from 2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:moorder",
+   "index": 4
+  }
+ },
+ {
+  "id": "bondingtheories-73e33e76",
+  "skill": "bondingtheories.moorder",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which list puts the valence MOs of Be<sub style=\"font-size:12.768px;line-height:0px\">2</sub> in order of <b style=\"font-weight:900\">increasing energy</b>?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+  "hint": "First decide which group the element is in: Li–N or O–Ne.",
+  "explain": "σ2s &lt; σ*2s &lt; π2p &lt; σ2p &lt; π*2p &lt; σ*2p.",
+  "origin": "original",
+  "choices": [
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
+  ],
+  "why": [
+   "σ*2s comes from the 2s orbitals, so it sits below every MO made from 2p.",
+   "The highest MO is σ*2p: end-on antibonding overlap is the most destabilized. π*2p sits below it.",
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:moorder",
+   "index": 5
   }
  },
  {
@@ -9378,81 +9448,11 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:moorder",
-   "index": 4
-  }
- },
- {
-  "id": "bondingtheories-73e33e76",
-  "skill": "bondingtheories.moorder",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which list puts the valence MOs of Be<sub style=\"font-size:12.768px;line-height:0px\">2</sub> in order of <b style=\"font-weight:900\">increasing energy</b>?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-  "hint": "First decide which group the element is in: Li–N or O–Ne.",
-  "explain": "σ2s &lt; σ*2s &lt; π2p &lt; σ2p &lt; π*2p &lt; σ*2p.",
-  "origin": "original",
-  "choices": [
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
-  ],
-  "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
-   "σ*2s comes from the 2s orbitals, so it sits below every MO made from 2p.",
-   "The highest MO is σ*2p: end-on antibonding overlap is the most destabilized. π*2p sits below it.",
-   ""
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:moorder",
-   "index": 5
-  }
- },
- {
-  "id": "bondingtheories-c30190b9",
-  "skill": "bondingtheories.moorder",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which list puts the valence MOs of F<sub style=\"font-size:12.768px;line-height:0px\">2</sub> in order of <b style=\"font-weight:900\">increasing energy</b>?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-  "hint": "First decide which group the element is in: Li–N or O–Ne.",
-  "explain": "σ2s &lt; σ*2s &lt; σ2p &lt; π2p &lt; π*2p &lt; σ*2p.",
-  "origin": "original",
-  "choices": [
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
-  ],
-  "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
-   "σ*2s comes from the 2s orbitals, so it sits below every MO made from 2p.",
-   "The highest MO is σ*2p: end-on antibonding overlap is the most destabilized. π*2p sits below it.",
-   ""
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:moorder",
    "index": 6
   }
  },
  {
-  "id": "bondingtheories-2d9b45d7",
+  "id": "bondingtheories-fdfdaee5",
   "skill": "bondingtheories.moorder",
   "courses": [
    "1A",
@@ -9463,22 +9463,22 @@
    "1B-ready"
   ],
   "type": "mc",
-  "prompt": "<div>Which list puts the valence MOs of Li<sub style=\"font-size:12.768px;line-height:0px\">2</sub> in order of <b style=\"font-weight:900\">increasing energy</b>?</div>",
+  "prompt": "<div>Which list puts the valence MOs of N<sub style=\"font-size:12.768px;line-height:0px\">2</sub> in order of <b style=\"font-weight:900\">increasing energy</b>?</div>",
   "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
   "hint": "First decide which group the element is in: Li–N or O–Ne.",
   "explain": "σ2s &lt; σ*2s &lt; π2p &lt; σ2p &lt; π*2p &lt; σ*2p.",
   "origin": "original",
   "choices": [
    "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
    "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2s</sub> &lt; σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; π*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> &lt; σ*<sub style=\"font-size:11.648px;line-height:0px\">2p</sub>"
   ],
   "why": [
    "σ*2s comes from the 2s orbitals, so it sits below every MO made from 2p.",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   "The highest MO is σ*2p: end-on antibonding overlap is the most destabilized. π*2p sits below it.",
    "",
-   "The highest MO is σ*2p: end-on antibonding overlap is the most destabilized. π*2p sits below it."
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
   ],
   "from": {
    "game": "bondingtheories",

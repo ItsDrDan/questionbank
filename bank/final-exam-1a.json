@@ -89881,5 +89881,3941 @@
    "list": "BANK.1A",
    "index": 887
   }
+ },
+ {
+  "id": "finalexam-390e78cd",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A mug of water is warmed in a microwave. How much heat does the water absorb? mass 75.0 g temperature 25.0 °C to 45.0 °C c (water) 4.184 J g⁻¹ °C⁻¹",
+  "choices": [
+   "6.28 kJ",
+   "14.1 kJ",
+   "1.50 kJ",
+   "0.359 kJ"
+  ],
+  "answer": "6.28 kJ",
+  "hint": "Use q = mcΔT. ΔT is the change in temperature, final minus initial.",
+  "explain": "ΔT = 45.0 °C − 25.0 °C = 20.0 °C. q = (75.0 g)(4.184 J g⁻¹ °C⁻¹)(20.0 °C) = 6276 J = 6.28 kJ.",
+  "why": [
+   "",
+   "This uses the final temperature (45.0 °C) as ΔT. Use the change, 20.0 °C.",
+   "This leaves out the specific heat. q = mcΔT needs all three factors.",
+   "This divides by the specific heat instead of multiplying: q = m × c × ΔT."
+  ],
+  "html": {
+   "prompt": "A mug of water is warmed in a microwave. How much heat does the water absorb? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">mass</span> <span class=\"qv\">75.0 g</span></span> <span class=\"qd\"><span class=\"qk\">temperature</span> <span class=\"qv\">25.0 °C to 45.0 °C</span></span> <span class=\"qd\"><span class=\"qk\">c (water)</span> <span class=\"qv\">4.184 J g⁻¹ °C⁻¹</span></span></span>",
+   "choices": [
+    "6.28 kJ",
+    "14.1 kJ",
+    "1.50 kJ",
+    "0.359 kJ"
+   ],
+   "hint": "Use q = mcΔT. ΔT is the change in temperature, final minus initial.",
+   "explain": "ΔT = 45.0 °C − 25.0 °C = 20.0 °C. q = (75.0 g)(4.184 J g⁻¹ °C⁻¹)(20.0 °C) = 6276 J = <b>6.28 kJ</b>.",
+   "why": [
+    "",
+    "This uses the final temperature (45.0 °C) as ΔT. Use the change, 20.0 °C.",
+    "This leaves out the specific heat. q = mcΔT needs all three factors.",
+    "This divides by the specific heat instead of multiplying: q = m × c × ΔT."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 888
+  }
+ },
+ {
+  "id": "finalexam-ae1036cf",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A copper spoon sits in hot soup and absorbs heat. What is its final temperature? mass 100.0 g c (copper) 0.385 J g⁻¹ °C⁻¹ starting temperature 25.0 °C heat absorbed 770. J",
+  "choices": [
+   "45.0 °C",
+   "20.0 °C",
+   "5.0 °C",
+   "26.8 °C"
+  ],
+  "answer": "45.0 °C",
+  "hint": "Solve q = mcΔT for ΔT first. Then decide: does the spoon get warmer or cooler?",
+  "explain": "ΔT = q ÷ (mc) = 770. J ÷ (100.0 g × 0.385 J g⁻¹ °C⁻¹) = 20.0 °C. The spoon absorbs heat, so it warms: 25.0 °C + 20.0 °C = 45.0 °C.",
+  "why": [
+   "",
+   "20.0 °C is ΔT, the change. Add it to the starting temperature to get the final temperature.",
+   "This subtracts ΔT. The spoon absorbs heat, so its temperature goes up.",
+   "This uses the specific heat of water (4.184) instead of copper (0.385)."
+  ],
+  "html": {
+   "prompt": "A copper spoon sits in hot soup and absorbs heat. What is its final temperature? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">mass</span> <span class=\"qv\">100.0 g</span></span> <span class=\"qd\"><span class=\"qk\">c (copper)</span> <span class=\"qv\">0.385 J g⁻¹ °C⁻¹</span></span> <span class=\"qd\"><span class=\"qk\">starting temperature</span> <span class=\"qv\">25.0 °C</span></span> <span class=\"qd\"><span class=\"qk\">heat absorbed</span> <span class=\"qv\">770. J</span></span></span>",
+   "choices": [
+    "45.0 °C",
+    "20.0 °C",
+    "5.0 °C",
+    "26.8 °C"
+   ],
+   "hint": "Solve q = mcΔT for ΔT first. Then decide: does the spoon get warmer or cooler?",
+   "explain": "ΔT = q ÷ (mc) = 770. J ÷ (100.0 g × 0.385 J g⁻¹ °C⁻¹) = 20.0 °C. The spoon absorbs heat, so it warms: 25.0 °C + 20.0 °C = <b>45.0 °C</b>.",
+   "why": [
+    "",
+    "20.0 °C is ΔT, the change. Add it to the starting temperature to get the final temperature.",
+    "This subtracts ΔT. The spoon absorbs heat, so its temperature goes up.",
+    "This uses the specific heat of water (4.184) instead of copper (0.385)."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 889
+  }
+ },
+ {
+  "id": "finalexam-3d8630e5",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "An air-activated hand warmer gets hot as the iron inside reacts with oxygen. Taking the iron and oxygen as the system, which is correct?",
+  "choices": [
+   "q < 0; the process is exothermic.",
+   "q > 0; the process is exothermic.",
+   "q > 0; the process is endothermic.",
+   "q < 0; the process is endothermic."
+  ],
+  "answer": "q < 0; the process is exothermic.",
+  "hint": "Your hands are the surroundings. Which way does heat flow: into the reaction or out of it?",
+  "explain": "Heat flows out of the reacting chemicals into your hands, so the system loses heat: q < 0, exothermic.",
+  "why": [
+   "",
+   "Exothermic is right, but q > 0 means the system gains heat. Here the system gives heat away, so q is negative.",
+   "The hand warmer gets hot, so heat leaves the system. That is exothermic with q < 0.",
+   "q < 0 is right, but losing heat to the surroundings is exothermic, not endothermic."
+  ],
+  "html": {
+   "prompt": "An air-activated hand warmer gets hot as the iron inside reacts with oxygen. Taking the iron and oxygen as the system, which is correct?",
+   "choices": [
+    "q &lt; 0; the process is exothermic.",
+    "q &gt; 0; the process is exothermic.",
+    "q &gt; 0; the process is endothermic.",
+    "q &lt; 0; the process is endothermic."
+   ],
+   "hint": "Your hands are the surroundings. Which way does heat flow: into the reaction or out of it?",
+   "explain": "Heat flows out of the reacting chemicals into your hands, so the system loses heat: <b>q &lt; 0, exothermic</b>.",
+   "why": [
+    "",
+    "Exothermic is right, but q &gt; 0 means the system gains heat. Here the system gives heat away, so q is negative.",
+    "The hand warmer gets hot, so heat leaves the system. That is exothermic with q &lt; 0.",
+    "q &lt; 0 is right, but losing heat to the surroundings is exothermic, not endothermic."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 890
+  }
+ },
+ {
+  "id": "finalexam-1864b2ef",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "In a hot oven, baking soda breaks down and makes a cake rise (equation shown). Which statement is correct?",
+  "choices": [
+   "Endothermic; the reaction absorbs heat from the oven.",
+   "Exothermic; the reaction releases heat into the oven.",
+   "Endothermic; the products have lower enthalpy than the reactants.",
+   "Exothermic; a positive ΔH means heat is given off."
+  ],
+  "answer": "Endothermic; the reaction absorbs heat from the oven.",
+  "hint": "Look at the sign of ΔH. Positive means the system gains heat.",
+  "explain": "ΔH is positive (+136 kJ), so the system takes in heat from its surroundings, here the hot oven. The reaction is endothermic; it absorbs heat from the oven.",
+  "why": [
+   "",
+   "A positive ΔH means heat flows in, not out. An exothermic reaction has a negative ΔH.",
+   "Endothermic is right, but a positive ΔH means the products have HIGHER enthalpy than the reactants.",
+   "This reverses the sign rule. Positive ΔH means heat is absorbed (endothermic)."
+  ],
+  "html": {
+   "prompt": "In a hot oven, baking soda breaks down and makes a cake rise (equation shown). Which statement is correct?",
+   "choices": [
+    "Endothermic; the reaction absorbs heat from the oven.",
+    "Exothermic; the reaction releases heat into the oven.",
+    "Endothermic; the products have lower enthalpy than the reactants.",
+    "Exothermic; a positive ΔH means heat is given off."
+   ],
+   "hint": "Look at the sign of ΔH. Positive means the system gains heat.",
+   "explain": "ΔH is positive (+136 kJ), so the system takes in heat from its surroundings, here the hot oven. The reaction is <b>endothermic; it absorbs heat from the oven</b>.",
+   "why": [
+    "",
+    "A positive ΔH means heat flows in, not out. An exothermic reaction has a negative ΔH.",
+    "Endothermic is right, but a positive ΔH means the products have HIGHER enthalpy than the reactants.",
+    "This reverses the sign rule. Positive ΔH means heat is absorbed (endothermic)."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "2 NaHCO<sub>3</sub>(s) → Na<sub>2</sub>CO<sub>3</sub>(s) + H<sub>2</sub>O(g) + CO<sub>2</sub>(g)<br><span class=\"nw\">ΔH = +136 kJ</span>"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 891
+  }
+ },
+ {
+  "id": "finalexam-7c621caa",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "Two hikers start at the same trailhead and reach the same summit by different trails. Which quantity is the same for both, like a state function?",
+  "choices": [
+   "The change in elevation",
+   "The distance walked",
+   "The time the hike takes",
+   "The energy each hiker burns"
+  ],
+  "answer": "The change in elevation",
+  "hint": "A state function depends only on where you start and where you end, not on the path.",
+  "explain": "Elevation change depends only on the start and end points, so it is the same for both hikers. That is how a state function such as ΔH or ΔE works: the change in elevation.",
+  "why": [
+   "",
+   "Distance depends on which trail you take. Path-dependent quantities, like q and w, are not state functions.",
+   "Time depends on the trail and the pace. It is path-dependent.",
+   "Energy burned depends on the route, like heat and work do. It is not a state function."
+  ],
+  "html": {
+   "prompt": "Two hikers start at the same trailhead and reach the same summit by different trails. Which quantity is the same for both, like a state function?",
+   "choices": [
+    "The change in elevation",
+    "The distance walked",
+    "The time the hike takes",
+    "The energy each hiker burns"
+   ],
+   "hint": "A state function depends only on where you start and where you end, not on the path.",
+   "explain": "Elevation change depends only on the start and end points, so it is the same for both hikers. That is how a state function such as ΔH or ΔE works: <b>the change in elevation</b>.",
+   "why": [
+    "",
+    "Distance depends on which trail you take. Path-dependent quantities, like q and w, are not state functions.",
+    "Time depends on the trail and the pace. It is path-dependent.",
+    "Energy burned depends on the route, like heat and work do. It is not a state function."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 892
+  }
+ },
+ {
+  "id": "finalexam-dfbf7056",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Limestone breaks down in a kiln (equation shown). What is ΔH for 2 CaO(s) + 2 CO₂(g) → 2 CaCO₃(s)?",
+  "choices": [
+   "−356.6 kJ",
+   "+356.6 kJ",
+   "−178.3 kJ",
+   "+178.3 kJ"
+  ],
+  "answer": "−356.6 kJ",
+  "hint": "The new equation is turned around AND doubled. Each change does something to ΔH.",
+  "explain": "Reversing flips the sign: −178.3 kJ. Doubling the coefficients doubles ΔH: 2 × (−178.3 kJ) = −356.6 kJ.",
+  "why": [
+   "",
+   "This doubles ΔH but keeps the + sign. The equation is reversed, so the sign must flip.",
+   "This flips the sign but does not double. Every coefficient is ×2, so ΔH is ×2 too.",
+   "This is ΔH for the original equation. The new one is reversed and doubled."
+  ],
+  "html": {
+   "prompt": "Limestone breaks down in a kiln (equation shown). What is ΔH for 2 CaO(s) + 2 CO<sub>2</sub>(g) → 2 CaCO<sub>3</sub>(s)?",
+   "choices": [
+    "−356.6 kJ",
+    "+356.6 kJ",
+    "−178.3 kJ",
+    "+178.3 kJ"
+   ],
+   "hint": "The new equation is turned around AND doubled. Each change does something to ΔH.",
+   "explain": "Reversing flips the sign: −178.3 kJ. Doubling the coefficients doubles ΔH: 2 × (−178.3 kJ) = <b>−356.6 kJ</b>.",
+   "why": [
+    "",
+    "This doubles ΔH but keeps the + sign. The equation is reversed, so the sign must flip.",
+    "This flips the sign but does not double. Every coefficient is ×2, so ΔH is ×2 too.",
+    "This is ΔH for the original equation. The new one is reversed and doubled."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "CaCO<sub>3</sub>(s) → CaO(s) + CO<sub>2</sub>(g)<br><span class=\"nw\">ΔH = +178.3 kJ</span>"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 893
+  }
+ },
+ {
+  "id": "finalexam-b0d42f02",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Magnesium burns with a bright white flame (equation shown). What is ΔH for Mg(s) + ½ O₂(g) → MgO(s)?",
+  "choices": [
+   "−601.8 kJ",
+   "−1203.6 kJ",
+   "−2407.2 kJ",
+   "+601.8 kJ"
+  ],
+  "answer": "−601.8 kJ",
+  "hint": "Compare the coefficients. What number was the whole equation multiplied by?",
+  "explain": "The new equation is the old one × ½, so ΔH is × ½: ½ × (−1203.6 kJ) = −601.8 kJ.",
+  "why": [
+   "",
+   "This keeps ΔH for 2 mol Mg. The new equation burns only 1 mol, so halve ΔH.",
+   "This doubles ΔH. The coefficients went down by half, so ΔH goes down by half.",
+   "This flips the sign. The equation was not reversed, so ΔH stays negative."
+  ],
+  "html": {
+   "prompt": "Magnesium burns with a bright white flame (equation shown). What is ΔH for Mg(s) + ½ O<sub>2</sub>(g) → MgO(s)?",
+   "choices": [
+    "−601.8 kJ",
+    "−1203.6 kJ",
+    "−2407.2 kJ",
+    "+601.8 kJ"
+   ],
+   "hint": "Compare the coefficients. What number was the whole equation multiplied by?",
+   "explain": "The new equation is the old one × ½, so ΔH is × ½: ½ × (−1203.6 kJ) = <b>−601.8 kJ</b>.",
+   "why": [
+    "",
+    "This keeps ΔH for 2 mol Mg. The new equation burns only 1 mol, so halve ΔH.",
+    "This doubles ΔH. The coefficients went down by half, so ΔH goes down by half.",
+    "This flips the sign. The equation was not reversed, so ΔH stays negative."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "2 Mg(s) + O<sub>2</sub>(g) → 2 MgO(s)<br><span class=\"nw\">ΔH = −1203.6 kJ</span>"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 894
+  }
+ },
+ {
+  "id": "finalexam-1300678b",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Use the two equations to find ΔH for C(s, graphite) → C(s, diamond).",
+  "choices": [
+   "+1.9 kJ",
+   "−1.9 kJ",
+   "−788.9 kJ",
+   "0 kJ"
+  ],
+  "answer": "+1.9 kJ",
+  "hint": "Diamond must end up on the product side. Which equation has to be reversed?",
+  "explain": "Keep the graphite equation (−393.5 kJ). Reverse the diamond equation: CO₂ → C(diamond) + O₂, ΔH = +395.4 kJ. Add them; O₂ and CO₂ cancel: −393.5 + 395.4 = +1.9 kJ.",
+  "why": [
+   "",
+   "This reverses the graphite equation instead of the diamond one, which gives diamond → graphite.",
+   "This adds both equations without reversing either. CO₂ would not cancel.",
+   "Both are pure carbon, but they are different forms with different enthalpies. Only graphite has ΔH°_f = 0."
+  ],
+  "html": {
+   "prompt": "Use the two equations to find ΔH for C(s, graphite) → C(s, diamond).",
+   "choices": [
+    "+1.9 kJ",
+    "−1.9 kJ",
+    "−788.9 kJ",
+    "0 kJ"
+   ],
+   "hint": "Diamond must end up on the product side. Which equation has to be reversed?",
+   "explain": "Keep the graphite equation (−393.5 kJ). Reverse the diamond equation: CO<sub>2</sub> → C(diamond) + O<sub>2</sub>, ΔH = +395.4 kJ. Add them; O<sub>2</sub> and CO<sub>2</sub> cancel: −393.5 + 395.4 = <b>+1.9 kJ</b>.",
+   "why": [
+    "",
+    "This reverses the graphite equation instead of the diamond one, which gives diamond → graphite.",
+    "This adds both equations without reversing either. CO<sub>2</sub> would not cancel.",
+    "Both are pure carbon, but they are different forms with different enthalpies. Only graphite has ΔH°<sub>f</sub> = 0."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "C(s, graphite) + O<sub>2</sub>(g) → CO<sub>2</sub>(g)<br><span class=\"nw\">ΔH = −393.5 kJ</span>"
+    },
+    {
+     "type": "eq",
+     "text": "C(s, diamond) + O<sub>2</sub>(g) → CO<sub>2</sub>(g)<br><span class=\"nw\">ΔH = −395.4 kJ</span>"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 895
+  }
+ },
+ {
+  "id": "finalexam-4441bc86",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A gas stove burns 0.500 mol of methane (equation shown). How much heat is released?",
+  "choices": [
+   "445 kJ",
+   "890.3 kJ",
+   "1781 kJ",
+   "223 kJ"
+  ],
+  "answer": "445 kJ",
+  "hint": "ΔH is the heat for 1 mol of CH₄, its coefficient. Scale it to the moles that burn.",
+  "explain": "The equation releases 890.3 kJ per 1 mol CH₄. 0.500 mol × 890.3 kJ/mol = 445.2 kJ ≈ 445 kJ.",
+  "why": [
+   "",
+   "This is the heat for 1 mol of methane. Only 0.500 mol burns.",
+   "This divides by 0.500 instead of multiplying. Less fuel must give less heat.",
+   "This also divides by 2 (the O₂ coefficient). ΔH is already per 1 mol CH₄."
+  ],
+  "html": {
+   "prompt": "A gas stove burns 0.500 mol of methane (equation shown). How much heat is released?",
+   "choices": [
+    "445 kJ",
+    "890.3 kJ",
+    "1781 kJ",
+    "223 kJ"
+   ],
+   "hint": "ΔH is the heat for 1 mol of CH<sub>4</sub>, its coefficient. Scale it to the moles that burn.",
+   "explain": "The equation releases 890.3 kJ per 1 mol CH<sub>4</sub>. 0.500 mol × 890.3 kJ/mol = 445.2 kJ ≈ <b>445 kJ</b>.",
+   "why": [
+    "",
+    "This is the heat for 1 mol of methane. Only 0.500 mol burns.",
+    "This divides by 0.500 instead of multiplying. Less fuel must give less heat.",
+    "This also divides by 2 (the O<sub>2</sub> coefficient). ΔH is already per 1 mol CH<sub>4</sub>."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l)<br><span class=\"nw\">ΔH = −890.3 kJ</span>"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 896
+  }
+ },
+ {
+  "id": "finalexam-be14a6fb",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Octane, the main part of gasoline, burns in a car engine (equation shown). How much heat is released per mole of octane?",
+  "choices": [
+   "5471 kJ",
+   "10,942 kJ",
+   "21,884 kJ",
+   "437.7 kJ"
+  ],
+  "answer": "5471 kJ",
+  "hint": "How many moles of octane does the equation burn to give off 10,942 kJ?",
+  "explain": "The equation burns 2 mol octane. 10,942 kJ ÷ 2 mol = 5471 kJ per mole.",
+  "why": [
+   "",
+   "This is the heat for 2 mol of octane, the coefficient in the equation. Divide by 2.",
+   "This multiplies by 2 instead of dividing. One mole gives less heat than two.",
+   "This divides by 25, the O₂ coefficient. Use the coefficient of octane."
+  ],
+  "html": {
+   "prompt": "Octane, the main part of gasoline, burns in a car engine (equation shown). How much heat is released per mole of octane?",
+   "choices": [
+    "5471 kJ",
+    "10,942 kJ",
+    "21,884 kJ",
+    "437.7 kJ"
+   ],
+   "hint": "How many moles of octane does the equation burn to give off 10,942 kJ?",
+   "explain": "The equation burns 2 mol octane. 10,942 kJ ÷ 2 mol = <b>5471 kJ</b> per mole.",
+   "why": [
+    "",
+    "This is the heat for 2 mol of octane, the coefficient in the equation. Divide by 2.",
+    "This multiplies by 2 instead of dividing. One mole gives less heat than two.",
+    "This divides by 25, the O<sub>2</sub> coefficient. Use the coefficient of octane."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "2 C<sub>8</sub>H<sub>18</sub>(l) + 25 O<sub>2</sub>(g) → 16 CO<sub>2</sub>(g) + 18 H<sub>2</sub>O(l)<br><span class=\"nw\">ΔH = −10,942 kJ</span>"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 897
+  }
+ },
+ {
+  "id": "finalexam-e2665864",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "An acid and a base react in a coffee-cup calorimeter, and the solution warms. What is q for the reaction? mass of solution 100.0 g c (solution) 4.18 J g⁻¹ °C⁻¹ temperature rise 5.00 °C",
+  "choices": [
+   "−2.09 kJ",
+   "+2.09 kJ",
+   "−0.500 kJ",
+   "−0.120 kJ"
+  ],
+  "answer": "−2.09 kJ",
+  "hint": "Find the heat the solution gains with q = mcΔT. The reaction loses that same amount.",
+  "explain": "q_solution = (100.0 g)(4.18 J g⁻¹ °C⁻¹)(5.00 °C) = 2090 J. The reaction gave that heat away: q_rxn = −q_solution = −2.09 kJ.",
+  "why": [
+   "",
+   "+2.09 kJ is the heat the solution gains. The reaction lost it, so q_rxn is negative.",
+   "This leaves out the specific heat. q = mcΔT needs c = 4.18.",
+   "This divides by the specific heat instead of multiplying."
+  ],
+  "html": {
+   "prompt": "An acid and a base react in a coffee-cup calorimeter, and the solution warms. What is q for the reaction? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">mass of solution</span> <span class=\"qv\">100.0 g</span></span> <span class=\"qd\"><span class=\"qk\">c (solution)</span> <span class=\"qv\">4.18 J g⁻¹ °C⁻¹</span></span> <span class=\"qd\"><span class=\"qk\">temperature rise</span> <span class=\"qv\">5.00 °C</span></span></span>",
+   "choices": [
+    "−2.09 kJ",
+    "+2.09 kJ",
+    "−0.500 kJ",
+    "−0.120 kJ"
+   ],
+   "hint": "Find the heat the solution gains with q = mcΔT. The reaction loses that same amount.",
+   "explain": "q<sub>solution</sub> = (100.0 g)(4.18 J g⁻¹ °C⁻¹)(5.00 °C) = 2090 J. The reaction gave that heat away: q<sub>rxn</sub> = −q<sub>solution</sub> = <b>−2.09 kJ</b>.",
+   "why": [
+    "",
+    "+2.09 kJ is the heat the solution gains. The reaction lost it, so q<sub>rxn</sub> is negative.",
+    "This leaves out the specific heat. q = mcΔT needs c = 4.18.",
+    "This divides by the specific heat instead of multiplying."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 898
+  }
+ },
+ {
+  "id": "finalexam-21cd5cda",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A cup of hot cocoa gives off 25.0 kJ of heat as it cools. How many kilocalories is this? (1 cal = 4.184 J)",
+  "choices": [
+   "5.98 kcal",
+   "105 kcal",
+   "5.98×10³ kcal",
+   "25.0 kcal"
+  ],
+  "answer": "5.98 kcal",
+  "hint": "A calorie is bigger than a joule, so the number of kcal should be smaller than the number of kJ.",
+  "explain": "1 kcal = 4.184 kJ. 25.0 kJ × (1 kcal / 4.184 kJ) = 5.98 kcal.",
+  "why": [
+   "",
+   "This multiplies by 4.184 instead of dividing. A kcal is bigger than a kJ, so there are fewer of them.",
+   "This converts kJ to J but then stops at calories, not kilocalories. Divide by 1000 once more.",
+   "This skips the conversion. kJ and kcal are different units; 1 kcal = 4.184 kJ."
+  ],
+  "html": {
+   "prompt": "A cup of hot cocoa gives off 25.0 kJ of heat as it cools. How many kilocalories is this? (1 cal = 4.184 J)",
+   "choices": [
+    "5.98 kcal",
+    "105 kcal",
+    "5.98×10<sup>3</sup> kcal",
+    "25.0 kcal"
+   ],
+   "hint": "A calorie is bigger than a joule, so the number of kcal should be smaller than the number of kJ.",
+   "explain": "1 kcal = 4.184 kJ. 25.0 kJ × (1 kcal / 4.184 kJ) = <b>5.98 kcal</b>.",
+   "why": [
+    "",
+    "This multiplies by 4.184 instead of dividing. A kcal is bigger than a kJ, so there are fewer of them.",
+    "This converts kJ to J but then stops at calories, not kilocalories. Divide by 1000 once more.",
+    "This skips the conversion. kJ and kcal are different units; 1 kcal = 4.184 kJ."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 899
+  }
+ },
+ {
+  "id": "finalexam-e8c38697",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "Which substance has a standard enthalpy of formation, ΔH°_f, of zero at 25 °C?",
+  "choices": [
+   "Fe(s)",
+   "Fe(l)",
+   "Fe₂O₃(s)",
+   "FeO(s)"
+  ],
+  "answer": "Fe(s)",
+  "hint": "ΔH°_f is zero only for an element in its most stable form at 25 °C and 1 bar.",
+  "explain": "Iron is a solid at 25 °C, so its standard state is Fe(s), and ΔH°_f = 0.",
+  "why": [
+   "",
+   "Iron is an element, but it is not a liquid at 25 °C. Melting iron takes energy, so ΔH°_f of Fe(l) is not zero.",
+   "Fe₂O₃ is a compound made from iron and oxygen. Compounds have nonzero ΔH°_f.",
+   "FeO is a compound, not an element. Its ΔH°_f is not zero."
+  ],
+  "html": {
+   "prompt": "Which substance has a standard enthalpy of formation, ΔH°<sub>f</sub>, of zero at 25 °C?",
+   "choices": [
+    "Fe(s)",
+    "Fe(l)",
+    "Fe<sub>2</sub>O<sub>3</sub>(s)",
+    "FeO(s)"
+   ],
+   "hint": "ΔH°<sub>f</sub> is zero only for an element in its most stable form at 25 °C and 1 bar.",
+   "explain": "Iron is a solid at 25 °C, so its standard state is <b>Fe(s)</b>, and ΔH°<sub>f</sub> = 0.",
+   "why": [
+    "",
+    "Iron is an element, but it is not a liquid at 25 °C. Melting iron takes energy, so ΔH°<sub>f</sub> of Fe(l) is not zero.",
+    "Fe<sub>2</sub>O<sub>3</sub> is a compound made from iron and oxygen. Compounds have nonzero ΔH°<sub>f</sub>.",
+    "FeO is a compound, not an element. Its ΔH°<sub>f</sub> is not zero."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 900
+  }
+ },
+ {
+  "id": "finalexam-efd0833e",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Ethylene adds hydrogen to make ethane (equation shown). Using the ΔH°_f values, what is ΔH° for the reaction? ΔH°_f C₂H₄(g) +52.3 kJ mol⁻¹ ΔH°_f C₂H₆(g) −84.7 kJ mol⁻¹",
+  "choices": [
+   "−137.0 kJ",
+   "+137.0 kJ",
+   "−32.4 kJ",
+   "−84.7 kJ"
+  ],
+  "answer": "−137.0 kJ",
+  "hint": "ΔH° = Σ ΔH°_f(products) − Σ ΔH°_f(reactants). What is ΔH°_f of H₂(g)?",
+  "explain": "H₂(g) is an element in its standard state, so its ΔH°_f = 0. ΔH° = (−84.7) − (52.3 + 0) = −137.0 kJ.",
+  "why": [
+   "",
+   "This subtracts products from reactants. It is products minus reactants.",
+   "This adds the two values instead of subtracting the reactant: −84.7 + 52.3.",
+   "This treats ethylene as if its ΔH°_f were zero. Only elements like H₂(g) are zero."
+  ],
+  "html": {
+   "prompt": "Ethylene adds hydrogen to make ethane (equation shown). Using the ΔH°<sub>f</sub> values, what is ΔH° for the reaction? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">ΔH°<sub>f</sub> C<sub>2</sub>H<sub>4</sub>(g)</span> <span class=\"qv\">+52.3 kJ mol⁻¹</span></span> <span class=\"qd\"><span class=\"qk\">ΔH°<sub>f</sub> C<sub>2</sub>H<sub>6</sub>(g)</span> <span class=\"qv\">−84.7 kJ mol⁻¹</span></span></span>",
+   "choices": [
+    "−137.0 kJ",
+    "+137.0 kJ",
+    "−32.4 kJ",
+    "−84.7 kJ"
+   ],
+   "hint": "ΔH° = Σ ΔH°<sub>f</sub>(products) − Σ ΔH°<sub>f</sub>(reactants). What is ΔH°<sub>f</sub> of H<sub>2</sub>(g)?",
+   "explain": "H<sub>2</sub>(g) is an element in its standard state, so its ΔH°<sub>f</sub> = 0. ΔH° = (−84.7) − (52.3 + 0) = <b>−137.0 kJ</b>.",
+   "why": [
+    "",
+    "This subtracts products from reactants. It is products minus reactants.",
+    "This adds the two values instead of subtracting the reactant: −84.7 + 52.3.",
+    "This treats ethylene as if its ΔH°<sub>f</sub> were zero. Only elements like H<sub>2</sub>(g) are zero."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "C<sub>2</sub>H<sub>4</sub>(g) + H<sub>2</sub>(g) → C<sub>2</sub>H<sub>6</sub>(g)"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 901
+  }
+ },
+ {
+  "id": "finalexam-0a7a5549",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "On an enthalpy diagram for a burning fuel, the products sit 80 kJ below the reactants. Which description is correct?",
+  "choices": [
+   "ΔH = −80 kJ; exothermic",
+   "ΔH = +80 kJ; exothermic",
+   "ΔH = +80 kJ; endothermic",
+   "ΔH = −80 kJ; endothermic"
+  ],
+  "answer": "ΔH = −80 kJ; exothermic",
+  "hint": "ΔH = H(products) − H(reactants). Are the products higher or lower?",
+  "explain": "The products are lower, so ΔH = H_products − H_reactants = −80 kJ. The energy that is lost goes out as heat: ΔH = −80 kJ; exothermic.",
+  "why": [
+   "",
+   "Exothermic is right, but the products are lower than the reactants, so ΔH is negative.",
+   "This reads the diagram upside down. Products below the reactants means ΔH < 0.",
+   "The sign is right, but a negative ΔH means heat is released. That is exothermic."
+  ],
+  "html": {
+   "prompt": "On an enthalpy diagram for a burning fuel, the products sit 80 kJ below the reactants. Which description is correct?",
+   "choices": [
+    "ΔH = −80 kJ; exothermic",
+    "ΔH = +80 kJ; exothermic",
+    "ΔH = +80 kJ; endothermic",
+    "ΔH = −80 kJ; endothermic"
+   ],
+   "hint": "ΔH = H(products) − H(reactants). Are the products higher or lower?",
+   "explain": "The products are lower, so ΔH = H<sub>products</sub> − H<sub>reactants</sub> = −80 kJ. The energy that is lost goes out as heat: <b>ΔH = −80 kJ; exothermic</b>.",
+   "why": [
+    "",
+    "Exothermic is right, but the products are lower than the reactants, so ΔH is negative.",
+    "This reads the diagram upside down. Products below the reactants means ΔH &lt; 0.",
+    "The sign is right, but a negative ΔH means heat is released. That is exothermic."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 902
+  }
+ },
+ {
+  "id": "finalexam-4fc54557",
+  "skill": "finalexam.1a.thermo",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-5"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A pot holding 500. g of water cools from 90.0 °C to 40.0 °C. What is q for the water? (c = 4.184 J g⁻¹ °C⁻¹)",
+  "choices": [
+   "−105 kJ",
+   "+105 kJ",
+   "−188 kJ",
+   "−83.7 kJ"
+  ],
+  "answer": "−105 kJ",
+  "hint": "ΔT = final − initial. For water that cools, ΔT is negative.",
+  "explain": "ΔT = 40.0 °C − 90.0 °C = −50.0 °C. q = (500. g)(4.184 J g⁻¹ °C⁻¹)(−50.0 °C) = −104,600 J = −105 kJ. The water loses heat, so q is negative.",
+  "why": [
+   "",
+   "The size is right, but the water loses heat as it cools, so q is negative.",
+   "This uses the starting temperature (90.0 °C) as ΔT. Use the change, −50.0 °C.",
+   "This uses the final temperature (40.0 °C) as ΔT. Use the change, −50.0 °C."
+  ],
+  "html": {
+   "prompt": "A pot holding 500. g of water cools from 90.0 °C to 40.0 °C. What is q for the water? (c = 4.184 J g⁻¹ °C⁻¹)",
+   "choices": [
+    "−105 kJ",
+    "+105 kJ",
+    "−188 kJ",
+    "−83.7 kJ"
+   ],
+   "hint": "ΔT = final − initial. For water that cools, ΔT is negative.",
+   "explain": "ΔT = 40.0 °C − 90.0 °C = −50.0 °C. q = (500. g)(4.184 J g⁻¹ °C⁻¹)(−50.0 °C) = −104,600 J = <b>−105 kJ</b>. The water loses heat, so q is negative.",
+   "why": [
+    "",
+    "The size is right, but the water loses heat as it cools, so q is negative.",
+    "This uses the starting temperature (90.0 °C) as ΔT. Use the change, −50.0 °C.",
+    "This uses the final temperature (40.0 °C) as ΔT. Use the change, −50.0 °C."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 903
+  }
+ },
+ {
+  "id": "finalexam-02c7308d",
+  "skill": "finalexam.1a.measure",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-1"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "A pharmacist weighs out 0.00720 kg of a powder. How many significant figures are in this measurement?",
+  "choices": [
+   "3",
+   "6",
+   "2",
+   "5"
+  ],
+  "answer": "3",
+  "hint": "Leading zeros only hold the decimal place. A trailing zero after a decimal point counts.",
+  "explain": "The leading zeros (0.00) do not count. The 7, the 2 and the trailing zero after the decimal point do: 3 significant figures.",
+  "why": [
+   "",
+   "This counts every digit, including the leading zeros. Leading zeros never count.",
+   "This drops the last zero. A trailing zero to the right of a decimal point is significant.",
+   "This counts every digit after the decimal point. The two leading zeros there are only placeholders."
+  ],
+  "html": {
+   "prompt": "A pharmacist weighs out 0.00720 kg of a powder. How many significant figures are in this measurement?",
+   "choices": [
+    "3",
+    "6",
+    "2",
+    "5"
+   ],
+   "hint": "Leading zeros only hold the decimal place. A trailing zero after a decimal point counts.",
+   "explain": "The leading zeros (0.00) do not count. The 7, the 2 and the trailing zero after the decimal point do: <b>3</b> significant figures.",
+   "why": [
+    "",
+    "This counts every digit, including the leading zeros. Leading zeros never count.",
+    "This drops the last zero. A trailing zero to the right of a decimal point is significant.",
+    "This counts every digit after the decimal point. The two leading zeros there are only placeholders."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 904
+  }
+ },
+ {
+  "id": "finalexam-0b284d83",
+  "skill": "finalexam.1a.measure",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-1"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A rectangular label measures 2.50 cm by 1.2 cm. What is its area, with the correct number of significant figures?",
+  "choices": [
+   "3.0 cm²",
+   "3 cm²",
+   "3.00 cm²",
+   "3.000 cm²"
+  ],
+  "answer": "3.0 cm²",
+  "hint": "When you multiply, the answer keeps as many sig figs as the measurement with the fewest.",
+  "explain": "2.50 cm × 1.2 cm = 3.000 cm² on a calculator. 1.2 has only 2 sig figs, so the answer gets 2: 3.0 cm².",
+  "why": [
+   "",
+   "This has only 1 sig fig. The answer should have 2, like 1.2 cm.",
+   "This has 3 sig figs, like 2.50. The factor with the fewest (1.2, two) sets the answer.",
+   "This is the raw calculator answer. Round to 2 sig figs, set by 1.2 cm."
+  ],
+  "html": {
+   "prompt": "A rectangular label measures 2.50 cm by 1.2 cm. What is its area, with the correct number of significant figures?",
+   "choices": [
+    "3.0 cm<sup>2</sup>",
+    "3 cm<sup>2</sup>",
+    "3.00 cm<sup>2</sup>",
+    "3.000 cm<sup>2</sup>"
+   ],
+   "hint": "When you multiply, the answer keeps as many sig figs as the measurement with the fewest.",
+   "explain": "2.50 cm × 1.2 cm = 3.000 cm<sup>2</sup> on a calculator. 1.2 has only 2 sig figs, so the answer gets 2: <b>3.0 cm<sup>2</sup></b>.",
+   "why": [
+    "",
+    "This has only 1 sig fig. The answer should have 2, like 1.2 cm.",
+    "This has 3 sig figs, like 2.50. The factor with the fewest (1.2, two) sets the answer.",
+    "This is the raw calculator answer. Round to 2 sig figs, set by 1.2 cm."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 905
+  }
+ },
+ {
+  "id": "finalexam-a6b378de",
+  "skill": "finalexam.1a.measure",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-1"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Hand sanitizer is mostly ethanol, which has a density of 0.789 g mL⁻¹. What is the mass of 50.0 mL of ethanol?",
+  "choices": [
+   "39.5 g",
+   "63.4 g",
+   "0.0158 g",
+   "50.0 g"
+  ],
+  "answer": "39.5 g",
+  "hint": "Rearrange d = m/V to solve for mass.",
+  "explain": "m = d × V = (0.789 g mL⁻¹)(50.0 mL) = 39.45 g ≈ 39.5 g.",
+  "why": [
+   "",
+   "This divides volume by density. To get mass, multiply density by volume.",
+   "This divides density by volume. Multiply them so mL cancels.",
+   "This assumes a density of 1.00 g mL⁻¹, like water. Ethanol is less dense than water."
+  ],
+  "html": {
+   "prompt": "Hand sanitizer is mostly ethanol, which has a density of 0.789 g mL⁻¹. What is the mass of 50.0 mL of ethanol?",
+   "choices": [
+    "39.5 g",
+    "63.4 g",
+    "0.0158 g",
+    "50.0 g"
+   ],
+   "hint": "Rearrange d = m/V to solve for mass.",
+   "explain": "m = d × V = (0.789 g mL⁻¹)(50.0 mL) = 39.45 g ≈ <b>39.5 g</b>.",
+   "why": [
+    "",
+    "This divides volume by density. To get mass, multiply density by volume.",
+    "This divides density by volume. Multiply them so mL cancels.",
+    "This assumes a density of 1.00 g mL⁻¹, like water. Ethanol is less dense than water."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 906
+  }
+ },
+ {
+  "id": "finalexam-ffcfc785",
+  "skill": "finalexam.1a.measure",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-1"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A recipe says to bake bread at 425 °F. What is this temperature in °C?",
+  "choices": [
+   "218 °C",
+   "236 °C",
+   "707 °C",
+   "204 °C"
+  ],
+  "answer": "218 °C",
+  "hint": "°C = (°F − 32) ÷ 1.8. Do the subtraction first.",
+  "explain": "°C = (425 − 32) ÷ 1.8 = 393 ÷ 1.8 = 218.3 ≈ 218 °C.",
+  "why": [
+   "",
+   "This divides by 1.8 but never subtracts 32.",
+   "This multiplies by 1.8 instead of dividing. Celsius degrees are bigger, so the °C number is smaller.",
+   "This divides by 1.8 first and then subtracts 32. Subtract 32 first."
+  ],
+  "html": {
+   "prompt": "A recipe says to bake bread at 425 °F. What is this temperature in °C?",
+   "choices": [
+    "218 °C",
+    "236 °C",
+    "707 °C",
+    "204 °C"
+   ],
+   "hint": "°C = (°F − 32) ÷ 1.8. Do the subtraction first.",
+   "explain": "°C = (425 − 32) ÷ 1.8 = 393 ÷ 1.8 = 218.3 ≈ <b>218 °C</b>.",
+   "why": [
+    "",
+    "This divides by 1.8 but never subtracts 32.",
+    "This multiplies by 1.8 instead of dividing. Celsius degrees are bigger, so the °C number is smaller.",
+    "This divides by 1.8 first and then subtracts 32. Subtract 32 first."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 907
+  }
+ },
+ {
+  "id": "finalexam-fecb9263",
+  "skill": "finalexam.1a.measure",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-1"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "A pipet should deliver exactly 10.00 mL. Four students each test one pipet three times. Whose results are both accurate and precise?",
+  "choices": [
+   "10.01 mL, 9.99 mL, 10.00 mL",
+   "9.52 mL, 9.51 mL, 9.53 mL",
+   "9.60 mL, 10.42 mL, 10.08 mL",
+   "9.2 mL, 10.7 mL, 9.6 mL"
+  ],
+  "answer": "10.01 mL, 9.99 mL, 10.00 mL",
+  "hint": "Precise means the results agree with each other. Accurate means they are close to the true value.",
+  "explain": "The values 10.01, 9.99 and 10.00 mL agree closely with each other (precise) and are all near 10.00 mL (accurate): 10.01 mL, 9.99 mL, 10.00 mL.",
+  "why": [
+   "",
+   "These agree closely (precise), but all are about 0.5 mL too low, so they are not accurate.",
+   "The average (10.03 mL) is close to 10.00, but the values are spread out, so they are not precise.",
+   "These are spread out and their average (9.83 mL) is off. They are neither accurate nor precise."
+  ],
+  "html": {
+   "prompt": "A pipet should deliver exactly 10.00 mL. Four students each test one pipet three times. Whose results are both accurate and precise?",
+   "choices": [
+    "10.01 mL, 9.99 mL, 10.00 mL",
+    "9.52 mL, 9.51 mL, 9.53 mL",
+    "9.60 mL, 10.42 mL, 10.08 mL",
+    "9.2 mL, 10.7 mL, 9.6 mL"
+   ],
+   "hint": "Precise means the results agree with each other. Accurate means they are close to the true value.",
+   "explain": "The values 10.01, 9.99 and 10.00 mL agree closely with each other (precise) and are all near 10.00 mL (accurate): <b>10.01 mL, 9.99 mL, 10.00 mL</b>.",
+   "why": [
+    "",
+    "These agree closely (precise), but all are about 0.5 mL too low, so they are not accurate.",
+    "The average (10.03 mL) is close to 10.00, but the values are spread out, so they are not precise.",
+    "These are spread out and their average (9.83 mL) is off. They are neither accurate nor precise."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 908
+  }
+ },
+ {
+  "id": "finalexam-1bea544e",
+  "skill": "finalexam.1a.measure",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-1"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A red blood cell is about 7.5 μm across. What is this length in meters?",
+  "choices": [
+   "7.5×10⁻⁶ m",
+   "7.5×10⁻³ m",
+   "7.5×10⁻⁹ m",
+   "7.5×10⁶ m"
+  ],
+  "answer": "7.5×10⁻⁶ m",
+  "hint": "The prefix micro (μ) means 10⁻⁶.",
+  "explain": "The prefix μ (micro) means 10⁻⁶, so 1 μm = 10⁻⁶ m. Replace μ with × 10⁻⁶: 7.5 μm = 7.5×10⁻⁶ m.",
+  "why": [
+   "",
+   "10⁻³ is milli (mm). Micro is 10⁻⁶.",
+   "10⁻⁹ is nano (nm). Micro is 10⁻⁶.",
+   "This drops the minus sign. A cell is tiny, so the power of ten must be negative."
+  ],
+  "html": {
+   "prompt": "A red blood cell is about 7.5 μm across. What is this length in meters?",
+   "choices": [
+    "7.5×10<sup>−6</sup> m",
+    "7.5×10<sup>−3</sup> m",
+    "7.5×10<sup>−9</sup> m",
+    "7.5×10<sup>6</sup> m"
+   ],
+   "hint": "The prefix micro (μ) means 10<sup>−6</sup>.",
+   "explain": "The prefix μ (micro) means 10<sup>−6</sup>, so 1 μm = 10<sup>−6</sup> m. Replace μ with × 10<sup>−6</sup>: 7.5 μm = <b>7.5×10<sup>−6</sup> m</b>.",
+   "why": [
+    "",
+    "10<sup>−3</sup> is milli (mm). Micro is 10<sup>−6</sup>.",
+    "10<sup>−9</sup> is nano (nm). Micro is 10<sup>−6</sup>.",
+    "This drops the minus sign. A cell is tiny, so the power of ten must be negative."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 909
+  }
+ },
+ {
+  "id": "finalexam-669f4cc4",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Calcium chloride, CaCl₂, is spread on icy roads. What is its molar mass?",
+  "choices": [
+   "110.98 g mol⁻¹",
+   "75.53 g mol⁻¹",
+   "115.61 g mol⁻¹",
+   "70.90 g mol⁻¹"
+  ],
+  "answer": "110.98 g mol⁻¹",
+  "hint": "Add one Ca and as many Cl as the subscript tells you.",
+  "explain": "Ca + 2 Cl = 40.08 + 2(35.45) = 110.98 g mol⁻¹.",
+  "why": [
+   "",
+   "This counts only one Cl. The subscript 2 means two chlorine atoms: 40.08 + 2(35.45).",
+   "This puts the 2 on calcium. The subscript belongs to Cl, so it is 40.08 + 2(35.45).",
+   "This adds the two chlorines but leaves out calcium. Every atom in the formula counts."
+  ],
+  "html": {
+   "prompt": "Calcium chloride, CaCl<sub>2</sub>, is spread on icy roads. What is its molar mass?",
+   "choices": [
+    "110.98 g mol⁻¹",
+    "75.53 g mol⁻¹",
+    "115.61 g mol⁻¹",
+    "70.90 g mol⁻¹"
+   ],
+   "hint": "Add one Ca and as many Cl as the subscript tells you.",
+   "explain": "Ca + 2 Cl = 40.08 + 2(35.45) = <b>110.98 g mol⁻¹</b>.",
+   "why": [
+    "",
+    "This counts only one Cl. The subscript 2 means two chlorine atoms: 40.08 + 2(35.45).",
+    "This puts the 2 on calcium. The subscript belongs to Cl, so it is 40.08 + 2(35.45).",
+    "This adds the two chlorines but leaves out calcium. Every atom in the formula counts."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 910
+  }
+ },
+ {
+  "id": "finalexam-7cf7f516",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A glass holds 90.0 g of water, H₂O. How many moles of water is that?",
+  "choices": [
+   "5.00 mol",
+   "1.62 × 10³ mol",
+   "0.200 mol",
+   "9.00 mol"
+  ],
+  "answer": "5.00 mol",
+  "hint": "Find the molar mass of H₂O first. Then decide: multiply or divide by it?",
+  "explain": "Molar mass of H₂O = 2(1.008) + 16.00 = 18.02 g mol⁻¹. 90.0 g × (1 mol / 18.02 g) = 5.00 mol.",
+  "why": [
+   "",
+   "This multiplies grams by the molar mass. To get moles, divide: 90.0 g ÷ 18.02 g mol⁻¹.",
+   "This divides the molar mass by the mass (18.02 ÷ 90.0). Flip it: grams ÷ molar mass.",
+   "This uses atomic numbers (H = 1, O = 8) as masses, so 10 g mol⁻¹. Use the masses from the periodic table: 18.02 g mol⁻¹."
+  ],
+  "html": {
+   "prompt": "A glass holds 90.0 g of water, H<sub>2</sub>O. How many moles of water is that?",
+   "choices": [
+    "5.00 mol",
+    "1.62 × 10<sup>3</sup> mol",
+    "0.200 mol",
+    "9.00 mol"
+   ],
+   "hint": "Find the molar mass of H<sub>2</sub>O first. Then decide: multiply or divide by it?",
+   "explain": "Molar mass of H<sub>2</sub>O = 2(1.008) + 16.00 = 18.02 g mol⁻¹. 90.0 g × (1 mol / 18.02 g) = <b>5.00 mol</b>.",
+   "why": [
+    "",
+    "This multiplies grams by the molar mass. To get moles, divide: 90.0 g ÷ 18.02 g mol⁻¹.",
+    "This divides the molar mass by the mass (18.02 ÷ 90.0). Flip it: grams ÷ molar mass.",
+    "This uses atomic numbers (H = 1, O = 8) as masses, so 10 g mol⁻¹. Use the masses from the periodic table: 18.02 g mol⁻¹."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 911
+  }
+ },
+ {
+  "id": "finalexam-2caed2dc",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A baking recipe calls for 0.250 mol of baking soda, NaHCO₃. What mass is that?",
+  "choices": [
+   "21.0 g",
+   "336 g",
+   "0.00298 g",
+   "13.0 g"
+  ],
+  "answer": "21.0 g",
+  "hint": "Moles to grams: use the molar mass with grams on top.",
+  "explain": "Molar mass of NaHCO₃ = 22.99 + 1.008 + 12.01 + 3(16.00) = 84.01 g mol⁻¹. 0.250 mol × 84.01 g/mol = 21.0 g.",
+  "why": [
+   "",
+   "This divides the molar mass by the moles (84.01 ÷ 0.250). Moles × molar mass gives grams.",
+   "This divides the moles by the molar mass. To go from moles to grams, multiply.",
+   "This counts only one oxygen (molar mass 52.01 g mol⁻¹). NaHCO₃ has three O atoms."
+  ],
+  "html": {
+   "prompt": "A baking recipe calls for 0.250 mol of baking soda, NaHCO<sub>3</sub>. What mass is that?",
+   "choices": [
+    "21.0 g",
+    "336 g",
+    "0.00298 g",
+    "13.0 g"
+   ],
+   "hint": "Moles to grams: use the molar mass with grams on top.",
+   "explain": "Molar mass of NaHCO<sub>3</sub> = 22.99 + 1.008 + 12.01 + 3(16.00) = 84.01 g mol⁻¹. 0.250 mol × 84.01 g/mol = <b>21.0 g</b>.",
+   "why": [
+    "",
+    "This divides the molar mass by the moles (84.01 ÷ 0.250). Moles × molar mass gives grams.",
+    "This divides the moles by the molar mass. To go from moles to grams, multiply.",
+    "This counts only one oxygen (molar mass 52.01 g mol⁻¹). NaHCO<sub>3</sub> has three O atoms."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 912
+  }
+ },
+ {
+  "id": "finalexam-39387359",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A block of dry ice contains 2.50 mol of CO₂. How many CO₂ molecules is that?",
+  "choices": [
+   "1.51 × 10²⁴ molecules",
+   "2.41 × 10²³ molecules",
+   "4.15 × 10⁻²⁴ molecules",
+   "4.52 × 10²⁴ molecules"
+  ],
+  "answer": "1.51 × 10²⁴ molecules",
+  "hint": "One mole of anything is 6.022 × 10²³ of those particles.",
+  "explain": "2.50 mol × 6.022 × 10²³ molecules/mol = 1.51 × 10²⁴ molecules.",
+  "why": [
+   "",
+   "This divides Avogadro's number by 2.50. More moles means more molecules, so multiply.",
+   "This divides 2.50 by Avogadro's number. A count of molecules cannot be smaller than 1; multiply instead.",
+   "This multiplies by 3 atoms per molecule, which counts atoms. The question asks for molecules."
+  ],
+  "html": {
+   "prompt": "A block of dry ice contains 2.50 mol of CO<sub>2</sub>. How many CO<sub>2</sub> molecules is that?",
+   "choices": [
+    "1.51 × 10<sup>24</sup> molecules",
+    "2.41 × 10<sup>23</sup> molecules",
+    "4.15 × 10<sup>−24</sup> molecules",
+    "4.52 × 10<sup>24</sup> molecules"
+   ],
+   "hint": "One mole of anything is 6.022 × 10<sup>23</sup> of those particles.",
+   "explain": "2.50 mol × 6.022 × 10<sup>23</sup> molecules/mol = <b>1.51 × 10<sup>24</sup> molecules</b>.",
+   "why": [
+    "",
+    "This divides Avogadro's number by 2.50. More moles means more molecules, so multiply.",
+    "This divides 2.50 by Avogadro's number. A count of molecules cannot be smaller than 1; multiply instead.",
+    "This multiplies by 3 atoms per molecule, which counts atoms. The question asks for molecules."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 913
+  }
+ },
+ {
+  "id": "finalexam-fce274b7",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A copper wire contains 9.033 × 10²² Cu atoms. How many moles of copper is that?",
+  "choices": [
+   "0.1500 mol",
+   "6.667 mol",
+   "5.440 × 10⁴⁶ mol",
+   "1.500 mol"
+  ],
+  "answer": "0.1500 mol",
+  "hint": "Divide the number of atoms by the number in one mole.",
+  "explain": "9.033 × 10²² atoms ÷ 6.022 × 10²³ atoms/mol = 0.1500 mol.",
+  "why": [
+   "",
+   "This divides Avogadro's number by the atom count (upside down). Fewer atoms than in one mole means less than 1 mol.",
+   "This multiplies by Avogadro's number. Atoms ÷ (atoms per mole) gives moles.",
+   "This drops a power of ten: 10²² ÷ 10²³ is 10⁻¹, not 10⁰. Redo the powers of ten."
+  ],
+  "html": {
+   "prompt": "A copper wire contains 9.033 × 10<sup>22</sup> Cu atoms. How many moles of copper is that?",
+   "choices": [
+    "0.1500 mol",
+    "6.667 mol",
+    "5.440 × 10<sup>46</sup> mol",
+    "1.500 mol"
+   ],
+   "hint": "Divide the number of atoms by the number in one mole.",
+   "explain": "9.033 × 10<sup>22</sup> atoms ÷ 6.022 × 10<sup>23</sup> atoms/mol = <b>0.1500 mol</b>.",
+   "why": [
+    "",
+    "This divides Avogadro's number by the atom count (upside down). Fewer atoms than in one mole means less than 1 mol.",
+    "This multiplies by Avogadro's number. Atoms ÷ (atoms per mole) gives moles.",
+    "This drops a power of ten: 10<sup>22</sup> ÷ 10<sup>23</sup> is 10<sup>−1</sup>, not 10<sup>0</sup>. Redo the powers of ten."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 914
+  }
+ },
+ {
+  "id": "finalexam-e3bb13ff",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "How many moles of hydrogen ATOMS are in 3.00 mol of ammonia, NH₃?",
+  "choices": [
+   "9.00 mol",
+   "1.00 mol",
+   "3.00 mol",
+   "12.0 mol"
+  ],
+  "answer": "9.00 mol",
+  "hint": "Each NH₃ molecule holds how many H atoms?",
+  "explain": "Each NH₃ has 3 H atoms. 3.00 mol NH₃ × 3 mol H / 1 mol NH₃ = 9.00 mol H.",
+  "why": [
+   "",
+   "This divides by 3. Each molecule has three H atoms, so there are more H atoms than molecules.",
+   "This ignores the subscript 3. Each NH₃ molecule carries three hydrogen atoms.",
+   "This counts all 4 atoms in NH₃, including nitrogen. Count only the hydrogens."
+  ],
+  "html": {
+   "prompt": "How many moles of hydrogen ATOMS are in 3.00 mol of ammonia, NH<sub>3</sub>?",
+   "choices": [
+    "9.00 mol",
+    "1.00 mol",
+    "3.00 mol",
+    "12.0 mol"
+   ],
+   "hint": "Each NH<sub>3</sub> molecule holds how many H atoms?",
+   "explain": "Each NH<sub>3</sub> has 3 H atoms. 3.00 mol NH<sub>3</sub> × 3 mol H / 1 mol NH<sub>3</sub> = <b>9.00 mol H</b>.",
+   "why": [
+    "",
+    "This divides by 3. Each molecule has three H atoms, so there are more H atoms than molecules.",
+    "This ignores the subscript 3. Each NH<sub>3</sub> molecule carries three hydrogen atoms.",
+    "This counts all 4 atoms in NH<sub>3</sub>, including nitrogen. Count only the hydrogens."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 915
+  }
+ },
+ {
+  "id": "finalexam-a736b680",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Car exhaust contains carbon dioxide, CO₂. What is the mass percent of carbon in CO₂?",
+  "choices": [
+   "27.29%",
+   "72.71%",
+   "33.33%",
+   "42.88%"
+  ],
+  "answer": "27.29%",
+  "hint": "Mass of carbon in one mole ÷ molar mass of CO₂, × 100.",
+  "explain": "Molar mass of CO₂ = 12.01 + 2(16.00) = 44.01 g mol⁻¹. 12.01 ÷ 44.01 × 100 = 27.29%.",
+  "why": [
+   "",
+   "This is the mass percent of oxygen (32.00 ÷ 44.01). The question asks about carbon.",
+   "This counts atoms (1 of 3) instead of mass. Oxygen atoms are heavier, so carbon is less than a third of the mass.",
+   "This uses only one O in the molar mass (28.01). CO₂ has two oxygen atoms."
+  ],
+  "html": {
+   "prompt": "Car exhaust contains carbon dioxide, CO<sub>2</sub>. What is the mass percent of carbon in CO<sub>2</sub>?",
+   "choices": [
+    "27.29%",
+    "72.71%",
+    "33.33%",
+    "42.88%"
+   ],
+   "hint": "Mass of carbon in one mole ÷ molar mass of CO<sub>2</sub>, × 100.",
+   "explain": "Molar mass of CO<sub>2</sub> = 12.01 + 2(16.00) = 44.01 g mol⁻¹. 12.01 ÷ 44.01 × 100 = <b>27.29%</b>.",
+   "why": [
+    "",
+    "This is the mass percent of oxygen (32.00 ÷ 44.01). The question asks about carbon.",
+    "This counts atoms (1 of 3) instead of mass. Oxygen atoms are heavier, so carbon is less than a third of the mass.",
+    "This uses only one O in the molar mass (28.01). CO<sub>2</sub> has two oxygen atoms."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 916
+  }
+ },
+ {
+  "id": "finalexam-b7f49a85",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A 5.00 g sample of iron ore contains 1.75 g of iron. What is the mass percent of iron in the ore?",
+  "choices": [
+   "35.0%",
+   "286%",
+   "65.0%",
+   "0.350%"
+  ],
+  "answer": "35.0%",
+  "hint": "Part ÷ whole × 100.",
+  "explain": "Mass percent = (mass of the part ÷ mass of the whole) × 100 = 1.75 g ÷ 5.00 g × 100 = 35.0% iron.",
+  "why": [
+   "",
+   "This divides the whole by the part. A part can never be more than 100% of the sample.",
+   "This is the percent of the ore that is NOT iron. Put the mass of iron on top.",
+   "This stops at the fraction 0.350 and does not multiply by 100 to get a percent."
+  ],
+  "html": {
+   "prompt": "A 5.00 g sample of iron ore contains 1.75 g of iron. What is the mass percent of iron in the ore?",
+   "choices": [
+    "35.0%",
+    "286%",
+    "65.0%",
+    "0.350%"
+   ],
+   "hint": "Part ÷ whole × 100.",
+   "explain": "Mass percent = (mass of the part ÷ mass of the whole) × 100 = 1.75 g ÷ 5.00 g × 100 = <b>35.0%</b> iron.",
+   "why": [
+    "",
+    "This divides the whole by the part. A part can never be more than 100% of the sample.",
+    "This is the percent of the ore that is NOT iron. Put the mass of iron on top.",
+    "This stops at the fraction 0.350 and does not multiply by 100 to get a percent."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 917
+  }
+ },
+ {
+  "id": "finalexam-e79d263f",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A sample of a nitrogen oxide contains 2.80 g of N and 6.40 g of O. What is its empirical formula?",
+  "choices": [
+   "NO₂",
+   "N₂O",
+   "NO",
+   "N₂O₄"
+  ],
+  "answer": "NO₂",
+  "hint": "Change each mass to moles of atoms, then find the smallest whole-number ratio.",
+  "explain": "N: 2.80 g ÷ 14.01 g/mol = 0.200 mol. O: 6.40 g ÷ 16.00 g/mol = 0.400 mol. The ratio is 1 : 2, so the formula is NO₂.",
+  "why": [
+   "",
+   "This flips the ratio. There are twice as many moles of O as of N, so O gets the 2.",
+   "This divides the oxygen mass by 32.00 (the mass of O₂). For atoms in a formula, use 16.00 g/mol for O.",
+   "This ratio (2 : 4) is not reduced. An empirical formula uses the smallest whole numbers, 1 : 2."
+  ],
+  "html": {
+   "prompt": "A sample of a nitrogen oxide contains 2.80 g of N and 6.40 g of O. What is its empirical formula?",
+   "choices": [
+    "NO<sub>2</sub>",
+    "N<sub>2</sub>O",
+    "NO",
+    "N<sub>2</sub>O<sub>4</sub>"
+   ],
+   "hint": "Change each mass to moles of atoms, then find the smallest whole-number ratio.",
+   "explain": "N: 2.80 g ÷ 14.01 g/mol = 0.200 mol. O: 6.40 g ÷ 16.00 g/mol = 0.400 mol. The ratio is 1 : 2, so the formula is <b>NO<sub>2</sub></b>.",
+   "why": [
+    "",
+    "This flips the ratio. There are twice as many moles of O as of N, so O gets the 2.",
+    "This divides the oxygen mass by 32.00 (the mass of O<sub>2</sub>). For atoms in a formula, use 16.00 g/mol for O.",
+    "This ratio (2 : 4) is not reduced. An empirical formula uses the smallest whole numbers, 1 : 2."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 918
+  }
+ },
+ {
+  "id": "finalexam-fedb15c7",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A gas is 75.0% carbon and 25.0% hydrogen by mass. What is its empirical formula?",
+  "choices": [
+   "CH₄",
+   "C₃H",
+   "CH₂",
+   "CH₃"
+  ],
+  "answer": "CH₄",
+  "hint": "Assume 100 g, so the percents become grams. Then change grams to moles.",
+  "explain": "In 100 g: C = 75.0 g ÷ 12.01 = 6.24 mol; H = 25.0 g ÷ 1.008 = 24.8 mol. Divide by 6.24: C 1, H 3.97 ≈ 4, so CH₄.",
+  "why": [
+   "",
+   "This uses the mass ratio 75 : 25 = 3 : 1 as an atom ratio. Change grams to moles first.",
+   "This divides by 2.016 (the mass of H₂). Use 1.008 g/mol for each H atom in a formula.",
+   "This cuts 3.97 down to 3. A value that close to 4 rounds to 4."
+  ],
+  "html": {
+   "prompt": "A gas is 75.0% carbon and 25.0% hydrogen by mass. What is its empirical formula?",
+   "choices": [
+    "CH<sub>4</sub>",
+    "C<sub>3</sub>H",
+    "CH<sub>2</sub>",
+    "CH<sub>3</sub>"
+   ],
+   "hint": "Assume 100 g, so the percents become grams. Then change grams to moles.",
+   "explain": "In 100 g: C = 75.0 g ÷ 12.01 = 6.24 mol; H = 25.0 g ÷ 1.008 = 24.8 mol. Divide by 6.24: C 1, H 3.97 ≈ 4, so <b>CH<sub>4</sub></b>.",
+   "why": [
+    "",
+    "This uses the mass ratio 75 : 25 = 3 : 1 as an atom ratio. Change grams to moles first.",
+    "This divides by 2.016 (the mass of H<sub>2</sub>). Use 1.008 g/mol for each H atom in a formula.",
+    "This cuts 3.97 down to 3. A value that close to 4 rounds to 4."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 919
+  }
+ },
+ {
+  "id": "finalexam-f55a76f9",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A hydrocarbon has the empirical formula CH₂ and a molar mass of 84.16 g mol⁻¹. What is its molecular formula?",
+  "choices": [
+   "C₆H₁₂",
+   "CH₂",
+   "C₆H₂",
+   "C₇H₁₄"
+  ],
+  "answer": "C₆H₁₂",
+  "hint": "How many CH₂ units fit into the molar mass?",
+  "explain": "CH₂ = 12.01 + 2(1.008) = 14.03 g mol⁻¹. 84.16 ÷ 14.03 = 6, so multiply every subscript by 6: C₆H₁₂.",
+  "why": [
+   "",
+   "This is the empirical formula itself. Its mass (14.03) is much smaller than 84.16, so it must be multiplied.",
+   "This multiplies only the carbon by 6. Every subscript gets multiplied, so H₂ becomes H₁₂.",
+   "This divides 84.16 by 12.01 (carbon only). Divide by the mass of the whole CH₂ unit, 14.03."
+  ],
+  "html": {
+   "prompt": "A hydrocarbon has the empirical formula CH<sub>2</sub> and a molar mass of 84.16 g mol⁻¹. What is its molecular formula?",
+   "choices": [
+    "C<sub>6</sub>H<sub>12</sub>",
+    "CH<sub>2</sub>",
+    "C<sub>6</sub>H<sub>2</sub>",
+    "C<sub>7</sub>H<sub>14</sub>"
+   ],
+   "hint": "How many CH<sub>2</sub> units fit into the molar mass?",
+   "explain": "CH<sub>2</sub> = 12.01 + 2(1.008) = 14.03 g mol⁻¹. 84.16 ÷ 14.03 = 6, so multiply every subscript by 6: <b>C<sub>6</sub>H<sub>12</sub></b>.",
+   "why": [
+    "",
+    "This is the empirical formula itself. Its mass (14.03) is much smaller than 84.16, so it must be multiplied.",
+    "This multiplies only the carbon by 6. Every subscript gets multiplied, so H<sub>2</sub> becomes H<sub>12</sub>.",
+    "This divides 84.16 by 12.01 (carbon only). Divide by the mass of the whole CH<sub>2</sub> unit, 14.03."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 920
+  }
+ },
+ {
+  "id": "finalexam-80979204",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A pharmacist dissolves 0.150 mol of KCl in enough water to make 250.0 mL of solution. What is the molarity?",
+  "choices": [
+   "0.600 M",
+   "6.00 × 10⁻⁴ M",
+   "1.67 M",
+   "37.5 M"
+  ],
+  "answer": "0.600 M",
+  "hint": "Molarity is moles of solute per LITER of solution.",
+  "explain": "250.0 mL = 0.2500 L. M = 0.150 mol ÷ 0.2500 L = 0.600 M.",
+  "why": [
+   "",
+   "This divides by 250.0 mL without changing it to liters. Molarity needs liters.",
+   "This divides liters by moles (0.2500 ÷ 0.150). Molarity is moles ÷ liters.",
+   "This multiplies moles by volume. Molarity is moles divided by liters."
+  ],
+  "html": {
+   "prompt": "A pharmacist dissolves 0.150 mol of KCl in enough water to make 250.0 mL of solution. What is the molarity?",
+   "choices": [
+    "0.600 M",
+    "6.00 × 10<sup>−4</sup> M",
+    "1.67 M",
+    "37.5 M"
+   ],
+   "hint": "Molarity is moles of solute per LITER of solution.",
+   "explain": "250.0 mL = 0.2500 L. M = 0.150 mol ÷ 0.2500 L = <b>0.600 M</b>.",
+   "why": [
+    "",
+    "This divides by 250.0 mL without changing it to liters. Molarity needs liters.",
+    "This divides liters by moles (0.2500 ÷ 0.150). Molarity is moles ÷ liters.",
+    "This multiplies moles by volume. Molarity is moles divided by liters."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 921
+  }
+ },
+ {
+  "id": "finalexam-9e01dde7",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "How many moles of HCl are in 40.0 mL of 0.500 M HCl?",
+  "choices": [
+   "0.0200 mol",
+   "20.0 mol",
+   "0.0800 mol",
+   "0.0125 mol"
+  ],
+  "answer": "0.0200 mol",
+  "hint": "Moles = molarity × volume in liters.",
+  "explain": "40.0 mL = 0.0400 L. 0.500 mol/L × 0.0400 L = 0.0200 mol.",
+  "why": [
+   "",
+   "This uses 40.0 mL as if it were liters. Change to 0.0400 L first.",
+   "This divides the volume by the molarity (0.0400 ÷ 0.500). Multiply them instead.",
+   "This divides the molarity by the volume in mL (0.500 ÷ 40.0). Moles = M × L."
+  ],
+  "html": {
+   "prompt": "How many moles of HCl are in 40.0 mL of 0.500 M HCl?",
+   "choices": [
+    "0.0200 mol",
+    "20.0 mol",
+    "0.0800 mol",
+    "0.0125 mol"
+   ],
+   "hint": "Moles = molarity × volume in liters.",
+   "explain": "40.0 mL = 0.0400 L. 0.500 mol/L × 0.0400 L = <b>0.0200 mol</b>.",
+   "why": [
+    "",
+    "This uses 40.0 mL as if it were liters. Change to 0.0400 L first.",
+    "This divides the volume by the molarity (0.0400 ÷ 0.500). Multiply them instead.",
+    "This divides the molarity by the volume in mL (0.500 ÷ 40.0). Moles = M × L."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 922
+  }
+ },
+ {
+  "id": "finalexam-c53f3de4",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A lab tech dilutes 25.0 mL of 2.00 M NaOH with water to a total volume of 100.0 mL. What is the new concentration?",
+  "choices": [
+   "0.500 M",
+   "8.00 M",
+   "0.667 M",
+   "50.0 M"
+  ],
+  "answer": "0.500 M",
+  "hint": "Use M₁V₁ = M₂V₂. Adding water can only lower the concentration.",
+  "explain": "M₂ = M₁V₁ ÷ V₂ = (2.00 M)(25.0 mL) ÷ 100.0 mL = 0.500 M.",
+  "why": [
+   "",
+   "This swaps the volumes (2.00 × 100.0 ÷ 25.0). Diluting must make the solution weaker, not stronger.",
+   "This uses 75.0 mL (the water added) as V₂. V₂ is the total final volume, 100.0 mL.",
+   "This stops at M₁V₁ = 50.0 and never divides by V₂."
+  ],
+  "html": {
+   "prompt": "A lab tech dilutes 25.0 mL of 2.00 M NaOH with water to a total volume of 100.0 mL. What is the new concentration?",
+   "choices": [
+    "0.500 M",
+    "8.00 M",
+    "0.667 M",
+    "50.0 M"
+   ],
+   "hint": "Use M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub>. Adding water can only lower the concentration.",
+   "explain": "M<sub>2</sub> = M<sub>1</sub>V<sub>1</sub> ÷ V<sub>2</sub> = (2.00 M)(25.0 mL) ÷ 100.0 mL = <b>0.500 M</b>.",
+   "why": [
+    "",
+    "This swaps the volumes (2.00 × 100.0 ÷ 25.0). Diluting must make the solution weaker, not stronger.",
+    "This uses 75.0 mL (the water added) as V<sub>2</sub>. V<sub>2</sub> is the total final volume, 100.0 mL.",
+    "This stops at M<sub>1</sub>V<sub>1</sub> = 50.0 and never divides by V<sub>2</sub>."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 923
+  }
+ },
+ {
+  "id": "finalexam-c4733177",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A student wants to dilute 10.0 mL of 3.00 M sugar solution to 0.600 M. What should the final total volume be?",
+  "choices": [
+   "50.0 mL",
+   "2.00 mL",
+   "18.0 mL",
+   "40.0 mL"
+  ],
+  "answer": "50.0 mL",
+  "hint": "Use M₁V₁ = M₂V₂ and solve for V₂.",
+  "explain": "V₂ = M₁V₁ ÷ M₂ = (3.00 M)(10.0 mL) ÷ 0.600 M = 50.0 mL.",
+  "why": [
+   "",
+   "This puts the concentrations upside down (10.0 × 0.600 ÷ 3.00). A dilution must end with MORE volume than 10.0 mL.",
+   "This multiplies all three numbers. Divide M₁V₁ by M₂.",
+   "This is the volume of water to ADD, not the final total volume. Solve M₁V₁ = M₂V₂ for V₂."
+  ],
+  "html": {
+   "prompt": "A student wants to dilute 10.0 mL of 3.00 M sugar solution to 0.600 M. What should the final total volume be?",
+   "choices": [
+    "50.0 mL",
+    "2.00 mL",
+    "18.0 mL",
+    "40.0 mL"
+   ],
+   "hint": "Use M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub> and solve for V<sub>2</sub>.",
+   "explain": "V<sub>2</sub> = M<sub>1</sub>V<sub>1</sub> ÷ M<sub>2</sub> = (3.00 M)(10.0 mL) ÷ 0.600 M = <b>50.0 mL</b>.",
+   "why": [
+    "",
+    "This puts the concentrations upside down (10.0 × 0.600 ÷ 3.00). A dilution must end with MORE volume than 10.0 mL.",
+    "This multiplies all three numbers. Divide M<sub>1</sub>V<sub>1</sub> by M<sub>2</sub>.",
+    "This is the volume of water to ADD, not the final total volume. Solve M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub> for V<sub>2</sub>."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 924
+  }
+ },
+ {
+  "id": "finalexam-12a126a2",
+  "skill": "finalexam.1a.composition",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-3"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Milk of magnesia contains magnesium hydroxide, Mg(OH)₂. What is its molar mass?",
+  "choices": [
+   "58.33 g mol⁻¹",
+   "42.33 g mol⁻¹",
+   "41.32 g mol⁻¹",
+   "82.64 g mol⁻¹"
+  ],
+  "answer": "58.33 g mol⁻¹",
+  "hint": "The 2 outside the parentheses multiplies everything inside: both O and H.",
+  "explain": "Mg(OH)₂ has 1 Mg, 2 O and 2 H: 24.31 + 2(16.00) + 2(1.008) = 58.33 g mol⁻¹.",
+  "why": [
+   "",
+   "This reads the formula as MgOH₂, doubling only the H. The 2 multiplies the whole OH group, so there are 2 O atoms.",
+   "This counts only one OH group. The subscript 2 means two OH groups.",
+   "This doubles the Mg too. The subscript 2 after the parentheses applies only to OH; there is one Mg."
+  ],
+  "html": {
+   "prompt": "Milk of magnesia contains magnesium hydroxide, Mg(OH)<sub>2</sub>. What is its molar mass?",
+   "choices": [
+    "58.33 g mol⁻¹",
+    "42.33 g mol⁻¹",
+    "41.32 g mol⁻¹",
+    "82.64 g mol⁻¹"
+   ],
+   "hint": "The 2 outside the parentheses multiplies everything inside: both O and H.",
+   "explain": "Mg(OH)<sub>2</sub> has 1 Mg, 2 O and 2 H: 24.31 + 2(16.00) + 2(1.008) = <b>58.33 g mol⁻¹</b>.",
+   "why": [
+    "",
+    "This reads the formula as MgOH<sub>2</sub>, doubling only the H. The 2 multiplies the whole OH group, so there are 2 O atoms.",
+    "This counts only one OH group. The subscript 2 means two OH groups.",
+    "This doubles the Mg too. The subscript 2 after the parentheses applies only to OH; there is one Mg."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 925
+  }
+ },
+ {
+  "id": "finalexam-d66e6f26",
+  "skill": "finalexam.1a.atoms",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-2"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "How many protons, neutrons and electrons are in one ³⁷₁₇Cl⁻ ion?",
+  "choices": [
+   "17 p, 20 n, 18 e⁻",
+   "17 p, 20 n, 16 e⁻",
+   "17 p, 37 n, 18 e⁻",
+   "18 p, 19 n, 18 e⁻"
+  ],
+  "answer": "17 p, 20 n, 18 e⁻",
+  "hint": "The bottom number gives protons. Top − bottom gives neutrons. A 1− charge means one extra electron.",
+  "explain": "Protons = 17. Neutrons = 37 − 17 = 20. A 1− ion has gained one electron: 17 + 1 = 18 e⁻. So 17 p, 20 n, 18 e⁻.",
+  "why": [
+   "",
+   "This removes an electron. A negative ion has GAINED an electron, so it has 18.",
+   "This uses the mass number 37 as the neutron count. Neutrons = 37 − 17 = 20.",
+   "This changes the number of protons. Gaining an electron never changes the protons; chlorine always has 17."
+  ],
+  "html": {
+   "prompt": "How many protons, neutrons and electrons are in one <span class=\"nw\"><span class=\"ss pre\"><sup>37</sup><sub>17</sub></span>Cl</span><sup>−</sup> ion?",
+   "choices": [
+    "17 p, 20 n, 18 e<sup>−</sup>",
+    "17 p, 20 n, 16 e<sup>−</sup>",
+    "17 p, 37 n, 18 e<sup>−</sup>",
+    "18 p, 19 n, 18 e<sup>−</sup>"
+   ],
+   "hint": "The bottom number gives protons. Top − bottom gives neutrons. A 1− charge means one extra electron.",
+   "explain": "Protons = 17. Neutrons = 37 − 17 = 20. A 1− ion has gained one electron: 17 + 1 = <b>18 e<sup>−</sup></b>. So <b>17 p, 20 n, 18 e<sup>−</sup></b>.",
+   "why": [
+    "",
+    "This removes an electron. A negative ion has GAINED an electron, so it has 18.",
+    "This uses the mass number 37 as the neutron count. Neutrons = 37 − 17 = 20.",
+    "This changes the number of protons. Gaining an electron never changes the protons; chlorine always has 17."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 926
+  }
+ },
+ {
+  "id": "finalexam-379230c5",
+  "skill": "finalexam.1a.atoms",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-2"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Cobalt-60, ⁶⁰₂₇Co, is used in radiation therapy. How many neutrons are in one atom of it?",
+  "choices": [
+   "33",
+   "27",
+   "60",
+   "87"
+  ],
+  "answer": "33",
+  "hint": "The mass number counts protons plus neutrons.",
+  "explain": "Neutrons = mass number − atomic number = 60 − 27 = 33.",
+  "why": [
+   "",
+   "27 is the atomic number, which is the number of protons.",
+   "60 is the mass number: protons and neutrons together.",
+   "This adds the two numbers. Subtract the protons from the mass number instead."
+  ],
+  "html": {
+   "prompt": "Cobalt-60, <span class=\"nw\"><span class=\"ss pre\"><sup>60</sup><sub>27</sub></span>Co</span>, is used in radiation therapy. How many neutrons are in one atom of it?",
+   "choices": [
+    "33",
+    "27",
+    "60",
+    "87"
+   ],
+   "hint": "The mass number counts protons plus neutrons.",
+   "explain": "Neutrons = mass number − atomic number = 60 − 27 = <b>33</b>.",
+   "why": [
+    "",
+    "27 is the atomic number, which is the number of protons.",
+    "60 is the mass number: protons and neutrons together.",
+    "This adds the two numbers. Subtract the protons from the mass number instead."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 927
+  }
+ },
+ {
+  "id": "finalexam-b72515e5",
+  "skill": "finalexam.1a.atoms",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-2"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Antimony has the two natural isotopes listed. What is its average atomic mass? ¹²¹₅₁Sb 120.90 u, 57.2% ¹²³₅₁Sb 122.90 u, 42.8%",
+  "choices": [
+   "121.8 u",
+   "120.9 u",
+   "122.0 u",
+   "1.218 × 10⁴ u"
+  ],
+  "answer": "121.8 u",
+  "hint": "Weight each mass by its abundance as a decimal, then add.",
+  "explain": "(120.90 u)(0.572) + (122.90 u)(0.428) = 69.15 + 52.60 = 121.8 u. It sits closer to 121 because Sb-121 is more common.",
+  "why": [
+   "",
+   "This uses only the mass of the more common isotope, Sb-121. The average must also count the 42.8% that is Sb-123, so it lies between 120.90 u and 122.90 u.",
+   "This pairs each mass with the other isotope's percent. 57.2% goes with Sb-121.",
+   "This uses the percents as whole numbers (57.2 instead of 0.572). Change each percent to a decimal first."
+  ],
+  "html": {
+   "prompt": "Antimony has the two natural isotopes listed. What is its average atomic mass? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\"><span class=\"nw\"><span class=\"ss pre\"><sup>121</sup><sub>51</sub></span>Sb</span></span> <span class=\"qv\">120.90 u, 57.2%</span></span> <span class=\"qd\"><span class=\"qk\"><span class=\"nw\"><span class=\"ss pre\"><sup>123</sup><sub>51</sub></span>Sb</span></span> <span class=\"qv\">122.90 u, 42.8%</span></span></span>",
+   "choices": [
+    "121.8 u",
+    "120.9 u",
+    "122.0 u",
+    "1.218 × 10<sup>4</sup> u"
+   ],
+   "hint": "Weight each mass by its abundance as a decimal, then add.",
+   "explain": "(120.90 u)(0.572) + (122.90 u)(0.428) = 69.15 + 52.60 = <b>121.8 u</b>. It sits closer to 121 because Sb-121 is more common.",
+   "why": [
+    "",
+    "This uses only the mass of the more common isotope, Sb-121. The average must also count the 42.8% that is Sb-123, so it lies between 120.90 u and 122.90 u.",
+    "This pairs each mass with the other isotope's percent. 57.2% goes with Sb-121.",
+    "This uses the percents as whole numbers (57.2 instead of 0.572). Change each percent to a decimal first."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 928
+  }
+ },
+ {
+  "id": "finalexam-9c2ab822",
+  "skill": "finalexam.1a.atoms",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-2"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "Which ion does aluminum form in its compounds?",
+  "choices": [
+   "Al³⁺",
+   "Al³⁻",
+   "Al⁵⁻",
+   "Al²⁺"
+  ],
+  "answer": "Al³⁺",
+  "hint": "Aluminum is a metal in group 13. How many valence electrons does it have, and do metals gain or lose them?",
+  "explain": "Aluminum has 3 valence electrons. As a metal it loses all three: Al³⁺.",
+  "why": [
+   "",
+   "Losing electrons makes a POSITIVE ion. Metals like Al lose electrons.",
+   "This gains 5 electrons to fill the octet. Metals lose their few valence electrons instead.",
+   "This takes the charge from the 2 in Al₂O₃. That subscript balances charges; Al is 3+."
+  ],
+  "html": {
+   "prompt": "Which ion does aluminum form in its compounds?",
+   "choices": [
+    "Al<sup>3+</sup>",
+    "Al<sup>3−</sup>",
+    "Al<sup>5−</sup>",
+    "Al<sup>2+</sup>"
+   ],
+   "hint": "Aluminum is a metal in group 13. How many valence electrons does it have, and do metals gain or lose them?",
+   "explain": "Aluminum has 3 valence electrons. As a metal it loses all three: <b>Al<sup>3+</sup></b>.",
+   "why": [
+    "",
+    "Losing electrons makes a POSITIVE ion. Metals like Al lose electrons.",
+    "This gains 5 electrons to fill the octet. Metals lose their few valence electrons instead.",
+    "This takes the charge from the 2 in Al<sub>2</sub>O<sub>3</sub>. That subscript balances charges; Al is 3+."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 929
+  }
+ },
+ {
+  "id": "finalexam-dc0c0284",
+  "skill": "finalexam.1a.atoms",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-2"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "Calcium nitrate is used in fertilizer. What is its formula?",
+  "choices": [
+   "Ca(NO₃)₂",
+   "CaNO₃",
+   "Ca(NO₂)₂",
+   "Ca₂NO₃"
+  ],
+  "answer": "Ca(NO₃)₂",
+  "hint": "Ca forms Ca²⁺. Nitrate is NO₃⁻. Balance the charges.",
+  "explain": "Ca²⁺ needs two NO₃⁻ ions to balance its charge: Ca(NO₃)₂.",
+  "why": [
+   "",
+   "This uses one nitrate. Ca²⁺ needs two 1− ions to make zero charge.",
+   "NO₂⁻ is nitrite. Nitrate is NO₃⁻.",
+   "This uses two calcium ions for one nitrate, giving a 3+ charge. It is one Ca²⁺ for two NO₃⁻."
+  ],
+  "html": {
+   "prompt": "Calcium nitrate is used in fertilizer. What is its formula?",
+   "choices": [
+    "Ca(NO<sub>3</sub>)<sub>2</sub>",
+    "CaNO<sub>3</sub>",
+    "Ca(NO<sub>2</sub>)<sub>2</sub>",
+    "Ca<sub>2</sub>NO<sub>3</sub>"
+   ],
+   "hint": "Ca forms Ca<sup>2+</sup>. Nitrate is NO<sub>3</sub><sup>−</sup>. Balance the charges.",
+   "explain": "Ca<sup>2+</sup> needs two NO<sub>3</sub><sup>−</sup> ions to balance its charge: <b>Ca(NO<sub>3</sub>)<sub>2</sub></b>.",
+   "why": [
+    "",
+    "This uses one nitrate. Ca<sup>2+</sup> needs two 1− ions to make zero charge.",
+    "NO<sub>2</sub><sup>−</sup> is nitrite. Nitrate is NO<sub>3</sub><sup>−</sup>.",
+    "This uses two calcium ions for one nitrate, giving a 3+ charge. It is one Ca<sup>2+</sup> for two NO<sub>3</sub><sup>−</sup>."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 930
+  }
+ },
+ {
+  "id": "finalexam-6b7b88ed",
+  "skill": "finalexam.1a.atoms",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-2"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "What is the name of Fe(NO₃)₂?",
+  "choices": [
+   "iron(II) nitrate",
+   "iron(II) nitrite",
+   "iron dinitrate",
+   "iron(III) nitrate"
+  ],
+  "answer": "iron(II) nitrate",
+  "hint": "Find the charge on iron from the two 1− nitrate ions. Iron can have more than one charge, so the name shows it.",
+  "explain": "Two NO₃⁻ ions give 2−, so iron is 2+. NO₃⁻ is nitrate: iron(II) nitrate.",
+  "why": [
+   "",
+   "Nitrite is NO₂⁻. NO₃⁻ is nitrate.",
+   "Prefixes like di- name molecular compounds of two nonmetals. For an ionic compound of a metal with more than one charge, give the charge in Roman numerals.",
+   "This takes the 3 in NO₃ as iron's charge. Two nitrate ions (1− each) make iron 2+."
+  ],
+  "html": {
+   "prompt": "What is the name of Fe(NO<sub>3</sub>)<sub>2</sub>?",
+   "choices": [
+    "iron(II) nitrate",
+    "iron(II) nitrite",
+    "iron dinitrate",
+    "iron(III) nitrate"
+   ],
+   "hint": "Find the charge on iron from the two 1− nitrate ions. Iron can have more than one charge, so the name shows it.",
+   "explain": "Two NO<sub>3</sub><sup>−</sup> ions give 2−, so iron is 2+. NO<sub>3</sub><sup>−</sup> is nitrate: <b>iron(II) nitrate</b>.",
+   "why": [
+    "",
+    "Nitrite is NO<sub>2</sub><sup>−</sup>. NO<sub>3</sub><sup>−</sup> is nitrate.",
+    "Prefixes like di- name molecular compounds of two nonmetals. For an ionic compound of a metal with more than one charge, give the charge in Roman numerals.",
+    "This takes the 3 in NO<sub>3</sub> as iron's charge. Two nitrate ions (1− each) make iron 2+."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 931
+  }
+ },
+ {
+  "id": "finalexam-c7710e91",
+  "skill": "finalexam.1a.atoms",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-2"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "What is the name of SO₃, a gas that forms acid rain?",
+  "choices": [
+   "sulfur trioxide",
+   "sulfite",
+   "monosulfur trioxide",
+   "trisulfur oxide"
+  ],
+  "answer": "sulfur trioxide",
+  "hint": "Two nonmetals: use Greek prefixes for the number of each atom.",
+  "explain": "One S and three O, both nonmetals: sulfur trioxide. The prefix mono- is not used on the first element.",
+  "why": [
+   "",
+   "Sulfite is the ion SO₃²⁻. Neutral SO₃ is a molecule named with prefixes.",
+   "The first element never gets the prefix mono-.",
+   "This puts the 3 on sulfur. The formula has one S and three O."
+  ],
+  "html": {
+   "prompt": "What is the name of SO<sub>3</sub>, a gas that forms acid rain?",
+   "choices": [
+    "sulfur trioxide",
+    "sulfite",
+    "monosulfur trioxide",
+    "trisulfur oxide"
+   ],
+   "hint": "Two nonmetals: use Greek prefixes for the number of each atom.",
+   "explain": "One S and three O, both nonmetals: <b>sulfur trioxide</b>. The prefix mono- is not used on the first element.",
+   "why": [
+    "",
+    "Sulfite is the ion SO<sub>3</sub><sup>2−</sup>. Neutral SO<sub>3</sub> is a molecule named with prefixes.",
+    "The first element never gets the prefix mono-.",
+    "This puts the 3 on sulfur. The formula has one S and three O."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 932
+  }
+ },
+ {
+  "id": "finalexam-aad75f5c",
+  "skill": "finalexam.1a.atoms",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-2"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "Cola drinks contain H₃PO₄. What is the name of this acid?",
+  "choices": [
+   "phosphoric acid",
+   "phosphorous acid",
+   "hydrophosphoric acid",
+   "phosphate acid"
+  ],
+  "answer": "phosphoric acid",
+  "hint": "H₃PO₄ contains the phosphate ion. An -ate ion becomes an -ic acid.",
+  "explain": "PO₄³⁻ is phosphate, and -ate changes to -ic: phosphoric acid.",
+  "why": [
+   "",
+   "Phosphorous acid is H₃PO₃, from phosphite (-ite → -ous). PO₄ is phosphate.",
+   "The prefix hydro- is only for acids with no oxygen, like HCl. This acid contains oxygen.",
+   "Acid names change the ending: -ate becomes -ic. The ion name itself is not kept."
+  ],
+  "html": {
+   "prompt": "Cola drinks contain H<sub>3</sub>PO<sub>4</sub>. What is the name of this acid?",
+   "choices": [
+    "phosphoric acid",
+    "phosphorous acid",
+    "hydrophosphoric acid",
+    "phosphate acid"
+   ],
+   "hint": "H<sub>3</sub>PO<sub>4</sub> contains the phosphate ion. An -ate ion becomes an -ic acid.",
+   "explain": "PO<sub>4</sub><sup>3−</sup> is phosphate, and -ate changes to -ic: <b>phosphoric acid</b>.",
+   "why": [
+    "",
+    "Phosphorous acid is H<sub>3</sub>PO<sub>3</sub>, from phosphite (-ite → -ous). PO<sub>4</sub> is phosphate.",
+    "The prefix hydro- is only for acids with no oxygen, like HCl. This acid contains oxygen.",
+    "Acid names change the ending: -ate becomes -ic. The ion name itself is not kept."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 933
+  }
+ },
+ {
+  "id": "finalexam-a8e06873",
+  "skill": "finalexam.1a.atoms",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-2"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "Which element is an alkali metal?",
+  "choices": [
+   "K",
+   "H",
+   "Ca",
+   "Mn"
+  ],
+  "answer": "K",
+  "hint": "Alkali metals are in group 1, but not every group 1 element is a metal.",
+  "explain": "Potassium is in group 1 and is a metal: K is an alkali metal.",
+  "why": [
+   "",
+   "H sits at the top of group 1, but it is a nonmetal, so it is not an alkali metal.",
+   "Ca is in group 2, an alkaline earth metal.",
+   "Mn is a transition metal (group 7), not in group 1."
+  ],
+  "html": {
+   "prompt": "Which element is an alkali metal?",
+   "choices": [
+    "K",
+    "H",
+    "Ca",
+    "Mn"
+   ],
+   "hint": "Alkali metals are in group 1, but not every group 1 element is a metal.",
+   "explain": "Potassium is in group 1 and is a metal: <b>K</b> is an alkali metal.",
+   "why": [
+    "",
+    "H sits at the top of group 1, but it is a nonmetal, so it is not an alkali metal.",
+    "Ca is in group 2, an alkaline earth metal.",
+    "Mn is a transition metal (group 7), not in group 1."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 934
+  }
+ },
+ {
+  "id": "finalexam-3a92749b",
+  "skill": "finalexam.1a.atoms",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-2"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "What is the formula of the phosphate ion?",
+  "choices": [
+   "PO₄³⁻",
+   "PO₃³⁻",
+   "P³⁻",
+   "PO₄²⁻"
+  ],
+  "answer": "PO₄³⁻",
+  "hint": "Phosphate is an -ate ion with four oxygens.",
+  "explain": "Phosphate has one P, four O and a 3− charge: PO₄³⁻. (PO₃³⁻ is phosphite.)",
+  "why": [
+   "",
+   "PO₃³⁻ is phosphite. The -ate ion has one more oxygen.",
+   "P³⁻ is phosphide, a single atom with no oxygen.",
+   "This has the wrong charge. Phosphate is 3−, like the 3 H in H₃PO₄."
+  ],
+  "html": {
+   "prompt": "What is the formula of the phosphate ion?",
+   "choices": [
+    "PO<sub>4</sub><sup>3−</sup>",
+    "PO<sub>3</sub><sup>3−</sup>",
+    "P<sup>3−</sup>",
+    "PO<sub>4</sub><sup>2−</sup>"
+   ],
+   "hint": "Phosphate is an -ate ion with four oxygens.",
+   "explain": "Phosphate has one P, four O and a 3− charge: <b>PO<sub>4</sub><sup>3−</sup></b>. (PO<sub>3</sub><sup>3−</sup> is phosphite.)",
+   "why": [
+    "",
+    "PO<sub>3</sub><sup>3−</sup> is phosphite. The -ate ion has one more oxygen.",
+    "P<sup>3−</sup> is phosphide, a single atom with no oxygen.",
+    "This has the wrong charge. Phosphate is 3−, like the 3 H in H<sub>3</sub>PO<sub>4</sub>."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 935
+  }
+ },
+ {
+  "id": "finalexam-d9113ff1",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "Aluminum foil slowly forms a thin oxide coating in air. When this equation is balanced with the smallest whole-number coefficients, what is the coefficient of O₂?",
+  "choices": [
+   "3",
+   "2",
+   "4",
+   "6"
+  ],
+  "answer": "3",
+  "hint": "Balance O first: O₂ has 2 O atoms and Al₂O₃ has 3. Find the smallest number both divide into.",
+  "explain": "6 O atoms is the smallest number both sides can share: 3 O₂ → 2 Al₂O₃. Then 2 Al₂O₃ needs 4 Al. Balanced: 4 Al + 3 O₂ → 2 Al₂O₃, so the coefficient of O₂ is 3.",
+  "why": [
+   "",
+   "2 is the coefficient of Al₂O₃, not O₂.",
+   "4 is the coefficient of Al. The question asks for O₂.",
+   "6 is the number of O atoms on each side, not the number of O₂ molecules. 6 O atoms = 3 O₂."
+  ],
+  "html": {
+   "prompt": "Aluminum foil slowly forms a thin oxide coating in air. When this equation is balanced with the smallest whole-number coefficients, what is the coefficient of O<sub>2</sub>?",
+   "choices": [
+    "3",
+    "2",
+    "4",
+    "6"
+   ],
+   "hint": "Balance O first: O<sub>2</sub> has 2 O atoms and Al<sub>2</sub>O<sub>3</sub> has 3. Find the smallest number both divide into.",
+   "explain": "6 O atoms is the smallest number both sides can share: 3 O<sub>2</sub> → 2 Al<sub>2</sub>O<sub>3</sub>. Then 2 Al<sub>2</sub>O<sub>3</sub> needs 4 Al. Balanced: 4 Al + 3 O<sub>2</sub> → 2 Al<sub>2</sub>O<sub>3</sub>, so the coefficient of O<sub>2</sub> is <b>3</b>.",
+   "why": [
+    "",
+    "2 is the coefficient of Al<sub>2</sub>O<sub>3</sub>, not O<sub>2</sub>.",
+    "4 is the coefficient of Al. The question asks for O<sub>2</sub>.",
+    "6 is the number of O atoms on each side, not the number of O<sub>2</sub> molecules. 6 O atoms = 3 O<sub>2</sub>."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "__ Al(s) + __ O<sub>2</sub>(g) → __ Al<sub>2</sub>O<sub>3</sub>(s)"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 936
+  }
+ },
+ {
+  "id": "finalexam-ab295e3e",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Iron rusts by the reaction shown. How many moles of Fe₂O₃ form from 6.0 mol of Fe?",
+  "choices": [
+   "3.0 mol",
+   "12 mol",
+   "6.0 mol",
+   "4.5 mol"
+  ],
+  "answer": "3.0 mol",
+  "hint": "Use the coefficients of Fe and Fe₂O₃. Put the substance you want on top of the ratio.",
+  "explain": "4 mol Fe makes 2 mol Fe₂O₃. 6.0 mol Fe × (2 mol Fe₂O₃ / 4 mol Fe) = 3.0 mol Fe₂O₃.",
+  "why": [
+   "",
+   "This flips the ratio (4/2 instead of 2/4). Fewer moles of Fe₂O₃ form than moles of Fe used.",
+   "This assumes a 1:1 ratio. The coefficients are 4 for Fe and 2 for Fe₂O₃.",
+   "This uses the coefficient of O₂ (3) instead of Fe₂O₃ (2)."
+  ],
+  "html": {
+   "prompt": "Iron rusts by the reaction shown. How many moles of Fe<sub>2</sub>O<sub>3</sub> form from 6.0 mol of Fe?",
+   "choices": [
+    "3.0 mol",
+    "12 mol",
+    "6.0 mol",
+    "4.5 mol"
+   ],
+   "hint": "Use the coefficients of Fe and Fe<sub>2</sub>O<sub>3</sub>. Put the substance you want on top of the ratio.",
+   "explain": "4 mol Fe makes 2 mol Fe<sub>2</sub>O<sub>3</sub>. 6.0 mol Fe × (2 mol Fe<sub>2</sub>O<sub>3</sub> / 4 mol Fe) = <b>3.0 mol Fe<sub>2</sub>O<sub>3</sub></b>.",
+   "why": [
+    "",
+    "This flips the ratio (4/2 instead of 2/4). Fewer moles of Fe<sub>2</sub>O<sub>3</sub> form than moles of Fe used.",
+    "This assumes a 1:1 ratio. The coefficients are 4 for Fe and 2 for Fe<sub>2</sub>O<sub>3</sub>.",
+    "This uses the coefficient of O<sub>2</sub> (3) instead of Fe<sub>2</sub>O<sub>3</sub> (2)."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "4 Fe(s) + 3 O<sub>2</sub>(g) → 2 Fe<sub>2</sub>O<sub>3</sub>(s)"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 937
+  }
+ },
+ {
+  "id": "finalexam-c297b324",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Magnesium reacts with hydrochloric acid as shown. What mass of H₂ forms from 24.31 g of Mg with excess acid?",
+  "choices": [
+   "2.016 g",
+   "1.008 g",
+   "4.032 g",
+   "49.01 g"
+  ],
+  "answer": "2.016 g",
+  "hint": "Go grams of Mg → moles of Mg → moles of H₂ → grams of H₂.",
+  "explain": "24.31 g Mg ÷ 24.31 g/mol = 1.000 mol Mg. The ratio is 1 Mg : 1 H₂, so 1.000 mol H₂ forms. 1.000 mol × 2.016 g/mol = 2.016 g H₂.",
+  "why": [
+   "",
+   "This uses the molar mass of one H atom. Hydrogen gas is diatomic, H₂.",
+   "This multiplies by the 2 in front of HCl. The ratio you need is Mg to H₂, which is 1:1.",
+   "This treats 24.31 g of Mg as 24.31 mol. Divide by the molar mass of Mg first."
+  ],
+  "html": {
+   "prompt": "Magnesium reacts with hydrochloric acid as shown. What mass of H<sub>2</sub> forms from 24.31 g of Mg with excess acid?",
+   "choices": [
+    "2.016 g",
+    "1.008 g",
+    "4.032 g",
+    "49.01 g"
+   ],
+   "hint": "Go grams of Mg → moles of Mg → moles of H<sub>2</sub> → grams of H<sub>2</sub>.",
+   "explain": "24.31 g Mg ÷ 24.31 g/mol = 1.000 mol Mg. The ratio is 1 Mg : 1 H<sub>2</sub>, so 1.000 mol H<sub>2</sub> forms. 1.000 mol × 2.016 g/mol = <b>2.016 g H<sub>2</sub></b>.",
+   "why": [
+    "",
+    "This uses the molar mass of one H atom. Hydrogen gas is diatomic, H<sub>2</sub>.",
+    "This multiplies by the 2 in front of HCl. The ratio you need is Mg to H<sub>2</sub>, which is 1:1.",
+    "This treats 24.31 g of Mg as 24.31 mol. Divide by the molar mass of Mg first."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "Mg(s) + 2 HCl(aq) → MgCl<sub>2</sub>(aq) + H<sub>2</sub>(g)"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 938
+  }
+ },
+ {
+  "id": "finalexam-605c9bc6",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "2.0 mol of N₂ and 3.0 mol of H₂ react as shown until one runs out. What is the maximum amount of NH₃ that can form?",
+  "choices": [
+   "2.0 mol",
+   "4.0 mol",
+   "3.0 mol",
+   "6.0 mol"
+  ],
+  "answer": "2.0 mol",
+  "hint": "Find how much NH₃ each reactant could make. The smaller amount wins.",
+  "explain": "From N₂: 2.0 mol × (2/1) = 4.0 mol NH₃. From H₂: 3.0 mol × (2/3) = 2.0 mol NH₃. H₂ is limiting, so at most 2.0 mol NH₃ forms.",
+  "why": [
+   "",
+   "This treats N₂ as limiting because it has fewer moles. Fewer moles does not mean limiting; H₂ runs out first because 3 are needed per N₂.",
+   "This uses a 1:1 ratio from H₂. Every 3 mol H₂ makes only 2 mol NH₃.",
+   "This multiplies 3.0 mol H₂ by 2 but forgets to divide by 3."
+  ],
+  "html": {
+   "prompt": "2.0 mol of N<sub>2</sub> and 3.0 mol of H<sub>2</sub> react as shown until one runs out. What is the maximum amount of NH<sub>3</sub> that can form?",
+   "choices": [
+    "2.0 mol",
+    "4.0 mol",
+    "3.0 mol",
+    "6.0 mol"
+   ],
+   "hint": "Find how much NH<sub>3</sub> each reactant could make. The smaller amount wins.",
+   "explain": "From N<sub>2</sub>: 2.0 mol × (2/1) = 4.0 mol NH<sub>3</sub>. From H<sub>2</sub>: 3.0 mol × (2/3) = 2.0 mol NH<sub>3</sub>. H<sub>2</sub> is limiting, so at most <b>2.0 mol NH<sub>3</sub></b> forms.",
+   "why": [
+    "",
+    "This treats N<sub>2</sub> as limiting because it has fewer moles. Fewer moles does not mean limiting; H<sub>2</sub> runs out first because 3 are needed per N<sub>2</sub>.",
+    "This uses a 1:1 ratio from H<sub>2</sub>. Every 3 mol H<sub>2</sub> makes only 2 mol NH<sub>3</sub>.",
+    "This multiplies 3.0 mol H<sub>2</sub> by 2 but forgets to divide by 3."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) → 2 NH<sub>3</sub>(g)"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 939
+  }
+ },
+ {
+  "id": "finalexam-a5a6d69d",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A student makes aspirin in lab. What is her percent yield? Theoretical yield 25.0 g Actual yield 20.0 g",
+  "choices": [
+   "80.0%",
+   "125%",
+   "20.0%",
+   "0.800%"
+  ],
+  "answer": "80.0%",
+  "hint": "Percent yield compares what you got to what you could have gotten.",
+  "explain": "Percent yield = (actual ÷ theoretical) × 100% = (20.0 g ÷ 25.0 g) × 100% = 80.0%.",
+  "why": [
+   "",
+   "This divides theoretical by actual. Actual goes on top, so the answer cannot be over 100% here.",
+   "This is the percent LOST (5.0 g of 25.0 g), not the percent obtained.",
+   "This is the fraction 0.800 without multiplying by 100%."
+  ],
+  "html": {
+   "prompt": "A student makes aspirin in lab. What is her percent yield? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">Theoretical yield</span> <span class=\"qv\">25.0 g</span></span> <span class=\"qd\"><span class=\"qk\">Actual yield</span> <span class=\"qv\">20.0 g</span></span></span>",
+   "choices": [
+    "80.0%",
+    "125%",
+    "20.0%",
+    "0.800%"
+   ],
+   "hint": "Percent yield compares what you got to what you could have gotten.",
+   "explain": "Percent yield = (actual ÷ theoretical) × 100% = (20.0 g ÷ 25.0 g) × 100% = <b>80.0%</b>.",
+   "why": [
+    "",
+    "This divides theoretical by actual. Actual goes on top, so the answer cannot be over 100% here.",
+    "This is the percent LOST (5.0 g of 25.0 g), not the percent obtained.",
+    "This is the fraction 0.800 without multiplying by 100%."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 940
+  }
+ },
+ {
+  "id": "finalexam-052abcab",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "Which of these salts dissolves readily in water?",
+  "choices": [
+   "K₃PO₄",
+   "Ca₃(PO₄)₂",
+   "BaSO₄",
+   "AgBr"
+  ],
+  "answer": "K₃PO₄",
+  "hint": "Look for a cation that makes almost every salt soluble.",
+  "explain": "Salts of Group 1 cations such as K⁺ are soluble, so K₃PO₄ dissolves. Most phosphates are insoluble, but Group 1 phosphates are the exception.",
+  "why": [
+   "",
+   "Phosphates are insoluble except with Group 1 cations and NH₄⁺. Ca²⁺ is not one of them.",
+   "Most sulfates dissolve, but Ba²⁺ is an exception: BaSO₄ is insoluble.",
+   "Most bromides dissolve, but Ag⁺ is an exception: AgBr is insoluble."
+  ],
+  "html": {
+   "prompt": "Which of these salts dissolves readily in water?",
+   "choices": [
+    "K<sub>3</sub>PO<sub>4</sub>",
+    "Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>",
+    "BaSO<sub>4</sub>",
+    "AgBr"
+   ],
+   "hint": "Look for a cation that makes almost every salt soluble.",
+   "explain": "Salts of Group 1 cations such as K<sup>+</sup> are soluble, so <b>K<sub>3</sub>PO<sub>4</sub></b> dissolves. Most phosphates are insoluble, but Group 1 phosphates are the exception.",
+   "why": [
+    "",
+    "Phosphates are insoluble except with Group 1 cations and NH<sub>4</sub><sup>+</sup>. Ca<sup>2+</sup> is not one of them.",
+    "Most sulfates dissolve, but Ba<sup>2+</sup> is an exception: BaSO<sub>4</sub> is insoluble.",
+    "Most bromides dissolve, but Ag<sup>+</sup> is an exception: AgBr is insoluble."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 941
+  }
+ },
+ {
+  "id": "finalexam-a3ac49d9",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "Water is tested for chloride by adding AgNO₃(aq), and a white solid forms. For AgNO₃(aq) + NaCl(aq), what is the net ionic equation?",
+  "choices": [
+   "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
+   "Na⁺(aq) + NO₃⁻(aq) → NaNO₃(s)",
+   "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)",
+   "Ag⁺ + NO₃⁻ + Na⁺ + Cl⁻ → AgCl(s) + Na⁺ + NO₃⁻"
+  ],
+  "answer": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
+  "hint": "Split the soluble compounds into ions, then cross out any ion that is the same on both sides.",
+  "explain": "AgCl is the insoluble product. Na⁺ and NO₃⁻ appear unchanged on both sides, so they are spectators. Net ionic: Ag⁺(aq) + Cl⁻(aq) → AgCl(s).",
+  "why": [
+   "",
+   "NaNO₃ is soluble (all nitrates and Na⁺ salts dissolve). Na⁺ and NO₃⁻ are the spectators.",
+   "This is the molecular equation. A net ionic equation shows only the ions that react.",
+   "This is the complete ionic equation. The spectator ions Na⁺ and NO₃⁻ still need to be crossed out."
+  ],
+  "html": {
+   "prompt": "Water is tested for chloride by adding AgNO<sub>3</sub>(aq), and a white solid forms. For AgNO<sub>3</sub>(aq) + NaCl(aq), what is the net ionic equation?",
+   "choices": [
+    "Ag<sup>+</sup>(aq) + Cl<sup>−</sup>(aq) → AgCl(s)",
+    "Na<sup>+</sup>(aq) + NO<sub>3</sub><sup>−</sup>(aq) → NaNO<sub>3</sub>(s)",
+    "AgNO<sub>3</sub>(aq) + NaCl(aq) → AgCl(s) + NaNO<sub>3</sub>(aq)",
+    "Ag<sup>+</sup> + NO<sub>3</sub><sup>−</sup> + Na<sup>+</sup> + Cl<sup>−</sup> → AgCl(s) + Na<sup>+</sup> + NO<sub>3</sub><sup>−</sup>"
+   ],
+   "hint": "Split the soluble compounds into ions, then cross out any ion that is the same on both sides.",
+   "explain": "AgCl is the insoluble product. Na<sup>+</sup> and NO<sub>3</sub><sup>−</sup> appear unchanged on both sides, so they are spectators. Net ionic: <b>Ag<sup>+</sup>(aq) + Cl<sup>−</sup>(aq) → AgCl(s)</b>.",
+   "why": [
+    "",
+    "NaNO<sub>3</sub> is soluble (all nitrates and Na<sup>+</sup> salts dissolve). Na<sup>+</sup> and NO<sub>3</sub><sup>−</sup> are the spectators.",
+    "This is the molecular equation. A net ionic equation shows only the ions that react.",
+    "This is the complete ionic equation. The spectator ions Na<sup>+</sup> and NO<sub>3</sub><sup>−</sup> still need to be crossed out."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 942
+  }
+ },
+ {
+  "id": "finalexam-d52f515e",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "Hydrobromic acid, HBr(aq), a strong acid, is neutralized by lithium hydroxide, LiOH(aq). What is the net ionic equation?",
+  "choices": [
+   "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+   "HBr(aq) + OH⁻(aq) → Br⁻(aq) + H₂O(l)",
+   "Li⁺(aq) + Br⁻(aq) → LiBr(s)",
+   "H⁺ + Br⁻ + Li⁺ + OH⁻ → Li⁺ + Br⁻ + H₂O(l)"
+  ],
+  "answer": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+  "hint": "A strong acid and a strong base are both fully split into ions. Which ions actually change?",
+  "explain": "HBr and LiOH are fully ionized, and LiBr stays dissolved. Li⁺ and Br⁻ are spectators, leaving H⁺(aq) + OH⁻(aq) → H₂O(l).",
+  "why": [
+   "",
+   "This writes HBr as a molecule. HBr is a strong acid, so it is fully ionized into H⁺ and Br⁻.",
+   "LiBr is soluble (Li⁺ is a Group 1 ion), so no solid forms. Li⁺ and Br⁻ are spectators.",
+   "This is the complete ionic equation. Cross out Li⁺ and Br⁻, which appear on both sides."
+  ],
+  "html": {
+   "prompt": "Hydrobromic acid, HBr(aq), a strong acid, is neutralized by lithium hydroxide, LiOH(aq). What is the net ionic equation?",
+   "choices": [
+    "H<sup>+</sup>(aq) + OH<sup>−</sup>(aq) → H<sub>2</sub>O(l)",
+    "HBr(aq) + OH<sup>−</sup>(aq) → Br<sup>−</sup>(aq) + H<sub>2</sub>O(l)",
+    "Li<sup>+</sup>(aq) + Br<sup>−</sup>(aq) → LiBr(s)",
+    "H<sup>+</sup> + Br<sup>−</sup> + Li<sup>+</sup> + OH<sup>−</sup> → Li<sup>+</sup> + Br<sup>−</sup> + H<sub>2</sub>O(l)"
+   ],
+   "hint": "A strong acid and a strong base are both fully split into ions. Which ions actually change?",
+   "explain": "HBr and LiOH are fully ionized, and LiBr stays dissolved. Li<sup>+</sup> and Br<sup>−</sup> are spectators, leaving <b>H<sup>+</sup>(aq) + OH<sup>−</sup>(aq) → H<sub>2</sub>O(l)</b>.",
+   "why": [
+    "",
+    "This writes HBr as a molecule. HBr is a strong acid, so it is fully ionized into H<sup>+</sup> and Br<sup>−</sup>.",
+    "LiBr is soluble (Li<sup>+</sup> is a Group 1 ion), so no solid forms. Li<sup>+</sup> and Br<sup>−</sup> are spectators.",
+    "This is the complete ionic equation. Cross out Li<sup>+</sup> and Br<sup>−</sup>, which appear on both sides."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 943
+  }
+ },
+ {
+  "id": "finalexam-941d7b61",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "Potassium permanganate, KMnO₄, is used in water treatment. What is the oxidation number of manganese?",
+  "choices": [
+   "+7",
+   "+8",
+   "+3",
+   "−7"
+  ],
+  "answer": "+7",
+  "hint": "K is +1 and each O is −2. The total for a neutral compound is zero.",
+  "explain": "(+1) + Mn + 4(−2) = 0, so Mn = 8 − 1 = +7.",
+  "why": [
+   "",
+   "This leaves out potassium. K contributes +1, so Mn needs only +7 to balance the −8 from oxygen.",
+   "This counts each O as −1. Oxygen is −2 here, so the four O atoms total −8.",
+   "The sign is reversed. Mn must be positive to balance the negative charge of the four O atoms."
+  ],
+  "html": {
+   "prompt": "Potassium permanganate, KMnO<sub>4</sub>, is used in water treatment. What is the oxidation number of manganese?",
+   "choices": [
+    "+7",
+    "+8",
+    "+3",
+    "−7"
+   ],
+   "hint": "K is +1 and each O is −2. The total for a neutral compound is zero.",
+   "explain": "(+1) + Mn + 4(−2) = 0, so Mn = 8 − 1 = <b>+7</b>.",
+   "why": [
+    "",
+    "This leaves out potassium. K contributes +1, so Mn needs only +7 to balance the −8 from oxygen.",
+    "This counts each O as −1. Oxygen is −2 here, so the four O atoms total −8.",
+    "The sign is reversed. Mn must be positive to balance the negative charge of the four O atoms."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 944
+  }
+ },
+ {
+  "id": "finalexam-ade537de",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "The thermite reaction is used to weld railroad track. Which element is reduced?",
+  "choices": [
+   "Fe, from +3 to 0",
+   "Al, from 0 to +3",
+   "O, from −2 to 0",
+   "Fe, from 0 to +3"
+  ],
+  "answer": "Fe, from +3 to 0",
+  "hint": "Assign oxidation numbers on both sides. Reduction is a gain of electrons, so the number goes down.",
+  "explain": "Fe is +3 in Fe₂O₃ and 0 in Fe metal. A drop in oxidation number is reduction, so Fe is reduced, from +3 to 0.",
+  "why": [
+   "",
+   "Al goes from 0 to +3. That increase is oxidation, not reduction. Al is the reducing agent.",
+   "O is −2 in both Fe₂O₃ and Al₂O₃. Its oxidation number does not change.",
+   "This reads the change backwards. Fe starts at +3 in Fe₂O₃ and ends at 0 as the metal."
+  ],
+  "html": {
+   "prompt": "The thermite reaction is used to weld railroad track. Which element is reduced?",
+   "choices": [
+    "Fe, from +3 to 0",
+    "Al, from 0 to +3",
+    "O, from −2 to 0",
+    "Fe, from 0 to +3"
+   ],
+   "hint": "Assign oxidation numbers on both sides. Reduction is a gain of electrons, so the number goes down.",
+   "explain": "Fe is +3 in Fe<sub>2</sub>O<sub>3</sub> and 0 in Fe metal. A drop in oxidation number is reduction, so <b>Fe is reduced, from +3 to 0</b>.",
+   "why": [
+    "",
+    "Al goes from 0 to +3. That increase is oxidation, not reduction. Al is the reducing agent.",
+    "O is −2 in both Fe<sub>2</sub>O<sub>3</sub> and Al<sub>2</sub>O<sub>3</sub>. Its oxidation number does not change.",
+    "This reads the change backwards. Fe starts at +3 in Fe<sub>2</sub>O<sub>3</sub> and ends at 0 as the metal."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "2 Al(s) + Fe<sub>2</sub>O<sub>3</sub>(s) → Al<sub>2</sub>O<sub>3</sub>(s) + 2 Fe(l)"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 945
+  }
+ },
+ {
+  "id": "finalexam-46c1a9b2",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "Which reaction is a combustion reaction?",
+  "choices": [
+   "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+   "HCl + NaOH → NaCl + H₂O",
+   "AgNO₃ + KI → AgI + KNO₃",
+   "CaCO₃ → CaO + CO₂"
+  ],
+  "answer": "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+  "hint": "Combustion needs O₂ as a reactant. For a fuel with C and H, look for CO₂ and H₂O as products.",
+  "explain": "Methane (natural gas) burns in O₂ to form CO₂ and H₂O, the pattern of a combustion reaction: CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
+  "why": [
+   "",
+   "This is an acid–base (neutralization) reaction: an acid and a base form a salt and water. No O₂ is used.",
+   "This is a precipitation reaction: two solutions swap partners and AgI forms as a solid.",
+   "This is a decomposition reaction: one compound breaks into two. Making CO₂ alone does not make it combustion."
+  ],
+  "html": {
+   "prompt": "Which reaction is a combustion reaction?",
+   "choices": [
+    "CH<sub>4</sub> + 2 O<sub>2</sub> → CO<sub>2</sub> + 2 H<sub>2</sub>O",
+    "HCl + NaOH → NaCl + H<sub>2</sub>O",
+    "AgNO<sub>3</sub> + KI → AgI + KNO<sub>3</sub>",
+    "CaCO<sub>3</sub> → CaO + CO<sub>2</sub>"
+   ],
+   "hint": "Combustion needs O<sub>2</sub> as a reactant. For a fuel with C and H, look for CO<sub>2</sub> and H<sub>2</sub>O as products.",
+   "explain": "Methane (natural gas) burns in O<sub>2</sub> to form CO<sub>2</sub> and H<sub>2</sub>O, the pattern of a combustion reaction: <b>CH<sub>4</sub> + 2 O<sub>2</sub> → CO<sub>2</sub> + 2 H<sub>2</sub>O</b>.",
+   "why": [
+    "",
+    "This is an acid–base (neutralization) reaction: an acid and a base form a salt and water. No O<sub>2</sub> is used.",
+    "This is a precipitation reaction: two solutions swap partners and AgI forms as a solid.",
+    "This is a decomposition reaction: one compound breaks into two. Making CO<sub>2</sub> alone does not make it combustion."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 946
+  }
+ },
+ {
+  "id": "finalexam-18ee664d",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A sample of hydrochloric acid is titrated with NaOH, which reacts 1:1 with HCl. What is the molarity of the HCl? HCl sample 25.0 mL NaOH used 20.0 mL of 0.100 M",
+  "choices": [
+   "0.0800 M",
+   "0.125 M",
+   "0.160 M",
+   "0.00200 M"
+  ],
+  "answer": "0.0800 M",
+  "hint": "Find moles of NaOH first. At the equivalence point, moles of HCl equal moles of NaOH.",
+  "explain": "mol NaOH = 0.0200 L × 0.100 M = 0.00200 mol = mol HCl. Molarity of HCl = 0.00200 mol ÷ 0.0250 L = 0.0800 M.",
+  "why": [
+   "",
+   "This swaps the two volumes. Multiply the NaOH molarity by the NaOH volume, then divide by the HCl volume.",
+   "This doubles the moles as if the acid were H₂SO₄. HCl and NaOH react 1:1.",
+   "This is the moles of HCl (0.00200 mol). Divide by the 0.0250 L sample to get molarity."
+  ],
+  "html": {
+   "prompt": "A sample of hydrochloric acid is titrated with NaOH, which reacts 1:1 with HCl. What is the molarity of the HCl? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">HCl sample</span> <span class=\"qv\">25.0 mL</span></span> <span class=\"qd\"><span class=\"qk\">NaOH used</span> <span class=\"qv\">20.0 mL of 0.100 M</span></span></span>",
+   "choices": [
+    "0.0800 M",
+    "0.125 M",
+    "0.160 M",
+    "0.00200 M"
+   ],
+   "hint": "Find moles of NaOH first. At the equivalence point, moles of HCl equal moles of NaOH.",
+   "explain": "mol NaOH = 0.0200 L × 0.100 M = 0.00200 mol = mol HCl. Molarity of HCl = 0.00200 mol ÷ 0.0250 L = <b>0.0800 M</b>.",
+   "why": [
+    "",
+    "This swaps the two volumes. Multiply the NaOH molarity by the NaOH volume, then divide by the HCl volume.",
+    "This doubles the moles as if the acid were H<sub>2</sub>SO<sub>4</sub>. HCl and NaOH react 1:1.",
+    "This is the moles of HCl (0.00200 mol). Divide by the 0.0250 L sample to get molarity."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "HCl(aq) + NaOH(aq) → NaCl(aq) + H<sub>2</sub>O(l)"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 947
+  }
+ },
+ {
+  "id": "finalexam-f4b63ab1",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "An airbag inflates when sodium azide decomposes as shown. How many moles of NaN₃ are needed to make 1.50 mol of N₂?",
+  "choices": [
+   "1.00 mol",
+   "2.25 mol",
+   "1.50 mol",
+   "3.00 mol"
+  ],
+  "answer": "1.00 mol",
+  "hint": "Start with mol N₂ and use a ratio with mol N₂ on the bottom.",
+  "explain": "2 mol NaN₃ makes 3 mol N₂. 1.50 mol N₂ × (2 mol NaN₃ / 3 mol N₂) = 1.00 mol NaN₃.",
+  "why": [
+   "",
+   "This flips the ratio (3/2 instead of 2/3). Each NaN₃ gives more than one N₂, so you need fewer moles of NaN₃.",
+   "This assumes the moles stay the same. Use the coefficients: 2 NaN₃ for every 3 N₂.",
+   "This multiplies by 2 but never divides by 3."
+  ],
+  "html": {
+   "prompt": "An airbag inflates when sodium azide decomposes as shown. How many moles of NaN<sub>3</sub> are needed to make 1.50 mol of N<sub>2</sub>?",
+   "choices": [
+    "1.00 mol",
+    "2.25 mol",
+    "1.50 mol",
+    "3.00 mol"
+   ],
+   "hint": "Start with mol N<sub>2</sub> and use a ratio with mol N<sub>2</sub> on the bottom.",
+   "explain": "2 mol NaN<sub>3</sub> makes 3 mol N<sub>2</sub>. 1.50 mol N<sub>2</sub> × (2 mol NaN<sub>3</sub> / 3 mol N<sub>2</sub>) = <b>1.00 mol NaN<sub>3</sub></b>.",
+   "why": [
+    "",
+    "This flips the ratio (3/2 instead of 2/3). Each NaN<sub>3</sub> gives more than one N<sub>2</sub>, so you need fewer moles of NaN<sub>3</sub>.",
+    "This assumes the moles stay the same. Use the coefficients: 2 NaN<sub>3</sub> for every 3 N<sub>2</sub>.",
+    "This multiplies by 2 but never divides by 3."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "2 NaN<sub>3</sub>(s) → 2 Na(s) + 3 N<sub>2</sub>(g)"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 948
+  }
+ },
+ {
+  "id": "finalexam-454ddc4c",
+  "skill": "finalexam.1a.reactions",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-4"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A fuel-cell bus combines hydrogen and oxygen as shown. What mass of O₂ reacts with 2.00 mol of H₂?",
+  "choices": [
+   "32.0 g",
+   "64.0 g",
+   "16.0 g",
+   "128 g"
+  ],
+  "answer": "32.0 g",
+  "hint": "Moles of H₂ → moles of O₂ with the coefficients, then moles → grams.",
+  "explain": "2.00 mol H₂ × (1 mol O₂ / 2 mol H₂) = 1.00 mol O₂. 1.00 mol × 32.00 g/mol = 32.0 g O₂.",
+  "why": [
+   "",
+   "This skips the mole ratio and uses 2.00 mol O₂. Only 1 O₂ reacts per 2 H₂.",
+   "This uses the molar mass of one O atom. Oxygen gas is diatomic, O₂.",
+   "This flips the ratio (2/1 instead of 1/2), giving 4.00 mol O₂."
+  ],
+  "html": {
+   "prompt": "A fuel-cell bus combines hydrogen and oxygen as shown. What mass of O<sub>2</sub> reacts with 2.00 mol of H<sub>2</sub>?",
+   "choices": [
+    "32.0 g",
+    "64.0 g",
+    "16.0 g",
+    "128 g"
+   ],
+   "hint": "Moles of H<sub>2</sub> → moles of O<sub>2</sub> with the coefficients, then moles → grams.",
+   "explain": "2.00 mol H<sub>2</sub> × (1 mol O<sub>2</sub> / 2 mol H<sub>2</sub>) = 1.00 mol O<sub>2</sub>. 1.00 mol × 32.00 g/mol = <b>32.0 g O<sub>2</sub></b>.",
+   "why": [
+    "",
+    "This skips the mole ratio and uses 2.00 mol O<sub>2</sub>. Only 1 O<sub>2</sub> reacts per 2 H<sub>2</sub>.",
+    "This uses the molar mass of one O atom. Oxygen gas is diatomic, O<sub>2</sub>.",
+    "This flips the ratio (2/1 instead of 1/2), giving 4.00 mol O<sub>2</sub>."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l)"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 949
+  }
+ },
+ {
+  "id": "finalexam-a2cb2e78",
+  "skill": "finalexam.1a.gases",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-9"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A barometer reads 745 mmHg on a stormy day. What is the pressure in atmospheres?",
+  "choices": [
+   "0.980 atm",
+   "1.02 atm",
+   "0.745 atm",
+   "7.35 atm"
+  ],
+  "answer": "0.980 atm",
+  "hint": "1 atm = 760 mmHg. Set up the factor so mmHg cancels.",
+  "explain": "745 mmHg × (1 atm / 760 mmHg) = 0.980 atm. Storm systems bring pressure below 1 atm.",
+  "why": [
+   "",
+   "This divides 760 by 745. Put mmHg on the bottom of the factor so it cancels: 745 ÷ 760.",
+   "This uses 1 atm = 1000 mmHg. The correct factor is 1 atm = 760 mmHg.",
+   "This divides by 101.325, which is the number of kilopascals in 1 atm, not mmHg."
+  ],
+  "html": {
+   "prompt": "A barometer reads 745 mmHg on a stormy day. What is the pressure in atmospheres?",
+   "choices": [
+    "0.980 atm",
+    "1.02 atm",
+    "0.745 atm",
+    "7.35 atm"
+   ],
+   "hint": "1 atm = 760 mmHg. Set up the factor so mmHg cancels.",
+   "explain": "745 mmHg × (1 atm / 760 mmHg) = <b>0.980 atm</b>. Storm systems bring pressure below 1 atm.",
+   "why": [
+    "",
+    "This divides 760 by 745. Put mmHg on the bottom of the factor so it cancels: 745 ÷ 760.",
+    "This uses 1 atm = 1000 mmHg. The correct factor is 1 atm = 760 mmHg.",
+    "This divides by 101.325, which is the number of kilopascals in 1 atm, not mmHg."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 950
+  }
+ },
+ {
+  "id": "finalexam-78ebb131",
+  "skill": "finalexam.1a.gases",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-9"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A scuba diver's 4.50 L air bag at the surface (1.00 atm) is taken down to where the pressure is 3.00 atm. The temperature stays the same. What is its new volume?",
+  "choices": [
+   "1.50 L",
+   "13.5 L",
+   "2.25 L",
+   "0.667 L"
+  ],
+  "answer": "1.50 L",
+  "hint": "Boyle's law: P₁V₁ = P₂V₂. Higher pressure means smaller volume.",
+  "explain": "V₂ = P₁V₁ ÷ P₂ = (1.00 atm × 4.50 L) ÷ 3.00 atm = 1.50 L.",
+  "why": [
+   "",
+   "This multiplies by P₂/P₁. Squeezing a gas makes it smaller, so the volume must go down.",
+   "This divides by the pressure change (2.00 atm). Boyle's law uses the final pressure, 3.00 atm.",
+   "This divides P₂ by V₁ (3.00 ÷ 4.50). Solve P₁V₁ = P₂V₂ for V₂: V₂ = P₁V₁/P₂."
+  ],
+  "html": {
+   "prompt": "A scuba diver's 4.50 L air bag at the surface (1.00 atm) is taken down to where the pressure is 3.00 atm. The temperature stays the same. What is its new volume?",
+   "choices": [
+    "1.50 L",
+    "13.5 L",
+    "2.25 L",
+    "0.667 L"
+   ],
+   "hint": "Boyle's law: P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub>. Higher pressure means smaller volume.",
+   "explain": "V<sub>2</sub> = P<sub>1</sub>V<sub>1</sub> ÷ P<sub>2</sub> = (1.00 atm × 4.50 L) ÷ 3.00 atm = <b>1.50 L</b>.",
+   "why": [
+    "",
+    "This multiplies by P<sub>2</sub>/P<sub>1</sub>. Squeezing a gas makes it smaller, so the volume must go down.",
+    "This divides by the pressure change (2.00 atm). Boyle's law uses the final pressure, 3.00 atm.",
+    "This divides P<sub>2</sub> by V<sub>1</sub> (3.00 ÷ 4.50). Solve P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub> for V<sub>2</sub>: V<sub>2</sub> = P<sub>1</sub>V<sub>1</sub>/P<sub>2</sub>."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub>"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 951
+  }
+ },
+ {
+  "id": "finalexam-2ecd731b",
+  "skill": "finalexam.1a.gases",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-9"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A balloon is left in a hot car at constant pressure. What is its new volume? Starting volume 2.00 L Starting temperature 20 °C New temperature 80 °C",
+  "choices": [
+   "2.41 L",
+   "8.00 L",
+   "1.66 L",
+   "0.500 L"
+  ],
+  "answer": "2.41 L",
+  "hint": "Charles's law works only with kelvin temperatures. Add 273.15 first.",
+  "explain": "T₁ = 293.15 K and T₂ = 353.15 K. V₂ = 2.00 L × (353.15 K / 293.15 K) = 2.41 L.",
+  "why": [
+   "",
+   "This uses °C. Going from 20 °C to 80 °C does not quadruple the kelvin temperature, so the volume does not quadruple.",
+   "This uses T₁/T₂. A warmer gas expands, so the volume must go up.",
+   "This uses °C and flips the ratio (20/80). Convert to kelvins and use T₂/T₁."
+  ],
+  "html": {
+   "prompt": "A balloon is left in a hot car at constant pressure. What is its new volume? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">Starting volume</span> <span class=\"qv\">2.00 L</span></span> <span class=\"qd\"><span class=\"qk\">Starting temperature</span> <span class=\"qv\">20 °C</span></span> <span class=\"qd\"><span class=\"qk\">New temperature</span> <span class=\"qv\">80 °C</span></span></span>",
+   "choices": [
+    "2.41 L",
+    "8.00 L",
+    "1.66 L",
+    "0.500 L"
+   ],
+   "hint": "Charles's law works only with kelvin temperatures. Add 273.15 first.",
+   "explain": "T<sub>1</sub> = 293.15 K and T<sub>2</sub> = 353.15 K. V<sub>2</sub> = 2.00 L × (353.15 K / 293.15 K) = <b>2.41 L</b>.",
+   "why": [
+    "",
+    "This uses °C. Going from 20 °C to 80 °C does not quadruple the kelvin temperature, so the volume does not quadruple.",
+    "This uses T<sub>1</sub>/T<sub>2</sub>. A warmer gas expands, so the volume must go up.",
+    "This uses °C and flips the ratio (20/80). Convert to kelvins and use T<sub>2</sub>/T<sub>1</sub>."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "V<sub>1</sub>/T<sub>1</sub> = V<sub>2</sub>/T<sub>2</sub>"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 952
+  }
+ },
+ {
+  "id": "finalexam-61bf89d2",
+  "skill": "finalexam.1a.gases",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-9"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "An aerosol can holds gas at 1.50 atm and 27 °C. It is warmed to 87 °C. The volume can't change. What is the new pressure?",
+  "choices": [
+   "1.80 atm",
+   "4.83 atm",
+   "1.25 atm",
+   "0.466 atm"
+  ],
+  "answer": "1.80 atm",
+  "hint": "Gay-Lussac's law: pressure is proportional to the kelvin temperature.",
+  "explain": "T₁ = 300.15 K and T₂ = 360.15 K. P₂ = 1.50 atm × (360.15 K / 300.15 K) = 1.80 atm.",
+  "why": [
+   "",
+   "This uses °C (87/27). Gas law temperatures must be in kelvins.",
+   "This uses T₁/T₂. Heating a sealed can raises the pressure.",
+   "This uses °C and flips the ratio (27/87). Convert to kelvins and use T₂/T₁."
+  ],
+  "html": {
+   "prompt": "An aerosol can holds gas at 1.50 atm and 27 °C. It is warmed to 87 °C. The volume can't change. What is the new pressure?",
+   "choices": [
+    "1.80 atm",
+    "4.83 atm",
+    "1.25 atm",
+    "0.466 atm"
+   ],
+   "hint": "Gay-Lussac's law: pressure is proportional to the kelvin temperature.",
+   "explain": "T<sub>1</sub> = 300.15 K and T<sub>2</sub> = 360.15 K. P<sub>2</sub> = 1.50 atm × (360.15 K / 300.15 K) = <b>1.80 atm</b>.",
+   "why": [
+    "",
+    "This uses °C (87/27). Gas law temperatures must be in kelvins.",
+    "This uses T<sub>1</sub>/T<sub>2</sub>. Heating a sealed can raises the pressure.",
+    "This uses °C and flips the ratio (27/87). Convert to kelvins and use T<sub>2</sub>/T<sub>1</sub>."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "P<sub>1</sub>/T<sub>1</sub> = P<sub>2</sub>/T<sub>2</sub>"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 953
+  }
+ },
+ {
+  "id": "finalexam-f95c9f27",
+  "skill": "finalexam.1a.gases",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-9"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "finalboss-mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A party balloon holds helium. What is its volume? Amount 0.500 mol Pressure 1.00 atm Temperature 27 °C",
+  "choices": [
+   "12.3 L",
+   "1.11 L",
+   "11.2 L",
+   "1.25×10³ L"
+  ],
+  "answer": "12.3 L",
+  "hint": "Use PV = nRT with R = 0.08206 L·atm/(mol·K) and T in kelvins.",
+  "explain": "T = 27 + 273.15 = 300.15 K. V = nRT/P = (0.500 mol)(0.08206 L·atm/(mol·K))(300.15 K) ÷ 1.00 atm = 12.3 L.",
+  "why": [
+   "",
+   "This uses 27 °C instead of 300.15 K. PV = nRT needs kelvins.",
+   "This uses 22.4 L/mol, which is only true at STP (0 °C and 1 atm). This gas is at 27 °C.",
+   "This uses R = 8.314 J/(mol·K). With pressure in atm and volume in L, use R = 0.08206 L·atm/(mol·K)."
+  ],
+  "html": {
+   "prompt": "A party balloon holds helium. What is its volume? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">Amount</span> <span class=\"qv\">0.500 mol</span></span> <span class=\"qd\"><span class=\"qk\">Pressure</span> <span class=\"qv\">1.00 atm</span></span> <span class=\"qd\"><span class=\"qk\">Temperature</span> <span class=\"qv\">27 °C</span></span></span>",
+   "choices": [
+    "12.3 L",
+    "1.11 L",
+    "11.2 L",
+    "1.25×10<sup>3</sup> L"
+   ],
+   "hint": "Use PV = nRT with R = 0.08206 L·atm/(mol·K) and T in kelvins.",
+   "explain": "T = 27 + 273.15 = 300.15 K. V = nRT/P = (0.500 mol)(0.08206 L·atm/(mol·K))(300.15 K) ÷ 1.00 atm = <b>12.3 L</b>.",
+   "why": [
+    "",
+    "This uses 27 °C instead of 300.15 K. PV = nRT needs kelvins.",
+    "This uses 22.4 L/mol, which is only true at STP (0 °C and 1 atm). This gas is at 27 °C.",
+    "This uses R = 8.314 J/(mol·K). With pressure in atm and volume in L, use R = 0.08206 L·atm/(mol·K)."
+   ]
+  },
+  "data": {
+   "f": [
+    {
+     "type": "eq",
+     "text": "PV = nRT"
+    }
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 954
+  }
+ },
+ {
+  "id": "finalexam-490e92cd",
+  "skill": "finalexam.1a.gases",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-9"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A weather station collects 5.60 L of N₂ at STP. How many moles is this?",
+  "choices": [
+   "0.250 mol",
+   "125 mol",
+   "0.200 mol",
+   "4.00 mol"
+  ],
+  "answer": "0.250 mol",
+  "hint": "At STP, 1 mol of any ideal gas takes up 22.4 L.",
+  "explain": "5.60 L × (1 mol / 22.4 L) = 0.250 mol N₂.",
+  "why": [
+   "",
+   "This multiplies by 22.4 L/mol. Liters must be on the bottom of the factor to cancel: divide by 22.4.",
+   "This divides by the molar mass of N₂ (28.02 g/mol), treating liters as grams. For a gas volume at STP, use 22.4 L/mol.",
+   "This divides 22.4 by 5.60. Set up 5.60 L ÷ 22.4 L/mol so liters cancel."
+  ],
+  "html": {
+   "prompt": "A weather station collects 5.60 L of N<sub>2</sub> at STP. How many moles is this?",
+   "choices": [
+    "0.250 mol",
+    "125 mol",
+    "0.200 mol",
+    "4.00 mol"
+   ],
+   "hint": "At STP, 1 mol of any ideal gas takes up 22.4 L.",
+   "explain": "5.60 L × (1 mol / 22.4 L) = <b>0.250 mol N<sub>2</sub></b>.",
+   "why": [
+    "",
+    "This multiplies by 22.4 L/mol. Liters must be on the bottom of the factor to cancel: divide by 22.4.",
+    "This divides by the molar mass of N<sub>2</sub> (28.02 g/mol), treating liters as grams. For a gas volume at STP, use 22.4 L/mol.",
+    "This divides 22.4 by 5.60. Set up 5.60 L ÷ 22.4 L/mol so liters cancel."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 955
+  }
+ },
+ {
+  "id": "finalexam-820ec2e7",
+  "skill": "finalexam.1a.gases",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-9"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": true,
+  "prompt": "A deep-sea diver breathes a helium–oxygen mix. What is the partial pressure of O₂? Helium 4.00 mol Oxygen 1.00 mol Total pressure 10.0 atm",
+  "choices": [
+   "2.00 atm",
+   "2.50 atm",
+   "8.00 atm",
+   "5.00 atm"
+  ],
+  "answer": "2.00 atm",
+  "hint": "Find the mole fraction of O₂ first: moles of O₂ over the total moles.",
+  "explain": "XO₂ = 1.00 ÷ (4.00 + 1.00) = 0.200. PO₂ = 0.200 × 10.0 atm = 2.00 atm.",
+  "why": [
+   "",
+   "This divides moles of O₂ by moles of He (1/4). The mole fraction uses the TOTAL moles, 5.00.",
+   "This is the partial pressure of helium (0.800 × 10.0 atm), not oxygen.",
+   "This splits the pressure evenly between two gases. Partial pressure depends on the number of moles of each gas."
+  ],
+  "html": {
+   "prompt": "A deep-sea diver breathes a helium–oxygen mix. What is the partial pressure of O<sub>2</sub>? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">Helium</span> <span class=\"qv\">4.00 mol</span></span> <span class=\"qd\"><span class=\"qk\">Oxygen</span> <span class=\"qv\">1.00 mol</span></span> <span class=\"qd\"><span class=\"qk\">Total pressure</span> <span class=\"qv\">10.0 atm</span></span></span>",
+   "choices": [
+    "2.00 atm",
+    "2.50 atm",
+    "8.00 atm",
+    "5.00 atm"
+   ],
+   "hint": "Find the mole fraction of O<sub>2</sub> first: moles of O<sub>2</sub> over the total moles.",
+   "explain": "X<sub>O<sub>2</sub></sub> = 1.00 ÷ (4.00 + 1.00) = 0.200. P<sub>O<sub>2</sub></sub> = 0.200 × 10.0 atm = <b>2.00 atm</b>.",
+   "why": [
+    "",
+    "This divides moles of O<sub>2</sub> by moles of He (1/4). The mole fraction uses the TOTAL moles, 5.00.",
+    "This is the partial pressure of helium (0.800 × 10.0 atm), not oxygen.",
+    "This splits the pressure evenly between two gases. Partial pressure depends on the number of moles of each gas."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 956
+  }
+ },
+ {
+  "id": "finalexam-e06467f9",
+  "skill": "finalexam.1a.gases",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-9"
+  ],
+  "origin": "original",
+  "made": "easy-2026-12",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "A helium balloon and an air-filled balloon (mostly N₂) are at the same temperature. The helium balloon goes flat sooner. Why?",
+  "choices": [
+   "Lighter He atoms move faster on average, so they leak out sooner.",
+   "He atoms have a greater average kinetic energy than N₂ molecules.",
+   "He atoms are larger, so they push harder on the balloon wall.",
+   "He atoms attract the balloon material more strongly than N₂ does."
+  ],
+  "answer": "Lighter He atoms move faster on average, so they leak out sooner.",
+  "hint": "At the same temperature, all gases have the same average kinetic energy. What else differs between He and N₂?",
+  "explain": "At the same temperature the average kinetic energy is the same, so the lighter particle must move faster (KE = ½mv²). Lighter He atoms move faster and effuse through the pores sooner (Graham's law).",
+  "why": [
+   "",
+   "Average kinetic energy depends only on temperature. At the same temperature, He and N₂ have the same average kinetic energy.",
+   "He atoms are smaller than N₂ molecules, and particle size does not set the pressure. Their speed is what matters.",
+   "In the ideal-gas picture the particles have no attractions, and He in fact has very weak attractions. Leaking depends on speed."
+  ],
+  "html": {
+   "prompt": "A helium balloon and an air-filled balloon (mostly N<sub>2</sub>) are at the same temperature. The helium balloon goes flat sooner. Why?",
+   "choices": [
+    "Lighter He atoms move faster on average, so they leak out sooner.",
+    "He atoms have a greater average kinetic energy than N<sub>2</sub> molecules.",
+    "He atoms are larger, so they push harder on the balloon wall.",
+    "He atoms attract the balloon material more strongly than N<sub>2</sub> does."
+   ],
+   "hint": "At the same temperature, all gases have the same average kinetic energy. What else differs between He and N<sub>2</sub>?",
+   "explain": "At the same temperature the average kinetic energy is the same, so the lighter particle must move faster (KE = ½mv<sup>2</sup>). <b>Lighter He atoms move faster and effuse through the pores sooner</b> (Graham's law).",
+   "why": [
+    "",
+    "Average kinetic energy depends only on temperature. At the same temperature, He and N<sub>2</sub> have the same average kinetic energy.",
+    "He atoms are smaller than N<sub>2</sub> molecules, and particle size does not set the pressure. Their speed is what matters.",
+    "In the ideal-gas picture the particles have no attractions, and He in fact has very weak attractions. Leaking depends on speed."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.1A",
+   "index": 957
+  }
  }
 ]

@@ -3831,7 +3831,7 @@
   }
  },
  {
-  "id": "sigfig-7055f80d",
+  "id": "sigfig-fdad9caa",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -3840,10 +3840,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">37.224 mol + 18.3 mol</span><span style=\"padding:0 6px\">1.8 L</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">37.224 mol + 18.3 mol</span><span style=\"padding:0 6px\">1.8 L</span></span></div>",
   "answer": "31",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 55.524 → good to 1 decimal place = 3 sig figs. Final calculator answer: 30.84666667. Round to 2 sig figs: 31 mol/L",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 37.224 + 18.3 = 55. 5 24: + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 1.8. × ÷: fewest sig figs, 3 vs 2 → 2 sig figs. The calculator shows 30.84666667. Wait until the end to round: 31 mol/L",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -3855,7 +3855,7 @@
   }
  },
  {
-  "id": "sigfig-78c55078",
+  "id": "sigfig-486d8660",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -3864,10 +3864,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">31.00 g − 21.40 g</span><span style=\"padding:0 6px\">3.52 mL</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">31.00 g − 21.40 g</span><span style=\"padding:0 6px\">3.52 mL</span></span></div>",
   "answer": "2.73",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 9.6 → good to 2 decimal places = 3 sig figs. Final calculator answer: 2.727272727. Round to 3 sig figs: 2.73 g/mL",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 31.00 − 21.40 = 9.6 0 (the calculator drops that zero; write it in): + − rule, 2 decimal places (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 3.52. × ÷: fewest sig figs, 3 vs 3 → 3 sig figs. The calculator shows 2.727272727. Wait until the end to round: 2.73 g/mL",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -3879,7 +3879,7 @@
   }
  },
  {
-  "id": "sigfig-9c783338",
+  "id": "sigfig-996ee9be",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -3888,10 +3888,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">11.02 g − 9.092 g</span><span style=\"padding:0 6px\">10.02 mL</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">11.02 g − 9.092 g</span><span style=\"padding:0 6px\">10.02 mL</span></span></div>",
   "answer": "0.192",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 1.928 → good to 2 decimal places = 3 sig figs. Final calculator answer: 0.1924151697. Round to 3 sig figs: 0.192 g/mL",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 11.02 − 9.092 = 1.9 2 8: + − rule, 2 decimal places (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 10.02. × ÷: fewest sig figs, 3 vs 4 → 3 sig figs. The calculator shows 0.1924151697. Wait until the end to round: 0.192 g/mL",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -3903,7 +3903,7 @@
   }
  },
  {
-  "id": "sigfig-5c5e6d2c",
+  "id": "sigfig-9d444b68",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -3912,10 +3912,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">21.562 mol − 13.382 mol</span><span style=\"padding:0 6px\">18 L</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">21.562 mol − 13.382 mol</span><span style=\"padding:0 6px\">18 L</span></span></div>",
   "answer": "0.45",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 8.18 → good to 3 decimal places = 4 sig figs. Final calculator answer: 0.4544444444. Round to 2 sig figs: 0.45 mol/L",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 21.562 − 13.382 = 8.18 0 (the calculator drops that zero; write it in): + − rule, 3 decimal places (4 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 18. × ÷: fewest sig figs, 4 vs 2 → 2 sig figs. The calculator shows 0.4544444444. Wait until the end to round: 0.45 mol/L",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -3927,7 +3927,7 @@
   }
  },
  {
-  "id": "sigfig-5a8ae04c",
+  "id": "sigfig-d582e99e",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -3936,10 +3936,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">34.6 cm − 16.93 cm</span><span style=\"padding:0 6px\">7.99 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">34.6 cm − 16.93 cm</span><span style=\"padding:0 6px\">7.99 s</span></span></div>",
   "answer": "2.21",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 17.67 → good to 1 decimal place = 3 sig figs. Final calculator answer: 2.211514393. Round to 3 sig figs: 2.21 cm/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 34.6 − 16.93 = 17. 6 7: + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 7.99. × ÷: fewest sig figs, 3 vs 3 → 3 sig figs. The calculator shows 2.211514393. Wait until the end to round: 2.21 cm/s",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -3951,7 +3951,7 @@
   }
  },
  {
-  "id": "sigfig-776e0f6e",
+  "id": "sigfig-67b04367",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -3960,10 +3960,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">19.7 g + 27.0 g</span><span style=\"padding:0 6px\">27.99 mL</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">19.7 g + 27.0 g</span><span style=\"padding:0 6px\">27.99 mL</span></span></div>",
   "answer": "1.67",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 46.7 → good to 1 decimal place = 3 sig figs. Final calculator answer: 1.668453019. Round to 3 sig figs: 1.67 g/mL",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 19.7 + 27.0 = 46. 7 : + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 27.99. × ÷: fewest sig figs, 3 vs 4 → 3 sig figs. The calculator shows 1.668453019. Wait until the end to round: 1.67 g/mL",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -3975,7 +3975,7 @@
   }
  },
  {
-  "id": "sigfig-ae0c1f1d",
+  "id": "sigfig-8e0b10c7",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -3984,10 +3984,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">50.444 mol + 33.2 mol</span><span style=\"padding:0 6px\">18.64 L</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">50.444 mol + 33.2 mol</span><span style=\"padding:0 6px\">18.64 L</span></span></div>",
   "answer": "4.49",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 83.644 → good to 1 decimal place = 3 sig figs. Final calculator answer: 4.487339056. Round to 3 sig figs: 4.49 mol/L",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 50.444 + 33.2 = 83. 6 44: + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 18.64. × ÷: fewest sig figs, 3 vs 4 → 3 sig figs. The calculator shows 4.487339056. Wait until the end to round: 4.49 mol/L",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -3999,7 +3999,7 @@
   }
  },
  {
-  "id": "sigfig-6e7c229a",
+  "id": "sigfig-058baaed",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4008,10 +4008,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">26.2 mol + 25.887 mol</span><span style=\"padding:0 6px\">14 L</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">26.2 mol + 25.887 mol</span><span style=\"padding:0 6px\">14 L</span></span></div>",
   "answer": "3.7",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 52.087 → good to 1 decimal place = 3 sig figs. Final calculator answer: 3.7205. Round to 2 sig figs: 3.7 mol/L",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 26.2 + 25.887 = 52. 0 87: + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 14. × ÷: fewest sig figs, 3 vs 2 → 2 sig figs. The calculator shows 3.7205. Wait until the end to round: 3.7 mol/L",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -4023,7 +4023,7 @@
   }
  },
  {
-  "id": "sigfig-658e76fc",
+  "id": "sigfig-1c1b6485",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4032,10 +4032,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">41.814 cm − 6.2 cm</span><span style=\"padding:0 6px\">16.96 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">41.814 cm − 6.2 cm</span><span style=\"padding:0 6px\">16.96 s</span></span></div>",
   "answer": "2.10",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 35.614 → good to 1 decimal place = 3 sig figs. Final calculator answer: 2.099882075. Round to 3 sig figs: 2.10 cm/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 41.814 − 6.2 = 35. 6 14: + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 16.96. × ÷: fewest sig figs, 3 vs 4 → 3 sig figs. The calculator shows 2.099882075. Wait until the end to round: 2.10 cm/s",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -4047,7 +4047,7 @@
   }
  },
  {
-  "id": "sigfig-7b7a64f7",
+  "id": "sigfig-d9af2c4e",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4056,10 +4056,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">50.059 cm − 30.552 cm</span><span style=\"padding:0 6px\">16.6 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">50.059 cm − 30.552 cm</span><span style=\"padding:0 6px\">16.6 s</span></span></div>",
   "answer": "1.18",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 19.507 → good to 3 decimal places = 5 sig figs. Final calculator answer: 1.175120482. Round to 3 sig figs: 1.18 cm/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 50.059 − 30.552 = 19.50 7 : + − rule, 3 decimal places (5 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 16.6. × ÷: fewest sig figs, 5 vs 3 → 3 sig figs. The calculator shows 1.175120482. Wait until the end to round: 1.18 cm/s",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -4071,7 +4071,7 @@
   }
  },
  {
-  "id": "sigfig-c41e3462",
+  "id": "sigfig-39fbc4ad",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4080,10 +4080,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(59.34 mL − 17.81 mL) × 4.21 g/mL</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(59.34 mL − 17.81 mL) × 4.21 g/mL</div>",
   "answer": "175",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 41.53 → good to 2 decimal places = 4 sig figs. Final calculator answer: 174.8413. Round to 3 sig figs: 175 g",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, parentheses first: 59.34 − 17.81 = 41.5 3 : + − rule, 2 decimal places (4 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, multiply by 4.21. × ÷: fewest sig figs, 4 vs 3 → 3 sig figs. The calculator shows 174.8413. Wait until the end to round: 175 g",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -4095,7 +4095,7 @@
   }
  },
  {
-  "id": "sigfig-4ae9bab6",
+  "id": "sigfig-69e1f13b",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4104,10 +4104,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(33.2 L − 9.635 L) × 6.69 mol/L</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(33.2 L − 9.635 L) × 6.69 mol/L</div>",
   "answer": "158",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 23.565 → good to 1 decimal place = 3 sig figs. Final calculator answer: 157.64985. Round to 3 sig figs: 158 mol",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, parentheses first: 33.2 − 9.635 = 23. 5 65: + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, multiply by 6.69. × ÷: fewest sig figs, 3 vs 3 → 3 sig figs. The calculator shows 157.64985. Wait until the end to round: 158 mol",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -4119,7 +4119,7 @@
   }
  },
  {
-  "id": "sigfig-24ccefb9",
+  "id": "sigfig-b83c831a",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4128,10 +4128,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(38.3 L − 33.2 L) × 1.912 mol/L</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(38.3 L − 33.2 L) × 1.912 mol/L</div>",
   "answer": "9.8",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 5.1 → good to 1 decimal place = 2 sig figs. Final calculator answer: 9.7512. Round to 2 sig figs: 9.8 mol",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, parentheses first: 38.3 − 33.2 = 5. 1 : + − rule, 1 decimal place (2 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, multiply by 1.912. × ÷: fewest sig figs, 2 vs 4 → 2 sig figs. The calculator shows 9.7512. Wait until the end to round: 9.8 mol",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -4143,7 +4143,7 @@
   }
  },
  {
-  "id": "sigfig-e62bec54",
+  "id": "sigfig-b8457d45",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4152,10 +4152,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">29.51 cm − 25.95 cm</span><span style=\"padding:0 6px\">18.5 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">29.51 cm − 25.95 cm</span><span style=\"padding:0 6px\">18.5 s</span></span></div>",
   "answer": "0.192",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 3.56 → good to 2 decimal places = 3 sig figs. Final calculator answer: 0.1924324324. Round to 3 sig figs: 0.192 cm/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 29.51 − 25.95 = 3.5 6 : + − rule, 2 decimal places (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 18.5. × ÷: fewest sig figs, 3 vs 3 → 3 sig figs. The calculator shows 0.1924324324. Wait until the end to round: 0.192 cm/s",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -4167,7 +4167,7 @@
   }
  },
  {
-  "id": "sigfig-166d80e5",
+  "id": "sigfig-6f037eae",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4176,10 +4176,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">46.1 g + 11.50 g</span><span style=\"padding:0 6px\">4.001 mol</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">46.1 g + 11.50 g</span><span style=\"padding:0 6px\">4.001 mol</span></span></div>",
   "answer": "14.4",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 57.6 → good to 1 decimal place = 3 sig figs. Final calculator answer: 14.3964009. Round to 3 sig figs: 14.4 g/mol",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 46.1 + 11.50 = 57. 6 : + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 4.001. × ÷: fewest sig figs, 3 vs 4 → 3 sig figs. The calculator shows 14.3964009. Wait until the end to round: 14.4 g/mol",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -4191,7 +4191,7 @@
   }
  },
  {
-  "id": "sigfig-296313f7",
+  "id": "sigfig-f9209638",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4200,10 +4200,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">54.42 mol − 38.3 mol</span><span style=\"padding:0 6px\">10.3 L</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">54.42 mol − 38.3 mol</span><span style=\"padding:0 6px\">10.3 L</span></span></div>",
   "answer": "1.57",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 16.12 → good to 1 decimal place = 3 sig figs. Final calculator answer: 1.565048544. Round to 3 sig figs: 1.57 mol/L",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 54.42 − 38.3 = 16. 1 2: + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 10.3. × ÷: fewest sig figs, 3 vs 3 → 3 sig figs. The calculator shows 1.565048544. Wait until the end to round: 1.57 mol/L",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -4215,7 +4215,7 @@
   }
  },
  {
-  "id": "sigfig-c6b761cf",
+  "id": "sigfig-39ff7285",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4224,10 +4224,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">22.1 g + 3.7 g</span><span style=\"padding:0 6px\">27.83 mL</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">22.1 g + 3.7 g</span><span style=\"padding:0 6px\">27.83 mL</span></span></div>",
   "answer": "0.927",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 25.8 → good to 1 decimal place = 3 sig figs. Final calculator answer: 0.9270571326. Round to 3 sig figs: 0.927 g/mL",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 22.1 + 3.7 = 25. 8 : + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 27.83. × ÷: fewest sig figs, 3 vs 4 → 3 sig figs. The calculator shows 0.9270571326. Wait until the end to round: 0.927 g/mL",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -4239,7 +4239,7 @@
   }
  },
  {
-  "id": "sigfig-272c82c4",
+  "id": "sigfig-1b74f276",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4248,10 +4248,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">44.093 cm + 29.724 cm</span><span style=\"padding:0 6px\">26.9 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">44.093 cm + 29.724 cm</span><span style=\"padding:0 6px\">26.9 s</span></span></div>",
   "answer": "2.74",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 73.817 → good to 3 decimal places = 5 sig figs. Final calculator answer: 2.744126394. Round to 3 sig figs: 2.74 cm/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 44.093 + 29.724 = 73.81 7 : + − rule, 3 decimal places (5 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 26.9. × ÷: fewest sig figs, 5 vs 3 → 3 sig figs. The calculator shows 2.744126394. Wait until the end to round: 2.74 cm/s",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -4263,7 +4263,7 @@
   }
  },
  {
-  "id": "sigfig-cf5ac42c",
+  "id": "sigfig-fa685893",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4272,10 +4272,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">8.5 mol + 31.2 mol</span><span style=\"padding:0 6px\">22.7 L</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">8.5 mol + 31.2 mol</span><span style=\"padding:0 6px\">22.7 L</span></span></div>",
   "answer": "1.75",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 39.7 → good to 1 decimal place = 3 sig figs. Final calculator answer: 1.748898678. Round to 3 sig figs: 1.75 mol/L",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 8.5 + 31.2 = 39. 7 : + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 22.7. × ÷: fewest sig figs, 3 vs 3 → 3 sig figs. The calculator shows 1.748898678. Wait until the end to round: 1.75 mol/L",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -4287,7 +4287,7 @@
   }
  },
  {
-  "id": "sigfig-98845555",
+  "id": "sigfig-7f00c72b",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4296,10 +4296,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">18.785 g − 16.25 g</span><span style=\"padding:0 6px\">24 mL</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">18.785 g − 16.25 g</span><span style=\"padding:0 6px\">24 mL</span></span></div>",
   "answer": "0.11",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 2.535 → good to 2 decimal places = 3 sig figs. Final calculator answer: 0.105625. Round to 2 sig figs: 0.11 g/mL",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 18.785 − 16.25 = 2.5 3 5: + − rule, 2 decimal places (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 24. × ÷: fewest sig figs, 3 vs 2 → 2 sig figs. The calculator shows 0.105625. Wait until the end to round: 0.11 g/mL",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -4311,7 +4311,7 @@
   }
  },
  {
-  "id": "sigfig-f0acb1fd",
+  "id": "sigfig-55df81a9",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4320,10 +4320,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(40.522 L − 22.36 L) × 24.11 mol/L</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(40.522 L − 22.36 L) × 24.11 mol/L</div>",
   "answer": "437.9",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 18.162 → good to 2 decimal places = 4 sig figs. Final calculator answer: 437.88582. Round to 4 sig figs: 437.9 mol",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, parentheses first: 40.522 − 22.36 = 18.1 6 2: + − rule, 2 decimal places (4 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, multiply by 24.11. × ÷: fewest sig figs, 4 vs 4 → 4 sig figs. The calculator shows 437.88582. Wait until the end to round: 437.9 mol",
   "origin": "original",
   "sigfigs": 4,
   "tolerance": 1e-9,
@@ -4335,7 +4335,7 @@
   }
  },
  {
-  "id": "sigfig-7c973d63",
+  "id": "sigfig-f9e2bf54",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4344,10 +4344,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">19.77 m − 6.42 m</span><span style=\"padding:0 6px\">4.327 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">19.77 m − 6.42 m</span><span style=\"padding:0 6px\">4.327 s</span></span></div>",
   "answer": "3.085",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 13.35 → good to 2 decimal places = 4 sig figs. Final calculator answer: 3.085278484. Round to 4 sig figs: 3.085 m/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 19.77 − 6.42 = 13.3 5 : + − rule, 2 decimal places (4 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 4.327. × ÷: fewest sig figs, 4 vs 4 → 4 sig figs. The calculator shows 3.085278484. Wait until the end to round: 3.085 m/s",
   "origin": "original",
   "sigfigs": 4,
   "tolerance": 1e-9,
@@ -4359,7 +4359,7 @@
   }
  },
  {
-  "id": "sigfig-94f1785c",
+  "id": "sigfig-82a84459",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4368,10 +4368,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">42.60 g − 28.7 g</span><span style=\"padding:0 6px\">27.17 mol</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">42.60 g − 28.7 g</span><span style=\"padding:0 6px\">27.17 mol</span></span></div>",
   "answer": "0.512",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 13.9 → good to 1 decimal place = 3 sig figs. Final calculator answer: 0.5115936695. Round to 3 sig figs: 0.512 g/mol",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 42.60 − 28.7 = 13. 9 : + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 27.17. × ÷: fewest sig figs, 3 vs 4 → 3 sig figs. The calculator shows 0.5115936695. Wait until the end to round: 0.512 g/mol",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -4383,7 +4383,7 @@
   }
  },
  {
-  "id": "sigfig-119d5c04",
+  "id": "sigfig-1e3abcee",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4392,10 +4392,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">53.34 cm + 16.427 cm</span><span style=\"padding:0 6px\">17.99 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">53.34 cm + 16.427 cm</span><span style=\"padding:0 6px\">17.99 s</span></span></div>",
   "answer": "3.878",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 69.767 → good to 2 decimal places = 4 sig figs. Final calculator answer: 3.878098944. Round to 4 sig figs: 3.878 cm/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 53.34 + 16.427 = 69.7 6 7: + − rule, 2 decimal places (4 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 17.99. × ÷: fewest sig figs, 4 vs 4 → 4 sig figs. The calculator shows 3.878098944. Wait until the end to round: 3.878 cm/s",
   "origin": "original",
   "sigfigs": 4,
   "tolerance": 1e-9,
@@ -4407,7 +4407,7 @@
   }
  },
  {
-  "id": "sigfig-21b27004",
+  "id": "sigfig-a62de62a",
   "skill": "sigfig.multi-step",
   "courses": [
    "3A"
@@ -4416,10 +4416,10 @@
    "3A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">40.200 g + 14.1 g</span><span style=\"padding:0 6px\">15 mL</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">40.200 g + 14.1 g</span><span style=\"padding:0 6px\">15 mL</span></span></div>",
   "answer": "3.6",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 54.3 → good to 1 decimal place = 3 sig figs. Final calculator answer: 3.62. Round to 2 sig figs: 3.6 g/mL",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 40.200 + 14.1 = 54. 3 : + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 15. × ÷: fewest sig figs, 3 vs 2 → 2 sig figs. The calculator shows 3.62. Wait until the end to round: 3.6 g/mL",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8197,7 +8197,7 @@
   }
  },
  {
-  "id": "sigfig-98ec5f5b",
+  "id": "sigfig-8630de6a",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8206,10 +8206,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">19.4 cm − 10.61 cm</span><span style=\"padding:0 6px\">1.74 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">19.4 cm − 10.61 cm</span><span style=\"padding:0 6px\">1.74 s</span></span></div>",
   "answer": "5.1",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 8.79 → good to 1 decimal place = 2 sig figs. Final calculator answer: 5.051724138. Round to 2 sig figs: 5.1 cm/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 19.4 − 10.61 = 8. 7 9: + − rule, 1 decimal place (2 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 1.74. × ÷: fewest sig figs, 2 vs 3 → 2 sig figs. The calculator shows 5.051724138. Wait until the end to round: 5.1 cm/s",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8221,7 +8221,7 @@
   }
  },
  {
-  "id": "sigfig-e8081f7a",
+  "id": "sigfig-9ab63abc",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8230,10 +8230,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">33.044 m + 39.510 m</span><span style=\"padding:0 6px\">10.92 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">33.044 m + 39.510 m</span><span style=\"padding:0 6px\">10.92 s</span></span></div>",
   "answer": "6.644",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 72.554 → good to 3 decimal places = 5 sig figs. Final calculator answer: 6.644139194. Round to 4 sig figs: 6.644 m/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 33.044 + 39.510 = 72.55 4 : + − rule, 3 decimal places (5 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 10.92. × ÷: fewest sig figs, 5 vs 4 → 4 sig figs. The calculator shows 6.644139194. Wait until the end to round: 6.644 m/s",
   "origin": "original",
   "sigfigs": 4,
   "tolerance": 1e-9,
@@ -8245,7 +8245,7 @@
   }
  },
  {
-  "id": "sigfig-4c01d027",
+  "id": "sigfig-1a2efa7a",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8254,10 +8254,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">13.955 cm + 34.09 cm</span><span style=\"padding:0 6px\">4.694 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">13.955 cm + 34.09 cm</span><span style=\"padding:0 6px\">4.694 s</span></span></div>",
   "answer": "10.24",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 48.045 → good to 2 decimal places = 4 sig figs. Final calculator answer: 10.2354069. Round to 4 sig figs: 10.24 cm/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 13.955 + 34.09 = 48.0 4 5: + − rule, 2 decimal places (4 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 4.694. × ÷: fewest sig figs, 4 vs 4 → 4 sig figs. The calculator shows 10.2354069. Wait until the end to round: 10.24 cm/s",
   "origin": "original",
   "sigfigs": 4,
   "tolerance": 1e-9,
@@ -8269,7 +8269,7 @@
   }
  },
  {
-  "id": "sigfig-ddce80b2",
+  "id": "sigfig-4b7493c9",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8278,10 +8278,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(34.7 L − 27.14 L) × 25.09 mol/L</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(34.7 L − 27.14 L) × 25.09 mol/L</div>",
   "answer": "190",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 7.56 → good to 1 decimal place = 2 sig figs. Final calculator answer: 189.6804. Round to 2 sig figs: 190 mol",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, parentheses first: 34.7 − 27.14 = 7. 5 6: + − rule, 1 decimal place (2 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, multiply by 25.09. × ÷: fewest sig figs, 2 vs 4 → 2 sig figs. The calculator shows 189.6804. Wait until the end to round: 190 mol",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8293,7 +8293,7 @@
   }
  },
  {
-  "id": "sigfig-2b51358c",
+  "id": "sigfig-19a86b88",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8302,10 +8302,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">26.5 m + 28.978 m</span><span style=\"padding:0 6px\">24.1 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">26.5 m + 28.978 m</span><span style=\"padding:0 6px\">24.1 s</span></span></div>",
   "answer": "2.30",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 55.478 → good to 1 decimal place = 3 sig figs. Final calculator answer: 2.301991701. Round to 3 sig figs: 2.30 m/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 26.5 + 28.978 = 55. 4 78: + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 24.1. × ÷: fewest sig figs, 3 vs 3 → 3 sig figs. The calculator shows 2.301991701. Wait until the end to round: 2.30 m/s",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -8317,7 +8317,7 @@
   }
  },
  {
-  "id": "sigfig-d0938c6d",
+  "id": "sigfig-aac7a4a8",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8326,10 +8326,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">37.046 m + 17.78 m</span><span style=\"padding:0 6px\">22.85 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">37.046 m + 17.78 m</span><span style=\"padding:0 6px\">22.85 s</span></span></div>",
   "answer": "2.399",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 54.826 → good to 2 decimal places = 4 sig figs. Final calculator answer: 2.399387309. Round to 4 sig figs: 2.399 m/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 37.046 + 17.78 = 54.8 2 6: + − rule, 2 decimal places (4 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 22.85. × ÷: fewest sig figs, 4 vs 4 → 4 sig figs. The calculator shows 2.399387309. Wait until the end to round: 2.399 m/s",
   "origin": "original",
   "sigfigs": 4,
   "tolerance": 1e-9,
@@ -8341,7 +8341,7 @@
   }
  },
  {
-  "id": "sigfig-9bc60823",
+  "id": "sigfig-da67f0c4",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8350,10 +8350,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">9.24 g/mL × 4.4 mL + 6.531 g</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">9.24 g/mL × 4.4 mL + 6.531 g</div>",
   "answer": "47",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 40.656 → good to 2 sig figs. Final calculator answer: 47.187. Round to 0 decimal places: 47 g",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, multiply first (PEMDAS): 9.24 × 4.4 = 4 0 .656: × ÷ rule, 2 sig figs, so the last significant digit is underlined. Don’t round yet. Step 2, add 6.531 g. + −: fewest decimal places, 0 vs 3 → 0 decimal places. The calculator shows 47.187. Wait until the end to round: 47 g",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8365,7 +8365,7 @@
   }
  },
  {
-  "id": "sigfig-ea1b7f52",
+  "id": "sigfig-1e7e5376",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8374,10 +8374,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">8.50 g/mL × 8.190 mL + 2.239 g</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">8.50 g/mL × 8.190 mL + 2.239 g</div>",
   "answer": "71.9",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 69.615 → good to 3 sig figs. Final calculator answer: 71.854. Round to 1 decimal place: 71.9 g",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, multiply first (PEMDAS): 8.50 × 8.190 = 69. 6 15: × ÷ rule, 3 sig figs, so the last significant digit is underlined. Don’t round yet. Step 2, add 2.239 g. + −: fewest decimal places, 1 vs 3 → 1 decimal place. The calculator shows 71.854. Wait until the end to round: 71.9 g",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -8389,7 +8389,7 @@
   }
  },
  {
-  "id": "sigfig-2a9a3d5d",
+  "id": "sigfig-06ab33bf",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8398,10 +8398,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(49.307 mL − 22.1 mL) × 7.65 g/mL</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(49.307 mL − 22.1 mL) × 7.65 g/mL</div>",
   "answer": "208",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 27.207 → good to 1 decimal place = 3 sig figs. Final calculator answer: 208.13355. Round to 3 sig figs: 208 g",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, parentheses first: 49.307 − 22.1 = 27. 2 07: + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, multiply by 7.65. × ÷: fewest sig figs, 3 vs 3 → 3 sig figs. The calculator shows 208.13355. Wait until the end to round: 208 g",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -8413,7 +8413,7 @@
   }
  },
  {
-  "id": "sigfig-3cd5302e",
+  "id": "sigfig-ca2fbbd3",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8422,10 +8422,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">31.03 g − 10.6 g</span><span style=\"padding:0 6px\">23.8 mol</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">31.03 g − 10.6 g</span><span style=\"padding:0 6px\">23.8 mol</span></span></div>",
   "answer": "0.858",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 20.43 → good to 1 decimal place = 3 sig figs. Final calculator answer: 0.8584033613. Round to 3 sig figs: 0.858 g/mol",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 31.03 − 10.6 = 20. 4 3: + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 23.8. × ÷: fewest sig figs, 3 vs 3 → 3 sig figs. The calculator shows 0.8584033613. Wait until the end to round: 0.858 g/mol",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -8437,7 +8437,7 @@
   }
  },
  {
-  "id": "sigfig-73e2efcf",
+  "id": "sigfig-276c31fb",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8446,10 +8446,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">30.3 m − 8.98 m</span><span style=\"padding:0 6px\">26 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">30.3 m − 8.98 m</span><span style=\"padding:0 6px\">26 s</span></span></div>",
   "answer": "0.82",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 21.32 → good to 1 decimal place = 3 sig figs. Final calculator answer: 0.82. Round to 2 sig figs: 0.82 m/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 30.3 − 8.98 = 21. 3 2: + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 26. × ÷: fewest sig figs, 3 vs 2 → 2 sig figs. The calculator shows 0.82. Wait until the end to round: 0.82 m/s",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8461,7 +8461,7 @@
   }
  },
  {
-  "id": "sigfig-a318757f",
+  "id": "sigfig-5931109d",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8470,10 +8470,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">6.2 g/mL × 7.499 mL + 4.02 g</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">6.2 g/mL × 7.499 mL + 4.02 g</div>",
   "answer": "51",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 46.4938 → good to 2 sig figs. Final calculator answer: 50.5138. Round to 0 decimal places: 51 g",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, multiply first (PEMDAS): 6.2 × 7.499 = 4 6 .4938: × ÷ rule, 2 sig figs, so the last significant digit is underlined. Don’t round yet. Step 2, add 4.02 g. + −: fewest decimal places, 0 vs 2 → 0 decimal places. The calculator shows 50.5138. Wait until the end to round: 51 g",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8485,7 +8485,7 @@
   }
  },
  {
-  "id": "sigfig-ce4d7477",
+  "id": "sigfig-24cfd8f5",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8494,10 +8494,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(36.699 L − 30.5 L) × 7.172 mol/L</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">(36.699 L − 30.5 L) × 7.172 mol/L</div>",
   "answer": "44",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 6.199 → good to 1 decimal place = 2 sig figs. Final calculator answer: 44.459228. Round to 2 sig figs: 44 mol",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, parentheses first: 36.699 − 30.5 = 6. 1 99: + − rule, 1 decimal place (2 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, multiply by 7.172. × ÷: fewest sig figs, 2 vs 4 → 2 sig figs. The calculator shows 44.459228. Wait until the end to round: 44 mol",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8509,7 +8509,7 @@
   }
  },
  {
-  "id": "sigfig-d4a8f117",
+  "id": "sigfig-9e1df151",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8518,10 +8518,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">6.4 g/mL × 8.3 mL + 0.62 g</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">6.4 g/mL × 8.3 mL + 0.62 g</div>",
   "answer": "54",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 53.12 → good to 2 sig figs. Final calculator answer: 53.74. Round to 0 decimal places: 54 g",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, multiply first (PEMDAS): 6.4 × 8.3 = 5 3 .12: × ÷ rule, 2 sig figs, so the last significant digit is underlined. Don’t round yet. Step 2, add 0.62 g. + −: fewest decimal places, 0 vs 2 → 0 decimal places. The calculator shows 53.74. Wait until the end to round: 54 g",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8533,7 +8533,7 @@
   }
  },
  {
-  "id": "sigfig-1a17810a",
+  "id": "sigfig-34afe60d",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8542,10 +8542,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">37.4 g − 3.5 g</span><span style=\"padding:0 6px\">19 mL</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">37.4 g − 3.5 g</span><span style=\"padding:0 6px\">19 mL</span></span></div>",
   "answer": "1.8",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 33.9 → good to 1 decimal place = 3 sig figs. Final calculator answer: 1.784210526. Round to 2 sig figs: 1.8 g/mL",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 37.4 − 3.5 = 33. 9 : + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 19. × ÷: fewest sig figs, 3 vs 2 → 2 sig figs. The calculator shows 1.784210526. Wait until the end to round: 1.8 g/mL",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8557,7 +8557,7 @@
   }
  },
  {
-  "id": "sigfig-5f7d3667",
+  "id": "sigfig-95542cac",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8566,10 +8566,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">5.3 g/mL × 1.6 mL + 13.69 g</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">5.3 g/mL × 1.6 mL + 13.69 g</div>",
   "answer": "22.2",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 8.48 → good to 2 sig figs. Final calculator answer: 22.17. Round to 1 decimal place: 22.2 g",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, multiply first (PEMDAS): 5.3 × 1.6 = 8. 4 8: × ÷ rule, 2 sig figs, so the last significant digit is underlined. Don’t round yet. Step 2, add 13.69 g. + −: fewest decimal places, 1 vs 2 → 1 decimal place. The calculator shows 22.17. Wait until the end to round: 22.2 g",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -8581,7 +8581,7 @@
   }
  },
  {
-  "id": "sigfig-3f7c3668",
+  "id": "sigfig-12b9a419",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8590,10 +8590,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">41.4 g + 7.1 g</span><span style=\"padding:0 6px\">6.2 mol</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">41.4 g + 7.1 g</span><span style=\"padding:0 6px\">6.2 mol</span></span></div>",
   "answer": "7.8",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 48.5 → good to 1 decimal place = 3 sig figs. Final calculator answer: 7.822580645. Round to 2 sig figs: 7.8 g/mol",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 41.4 + 7.1 = 48. 5 : + − rule, 1 decimal place (3 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 6.2. × ÷: fewest sig figs, 3 vs 2 → 2 sig figs. The calculator shows 7.822580645. Wait until the end to round: 7.8 g/mol",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8605,7 +8605,7 @@
   }
  },
  {
-  "id": "sigfig-1ef6a384",
+  "id": "sigfig-8dfcf46a",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8614,10 +8614,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">56.87 g − 30.957 g</span><span style=\"padding:0 6px\">27.78 mL</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">56.87 g − 30.957 g</span><span style=\"padding:0 6px\">27.78 mL</span></span></div>",
   "answer": "0.9328",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 25.913 → good to 2 decimal places = 4 sig figs. Final calculator answer: 0.9327933765. Round to 4 sig figs: 0.9328 g/mL",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 56.87 − 30.957 = 25.9 1 3: + − rule, 2 decimal places (4 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 27.78. × ÷: fewest sig figs, 4 vs 4 → 4 sig figs. The calculator shows 0.9327933765. Wait until the end to round: 0.9328 g/mL",
   "origin": "original",
   "sigfigs": 4,
   "tolerance": 1e-9,
@@ -8629,7 +8629,7 @@
   }
  },
  {
-  "id": "sigfig-b6a54020",
+  "id": "sigfig-1cdcd7e0",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8638,10 +8638,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">53.998 cm − 1.240 cm</span><span style=\"padding:0 6px\">6.6 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">53.998 cm − 1.240 cm</span><span style=\"padding:0 6px\">6.6 s</span></span></div>",
   "answer": "8.0",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 52.758 → good to 3 decimal places = 5 sig figs. Final calculator answer: 7.993636364. Round to 2 sig figs: 8.0 cm/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 53.998 − 1.240 = 52.75 8 : + − rule, 3 decimal places (5 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 6.6. × ÷: fewest sig figs, 5 vs 2 → 2 sig figs. The calculator shows 7.993636364. Wait until the end to round: 8.0 cm/s",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8653,7 +8653,7 @@
   }
  },
  {
-  "id": "sigfig-8f9c38cb",
+  "id": "sigfig-7afa17fa",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8662,10 +8662,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">1.65 g/mL × 6.12 mL + 12.35 g</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">1.65 g/mL × 6.12 mL + 12.35 g</div>",
   "answer": "22.4",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 10.098 → good to 3 sig figs. Final calculator answer: 22.448. Round to 1 decimal place: 22.4 g",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, multiply first (PEMDAS): 1.65 × 6.12 = 10. 0 98: × ÷ rule, 3 sig figs, so the last significant digit is underlined. Don’t round yet. Step 2, add 12.35 g. + −: fewest decimal places, 1 vs 2 → 1 decimal place. The calculator shows 22.448. Wait until the end to round: 22.4 g",
   "origin": "original",
   "sigfigs": 3,
   "tolerance": 1e-9,
@@ -8677,7 +8677,7 @@
   }
  },
  {
-  "id": "sigfig-57aa9379",
+  "id": "sigfig-ed61f371",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8686,10 +8686,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">8.9 g/mL × 9.368 mL + 3.397 g</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">8.9 g/mL × 9.368 mL + 3.397 g</div>",
   "answer": "87",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 83.3752 → good to 2 sig figs. Final calculator answer: 86.7722. Round to 0 decimal places: 87 g",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, multiply first (PEMDAS): 8.9 × 9.368 = 8 3 .3752: × ÷ rule, 2 sig figs, so the last significant digit is underlined. Don’t round yet. Step 2, add 3.397 g. + −: fewest decimal places, 0 vs 3 → 0 decimal places. The calculator shows 86.7722. Wait until the end to round: 87 g",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8701,7 +8701,7 @@
   }
  },
  {
-  "id": "sigfig-21975c18",
+  "id": "sigfig-ab3edb5f",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8710,10 +8710,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">29.23 cm − 28.1 cm</span><span style=\"padding:0 6px\">14.87 s</span></span></div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"padding:0 6px;border-bottom:2px solid currentColor\">29.23 cm − 28.1 cm</span><span style=\"padding:0 6px\">14.87 s</span></span></div>",
   "answer": "0.076",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 1.13 → good to 1 decimal place = 2 sig figs. Final calculator answer: 0.07599193006. Round to 2 sig figs: 0.076 cm/s",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, the top of the fraction first (treat the top and the bottom as if each is in parentheses): 29.23 − 28.1 = 1. 1 3: + − rule, 1 decimal place (2 sig figs), so the last significant digit is underlined. Don’t round yet. Step 2, divide by 14.87. × ÷: fewest sig figs, 2 vs 4 → 2 sig figs. The calculator shows 0.07599193006. Wait until the end to round: 0.076 cm/s",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8725,7 +8725,7 @@
   }
  },
  {
-  "id": "sigfig-3bc5d173",
+  "id": "sigfig-8aa253d8",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8734,10 +8734,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">9.30 g/mL × 7.6 mL + 14.526 g</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">9.30 g/mL × 7.6 mL + 14.526 g</div>",
   "answer": "85",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 70.68 → good to 2 sig figs. Final calculator answer: 85.206. Round to 0 decimal places: 85 g",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, multiply first (PEMDAS): 9.30 × 7.6 = 7 0 .68: × ÷ rule, 2 sig figs, so the last significant digit is underlined. Don’t round yet. Step 2, add 14.526 g. + −: fewest decimal places, 0 vs 3 → 0 decimal places. The calculator shows 85.206. Wait until the end to round: 85 g",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
@@ -8749,7 +8749,7 @@
   }
  },
  {
-  "id": "sigfig-097d28ff",
+  "id": "sigfig-12474e08",
   "skill": "sigfig.multi-step",
   "courses": [
    "1A"
@@ -8758,10 +8758,10 @@
    "1A-1"
   ],
   "type": "number",
-  "prompt": "Do the math. Track sig figs at each step, and <b>round only at the end</b>.<div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">4.4 g/mL × 8.54 mL + 8.6 g</div>",
+  "prompt": "Do the math in PEMDAS order. At each step, underline the last significant digit and keep going. <b>Wait until the end to round.</b><div style=\"font-size:1.35em;font-weight:800;text-align:center;margin:10px 0\">4.4 g/mL × 8.54 mL + 8.6 g</div>",
   "answer": "46",
-  "hint": "Do the inside step first and note its precision with the right rule. Then use the other rule for the last step.",
-  "explain": "Step 1: 37.576 → good to 2 sig figs. Final calculator answer: 46.176. Round to 0 decimal places: 46 g",
+  "hint": "PEMDAS: parentheses (and the top and bottom of a fraction) first. Write that step’s calculator number and underline its last significant digit using that step’s rule. Then use the other rule for the last step, and wait until the end to round.",
+  "explain": "Step 1, multiply first (PEMDAS): 4.4 × 8.54 = 3 7 .576: × ÷ rule, 2 sig figs, so the last significant digit is underlined. Don’t round yet. Step 2, add 8.6 g. + −: fewest decimal places, 0 vs 1 → 0 decimal places. The calculator shows 46.176. Wait until the end to round: 46 g",
   "origin": "original",
   "sigfigs": 2,
   "tolerance": 1e-9,
