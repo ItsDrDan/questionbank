@@ -8761,7 +8761,7 @@
   }
  },
  {
-  "id": "finalexam-5716dc83",
+  "id": "finalexam-737b5f1c",
   "skill": "finalexam.3b.metabolism",
   "courses": [
    "3B"
@@ -8778,7 +8778,7 @@
   "type": "mc",
   "difficulty": 3,
   "calc": false,
-  "prompt": "Glycogen breakdown releases glucose-6-phosphate, which cannot leave the cell until the enzyme glucose-6-phosphatase removes its phosphate. Liver and muscle both store glycogen, but only the liver releases free glucose into the blood. What is the best explanation?",
+  "prompt": "Glycogen breakdown gives glucose 1-phosphate, which is converted to glucose 6-phosphate. Glucose 6-phosphate cannot leave the cell until the enzyme glucose-6-phosphatase removes its phosphate. Liver and muscle both store glycogen, but only the liver releases free glucose into the blood. What is the best explanation?",
   "choices": [
    "Liver has glucose-6-phosphatase to remove the phosphate; muscle does not",
    "Only liver has glycogen phosphorylase to split the stored glycogen",
@@ -8787,7 +8787,7 @@
   ],
   "answer": "Liver has glucose-6-phosphatase to remove the phosphate; muscle does not",
   "hint": "Glucose-6-phosphate cannot cross the cell membrane. Which enzyme turns it into free glucose?",
-  "explain": "Glycogenolysis gives glucose-6-phosphate, which is trapped inside the cell. The liver has glucose-6-phosphatase to remove the phosphate; muscle does not, so muscle keeps its glucose-6-phosphate for its own glycolysis. Muscle does have glycogen phosphorylase.",
+  "explain": "Glycogenolysis gives glucose 1-phosphate, which becomes glucose 6-phosphate, trapped inside the cell. The liver has glucose-6-phosphatase to remove the phosphate; muscle does not, so muscle keeps its glucose-6-phosphate for its own glycolysis. Muscle does have glycogen phosphorylase.",
   "why": [
    "",
    "Muscle does have glycogen phosphorylase and breaks down its own glycogen. The difference lies in what happens to glucose-6-phosphate afterward.",
@@ -8795,7 +8795,7 @@
    "Muscle cells do have hexokinase. The issue is removing the phosphate so glucose can leave the cell, not adding it."
   ],
   "html": {
-   "prompt": "Glycogen breakdown releases glucose-6-phosphate, which cannot leave the cell until the enzyme glucose-6-phosphatase removes its phosphate. Liver and muscle both store glycogen, but only the liver releases free glucose into the blood. What is the best explanation?",
+   "prompt": "Glycogen breakdown gives glucose 1-phosphate, which is converted to glucose 6-phosphate. Glucose 6-phosphate cannot leave the cell until the enzyme glucose-6-phosphatase removes its phosphate. Liver and muscle both store glycogen, but only the liver releases free glucose into the blood. What is the best explanation?",
    "choices": [
     "Liver has glucose-6-phosphatase to remove the phosphate; muscle does not",
     "Only liver has glycogen phosphorylase to split the stored glycogen",
@@ -8803,7 +8803,7 @@
     "Muscle cells lack hexokinase, so glucose cannot be trapped inside them"
    ],
    "hint": "Glucose-6-phosphate cannot cross the cell membrane. Which enzyme turns it into free glucose?",
-   "explain": "Glycogenolysis gives glucose-6-phosphate, which is trapped inside the cell. <b>The liver has glucose-6-phosphatase to remove the phosphate; muscle does not</b>, so muscle keeps its glucose-6-phosphate for its own glycolysis. Muscle does have glycogen phosphorylase.",
+   "explain": "Glycogenolysis gives glucose 1-phosphate, which becomes glucose 6-phosphate, trapped inside the cell. <b>The liver has glucose-6-phosphatase to remove the phosphate; muscle does not</b>, so muscle keeps its glucose-6-phosphate for its own glycolysis. Muscle does have glycogen phosphorylase.",
    "why": [
     null,
     "Muscle does have glycogen phosphorylase and breaks down its own glycogen. The difference lies in what happens to glucose-6-phosphate afterward.",
@@ -17395,7 +17395,7 @@
    "1,2-dichloro-2-methylbutane"
   ],
   "answer": "2-chloro-2-methylbutane",
-  "hint": "Hydrogen wants to make the most friends: H goes to the C=C carbon that already has more H atoms.",
+  "hint": "The rich get richer: H goes to the C=C carbon that already has more H atoms.",
   "explain": "C1 (=CH₂) has two H and C2 has none, so H adds to C1 and Cl adds to C2: CH₃CCl(CH₃)CH₂CH₃, 2-chloro-2-methylbutane. 1-Chloro-2-methylbutane is the anti-Markovnikov product; a dichloride would need Cl₂.",
   "why": [
    "",
@@ -17411,7 +17411,7 @@
     "2-chloro-3-methylbutane",
     "1,2-dichloro-2-methylbutane"
    ],
-   "hint": "Hydrogen wants to make the most friends: H goes to the C=C carbon that already has more H atoms.",
+   "hint": "The rich get richer: H goes to the C=C carbon that already has more H atoms.",
    "explain": "C1 (=CH<sub>2</sub>) has two H and C2 has none, so H adds to C1 and Cl adds to C2: CH<sub>3</sub>CCl(CH<sub>3</sub>)CH<sub>2</sub>CH<sub>3</sub>, <b>2-chloro-2-methylbutane</b>. 1-Chloro-2-methylbutane is the anti-Markovnikov product; a dichloride would need Cl<sub>2</sub>.",
    "why": [
     "",
@@ -22409,7 +22409,7 @@
   "choices": [
    "primary structure",
    "tertiary structure",
-   "the folded three-dimensional shape",
+   "quaternary structure (if the subunits are joined by disulfides)",
    "the cross-links between cysteine side chains"
   ],
   "answer": "primary structure",
@@ -22418,7 +22418,7 @@
   "why": [
    "",
    "Disulfide bonds help hold tertiary structure, so breaking them does change it. Look for the level held only by peptide bonds.",
-   "The folded 3-D shape depends partly on disulfide bonds, so breaking them changes it.",
+   "Disulfides between separate chains help hold quaternary structure, so cutting them can change it. Look for the level held only by peptide bonds.",
    "The cross-links between cysteine side chains are the disulfide bonds themselves, so the reducing agent removes them."
   ],
   "html": {
@@ -22426,7 +22426,7 @@
    "choices": [
     "primary structure",
     "tertiary structure",
-    "the folded three-dimensional shape",
+    "quaternary structure (if the subunits are joined by disulfides)",
     "the cross-links between cysteine side chains"
    ],
    "hint": "For each level of structure, ask what holds it together. Which level would still be the same if every –S–S– link were cut?",
@@ -22434,7 +22434,7 @@
    "why": [
     null,
     "Disulfide bonds help hold tertiary structure, so breaking them does change it. Look for the level held only by peptide bonds.",
-    "The folded 3-D shape depends partly on disulfide bonds, so breaking them changes it.",
+    "Disulfides between separate chains help hold quaternary structure, so cutting them can change it. Look for the level held only by peptide bonds.",
     "The cross-links between cysteine side chains are the disulfide bonds themselves, so the reducing agent removes them."
    ]
   },
@@ -58013,7 +58013,7 @@
   ],
   "answer": "a is a 3° amine; b is part of an amide",
   "hint": "An N bonded to a C=O carbon belongs to an amide, not an amine. For the other N, count the attached carbons.",
-  "explain": "N a is bonded to three carbons (two ethyls and a CH₂): a 3° amine. N b is bonded to the C=O carbon, so it is part of an amide. Calling b a 2° amine counts its two carbons but misses the C=O, which makes it an amide (much less basic).",
+  "explain": "N a is bonded to three carbons (two ethyls and a CH₂): a 3° amine. N b is bonded to the C=O carbon, so it is part of an amide. Calling b a 2° amine counts its two carbons but misses the C=O, which makes it an amide (amides are not basic).",
   "why": [
    "",
    "N b is bonded to a C=O carbon. An N attached to a carbonyl carbon belongs to an amide, not an amine.",
@@ -58029,7 +58029,7 @@
     "a is part of an amide; b is a 1° amine"
    ],
    "hint": "An N bonded to a C=O carbon belongs to an amide, not an amine. For the other N, count the attached carbons.",
-   "explain": "N <b>a</b> is bonded to three carbons (two ethyls and a CH<sub>2</sub>): a 3° amine. N <b>b</b> is bonded to the C=O carbon, so it is part of an <b>amide</b>. Calling b a 2° amine counts its two carbons but misses the C=O, which makes it an amide (much less basic).",
+   "explain": "N <b>a</b> is bonded to three carbons (two ethyls and a CH<sub>2</sub>): a 3° amine. N <b>b</b> is bonded to the C=O carbon, so it is part of an <b>amide</b>. Calling b a 2° amine counts its two carbons but misses the C=O, which makes it an amide (amides are not basic).",
    "why": [
     "",
     "N b is bonded to a C=O carbon. An N attached to a carbonyl carbon belongs to an amide, not an amine.",
@@ -78397,7 +78397,7 @@
   ],
   "answer": "1",
   "hint": "Ignore carbons with double bonds (C=O, ring C=C) and CH₂ groups. What is left?",
-  "explain": "Only the ring carbon bonded to H, the N of the other ring system, a C=O carbon and a CH₂ has four different groups: 1 chiral carbon. All the C=O and benzene carbons have double bonds, and the two CH₂ carbons have two H atoms each. Even one chiral carbon is enough to give two mirror-image forms.",
+  "explain": "Only the ring carbon bonded to H, the N of the other ring system, a C=O carbon and a CH₂ has four different groups: 1 chiral carbon. All the C=O and benzene carbons have double bonds, and the two CH₂ carbons have two H atoms each. Even one chiral carbon is enough to give two mirror-image forms. (In the body the two forms interconvert, so even the pure \"safe\" form is not safe.)",
   "why": [
    "",
    "Look again at the ring carbon bonded to H, the nitrogen of the other ring system, a C=O carbon and a CH₂. Are those four groups all different?",
@@ -78413,7 +78413,7 @@
     "3"
    ],
    "hint": "Ignore carbons with double bonds (C=O, ring C=C) and CH<sub>2</sub> groups. What is left?",
-   "explain": "Only the ring carbon bonded to H, the N of the other ring system, a C=O carbon and a CH<sub>2</sub> has four different groups: <b>1</b> chiral carbon. All the C=O and benzene carbons have double bonds, and the two CH<sub>2</sub> carbons have two H atoms each. Even one chiral carbon is enough to give two mirror-image forms.",
+   "explain": "Only the ring carbon bonded to H, the N of the other ring system, a C=O carbon and a CH<sub>2</sub> has four different groups: <b>1</b> chiral carbon. All the C=O and benzene carbons have double bonds, and the two CH<sub>2</sub> carbons have two H atoms each. Even one chiral carbon is enough to give two mirror-image forms. (In the body the two forms interconvert, so even the pure \"safe\" form is not safe.)",
    "why": [
     "",
     "Look again at the ring carbon bonded to H, the nitrogen of the other ring system, a C=O carbon and a CH<sub>2</sub>. Are those four groups all different?",
@@ -81304,7 +81304,7 @@
   ],
   "answer": "§A",
   "hint": "Work backward: the Cl sits on a carbon that was part of the C=C, and by Markovnikov's rule it was the C=C carbon with fewer H atoms.",
-  "explain": "In 1-ethylcyclohexene the ring carbon holding the ethyl group has no H, so H adds to its neighbor and Cl adds to the ethyl-bearing carbon, giving the product shown. In 3- and 4-ethylcyclohexene the C=C carbons have no ethyl group, so the Cl cannot end up on the ethyl-bearing carbon. Vinylcyclohexane puts Cl on the side chain: 1-chloro-1-cyclohexylethane.",
+  "explain": "In 1-ethylcyclohexene the ring carbon holding the ethyl group has no H, so H adds to its neighbor and Cl adds to the ethyl-bearing carbon, giving the product shown. In 3- and 4-ethylcyclohexene the C=C carbons have no ethyl group, so the Cl cannot end up on the ethyl-bearing carbon. Vinylcyclohexane puts Cl on the side chain by Markovnikov's rule, giving (1-chloroethyl)cyclohexane.",
   "why": [
    "",
    "In 3-ethylcyclohexene the C=C carbons do not carry the ethyl group. HCl adds only to the C=C carbons, so the Cl could not land on the ethyl-bearing carbon.",
@@ -81320,7 +81320,7 @@
     "§D"
    ],
    "hint": "Work backward: the Cl sits on a carbon that was part of the C=C, and by Markovnikov's rule it was the C=C carbon with fewer H atoms.",
-   "explain": "In <b>1-ethylcyclohexene</b> the ring carbon holding the ethyl group has no H, so H adds to its neighbor and Cl adds to the ethyl-bearing carbon, giving the product shown. In 3- and 4-ethylcyclohexene the C=C carbons have no ethyl group, so the Cl cannot end up on the ethyl-bearing carbon. Vinylcyclohexane puts Cl on the side chain: 1-chloro-1-cyclohexylethane.",
+   "explain": "In <b>1-ethylcyclohexene</b> the ring carbon holding the ethyl group has no H, so H adds to its neighbor and Cl adds to the ethyl-bearing carbon, giving the product shown. In 3- and 4-ethylcyclohexene the C=C carbons have no ethyl group, so the Cl cannot end up on the ethyl-bearing carbon. Vinylcyclohexane puts Cl on the side chain by Markovnikov's rule, giving (1-chloroethyl)cyclohexane.",
    "why": [
     "",
     "In 3-ethylcyclohexene the C=C carbons do not carry the ethyl group. HCl adds only to the C=C carbons, so the Cl could not land on the ethyl-bearing carbon.",
@@ -82373,7 +82373,7 @@
   ],
   "answer": "§A",
   "hint": "Only the C=C outside the ring reacts. Apply Markovnikov's rule to its two carbons.",
-  "explain": "The CH₂ end of the C=C has more H, so it gets the H and Br goes to the carbon attached to the ring: 1-bromo-1-phenylethane. Br on the CH₂ end is the anti-Markovnikov product. The benzene ring does not add HBr, and putting Br on the ring would need Br₂ with FeBr₃. Two Br atoms would need Br₂.",
+  "explain": "The CH₂ end of the C=C has more H, so it gets the H and Br goes to the carbon attached to the ring: (1-bromoethyl)benzene. Br on the CH₂ end is the anti-Markovnikov product. The benzene ring does not add HBr, and putting Br on the ring would need Br₂ with FeBr₃. Two Br atoms would need Br₂.",
   "why": [
    "",
    "This puts Br on the CH₂ end: the anti-Markovnikov product. The CH₂ carbon has more H, so it receives the H.",
@@ -82389,7 +82389,7 @@
     "§D"
    ],
    "hint": "Only the C=C outside the ring reacts. Apply Markovnikov's rule to its two carbons.",
-   "explain": "The CH<sub>2</sub> end of the C=C has more H, so it gets the H and Br goes to the carbon attached to the ring: <b>1-bromo-1-phenylethane</b>. Br on the CH<sub>2</sub> end is the anti-Markovnikov product. The benzene ring does not add HBr, and putting Br on the ring would need Br<sub>2</sub> with FeBr<sub>3</sub>. Two Br atoms would need Br<sub>2</sub>.",
+   "explain": "The CH<sub>2</sub> end of the C=C has more H, so it gets the H and Br goes to the carbon attached to the ring: <b>(1-bromoethyl)benzene</b>. Br on the CH<sub>2</sub> end is the anti-Markovnikov product. The benzene ring does not add HBr, and putting Br on the ring would need Br<sub>2</sub> with FeBr<sub>3</sub>. Two Br atoms would need Br<sub>2</sub>.",
    "why": [
     "",
     "This puts Br on the CH<sub>2</sub> end: the anti-Markovnikov product. The CH<sub>2</sub> carbon has more H, so it receives the H.",
@@ -92153,7 +92153,7 @@
      ]
     },
     {
-     "arrow": "H<sub>2</sub>, Ni"
+     "arrow": "[H]"
     }
    ],
    "cs": [
@@ -92670,7 +92670,7 @@
      ]
     },
     {
-     "arrow": "H<sub>2</sub>, Ni"
+     "arrow": "[H]"
     }
    ],
    "cs": [
@@ -97869,7 +97869,7 @@
      ]
     },
     {
-     "arrow": "H<sub>2</sub>, Ni"
+     "arrow": "[H]"
     }
    ],
    "cs": [
@@ -122856,232 +122856,442 @@
      "a": [
       [
        "C",
-       12.229,
-       -2.17,
+       0,
+       1,
        0,
        0
       ],
       [
        "C",
-       11.028,
-       -1.271,
+       0,
+       0,
        0,
        0
       ],
       [
        "C",
-       11.206,
-       0.218,
        0,
-       0
-      ],
-      [
-       "C",
-       10.005,
-       1.117,
-       0,
-       0
-      ],
-      [
-       "C",
-       8.626,
-       0.526,
-       0,
-       0
-      ],
-      [
-       "C",
-       7.425,
-       1.425,
-       0,
-       0
-      ],
-      [
-       "C",
-       6.046,
-       0.834,
-       0,
-       0
-      ],
-      [
-       "C",
-       4.845,
-       1.733,
+       -1,
        0,
        0
       ],
       [
        "O",
-       5.023,
-       3.222,
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.866,
+       2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.732,
+       2,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.464,
+       2,
+       0,
+       0
+      ],
+      [
+       "C",
+       4.33,
+       2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       5.196,
+       2,
+       0,
+       0
+      ],
+      [
+       "C",
+       6.062,
+       2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       6.928,
+       2,
+       0,
+       0
+      ],
+      [
+       "C",
+       7.794,
+       2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       8.66,
+       2,
+       0,
+       0
+      ],
+      [
+       "C",
+       8.66,
+       1,
+       0,
+       0
+      ],
+      [
+       "C",
+       9.526,
+       0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       9.526,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       10.392,
+       -1,
+       0,
+       0
+      ],
+      [
+       "C",
+       10.392,
+       -2,
+       0,
+       0
+      ],
+      [
+       "C",
+       11.258,
+       -2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       11.258,
+       -3.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       12.124,
+       -4,
        0,
        0
       ],
       [
        "O",
-       3.467,
-       1.142,
-       0,
-       0
-      ],
-      [
-       "C",
-       2.266,
-       2.041,
-       0,
-       0
-      ],
-      [
-       "C",
-       0.887,
-       1.451,
-       0,
-       0
-      ],
-      [
-       "C",
-       -0.314,
-       2.349,
+       0.866,
+       3.5,
        0,
        0
       ],
       [
        "O",
-       -1.693,
-       1.759,
+       -0.866,
+       -0.5,
        0,
        0
       ],
       [
        "C",
-       -2.894,
-       2.657,
+       -1.732,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -2.598,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -3.464,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -4.33,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -5.196,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -6.062,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -6.928,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -7.794,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -8.66,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -9.526,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -9.526,
+       -1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -10.392,
+       -2,
+       0,
+       0
+      ],
+      [
+       "C",
+       -10.392,
+       -3,
+       0,
+       0
+      ],
+      [
+       "C",
+       -11.258,
+       -3.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -11.258,
+       -4.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -12.124,
+       -5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -12.124,
+       -6,
+       0,
+       0
+      ],
+      [
+       "C",
+       -12.99,
+       -6.5,
        0,
        0
       ],
       [
        "O",
-       -2.716,
-       4.147,
-       0,
-       0
-      ],
-      [
-       "C",
-       -4.273,
-       2.067,
-       0,
-       0
-      ],
-      [
-       "C",
-       -5.474,
-       2.965,
-       0,
-       0
-      ],
-      [
-       "C",
-       -6.852,
-       2.375,
-       0,
-       0
-      ],
-      [
-       "C",
-       -8.053,
-       3.274,
-       0,
-       0
-      ],
-      [
-       "C",
-       -9.432,
-       2.683,
-       0,
-       0
-      ],
-      [
-       "C",
-       -9.61,
-       1.194,
-       0,
-       0
-      ],
-      [
-       "C",
-       -10.989,
-       0.603,
+       -1.732,
+       1,
        0,
        0
       ],
       [
        "O",
-       0.709,
-       -0.039,
+       0,
+       -2,
        0,
        0
       ],
       [
        "C",
-       -0.67,
-       -0.63,
+       0.866,
+       -2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.866,
+       -3.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.732,
+       -4,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.732,
+       -5,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -5.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -6.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.464,
+       -7,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.464,
+       -8,
+       0,
+       0
+      ],
+      [
+       "C",
+       4.33,
+       -8.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       4.33,
+       -9.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.464,
+       -10,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.464,
+       -11,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -11.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -12.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.732,
+       -13,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.732,
+       -14,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.866,
+       -14.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.866,
+       -15.5,
        0,
        0
       ],
       [
        "O",
-       -1.871,
-       0.269,
-       0,
-       0
-      ],
-      [
-       "C",
-       -0.848,
-       -2.119,
-       0,
-       0
-      ],
-      [
-       "C",
-       -2.227,
-       -2.71,
-       0,
-       0
-      ],
-      [
-       "C",
-       -2.404,
-       -4.199,
-       0,
-       0
-      ],
-      [
-       "C",
-       -3.783,
-       -4.79,
-       0,
-       0
-      ],
-      [
-       "C",
-       -3.961,
-       -6.279,
-       0,
-       0
-      ],
-      [
-       "C",
-       -2.76,
-       -7.178,
-       0,
-       0
-      ],
-      [
-       "C",
-       -2.938,
-       -8.667,
+       1.732,
+       -2,
        0,
        0
       ]
@@ -123098,9 +123308,9 @@
        1
       ],
       [
-       2,
+       0,
        3,
-       2
+       1
       ],
       [
        3,
@@ -123125,10 +123335,10 @@
       [
        7,
        8,
-       2
+       1
       ],
       [
-       7,
+       8,
        9,
        1
       ],
@@ -123150,7 +123360,7 @@
       [
        12,
        13,
-       1
+       2
       ],
       [
        13,
@@ -123160,10 +123370,10 @@
       [
        14,
        15,
-       2
+       1
       ],
       [
-       14,
+       15,
        16,
        1
       ],
@@ -123185,7 +123395,7 @@
       [
        19,
        20,
-       2
+       1
       ],
       [
        20,
@@ -123193,12 +123403,12 @@
        1
       ],
       [
-       21,
+       4,
        22,
-       1
+       2
       ],
       [
-       11,
+       1,
        23,
        1
       ],
@@ -123210,10 +123420,10 @@
       [
        24,
        25,
-       2
+       1
       ],
       [
-       24,
+       25,
        26,
        1
       ],
@@ -123235,7 +123445,7 @@
       [
        29,
        30,
-       2
+       1
       ],
       [
        30,
@@ -123246,6 +123456,156 @@
        31,
        32,
        1
+      ],
+      [
+       32,
+       33,
+       2
+      ],
+      [
+       33,
+       34,
+       1
+      ],
+      [
+       34,
+       35,
+       1
+      ],
+      [
+       35,
+       36,
+       1
+      ],
+      [
+       36,
+       37,
+       1
+      ],
+      [
+       37,
+       38,
+       1
+      ],
+      [
+       38,
+       39,
+       1
+      ],
+      [
+       39,
+       40,
+       1
+      ],
+      [
+       40,
+       41,
+       1
+      ],
+      [
+       24,
+       42,
+       2
+      ],
+      [
+       2,
+       43,
+       1
+      ],
+      [
+       43,
+       44,
+       1
+      ],
+      [
+       44,
+       45,
+       1
+      ],
+      [
+       45,
+       46,
+       1
+      ],
+      [
+       46,
+       47,
+       1
+      ],
+      [
+       47,
+       48,
+       1
+      ],
+      [
+       48,
+       49,
+       1
+      ],
+      [
+       49,
+       50,
+       1
+      ],
+      [
+       50,
+       51,
+       1
+      ],
+      [
+       51,
+       52,
+       1
+      ],
+      [
+       52,
+       53,
+       2
+      ],
+      [
+       53,
+       54,
+       1
+      ],
+      [
+       54,
+       55,
+       1
+      ],
+      [
+       55,
+       56,
+       1
+      ],
+      [
+       56,
+       57,
+       1
+      ],
+      [
+       57,
+       58,
+       1
+      ],
+      [
+       58,
+       59,
+       1
+      ],
+      [
+       59,
+       60,
+       1
+      ],
+      [
+       60,
+       61,
+       1
+      ],
+      [
+       44,
+       62,
+       2
       ]
      ]
     }
@@ -137490,7 +137850,7 @@
   ],
   "answer": "1 = pepsin (stomach), 3 = trypsin (small intestine)",
   "hint": "Match each optimum pH to the pH of the organ where the enzyme works: stomach acid is near pH 2; the small intestine is slightly basic.",
-  "explain": "Curve 1 peaks near pH 2, the pH of stomach acid, so it is pepsin; curve 3 peaks near pH 8, the slightly basic small intestine, so it is trypsin. Curve 2 (optimum near pH 7) fits salivary amylase. Reversing 1 and 3 is the common slip: trypsin is destroyed, not activated, by stomach acid.",
+  "explain": "Curve 1 peaks near pH 2, the pH of stomach acid, so it is pepsin; curve 3 peaks near pH 8, the slightly basic small intestine, so it is trypsin. Curve 2 (optimum near pH 7) fits salivary amylase. Reversing 1 and 3 is the common slip: trypsin works in the slightly basic small intestine and is nearly inactive at stomach pH.",
   "why": [
    "",
    "This reverses the two. Curve 1 peaks near pH 2; ask which enzyme works in stomach acid.",
@@ -137506,7 +137866,7 @@
     "3 = pepsin (stomach), 2 = trypsin (small intestine)"
    ],
    "hint": "Match each optimum pH to the pH of the organ where the enzyme works: stomach acid is near pH 2; the small intestine is slightly basic.",
-   "explain": "Curve 1 peaks near pH 2, the pH of stomach acid, so it is <b>pepsin</b>; curve 3 peaks near pH 8, the slightly basic small intestine, so it is <b>trypsin</b>. Curve 2 (optimum near pH 7) fits salivary amylase. Reversing 1 and 3 is the common slip: trypsin is destroyed, not activated, by stomach acid.",
+   "explain": "Curve 1 peaks near pH 2, the pH of stomach acid, so it is <b>pepsin</b>; curve 3 peaks near pH 8, the slightly basic small intestine, so it is <b>trypsin</b>. Curve 2 (optimum near pH 7) fits salivary amylase. Reversing 1 and 3 is the common slip: trypsin works in the slightly basic small intestine and is nearly inactive at stomach pH.",
    "why": [
     "",
     "This reverses the two. Curve 1 peaks near pH 2; ask which enzyme works in stomach acid.",
@@ -141346,7 +141706,7 @@
    "Mg²⁺ and biotin"
   ],
   "answer": "NAD⁺ and biotin",
-  "hint": "Cofactors can be metal ions or small organic molecules. Only the organic ones (coenzymes) come from vitamins.",
+  "hint": "In this course a cofactor is an inorganic metal ion and a coenzyme is a small organic molecule. Only coenzymes are made from vitamins.",
   "explain": "NAD⁺ (from niacin) and biotin (vitamin B₇) are small organic molecules, so they are coenzymes derived from vitamins. Zn²⁺ and Mg²⁺ are inorganic metal-ion cofactors that come from minerals in the diet, not vitamins.",
   "why": [
    "",
@@ -141362,7 +141722,7 @@
     "Zn<sup>2+</sup> and NAD<sup>+</sup>",
     "Mg<sup>2+</sup> and biotin"
    ],
-   "hint": "Cofactors can be metal ions or small organic molecules. Only the organic ones (coenzymes) come from vitamins.",
+   "hint": "In this course a cofactor is an inorganic metal ion and a coenzyme is a small organic molecule. Only coenzymes are made from vitamins.",
    "explain": "<b>NAD<sup>+</sup></b> (from niacin) and <b>biotin</b> (vitamin B<sub>7</sub>) are small organic molecules, so they are coenzymes derived from vitamins. Zn<sup>2+</sup> and Mg<sup>2+</sup> are inorganic metal-ion cofactors that come from minerals in the diet, not vitamins.",
    "why": [
     "",
@@ -146626,260 +146986,442 @@
      "a": [
       [
        "C",
-       5.755,
-       -3.437,
+       0,
+       1,
        0,
        0
       ],
       [
        "C",
-       4.889,
-       -3.936,
+       0,
+       0,
        0,
        0
       ],
       [
        "C",
-       4.023,
-       -3.436,
        0,
-       0
-      ],
-      [
-       "C",
-       3.157,
-       -3.935,
-       0,
-       0
-      ],
-      [
-       "C",
-       2.291,
-       -3.434,
-       0,
-       0
-      ],
-      [
-       "C",
-       1.425,
-       -3.934,
-       0,
-       0
-      ],
-      [
-       "C",
-       0.559,
-       -3.433,
-       0,
-       0
-      ],
-      [
-       "C",
-       0.56,
-       -2.433,
-       0,
-       0
-      ],
-      [
-       "C",
-       -0.306,
-       -1.932,
+       -1,
        0,
        0
       ],
       [
        "O",
-       -1.172,
-       -2.432,
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.866,
+       2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.732,
+       2,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.464,
+       2,
+       0,
+       0
+      ],
+      [
+       "C",
+       4.33,
+       2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       5.196,
+       2,
+       0,
+       0
+      ],
+      [
+       "C",
+       6.062,
+       2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       6.928,
+       2,
+       0,
+       0
+      ],
+      [
+       "C",
+       7.794,
+       2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       8.66,
+       2,
+       0,
+       0
+      ],
+      [
+       "C",
+       8.66,
+       1,
+       0,
+       0
+      ],
+      [
+       "C",
+       9.526,
+       0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       9.526,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       8.66,
+       -1,
+       0,
+       0
+      ],
+      [
+       "C",
+       8.66,
+       -2,
+       0,
+       0
+      ],
+      [
+       "C",
+       7.794,
+       -2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       7.794,
+       -3.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       6.928,
+       -4,
        0,
        0
       ],
       [
        "O",
-       -0.305,
-       -0.932,
-       0,
-       0
-      ],
-      [
-       "C",
-       -1.171,
-       -0.432,
-       0,
-       0
-      ],
-      [
-       "C",
-       -1.17,
-       0.568,
-       0,
-       0
-      ],
-      [
-       "C",
-       -0.303,
-       1.068,
+       0.866,
+       3.5,
        0,
        0
       ],
       [
        "O",
-       0.562,
-       0.567,
+       -0.866,
+       -0.5,
        0,
        0
       ],
       [
        "C",
-       1.429,
-       1.066,
+       -1.732,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -2.598,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -3.464,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -4.33,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -5.196,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -6.062,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -6.928,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -7.794,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -8.66,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -9.526,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -10.392,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -11.258,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -12.124,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -12.99,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -13.856,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -14.722,
+       -0.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -15.588,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -16.454,
+       -0.5,
        0,
        0
       ],
       [
        "O",
-       1.429,
-       2.066,
-       0,
-       0
-      ],
-      [
-       "C",
-       2.294,
-       0.566,
-       0,
-       0
-      ],
-      [
-       "C",
-       3.161,
-       1.065,
-       0,
-       0
-      ],
-      [
-       "C",
-       4.026,
-       0.564,
-       0,
-       0
-      ],
-      [
-       "C",
-       4.893,
-       1.064,
-       0,
-       0
-      ],
-      [
-       "C",
-       4.893,
-       2.064,
-       0,
-       0
-      ],
-      [
-       "C",
-       5.76,
-       2.563,
-       0,
-       0
-      ],
-      [
-       "C",
-       5.761,
-       3.563,
-       0,
-       0
-      ],
-      [
-       "C",
-       4.895,
-       4.064,
-       0,
-       0
-      ],
-      [
-       "C",
-       4.896,
-       5.064,
+       -1.732,
+       1,
        0,
        0
       ],
       [
        "O",
-       -2.035,
-       1.069,
+       0,
+       -2,
        0,
        0
       ],
       [
        "C",
-       -2.902,
-       0.57,
+       0.866,
+       -2.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.866,
+       -3.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.732,
+       -4,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.732,
+       -5,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -5.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -6.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.464,
+       -7,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.464,
+       -8,
+       0,
+       0
+      ],
+      [
+       "C",
+       4.33,
+       -8.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       4.33,
+       -9.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.464,
+       -10,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.464,
+       -11,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -11.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -12.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.732,
+       -13,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.732,
+       -14,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.866,
+       -14.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.866,
+       -15.5,
        0,
        0
       ],
       [
        "O",
-       -2.903,
-       -0.43,
-       0,
-       0
-      ],
-      [
-       "C",
-       -3.767,
-       1.07,
-       0,
-       0
-      ],
-      [
-       "C",
-       -4.634,
-       0.571,
-       0,
-       0
-      ],
-      [
-       "C",
-       -5.499,
-       1.072,
-       0,
-       0
-      ],
-      [
-       "C",
-       -6.366,
-       0.573,
-       0,
-       0
-      ],
-      [
-       "C",
-       -7.231,
-       1.073,
-       0,
-       0
-      ],
-      [
-       "C",
-       -8.098,
-       0.574,
-       0,
-       0
-      ],
-      [
-       "C",
-       -8.963,
-       1.075,
-       0,
-       0
-      ],
-      [
-       "C",
-       -9.83,
-       0.575,
+       1.732,
+       -2,
        0,
        0
       ]
@@ -146896,7 +147438,7 @@
        1
       ],
       [
-       2,
+       0,
        3,
        1
       ],
@@ -146913,7 +147455,7 @@
       [
        5,
        6,
-       2
+       1
       ],
       [
        6,
@@ -146928,10 +147470,10 @@
       [
        8,
        9,
-       2
+       1
       ],
       [
-       8,
+       9,
        10,
        1
       ],
@@ -146948,7 +147490,7 @@
       [
        12,
        13,
-       1
+       2
       ],
       [
        13,
@@ -146966,7 +147508,7 @@
        2
       ],
       [
-       15,
+       16,
        17,
        1
       ],
@@ -146983,22 +147525,22 @@
       [
        19,
        20,
+       1
+      ],
+      [
+       20,
+       21,
+       1
+      ],
+      [
+       4,
+       22,
        2
       ],
       [
-       20,
-       21,
-       1
-      ],
-      [
-       21,
-       22,
-       1
-      ],
-      [
-       22,
+       1,
        23,
-       2
+       1
       ],
       [
        23,
@@ -147011,7 +147553,7 @@
        1
       ],
       [
-       12,
+       25,
        26,
        1
       ],
@@ -147023,10 +147565,10 @@
       [
        27,
        28,
-       2
+       1
       ],
       [
-       27,
+       28,
        29,
        1
       ],
@@ -147064,6 +147606,136 @@
        35,
        36,
        1
+      ],
+      [
+       36,
+       37,
+       1
+      ],
+      [
+       37,
+       38,
+       1
+      ],
+      [
+       38,
+       39,
+       1
+      ],
+      [
+       39,
+       40,
+       1
+      ],
+      [
+       40,
+       41,
+       1
+      ],
+      [
+       24,
+       42,
+       2
+      ],
+      [
+       2,
+       43,
+       1
+      ],
+      [
+       43,
+       44,
+       1
+      ],
+      [
+       44,
+       45,
+       1
+      ],
+      [
+       45,
+       46,
+       1
+      ],
+      [
+       46,
+       47,
+       1
+      ],
+      [
+       47,
+       48,
+       1
+      ],
+      [
+       48,
+       49,
+       1
+      ],
+      [
+       49,
+       50,
+       1
+      ],
+      [
+       50,
+       51,
+       1
+      ],
+      [
+       51,
+       52,
+       1
+      ],
+      [
+       52,
+       53,
+       2
+      ],
+      [
+       53,
+       54,
+       1
+      ],
+      [
+       54,
+       55,
+       1
+      ],
+      [
+       55,
+       56,
+       1
+      ],
+      [
+       56,
+       57,
+       1
+      ],
+      [
+       57,
+       58,
+       1
+      ],
+      [
+       58,
+       59,
+       1
+      ],
+      [
+       59,
+       60,
+       1
+      ],
+      [
+       60,
+       61,
+       1
+      ],
+      [
+       44,
+       62,
+       2
       ]
      ]
     }
@@ -147099,7 +147771,7 @@
   ],
   "answer": "c",
   "hint": "Phospholipids have a polar head (phosphate and charged group) and two nonpolar hydrocarbon tails. Which label is on a tail?",
-  "explain": "Position c is the end of a long hydrocarbon tail: nonpolar, so it points into the interior of the bilayer, away from water. Positions a (the choline group with its charged N⁺) and d (the charged phosphate) form the polar head that faces water; b is the glycerol backbone that joins head and tails.",
+  "explain": "Position c is the end of a hydrocarbon tail: nonpolar, so it points into the interior of the bilayer, away from water. Positions a (the choline group with its charged N⁺) and d (the charged phosphate) form the polar head that faces water; b is the glycerol backbone that joins head and tails.",
   "why": [
    "",
    "Position a is on the choline group next to the charged N⁺. It is part of the polar head that faces water.",
@@ -147115,7 +147787,7 @@
     "d"
    ],
    "hint": "Phospholipids have a polar head (phosphate and charged group) and two nonpolar hydrocarbon tails. Which label is on a tail?",
-   "explain": "Position <b>c</b> is the end of a long hydrocarbon tail: nonpolar, so it points into the <b>interior of the bilayer</b>, away from water. Positions a (the choline group with its charged N<sup>+</sup>) and d (the charged phosphate) form the polar head that faces water; b is the glycerol backbone that joins head and tails.",
+   "explain": "Position <b>c</b> is the end of a hydrocarbon tail: nonpolar, so it points into the <b>interior of the bilayer</b>, away from water. Positions a (the choline group with its charged N<sup>+</sup>) and d (the charged phosphate) form the polar head that faces water; b is the glycerol backbone that joins head and tails.",
    "why": [
     "",
     "Position a is on the choline group next to the charged N<sup>+</sup>. It is part of the polar head that faces water.",
@@ -160016,7 +160688,7 @@
    "",
    "An aldehyde needs an H on the C=O carbon, but here the C=O is inside the ring, between two carbons. The N also has two carbons on it, not one.",
    "An amide needs N bonded directly to the C=O carbon. Here the N is on a neighboring ring carbon, not on the C=O carbon.",
-   "An ester needs an O next to the C=O, and an alcohol needs an –OH. The drawing has neither; Cl and O are the only non-carbon atoms besides N."
+   "An ester needs an O next to the C=O, and an alcohol needs an –OH. The drawing has neither: besides C, H and N, its only atoms are the O of the C=O and one Cl."
   ],
   "html": {
    "prompt": "Veterinarians and emergency physicians use ketamine, drawn here, as an anesthetic. Ignoring the benzene ring, what three functional groups does the drawing contain?",
@@ -160032,7 +160704,7 @@
     "",
     "An aldehyde needs an H on the C=O carbon, but here the C=O is inside the ring, between two carbons. The N also has two carbons on it, not one.",
     "An amide needs N bonded directly to the C=O carbon. Here the N is on a neighboring ring carbon, not on the C=O carbon.",
-    "An ester needs an O next to the C=O, and an alcohol needs an –OH. The drawing has neither; Cl and O are the only non-carbon atoms besides N."
+    "An ester needs an O next to the C=O, and an alcohol needs an –OH. The drawing has neither: besides C, H and N, its only atoms are the O of the C=O and one Cl."
    ]
   },
   "data": {
@@ -161051,7 +161723,7 @@
   ],
   "answer": "2-methyl-3-pentanol",
   "hint": "Pick the longest chain that includes the OH carbon, then number from the end that gives the OH the lower number.",
-  "explain": "The longest chain through the OH carbon has five carbons; numbering from the right puts the OH on C3 and the methyl on C2: 2-methyl-3-pentanol. Numbering from the other end gives 4-methyl-3-pentanol (same OH locant, but the substituent gets the higher number, so it is wrong). 3-Ethyl-2-butanol uses a shorter chain, and \"hexanol\" counts six carbons that are not there.",
+  "explain": "The longest chain through the OH carbon has five carbons; numbering from the end nearer the branch puts the OH on C3 and the methyl on C2: 2-methyl-3-pentanol. Numbering from the other end gives 4-methyl-3-pentanol (same OH locant, but the substituent gets the higher number, so it is wrong). 3-Ethyl-2-butanol uses a shorter chain, and \"hexanol\" counts six carbons that are not there.",
   "why": [
    "",
    "This numbers from the wrong end. The –OH gets C3 either way, so the tie is broken by giving the methyl the lower number.",
@@ -161067,7 +161739,7 @@
     "2-methyl-3-hexanol"
    ],
    "hint": "Pick the longest chain that includes the OH carbon, then number from the end that gives the OH the lower number.",
-   "explain": "The longest chain through the OH carbon has <b>five</b> carbons; numbering from the right puts the OH on C3 and the methyl on C2: <b>2-methyl-3-pentanol</b>. Numbering from the other end gives 4-methyl-3-pentanol (same OH locant, but the substituent gets the higher number, so it is wrong). 3-Ethyl-2-butanol uses a shorter chain, and \"hexanol\" counts six carbons that are not there.",
+   "explain": "The longest chain through the OH carbon has <b>five</b> carbons; numbering from the end nearer the branch puts the OH on C3 and the methyl on C2: <b>2-methyl-3-pentanol</b>. Numbering from the other end gives 4-methyl-3-pentanol (same OH locant, but the substituent gets the higher number, so it is wrong). 3-Ethyl-2-butanol uses a shorter chain, and \"hexanol\" counts six carbons that are not there.",
    "why": [
     "",
     "This numbers from the wrong end. The –OH gets C3 either way, so the tie is broken by giving the methyl the lower number.",
@@ -172044,12 +172716,12 @@
   ],
   "answer": "III",
   "hint": "Check each row against what you know: sugar, bases, number of strands and where each is found.",
-  "explain": "Row III is wrong: RNA contains uracil in place of thymine, so RNA has A, G, C and U, while DNA has A, G, C and T. The other rows are correct: DNA has deoxyribose and RNA has ribose (I), DNA is a double helix and RNA is mostly single-stranded (II), and DNA stays in the nucleus while mRNA travels to ribosomes in the cytoplasm (IV).",
+  "explain": "Row III is wrong: RNA contains uracil in place of thymine, so RNA has A, G, C and U, while DNA has A, G, C and T. The other rows are correct: DNA has deoxyribose and RNA has ribose (I), DNA is a double helix and RNA is mostly single-stranded (II), and DNA stays mainly in the nucleus while mRNA travels to ribosomes in the cytoplasm (IV).",
   "why": [
    "",
    "Row I is correct: DNA contains deoxyribose and RNA contains ribose.",
    "Row II is correct: DNA is a double helix, and RNA is mostly single-stranded.",
-   "Row IV is correct: DNA stays in the nucleus, and RNA is found in both the nucleus and cytoplasm."
+   "Row IV is correct: DNA stays mainly in the nucleus, and RNA is found in both the nucleus and cytoplasm."
   ],
   "html": {
    "prompt": "A student made the comparison chart of DNA and RNA shown. One row contains an <b>error</b>. Which one?",
@@ -172060,12 +172732,12 @@
     "IV"
    ],
    "hint": "Check each row against what you know: sugar, bases, number of strands and where each is found.",
-   "explain": "Row <b>III</b> is wrong: RNA contains uracil in place of thymine, so RNA has A, G, C and U, while DNA has A, G, C and T. The other rows are correct: DNA has deoxyribose and RNA has ribose (I), DNA is a double helix and RNA is mostly single-stranded (II), and DNA stays in the nucleus while mRNA travels to ribosomes in the cytoplasm (IV).",
+   "explain": "Row <b>III</b> is wrong: RNA contains uracil in place of thymine, so RNA has A, G, C and U, while DNA has A, G, C and T. The other rows are correct: DNA has deoxyribose and RNA has ribose (I), DNA is a double helix and RNA is mostly single-stranded (II), and DNA stays mainly in the nucleus while mRNA travels to ribosomes in the cytoplasm (IV).",
    "why": [
     "",
     "Row I is correct: DNA contains deoxyribose and RNA contains ribose.",
     "Row II is correct: DNA is a double helix, and RNA is mostly single-stranded.",
-    "Row IV is correct: DNA stays in the nucleus, and RNA is found in both the nucleus and cytoplasm."
+    "Row IV is correct: DNA stays mainly in the nucleus, and RNA is found in both the nucleus and cytoplasm."
    ]
   },
   "data": {
@@ -172095,7 +172767,7 @@
       ],
       [
        "IV. Location",
-       "nucleus",
+       "mainly the nucleus",
        "nucleus, cytoplasm"
       ]
      ]
@@ -173075,7 +173747,7 @@
   }
  },
  {
-  "id": "finalexam-9081e392",
+  "id": "finalexam-a6437a64",
   "skill": "finalexam.3b.metabolism",
   "courses": [
    "3B"
@@ -173092,7 +173764,7 @@
   "type": "finalboss-mc",
   "difficulty": 2,
   "calc": false,
-  "prompt": "Liver cells attach a phosphate group to glycerol, as drawn, before building triacylglycerols. Which coenzyme change goes along with this phosphorylation?",
+  "prompt": "Liver cells attach a phosphate group to glycerol, as drawn, so the glycerol released from fat can feed gluconeogenesis. Which coenzyme change goes along with this phosphorylation?",
   "choices": [
    "ATP → ADP",
    "ADP → ATP",
@@ -173101,7 +173773,7 @@
   ],
   "answer": "ATP → ADP",
   "hint": "A phosphate group was added to the molecule. Where does a cell get a phosphate group it can donate?",
-  "explain": "Adding a phosphate group to a molecule (phosphorylation) uses ATP as the phosphate donor, leaving ADP. \"ADP → ATP\" is the reverse: it describes a step that makes ATP by removing a phosphate from a substrate. No hydrogen is removed, so NAD⁺ and FAD are not involved.",
+  "explain": "Adding a phosphate group to a molecule (phosphorylation) uses ATP as the phosphate donor, leaving ADP. \"ADP → ATP\" is the reverse: it describes a step that makes ATP by removing a phosphate from a substrate. No hydrogen is removed, so NAD⁺ and FAD are not involved. (Fat cells lack this enzyme, glycerol kinase, so they make glycerol 3-phosphate from DHAP instead; see Section 15.2.)",
   "why": [
    "",
    "ADP → ATP happens when a phosphate is removed from a substrate. Here the glycerol gains a phosphate, so the donor loses one.",
@@ -173109,7 +173781,7 @@
    "FAD → FADH₂ goes with forming a C=C double bond. No hydrogen is removed here; a phosphate group is added."
   ],
   "html": {
-   "prompt": "Liver cells attach a phosphate group to glycerol, as drawn, before building triacylglycerols. Which coenzyme change goes along with this phosphorylation?",
+   "prompt": "Liver cells attach a phosphate group to glycerol, as drawn, so the glycerol released from fat can feed gluconeogenesis. Which coenzyme change goes along with this phosphorylation?",
    "choices": [
     "ATP → ADP",
     "ADP → ATP",
@@ -173117,7 +173789,7 @@
     "FAD → FADH<sub>2</sub>"
    ],
    "hint": "A phosphate group was added to the molecule. Where does a cell get a phosphate group it can donate?",
-   "explain": "Adding a phosphate group to a molecule (phosphorylation) uses <b>ATP</b> as the phosphate donor, leaving <b>ADP</b>. \"ADP → ATP\" is the reverse: it describes a step that makes ATP by removing a phosphate from a substrate. No hydrogen is removed, so NAD<sup>+</sup> and FAD are not involved.",
+   "explain": "Adding a phosphate group to a molecule (phosphorylation) uses <b>ATP</b> as the phosphate donor, leaving <b>ADP</b>. \"ADP → ATP\" is the reverse: it describes a step that makes ATP by removing a phosphate from a substrate. No hydrogen is removed, so NAD<sup>+</sup> and FAD are not involved. (Fat cells lack this enzyme, glycerol kinase, so they make glycerol 3-phosphate from DHAP instead; see Section 15.2.)",
    "why": [
     "",
     "ADP → ATP happens when a phosphate is removed from a substrate. Here the glycerol gains a phosphate, so the donor loses one.",
@@ -177112,7 +177784,7 @@
   }
  },
  {
-  "id": "finalexam-f19621d4",
+  "id": "finalexam-353987d5",
   "skill": "finalexam.3b.metabolism",
   "courses": [
    "3B"
@@ -177129,7 +177801,7 @@
   "type": "mc",
   "difficulty": 2,
   "calc": false,
-  "prompt": "Linoleic acid (18 carbons, two C=C bonds) and stearic acid (18 carbons, saturated) are both oxidized completely. Compared with stearic acid, β-oxidation of linoleic acid produces",
+  "prompt": "Linoleic acid (18 carbons, two C=C bonds) and stearic acid (18 carbons, saturated) are both oxidized completely. In this course, each C=C that is already present skips one FAD step of β-oxidation. Compared with stearic acid, β-oxidation of linoleic acid produces",
   "choices": [
    "two fewer FADH₂ but the same number of acetyl CoA (9)",
    "two fewer acetyl CoA and the same FADH₂",
@@ -177146,7 +177818,7 @@
    "The double bonds already present change the count of one reduced coenzyme, so the products are not identical."
   ],
   "html": {
-   "prompt": "Linoleic acid (18 carbons, two C=C bonds) and stearic acid (18 carbons, saturated) are both oxidized completely. Compared with stearic acid, β-oxidation of linoleic acid produces",
+   "prompt": "Linoleic acid (18 carbons, two C=C bonds) and stearic acid (18 carbons, saturated) are both oxidized completely. In this course, each C=C that is already present skips one FAD step of β-oxidation. Compared with stearic acid, β-oxidation of linoleic acid produces",
    "choices": [
     "two fewer FADH<sub>2</sub> but the same number of acetyl CoA (9)",
     "two fewer acetyl CoA and the same FADH<sub>2</sub>",
@@ -180117,7 +180789,7 @@
   }
  },
  {
-  "id": "finalexam-73765bc5",
+  "id": "finalexam-d0b1800c",
   "skill": "finalexam.3b.alcohols",
   "courses": [
    "3B"
@@ -180133,14 +180805,14 @@
   "calc": false,
   "prompt": "Ethanethiol, CH₃CH₂SH (62 g/mol), boils at 35 °C. Ethanol, CH₃CH₂OH (46 g/mol), boils at 78 °C. What is the best explanation?",
   "choices": [
-   "The S–H bond is barely polar, so thiol molecules cannot hydrogen bond with each other.",
+   "The S–H bond is barely polar, so thiol molecules form almost no hydrogen bonds with each other.",
    "Ethanethiol has the lower molar mass, so its dispersion forces are weaker.",
    "The S–H bond breaks more easily than the O–H bond when the liquid boils.",
    "Thiol molecules hydrogen bond more strongly than alcohols, which pushes them into the gas phase."
   ],
-  "answer": "The S–H bond is barely polar, so thiol molecules cannot hydrogen bond with each other.",
+  "answer": "The S–H bond is barely polar, so thiol molecules form almost no hydrogen bonds with each other.",
   "hint": "Boiling separates molecules from each other. Compare the strongest intermolecular force each compound can use.",
-  "explain": "Ethanol molecules hold on to each other with O–H···O hydrogen bonds. An S–H bond is barely polar, so thiols cannot hydrogen bond, and ethanethiol boils lower even though it is the heavier molecule.",
+  "explain": "Ethanol molecules hold on to each other with O–H···O hydrogen bonds. An S–H bond is barely polar, so thiols form almost no hydrogen bonds, and ethanethiol boils lower even though it is the heavier molecule.",
   "why": [
    "",
    "Check the molar masses: ethanethiol is the heavier one, 62 against 46 g/mol. Mass alone would predict the opposite order, so another force must explain it.",
@@ -180150,13 +180822,13 @@
   "html": {
    "prompt": "Ethanethiol, CH<sub>3</sub>CH<sub>2</sub>SH (62 g/mol), boils at 35 °C. Ethanol, CH<sub>3</sub>CH<sub>2</sub>OH (46 g/mol), boils at 78 °C. What is the best explanation?",
    "choices": [
-    "The S–H bond is barely polar, so thiol molecules cannot hydrogen bond with each other.",
+    "The S–H bond is barely polar, so thiol molecules form almost no hydrogen bonds with each other.",
     "Ethanethiol has the lower molar mass, so its dispersion forces are weaker.",
     "The S–H bond breaks more easily than the O–H bond when the liquid boils.",
     "Thiol molecules hydrogen bond more strongly than alcohols, which pushes them into the gas phase."
    ],
    "hint": "Boiling separates molecules from each other. Compare the strongest intermolecular force each compound can use.",
-   "explain": "Ethanol molecules hold on to each other with O–H···O hydrogen bonds. An S–H bond is barely polar, so <b>thiols cannot hydrogen bond</b>, and ethanethiol boils lower even though it is the heavier molecule.",
+   "explain": "Ethanol molecules hold on to each other with O–H···O hydrogen bonds. An S–H bond is barely polar, so <b>thiols form almost no hydrogen bonds</b>, and ethanethiol boils lower even though it is the heavier molecule.",
    "why": [
     null,
     "Check the molar masses: ethanethiol is the heavier one, 62 against 46 g/mol. Mass alone would predict the opposite order, so another force must explain it.",
@@ -180356,7 +181028,7 @@
   ],
   "answer": "HCOOH and CH₃COOH",
   "hint": "Their IUPAC names are methanoic acid and ethanoic acid. The stem counts every carbon, including the carboxyl carbon.",
-  "explain": "Formic acid (methanoic acid) has one carbon, the COOH carbon itself: HCOOH. Acetic acid (ethanoic acid) has two: HCOOH and CH₃COOH.",
+  "explain": "Formic acid (methanoic acid) has one carbon, the COOH carbon itself: HCOOH. Acetic acid (ethanoic acid) has two: CH₃COOH. In order: HCOOH and CH₃COOH.",
   "why": [
    "",
    "This adds one carbon too many to each acid. \"Meth-\" in methanoic acid counts the COOH carbon, so formic acid has no CH₃ group at all.",
@@ -180372,7 +181044,7 @@
     "HCOOH and CH<sub>3</sub>CH<sub>2</sub>COOH"
    ],
    "hint": "Their IUPAC names are methanoic acid and ethanoic acid. The stem counts every carbon, including the carboxyl carbon.",
-   "explain": "Formic acid (methanoic acid) has one carbon, the COOH carbon itself: HCOOH. Acetic acid (ethanoic acid) has two: <b>HCOOH and CH<sub>3</sub>COOH</b>.",
+   "explain": "Formic acid (methanoic acid) has one carbon, the COOH carbon itself: HCOOH. Acetic acid (ethanoic acid) has two: CH<sub>3</sub>COOH. In order: <b>HCOOH and CH<sub>3</sub>COOH</b>.",
    "why": [
     null,
     "This adds one carbon too many to each acid. \"Meth-\" in methanoic acid counts the COOH carbon, so formic acid has no CH<sub>3</sub> group at all.",
@@ -181251,7 +181923,7 @@
   }
  },
  {
-  "id": "finalexam-f6420a8f",
+  "id": "finalexam-a5ec5c1b",
   "skill": "finalexam.3b.carbs",
   "courses": [
    "3B"
@@ -181265,7 +181937,7 @@
   "type": "mc",
   "difficulty": 2,
   "calc": false,
-  "prompt": "A cow gets glucose from the cellulose in grass, but a person cannot. What is the reason?",
+  "prompt": "A cow gets food energy from the cellulose in grass, but a person cannot. What is the reason?",
   "choices": [
    "Microorganisms in the cow's digestive tract make cellulase, which hydrolyzes β(1→4) links",
    "The cow's own amylase hydrolyzes β(1→4) links more slowly than α(1→4) links",
@@ -181274,7 +181946,7 @@
   ],
   "answer": "Microorganisms in the cow's digestive tract make cellulase, which hydrolyzes β(1→4) links",
   "hint": "Human digestive enzymes fit α links only. Which enzyme is needed for a β(1→4) link, and which organisms make it?",
-  "explain": "Animals do not make an enzyme for the β(1→4) links of cellulose. Microorganisms living in the cow's gut make cellulase, which hydrolyzes cellulose to glucose; humans have no such help, so cellulose passes through as fiber.",
+  "explain": "Animals do not make an enzyme for the β(1→4) links of cellulose. Microorganisms living in the cow's gut make cellulase, which hydrolyzes cellulose to glucose that the microbes then use, and the cow lives on their products; humans have no such help, so cellulose passes through as fiber.",
   "why": [
    "",
    "Amylase fits only α(1→4) links, in cows and in humans. It does not act on β links at all, slowly or otherwise.",
@@ -181282,7 +181954,7 @@
    "Acid does not convert one kind of link into the other. An enzyme with the right shape for the β link is required."
   ],
   "html": {
-   "prompt": "A cow gets glucose from the cellulose in grass, but a person cannot. What is the reason?",
+   "prompt": "A cow gets food energy from the cellulose in grass, but a person cannot. What is the reason?",
    "choices": [
     "Microorganisms in the cow's digestive tract make cellulase, which hydrolyzes β(1→4) links",
     "The cow's own amylase hydrolyzes β(1→4) links more slowly than α(1→4) links",
@@ -181290,7 +181962,7 @@
     "Stomach acid in a cow is strong enough to change the β links into α links"
    ],
    "hint": "Human digestive enzymes fit α links only. Which enzyme is needed for a β(1→4) link, and which organisms make it?",
-   "explain": "Animals do not make an enzyme for the β(1→4) links of cellulose. <b>Microorganisms living in the cow's gut make cellulase</b>, which hydrolyzes cellulose to glucose; humans have no such help, so cellulose passes through as fiber.",
+   "explain": "Animals do not make an enzyme for the β(1→4) links of cellulose. <b>Microorganisms living in the cow's gut make cellulase</b>, which hydrolyzes cellulose to glucose that the microbes then use, and the cow lives on their products; humans have no such help, so cellulose passes through as fiber.",
    "why": [
     null,
     "Amylase fits only α(1→4) links, in cows and in humans. It does not act on β links at all, slowly or otherwise.",
