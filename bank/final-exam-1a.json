@@ -90017,9 +90017,9 @@
   "explain": "Heat flows out of the reacting chemicals into your hands, so the system loses heat: q < 0, exothermic.",
   "why": [
    "",
-   "Exothermic is right, but q > 0 means the system gains heat. Here the system gives heat away, so q is negative.",
-   "The hand warmer gets hot, so heat leaves the system. That is exothermic with q < 0.",
-   "q < 0 is right, but losing heat to the surroundings is exothermic, not endothermic."
+   "Exothermic fits, but q > 0 means the system GAINS heat. Does this system gain heat?",
+   "The hand warmer gets hot, so heat is leaving the system, not entering it.",
+   "The sign fits, but check the word: what do we call a process that gives heat to the surroundings?"
   ],
   "html": {
    "prompt": "An air-activated hand warmer gets hot as the iron inside reacts with oxygen. Taking the iron and oxygen as the system, which is correct?",
@@ -90033,9 +90033,9 @@
    "explain": "Heat flows out of the reacting chemicals into your hands, so the system loses heat: <b>q &lt; 0, exothermic</b>.",
    "why": [
     "",
-    "Exothermic is right, but q &gt; 0 means the system gains heat. Here the system gives heat away, so q is negative.",
-    "The hand warmer gets hot, so heat leaves the system. That is exothermic with q &lt; 0.",
-    "q &lt; 0 is right, but losing heat to the surroundings is exothermic, not endothermic."
+    "Exothermic fits, but q &gt; 0 means the system GAINS heat. Does this system gain heat?",
+    "The hand warmer gets hot, so heat is leaving the system, not entering it.",
+    "The sign fits, but check the word: what do we call a process that gives heat to the surroundings?"
    ]
   },
   "from": {
@@ -90072,8 +90072,8 @@
   "why": [
    "",
    "A positive ΔH means heat flows in, not out. An exothermic reaction has a negative ΔH.",
-   "Endothermic is right, but a positive ΔH means the products have HIGHER enthalpy than the reactants.",
-   "This reverses the sign rule. Positive ΔH means heat is absorbed (endothermic)."
+   "Check the second half: with a positive ΔH, do the products sit above or below the reactants?",
+   "This reverses the sign rule. Heat given off goes with a negative ΔH."
   ],
   "html": {
    "prompt": "In a hot oven, baking soda breaks down and makes a cake rise (equation shown). Which statement is correct?",
@@ -90088,8 +90088,8 @@
    "why": [
     "",
     "A positive ΔH means heat flows in, not out. An exothermic reaction has a negative ΔH.",
-    "Endothermic is right, but a positive ΔH means the products have HIGHER enthalpy than the reactants.",
-    "This reverses the sign rule. Positive ΔH means heat is absorbed (endothermic)."
+    "Check the second half: with a positive ΔH, do the products sit above or below the reactants?",
+    "This reverses the sign rule. Heat given off goes with a negative ΔH."
    ]
   },
   "data": {
@@ -90297,7 +90297,7 @@
   "made": "easy-2026-12",
   "exam": "final",
   "type": "finalboss-mc",
-  "difficulty": 1,
+  "difficulty": 2,
   "calc": true,
   "prompt": "Use the two equations to find ΔH for C(s, graphite) → C(s, diamond).",
   "choices": [
@@ -90725,9 +90725,9 @@
   "explain": "The products are lower, so ΔH = H_products − H_reactants = −80 kJ. The energy that is lost goes out as heat: ΔH = −80 kJ; exothermic.",
   "why": [
    "",
-   "Exothermic is right, but the products are lower than the reactants, so ΔH is negative.",
+   "The label fits, but check the sign: ΔH = H(products) − H(reactants), and the products are lower.",
    "This reads the diagram upside down. Products below the reactants means ΔH < 0.",
-   "The sign is right, but a negative ΔH means heat is released. That is exothermic."
+   "The sign fits, but check the label: is heat released or absorbed when ΔH is negative?"
   ],
   "html": {
    "prompt": "On an enthalpy diagram for a burning fuel, the products sit 80 kJ below the reactants. Which description is correct?",
@@ -90741,9 +90741,9 @@
    "explain": "The products are lower, so ΔH = H<sub>products</sub> − H<sub>reactants</sub> = −80 kJ. The energy that is lost goes out as heat: <b>ΔH = −80 kJ; exothermic</b>.",
    "why": [
     "",
-    "Exothermic is right, but the products are lower than the reactants, so ΔH is negative.",
+    "The label fits, but check the sign: ΔH = H(products) − H(reactants), and the products are lower.",
     "This reads the diagram upside down. Products below the reactants means ΔH &lt; 0.",
-    "The sign is right, but a negative ΔH means heat is released. That is exothermic."
+    "The sign fits, but check the label: is heat released or absorbed when ΔH is negative?"
    ]
   },
   "from": {
@@ -90779,7 +90779,7 @@
   "explain": "ΔT = 40.0 °C − 90.0 °C = −50.0 °C. q = (500. g)(4.184 J g⁻¹ °C⁻¹)(−50.0 °C) = −104,600 J = −105 kJ. The water loses heat, so q is negative.",
   "why": [
    "",
-   "The size is right, but the water loses heat as it cools, so q is negative.",
+   "Check the sign. Does water that cools gain heat or lose heat?",
    "This uses the starting temperature (90.0 °C) as ΔT. Use the change, −50.0 °C.",
    "This uses the final temperature (40.0 °C) as ΔT. Use the change, −50.0 °C."
   ],
@@ -90795,7 +90795,7 @@
    "explain": "ΔT = 40.0 °C − 90.0 °C = −50.0 °C. q = (500. g)(4.184 J g⁻¹ °C⁻¹)(−50.0 °C) = −104,600 J = <b>−105 kJ</b>. The water loses heat, so q is negative.",
    "why": [
     "",
-    "The size is right, but the water loses heat as it cools, so q is negative.",
+    "Check the sign. Does water that cools gain heat or lose heat?",
     "This uses the starting temperature (90.0 °C) as ΔT. Use the change, −50.0 °C.",
     "This uses the final temperature (40.0 °C) as ΔT. Use the change, −50.0 °C."
    ]
@@ -90887,9 +90887,9 @@
   "explain": "2.50 cm × 1.2 cm = 3.000 cm² on a calculator. 1.2 has only 2 sig figs, so the answer gets 2: 3.0 cm².",
   "why": [
    "",
-   "This has only 1 sig fig. The answer should have 2, like 1.2 cm.",
-   "This has 3 sig figs, like 2.50. The factor with the fewest (1.2, two) sets the answer.",
-   "This is the raw calculator answer. Round to 2 sig figs, set by 1.2 cm."
+   "This has only 1 sig fig, fewer than either measurement.",
+   "This matches the sig figs of 2.50. The measurement with the FEWEST sig figs sets the answer.",
+   "This is the raw calculator answer. It still has to be rounded."
   ],
   "html": {
    "prompt": "A rectangular label measures 2.50 cm by 1.2 cm. What is its area, with the correct number of significant figures?",
@@ -90903,9 +90903,9 @@
    "explain": "2.50 cm × 1.2 cm = 3.000 cm<sup>2</sup> on a calculator. 1.2 has only 2 sig figs, so the answer gets 2: <b>3.0 cm<sup>2</sup></b>.",
    "why": [
     "",
-    "This has only 1 sig fig. The answer should have 2, like 1.2 cm.",
-    "This has 3 sig figs, like 2.50. The factor with the fewest (1.2, two) sets the answer.",
-    "This is the raw calculator answer. Round to 2 sig figs, set by 1.2 cm."
+    "This has only 1 sig fig, fewer than either measurement.",
+    "This matches the sig figs of 2.50. The measurement with the FEWEST sig figs sets the answer.",
+    "This is the raw calculator answer. It still has to be rounded."
    ]
   },
   "from": {
@@ -90915,7 +90915,7 @@
   }
  },
  {
-  "id": "finalexam-a6b378de",
+  "id": "finalexam-9352a3b5",
   "skill": "finalexam.1a.measure",
   "courses": [
    "1A"
@@ -90929,16 +90929,16 @@
   "type": "mc",
   "difficulty": 1,
   "calc": true,
-  "prompt": "Hand sanitizer is mostly ethanol, which has a density of 0.789 g mL⁻¹. What is the mass of 50.0 mL of ethanol?",
+  "prompt": "Hand sanitizer is mostly ethanol, which has a density of 0.789 g mL⁻¹. What is the mass of 25.0 mL of ethanol?",
   "choices": [
-   "39.5 g",
-   "63.4 g",
-   "0.0158 g",
-   "50.0 g"
+   "19.7 g",
+   "31.7 g",
+   "0.0316 g",
+   "25.0 g"
   ],
-  "answer": "39.5 g",
+  "answer": "19.7 g",
   "hint": "Rearrange d = m/V to solve for mass.",
-  "explain": "m = d × V = (0.789 g mL⁻¹)(50.0 mL) = 39.45 g ≈ 39.5 g.",
+  "explain": "m = d × V = (0.789 g mL⁻¹)(25.0 mL) = 19.73 g ≈ 19.7 g.",
   "why": [
    "",
    "This divides volume by density. To get mass, multiply density by volume.",
@@ -90946,15 +90946,15 @@
    "This assumes a density of 1.00 g mL⁻¹, like water. Ethanol is less dense than water."
   ],
   "html": {
-   "prompt": "Hand sanitizer is mostly ethanol, which has a density of 0.789 g mL⁻¹. What is the mass of 50.0 mL of ethanol?",
+   "prompt": "Hand sanitizer is mostly ethanol, which has a density of 0.789 g mL⁻¹. What is the mass of 25.0 mL of ethanol?",
    "choices": [
-    "39.5 g",
-    "63.4 g",
-    "0.0158 g",
-    "50.0 g"
+    "19.7 g",
+    "31.7 g",
+    "0.0316 g",
+    "25.0 g"
    ],
    "hint": "Rearrange d = m/V to solve for mass.",
-   "explain": "m = d × V = (0.789 g mL⁻¹)(50.0 mL) = 39.45 g ≈ <b>39.5 g</b>.",
+   "explain": "m = d × V = (0.789 g mL⁻¹)(25.0 mL) = 19.73 g ≈ <b>19.7 g</b>.",
    "why": [
     "",
     "This divides volume by density. To get mass, multiply density by volume.",
@@ -91099,7 +91099,7 @@
    "7.5×10⁶ m"
   ],
   "answer": "7.5×10⁻⁶ m",
-  "hint": "The prefix micro (μ) means 10⁻⁶.",
+  "hint": "Micro (μ) is smaller than milli (10⁻³) and bigger than nano (10⁻⁹).",
   "explain": "The prefix μ (micro) means 10⁻⁶, so 1 μm = 10⁻⁶ m. Replace μ with × 10⁻⁶: 7.5 μm = 7.5×10⁻⁶ m.",
   "why": [
    "",
@@ -91115,7 +91115,7 @@
     "7.5×10<sup>−9</sup> m",
     "7.5×10<sup>6</sup> m"
    ],
-   "hint": "The prefix micro (μ) means 10<sup>−6</sup>.",
+   "hint": "Micro (μ) is smaller than milli (10<sup>−3</sup>) and bigger than nano (10<sup>−9</sup>).",
    "explain": "The prefix μ (micro) means 10<sup>−6</sup>, so 1 μm = 10<sup>−6</sup> m. Replace μ with × 10<sup>−6</sup>: 7.5 μm = <b>7.5×10<sup>−6</sup> m</b>.",
    "why": [
     "",
@@ -91157,8 +91157,8 @@
   "explain": "Ca + 2 Cl = 40.08 + 2(35.45) = 110.98 g mol⁻¹.",
   "why": [
    "",
-   "This counts only one Cl. The subscript 2 means two chlorine atoms: 40.08 + 2(35.45).",
-   "This puts the 2 on calcium. The subscript belongs to Cl, so it is 40.08 + 2(35.45).",
+   "This counts only one Cl. Check the subscript on Cl.",
+   "This puts the 2 on calcium. The subscript belongs to the element it follows.",
    "This adds the two chlorines but leaves out calcium. Every atom in the formula counts."
   ],
   "html": {
@@ -91173,8 +91173,8 @@
    "explain": "Ca + 2 Cl = 40.08 + 2(35.45) = <b>110.98 g mol⁻¹</b>.",
    "why": [
     "",
-    "This counts only one Cl. The subscript 2 means two chlorine atoms: 40.08 + 2(35.45).",
-    "This puts the 2 on calcium. The subscript belongs to Cl, so it is 40.08 + 2(35.45).",
+    "This counts only one Cl. Check the subscript on Cl.",
+    "This puts the 2 on calcium. The subscript belongs to the element it follows.",
     "This adds the two chlorines but leaves out calcium. Every atom in the formula counts."
    ]
   },
@@ -91185,7 +91185,7 @@
   }
  },
  {
-  "id": "finalexam-7cf7f516",
+  "id": "finalexam-9a960ecb",
   "skill": "finalexam.1a.composition",
   "courses": [
    "1A"
@@ -91199,36 +91199,36 @@
   "type": "mc",
   "difficulty": 1,
   "calc": true,
-  "prompt": "A glass holds 90.0 g of water, H₂O. How many moles of water is that?",
+  "prompt": "A glass holds 90.1 g of water, H₂O. How many moles of water is that?",
   "choices": [
    "5.00 mol",
    "1.62 × 10³ mol",
    "0.200 mol",
-   "9.00 mol"
+   "9.01 mol"
   ],
   "answer": "5.00 mol",
   "hint": "Find the molar mass of H₂O first. Then decide: multiply or divide by it?",
-  "explain": "Molar mass of H₂O = 2(1.008) + 16.00 = 18.02 g mol⁻¹. 90.0 g × (1 mol / 18.02 g) = 5.00 mol.",
+  "explain": "Molar mass of H₂O = 2(1.008) + 16.00 = 18.02 g mol⁻¹. 90.1 g × (1 mol / 18.02 g) = 5.00 mol.",
   "why": [
    "",
-   "This multiplies grams by the molar mass. To get moles, divide: 90.0 g ÷ 18.02 g mol⁻¹.",
-   "This divides the molar mass by the mass (18.02 ÷ 90.0). Flip it: grams ÷ molar mass.",
+   "This multiplies grams by the molar mass. To get moles, divide: 90.1 g ÷ 18.02 g mol⁻¹.",
+   "This divides the molar mass by the mass (18.02 ÷ 90.1). Flip it: grams ÷ molar mass.",
    "This uses atomic numbers (H = 1, O = 8) as masses, so 10 g mol⁻¹. Use the masses from the periodic table: 18.02 g mol⁻¹."
   ],
   "html": {
-   "prompt": "A glass holds 90.0 g of water, H<sub>2</sub>O. How many moles of water is that?",
+   "prompt": "A glass holds 90.1 g of water, H<sub>2</sub>O. How many moles of water is that?",
    "choices": [
     "5.00 mol",
     "1.62 × 10<sup>3</sup> mol",
     "0.200 mol",
-    "9.00 mol"
+    "9.01 mol"
    ],
    "hint": "Find the molar mass of H<sub>2</sub>O first. Then decide: multiply or divide by it?",
-   "explain": "Molar mass of H<sub>2</sub>O = 2(1.008) + 16.00 = 18.02 g mol⁻¹. 90.0 g × (1 mol / 18.02 g) = <b>5.00 mol</b>.",
+   "explain": "Molar mass of H<sub>2</sub>O = 2(1.008) + 16.00 = 18.02 g mol⁻¹. 90.1 g × (1 mol / 18.02 g) = <b>5.00 mol</b>.",
    "why": [
     "",
-    "This multiplies grams by the molar mass. To get moles, divide: 90.0 g ÷ 18.02 g mol⁻¹.",
-    "This divides the molar mass by the mass (18.02 ÷ 90.0). Flip it: grams ÷ molar mass.",
+    "This multiplies grams by the molar mass. To get moles, divide: 90.1 g ÷ 18.02 g mol⁻¹.",
+    "This divides the molar mass by the mass (18.02 ÷ 90.1). Flip it: grams ÷ molar mass.",
     "This uses atomic numbers (H = 1, O = 8) as masses, so 10 g mol⁻¹. Use the masses from the periodic table: 18.02 g mol⁻¹."
    ]
   },
@@ -91589,9 +91589,9 @@
   "explain": "N: 2.80 g ÷ 14.01 g/mol = 0.200 mol. O: 6.40 g ÷ 16.00 g/mol = 0.400 mol. The ratio is 1 : 2, so the formula is NO₂.",
   "why": [
    "",
-   "This flips the ratio. There are twice as many moles of O as of N, so O gets the 2.",
+   "This flips the ratio. Check which element has more moles.",
    "This divides the oxygen mass by 32.00 (the mass of O₂). For atoms in a formula, use 16.00 g/mol for O.",
-   "This ratio (2 : 4) is not reduced. An empirical formula uses the smallest whole numbers, 1 : 2."
+   "This ratio is not reduced. An empirical formula uses the smallest whole numbers."
   ],
   "html": {
    "prompt": "A sample of a nitrogen oxide contains 2.80 g of N and 6.40 g of O. What is its empirical formula?",
@@ -91605,9 +91605,9 @@
    "explain": "N: 2.80 g ÷ 14.01 g/mol = 0.200 mol. O: 6.40 g ÷ 16.00 g/mol = 0.400 mol. The ratio is 1 : 2, so the formula is <b>NO<sub>2</sub></b>.",
    "why": [
     "",
-    "This flips the ratio. There are twice as many moles of O as of N, so O gets the 2.",
+    "This flips the ratio. Check which element has more moles.",
     "This divides the oxygen mass by 32.00 (the mass of O<sub>2</sub>). For atoms in a formula, use 16.00 g/mol for O.",
-    "This ratio (2 : 4) is not reduced. An empirical formula uses the smallest whole numbers, 1 : 2."
+    "This ratio is not reduced. An empirical formula uses the smallest whole numbers."
    ]
   },
   "from": {
@@ -91629,7 +91629,7 @@
   "made": "easy-2026-12",
   "exam": "final",
   "type": "mc",
-  "difficulty": 1,
+  "difficulty": 2,
   "calc": true,
   "prompt": "A gas is 75.0% carbon and 25.0% hydrogen by mass. What is its empirical formula?",
   "choices": [
@@ -91645,7 +91645,7 @@
    "",
    "This uses the mass ratio 75 : 25 = 3 : 1 as an atom ratio. Change grams to moles first.",
    "This divides by 2.016 (the mass of H₂). Use 1.008 g/mol for each H atom in a formula.",
-   "This cuts 3.97 down to 3. A value that close to 4 rounds to 4."
+   "This cuts the H ratio (3.97) down instead of rounding it to the nearest whole number."
   ],
   "html": {
    "prompt": "A gas is 75.0% carbon and 25.0% hydrogen by mass. What is its empirical formula?",
@@ -91661,7 +91661,7 @@
     "",
     "This uses the mass ratio 75 : 25 = 3 : 1 as an atom ratio. Change grams to moles first.",
     "This divides by 2.016 (the mass of H<sub>2</sub>). Use 1.008 g/mol for each H atom in a formula.",
-    "This cuts 3.97 down to 3. A value that close to 4 rounds to 4."
+    "This cuts the H ratio (3.97) down instead of rounding it to the nearest whole number."
    ]
   },
   "from": {
@@ -91698,7 +91698,7 @@
   "why": [
    "",
    "This is the empirical formula itself. Its mass (14.03) is much smaller than 84.16, so it must be multiplied.",
-   "This multiplies only the carbon by 6. Every subscript gets multiplied, so H₂ becomes H₁₂.",
+   "This multiplies only the carbon. Every subscript in the empirical formula gets the same multiplier.",
    "This divides 84.16 by 12.01 (carbon only). Divide by the mass of the whole CH₂ unit, 14.03."
   ],
   "html": {
@@ -91714,7 +91714,7 @@
    "why": [
     "",
     "This is the empirical formula itself. Its mass (14.03) is much smaller than 84.16, so it must be multiplied.",
-    "This multiplies only the carbon by 6. Every subscript gets multiplied, so H<sub>2</sub> becomes H<sub>12</sub>.",
+    "This multiplies only the carbon. Every subscript in the empirical formula gets the same multiplier.",
     "This divides 84.16 by 12.01 (carbon only). Divide by the mass of the whole CH<sub>2</sub> unit, 14.03."
    ]
   },
@@ -92017,12 +92017,12 @@
    "18 p, 19 n, 18 e⁻"
   ],
   "answer": "17 p, 20 n, 18 e⁻",
-  "hint": "The bottom number gives protons. Top − bottom gives neutrons. A 1− charge means one extra electron.",
+  "hint": "The two numbers on the symbol give protons and protons + neutrons. Then think about what the charge does to the electron count.",
   "explain": "Protons = 17. Neutrons = 37 − 17 = 20. A 1− ion has gained one electron: 17 + 1 = 18 e⁻. So 17 p, 20 n, 18 e⁻.",
   "why": [
    "",
-   "This removes an electron. A negative ion has GAINED an electron, so it has 18.",
-   "This uses the mass number 37 as the neutron count. Neutrons = 37 − 17 = 20.",
+   "This removes an electron. Does a negative ion have extra electrons or missing ones?",
+   "This uses the mass number 37 as the neutron count. The mass number also includes the protons.",
    "This changes the number of protons. Gaining an electron never changes the protons; chlorine always has 17."
   ],
   "html": {
@@ -92033,12 +92033,12 @@
     "17 p, 37 n, 18 e<sup>−</sup>",
     "18 p, 19 n, 18 e<sup>−</sup>"
    ],
-   "hint": "The bottom number gives protons. Top − bottom gives neutrons. A 1− charge means one extra electron.",
+   "hint": "The two numbers on the symbol give protons and protons + neutrons. Then think about what the charge does to the electron count.",
    "explain": "Protons = 17. Neutrons = 37 − 17 = 20. A 1− ion has gained one electron: 17 + 1 = <b>18 e<sup>−</sup></b>. So <b>17 p, 20 n, 18 e<sup>−</sup></b>.",
    "why": [
     "",
-    "This removes an electron. A negative ion has GAINED an electron, so it has 18.",
-    "This uses the mass number 37 as the neutron count. Neutrons = 37 − 17 = 20.",
+    "This removes an electron. Does a negative ion have extra electrons or missing ones?",
+    "This uses the mass number 37 as the neutron count. The mass number also includes the protons.",
     "This changes the number of protons. Gaining an electron never changes the protons; chlorine always has 17."
    ]
   },
@@ -92185,7 +92185,7 @@
    "",
    "Losing electrons makes a POSITIVE ion. Metals like Al lose electrons.",
    "This gains 5 electrons to fill the octet. Metals lose their few valence electrons instead.",
-   "This takes the charge from the 2 in Al₂O₃. That subscript balances charges; Al is 3+."
+   "A 2+ charge fits group 2 metals such as Mg. Count the valence electrons for group 13."
   ],
   "html": {
    "prompt": "Which ion does aluminum form in its compounds?",
@@ -92201,7 +92201,7 @@
     "",
     "Losing electrons makes a POSITIVE ion. Metals like Al lose electrons.",
     "This gains 5 electrons to fill the octet. Metals lose their few valence electrons instead.",
-    "This takes the charge from the 2 in Al<sub>2</sub>O<sub>3</sub>. That subscript balances charges; Al is 3+."
+    "A 2+ charge fits group 2 metals such as Mg. Count the valence electrons for group 13."
    ]
   },
   "from": {
@@ -92237,9 +92237,9 @@
   "explain": "Ca²⁺ needs two NO₃⁻ ions to balance its charge: Ca(NO₃)₂.",
   "why": [
    "",
-   "This uses one nitrate. Ca²⁺ needs two 1− ions to make zero charge.",
+   "This uses one nitrate. One 1− ion cannot cancel a 2+ charge.",
    "NO₂⁻ is nitrite. Nitrate is NO₃⁻.",
-   "This uses two calcium ions for one nitrate, giving a 3+ charge. It is one Ca²⁺ for two NO₃⁻."
+   "This uses two calcium ions for one nitrate. That leaves a 3+ charge, not zero."
   ],
   "html": {
    "prompt": "Calcium nitrate is used in fertilizer. What is its formula?",
@@ -92253,9 +92253,9 @@
    "explain": "Ca<sup>2+</sup> needs two NO<sub>3</sub><sup>−</sup> ions to balance its charge: <b>Ca(NO<sub>3</sub>)<sub>2</sub></b>.",
    "why": [
     "",
-    "This uses one nitrate. Ca<sup>2+</sup> needs two 1− ions to make zero charge.",
+    "This uses one nitrate. One 1− ion cannot cancel a 2+ charge.",
     "NO<sub>2</sub><sup>−</sup> is nitrite. Nitrate is NO<sub>3</sub><sup>−</sup>.",
-    "This uses two calcium ions for one nitrate, giving a 3+ charge. It is one Ca<sup>2+</sup> for two NO<sub>3</sub><sup>−</sup>."
+    "This uses two calcium ions for one nitrate. That leaves a 3+ charge, not zero."
    ]
   },
   "from": {
@@ -92293,7 +92293,7 @@
    "",
    "Nitrite is NO₂⁻. NO₃⁻ is nitrate.",
    "Prefixes like di- name molecular compounds of two nonmetals. For an ionic compound of a metal with more than one charge, give the charge in Roman numerals.",
-   "This takes the 3 in NO₃ as iron's charge. Two nitrate ions (1− each) make iron 2+."
+   "This takes the 3 in NO₃ as iron's charge. That 3 counts O atoms. Use the charge and number of the nitrate ions."
   ],
   "html": {
    "prompt": "What is the name of Fe(NO<sub>3</sub>)<sub>2</sub>?",
@@ -92309,7 +92309,7 @@
     "",
     "Nitrite is NO<sub>2</sub><sup>−</sup>. NO<sub>3</sub><sup>−</sup> is nitrate.",
     "Prefixes like di- name molecular compounds of two nonmetals. For an ionic compound of a metal with more than one charge, give the charge in Roman numerals.",
-    "This takes the 3 in NO<sub>3</sub> as iron's charge. Two nitrate ions (1− each) make iron 2+."
+    "This takes the 3 in NO<sub>3</sub> as iron's charge. That 3 counts O atoms. Use the charge and number of the nitrate ions."
    ]
   },
   "from": {
@@ -92319,7 +92319,7 @@
   }
  },
  {
-  "id": "finalexam-c7710e91",
+  "id": "finalexam-1580b519",
   "skill": "finalexam.1a.atoms",
   "courses": [
    "1A"
@@ -92333,7 +92333,7 @@
   "type": "mc",
   "difficulty": 1,
   "calc": false,
-  "prompt": "What is the name of SO₃, a gas that forms acid rain?",
+  "prompt": "What is the name of SO₃, an air pollutant that forms acid rain?",
   "choices": [
    "sulfur trioxide",
    "sulfite",
@@ -92350,7 +92350,7 @@
    "This puts the 3 on sulfur. The formula has one S and three O."
   ],
   "html": {
-   "prompt": "What is the name of SO<sub>3</sub>, a gas that forms acid rain?",
+   "prompt": "What is the name of SO<sub>3</sub>, an air pollutant that forms acid rain?",
    "choices": [
     "sulfur trioxide",
     "sulfite",
@@ -92395,7 +92395,7 @@
    "phosphate acid"
   ],
   "answer": "phosphoric acid",
-  "hint": "H₃PO₄ contains the phosphate ion. An -ate ion becomes an -ic acid.",
+  "hint": "Which polyatomic ion is in H₃PO₄? The ion's ending decides the acid's ending.",
   "explain": "PO₄³⁻ is phosphate, and -ate changes to -ic: phosphoric acid.",
   "why": [
    "",
@@ -92411,7 +92411,7 @@
     "hydrophosphoric acid",
     "phosphate acid"
    ],
-   "hint": "H<sub>3</sub>PO<sub>4</sub> contains the phosphate ion. An -ate ion becomes an -ic acid.",
+   "hint": "Which polyatomic ion is in H<sub>3</sub>PO<sub>4</sub>? The ion's ending decides the acid's ending.",
    "explain": "PO<sub>4</sub><sup>3−</sup> is phosphate, and -ate changes to -ic: <b>phosphoric acid</b>.",
    "why": [
     "",
@@ -92509,7 +92509,7 @@
    "",
    "PO₃³⁻ is phosphite. The -ate ion has one more oxygen.",
    "P³⁻ is phosphide, a single atom with no oxygen.",
-   "This has the wrong charge. Phosphate is 3−, like the 3 H in H₃PO₄."
+   "This has the wrong charge. Think of phosphoric acid: how many H⁺ does it take to make it neutral?"
   ],
   "html": {
    "prompt": "What is the formula of the phosphate ion?",
@@ -92525,7 +92525,7 @@
     "",
     "PO<sub>3</sub><sup>3−</sup> is phosphite. The -ate ion has one more oxygen.",
     "P<sup>3−</sup> is phosphide, a single atom with no oxygen.",
-    "This has the wrong charge. Phosphate is 3−, like the 3 H in H<sub>3</sub>PO<sub>4</sub>."
+    "This has the wrong charge. Think of phosphoric acid: how many H<sup>+</sup> does it take to make it neutral?"
    ]
   },
   "from": {
@@ -92563,7 +92563,7 @@
    "",
    "2 is the coefficient of Al₂O₃, not O₂.",
    "4 is the coefficient of Al. The question asks for O₂.",
-   "6 is the number of O atoms on each side, not the number of O₂ molecules. 6 O atoms = 3 O₂."
+   "6 is the number of O atoms on each side, not the number of O₂ molecules."
   ],
   "html": {
    "prompt": "Aluminum foil slowly forms a thin oxide coating in air. When this equation is balanced with the smallest whole-number coefficients, what is the coefficient of O<sub>2</sub>?",
@@ -92579,7 +92579,7 @@
     "",
     "2 is the coefficient of Al<sub>2</sub>O<sub>3</sub>, not O<sub>2</sub>.",
     "4 is the coefficient of Al. The question asks for O<sub>2</sub>.",
-    "6 is the number of O atoms on each side, not the number of O<sub>2</sub> molecules. 6 O atoms = 3 O<sub>2</sub>."
+    "6 is the number of O atoms on each side, not the number of O<sub>2</sub> molecules."
    ]
   },
   "data": {
@@ -92733,7 +92733,7 @@
   "made": "easy-2026-12",
   "exam": "final",
   "type": "finalboss-mc",
-  "difficulty": 1,
+  "difficulty": 2,
   "calc": true,
   "prompt": "2.0 mol of N₂ and 3.0 mol of H₂ react as shown until one runs out. What is the maximum amount of NH₃ that can form?",
   "choices": [
@@ -92910,7 +92910,7 @@
    "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
    "Na⁺(aq) + NO₃⁻(aq) → NaNO₃(s)",
    "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)",
-   "Ag⁺ + NO₃⁻ + Na⁺ + Cl⁻ → AgCl(s) + Na⁺ + NO₃⁻"
+   "Ag⁺(aq) + NO₃⁻(aq) + Na⁺(aq) + Cl⁻(aq) → AgCl(s) + Na⁺(aq) + NO₃⁻(aq)"
   ],
   "answer": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
   "hint": "Split the soluble compounds into ions, then cross out any ion that is the same on both sides.",
@@ -92927,7 +92927,7 @@
     "Ag<sup>+</sup>(aq) + Cl<sup>−</sup>(aq) → AgCl(s)",
     "Na<sup>+</sup>(aq) + NO<sub>3</sub><sup>−</sup>(aq) → NaNO<sub>3</sub>(s)",
     "AgNO<sub>3</sub>(aq) + NaCl(aq) → AgCl(s) + NaNO<sub>3</sub>(aq)",
-    "Ag<sup>+</sup> + NO<sub>3</sub><sup>−</sup> + Na<sup>+</sup> + Cl<sup>−</sup> → AgCl(s) + Na<sup>+</sup> + NO<sub>3</sub><sup>−</sup>"
+    "Ag<sup>+</sup>(aq) + NO<sub>3</sub><sup>−</sup>(aq) + Na<sup>+</sup>(aq) + Cl<sup>−</sup>(aq) → AgCl(s) + Na<sup>+</sup>(aq) + NO<sub>3</sub><sup>−</sup>(aq)"
    ],
    "hint": "Split the soluble compounds into ions, then cross out any ion that is the same on both sides.",
    "explain": "AgCl is the insoluble product. Na<sup>+</sup> and NO<sub>3</sub><sup>−</sup> appear unchanged on both sides, so they are spectators. Net ionic: <b>Ag<sup>+</sup>(aq) + Cl<sup>−</sup>(aq) → AgCl(s)</b>.",
@@ -92964,7 +92964,7 @@
    "H⁺(aq) + OH⁻(aq) → H₂O(l)",
    "HBr(aq) + OH⁻(aq) → Br⁻(aq) + H₂O(l)",
    "Li⁺(aq) + Br⁻(aq) → LiBr(s)",
-   "H⁺ + Br⁻ + Li⁺ + OH⁻ → Li⁺ + Br⁻ + H₂O(l)"
+   "H⁺(aq) + Br⁻(aq) + Li⁺(aq) + OH⁻(aq) → Li⁺(aq) + Br⁻(aq) + H₂O(l)"
   ],
   "answer": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
   "hint": "A strong acid and a strong base are both fully split into ions. Which ions actually change?",
@@ -92981,7 +92981,7 @@
     "H<sup>+</sup>(aq) + OH<sup>−</sup>(aq) → H<sub>2</sub>O(l)",
     "HBr(aq) + OH<sup>−</sup>(aq) → Br<sup>−</sup>(aq) + H<sub>2</sub>O(l)",
     "Li<sup>+</sup>(aq) + Br<sup>−</sup>(aq) → LiBr(s)",
-    "H<sup>+</sup> + Br<sup>−</sup> + Li<sup>+</sup> + OH<sup>−</sup> → Li<sup>+</sup> + Br<sup>−</sup> + H<sub>2</sub>O(l)"
+    "H<sup>+</sup>(aq) + Br<sup>−</sup>(aq) + Li<sup>+</sup>(aq) + OH<sup>−</sup>(aq) → Li<sup>+</sup>(aq) + Br<sup>−</sup>(aq) + H<sub>2</sub>O(l)"
    ],
    "hint": "A strong acid and a strong base are both fully split into ions. Which ions actually change?",
    "explain": "HBr and LiOH are fully ionized, and LiBr stays dissolved. Li<sup>+</sup> and Br<sup>−</sup> are spectators, leaving <b>H<sup>+</sup>(aq) + OH<sup>−</sup>(aq) → H<sub>2</sub>O(l)</b>.",
@@ -93025,7 +93025,7 @@
   "explain": "(+1) + Mn + 4(−2) = 0, so Mn = 8 − 1 = +7.",
   "why": [
    "",
-   "This leaves out potassium. K contributes +1, so Mn needs only +7 to balance the −8 from oxygen.",
+   "This leaves out potassium. K also carries a positive charge, so Mn does not have to balance all of the oxygen alone.",
    "This counts each O as −1. Oxygen is −2 here, so the four O atoms total −8.",
    "The sign is reversed. Mn must be positive to balance the negative charge of the four O atoms."
   ],
@@ -93041,7 +93041,7 @@
    "explain": "(+1) + Mn + 4(−2) = 0, so Mn = 8 − 1 = <b>+7</b>.",
    "why": [
     "",
-    "This leaves out potassium. K contributes +1, so Mn needs only +7 to balance the −8 from oxygen.",
+    "This leaves out potassium. K also carries a positive charge, so Mn does not have to balance all of the oxygen alone.",
     "This counts each O as −1. Oxygen is −2 here, so the four O atoms total −8.",
     "The sign is reversed. Mn must be positive to balance the negative charge of the four O atoms."
    ]
@@ -93081,7 +93081,7 @@
    "",
    "Al goes from 0 to +3. That increase is oxidation, not reduction. Al is the reducing agent.",
    "O is −2 in both Fe₂O₃ and Al₂O₃. Its oxidation number does not change.",
-   "This reads the change backwards. Fe starts at +3 in Fe₂O₃ and ends at 0 as the metal."
+   "This reads the change backwards. Find Fe's oxidation number in the reactant first, then in the product."
   ],
   "html": {
    "prompt": "The thermite reaction is used to weld railroad track. Which element is reduced?",
@@ -93097,7 +93097,7 @@
     "",
     "Al goes from 0 to +3. That increase is oxidation, not reduction. Al is the reducing agent.",
     "O is −2 in both Fe<sub>2</sub>O<sub>3</sub> and Al<sub>2</sub>O<sub>3</sub>. Its oxidation number does not change.",
-    "This reads the change backwards. Fe starts at +3 in Fe<sub>2</sub>O<sub>3</sub> and ends at 0 as the metal."
+    "This reads the change backwards. Find Fe's oxidation number in the reactant first, then in the product."
    ]
   },
   "data": {
@@ -93409,7 +93409,7 @@
   }
  },
  {
-  "id": "finalexam-78ebb131",
+  "id": "finalexam-2f645db4",
   "skill": "finalexam.1a.gases",
   "courses": [
    "1A"
@@ -93423,7 +93423,7 @@
   "type": "finalboss-mc",
   "difficulty": 1,
   "calc": true,
-  "prompt": "A scuba diver's 4.50 L air bag at the surface (1.00 atm) is taken down to where the pressure is 3.00 atm. The temperature stays the same. What is its new volume?",
+  "prompt": "A scuba diver's air-filled lift bag holds 4.50 L at the surface (1.00 atm). It is taken down to where the pressure is 3.00 atm. The temperature stays the same. What is its new volume?",
   "choices": [
    "1.50 L",
    "13.5 L",
@@ -93440,7 +93440,7 @@
    "This divides P₂ by V₁ (3.00 ÷ 4.50). Solve P₁V₁ = P₂V₂ for V₂: V₂ = P₁V₁/P₂."
   ],
   "html": {
-   "prompt": "A scuba diver's 4.50 L air bag at the surface (1.00 atm) is taken down to where the pressure is 3.00 atm. The temperature stays the same. What is its new volume?",
+   "prompt": "A scuba diver's air-filled lift bag holds 4.50 L at the surface (1.00 atm). It is taken down to where the pressure is 3.00 atm. The temperature stays the same. What is its new volume?",
    "choices": [
     "1.50 L",
     "13.5 L",
@@ -93471,7 +93471,7 @@
   }
  },
  {
-  "id": "finalexam-2ecd731b",
+  "id": "finalexam-3b62af6f",
   "skill": "finalexam.1a.gases",
   "courses": [
    "1A"
@@ -93485,7 +93485,7 @@
   "type": "finalboss-mc",
   "difficulty": 1,
   "calc": true,
-  "prompt": "A balloon is left in a hot car at constant pressure. What is its new volume? Starting volume 2.00 L Starting temperature 20 °C New temperature 80 °C",
+  "prompt": "A balloon is left in a hot car at constant pressure. What is its new volume? Starting volume 2.00 L Starting temperature 20.0 °C New temperature 80.0 °C",
   "choices": [
    "2.41 L",
    "8.00 L",
@@ -93497,12 +93497,12 @@
   "explain": "T₁ = 293.15 K and T₂ = 353.15 K. V₂ = 2.00 L × (353.15 K / 293.15 K) = 2.41 L.",
   "why": [
    "",
-   "This uses °C. Going from 20 °C to 80 °C does not quadruple the kelvin temperature, so the volume does not quadruple.",
+   "This uses °C. Going from 20.0 °C to 80.0 °C does not quadruple the kelvin temperature, so the volume does not quadruple.",
    "This uses T₁/T₂. A warmer gas expands, so the volume must go up.",
    "This uses °C and flips the ratio (20/80). Convert to kelvins and use T₂/T₁."
   ],
   "html": {
-   "prompt": "A balloon is left in a hot car at constant pressure. What is its new volume? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">Starting volume</span> <span class=\"qv\">2.00 L</span></span> <span class=\"qd\"><span class=\"qk\">Starting temperature</span> <span class=\"qv\">20 °C</span></span> <span class=\"qd\"><span class=\"qk\">New temperature</span> <span class=\"qv\">80 °C</span></span></span>",
+   "prompt": "A balloon is left in a hot car at constant pressure. What is its new volume? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">Starting volume</span> <span class=\"qv\">2.00 L</span></span> <span class=\"qd\"><span class=\"qk\">Starting temperature</span> <span class=\"qv\">20.0 °C</span></span> <span class=\"qd\"><span class=\"qk\">New temperature</span> <span class=\"qv\">80.0 °C</span></span></span>",
    "choices": [
     "2.41 L",
     "8.00 L",
@@ -93513,7 +93513,7 @@
    "explain": "T<sub>1</sub> = 293.15 K and T<sub>2</sub> = 353.15 K. V<sub>2</sub> = 2.00 L × (353.15 K / 293.15 K) = <b>2.41 L</b>.",
    "why": [
     "",
-    "This uses °C. Going from 20 °C to 80 °C does not quadruple the kelvin temperature, so the volume does not quadruple.",
+    "This uses °C. Going from 20.0 °C to 80.0 °C does not quadruple the kelvin temperature, so the volume does not quadruple.",
     "This uses T<sub>1</sub>/T<sub>2</sub>. A warmer gas expands, so the volume must go up.",
     "This uses °C and flips the ratio (20/80). Convert to kelvins and use T<sub>2</sub>/T<sub>1</sub>."
    ]
@@ -93792,7 +93792,7 @@
   "why": [
    "",
    "Average kinetic energy depends only on temperature. At the same temperature, He and N₂ have the same average kinetic energy.",
-   "He atoms are smaller than N₂ molecules, and particle size does not set the pressure. Their speed is what matters.",
+   "He atoms are smaller than N₂ molecules, not larger, and size does not make a gas push harder on the wall.",
    "In the ideal-gas picture the particles have no attractions, and He in fact has very weak attractions. Leaking depends on speed."
   ],
   "html": {
@@ -93808,7 +93808,7 @@
    "why": [
     "",
     "Average kinetic energy depends only on temperature. At the same temperature, He and N<sub>2</sub> have the same average kinetic energy.",
-    "He atoms are smaller than N<sub>2</sub> molecules, and particle size does not set the pressure. Their speed is what matters.",
+    "He atoms are smaller than N<sub>2</sub> molecules, not larger, and size does not make a gas push harder on the wall.",
     "In the ideal-gas picture the particles have no attractions, and He in fact has very weak attractions. Leaking depends on speed."
    ]
   },

@@ -62547,7 +62547,7 @@
    "",
    "This divides theoretical by actual. Actual (what you collect) goes on top, so the yield is under 100% here.",
    "This is the percent lost: (12.0 − 10.2) / 12.0 × 100. Percent yield uses the mass collected.",
-   "This forgets to multiply by 100. 10.2 / 12.0 = 0.850 is a fraction; × 100 makes it a percent."
+   "This forgets to multiply by 100. Actual ÷ theoretical gives a fraction; × 100 makes it a percent."
   ],
   "html": {
    "prompt": "A student's theoretical yield of aspirin is 12.0 g, but she collects only 10.2 g. What is her percent yield?",
@@ -62563,7 +62563,7 @@
     "",
     "This divides theoretical by actual. Actual (what you collect) goes on top, so the yield is under 100% here.",
     "This is the percent lost: (12.0 − 10.2) / 12.0 × 100. Percent yield uses the mass collected.",
-    "This forgets to multiply by 100. 10.2 / 12.0 = 0.850 is a fraction; × 100 makes it a percent."
+    "This forgets to multiply by 100. Actual ÷ theoretical gives a fraction; × 100 makes it a percent."
    ]
   },
   "from": {
@@ -62586,7 +62586,7 @@
   "made": "easy-2026-12",
   "exam": "final",
   "type": "finalboss-mc",
-  "difficulty": 1,
+  "difficulty": 2,
   "calc": true,
   "prompt": "For the reaction shown, how much heat is released when 4.00 mol of NH₃ form?",
   "choices": [
@@ -62665,7 +62665,7 @@
    "",
    "This divides 2803 by 0.500. Half a mole needs half the heat, so multiply.",
    "This is the heat for 1 mol glucose. The question asks for only 0.500 mol.",
-   "This divides by 6, the coefficient of CO₂. The ΔH matches 1 mol glucose, so no 6 belongs here."
+   "This brings in the 6 in front of CO₂ (2803 ÷ 6 × 0.500). The question is about glucose, so only the glucose coefficient belongs in the ratio."
   ],
   "html": {
    "prompt": "Plants make glucose by photosynthesis, as shown. How much heat must be absorbed to make 0.500 mol of glucose?",
@@ -62681,7 +62681,7 @@
     "",
     "This divides 2803 by 0.500. Half a mole needs half the heat, so multiply.",
     "This is the heat for 1 mol glucose. The question asks for only 0.500 mol.",
-    "This divides by 6, the coefficient of CO<sub>2</sub>. The ΔH matches 1 mol glucose, so no 6 belongs here."
+    "This brings in the 6 in front of CO<sub>2</sub> (2803 ÷ 6 × 0.500). The question is about glucose, so only the glucose coefficient belongs in the ratio."
    ]
   },
   "data": {
@@ -62838,7 +62838,7 @@
   "made": "easy-2026-12",
   "exam": "final",
   "type": "finalboss-mc",
-  "difficulty": 1,
+  "difficulty": 2,
   "calc": true,
   "prompt": "3.0 mol Na and 1.0 mol Cl₂ react as shown. What is the most NaCl that can form?",
   "choices": [
@@ -63167,7 +63167,7 @@
   "explain": "2.00 mol Na × (2 mol NaCl / 2 mol Na) = 2.00 mol NaCl. 2.00 mol × 58.44 g mol⁻¹ = 117 g NaCl.",
   "why": [
    "",
-   "This divides by the coefficient 2 of NaCl only. The ratio 2 NaCl / 2 Na is 1:1, so 2.00 mol NaCl forms.",
+   "This divides by the 2 in front of Na but forgets that NaCl has a 2 as well. Use both coefficients in the mole ratio.",
    "This doubles twice. The 2 belongs in the mole ratio, which is 1:1 here; the molar mass of NaCl stays 58.44 g mol⁻¹.",
    "This uses the molar mass of Na (22.99) instead of NaCl. The product is NaCl, so use 58.44 g mol⁻¹."
   ],
@@ -63183,7 +63183,7 @@
    "explain": "2.00 mol Na × (2 mol NaCl / 2 mol Na) = 2.00 mol NaCl. 2.00 mol × 58.44 g mol⁻¹ = <b>117 g NaCl</b>.",
    "why": [
     "",
-    "This divides by the coefficient 2 of NaCl only. The ratio 2 NaCl / 2 Na is 1:1, so 2.00 mol NaCl forms.",
+    "This divides by the 2 in front of Na but forgets that NaCl has a 2 as well. Use both coefficients in the mole ratio.",
     "This doubles twice. The 2 belongs in the mole ratio, which is 1:1 here; the molar mass of NaCl stays 58.44 g mol⁻¹.",
     "This uses the molar mass of Na (22.99) instead of NaCl. The product is NaCl, so use 58.44 g mol⁻¹."
    ]
@@ -63349,7 +63349,7 @@
   "why": [
    "",
    "This multiplies by the molar mass. To go from grams to moles, divide.",
-   "This divides the molar mass by the grams (18.02 / 36.0). Grams go on top: 36.0 / 18.02.",
+   "This divides the molar mass by the grams (upside down). Set it up so the grams cancel.",
    "This uses only the mass of O (16.00). The molar mass of water includes the two H atoms: 18.02 g mol⁻¹."
   ],
   "html": {
@@ -63365,7 +63365,7 @@
    "why": [
     "",
     "This multiplies by the molar mass. To go from grams to moles, divide.",
-    "This divides the molar mass by the grams (18.02 / 36.0). Grams go on top: 36.0 / 18.02.",
+    "This divides the molar mass by the grams (upside down). Set it up so the grams cancel.",
     "This uses only the mass of O (16.00). The molar mass of water includes the two H atoms: 18.02 g mol⁻¹."
    ]
   },
@@ -63395,7 +63395,7 @@
   "choices": [
    "21.0 g",
    "336 g",
-   "2.98 × 10⁻³ g",
+   "0.00298 g",
    "13.0 g"
   ],
   "answer": "21.0 g",
@@ -63412,7 +63412,7 @@
    "choices": [
     "21.0 g",
     "336 g",
-    "2.98 × 10<sup>−3</sup> g",
+    "0.00298 g",
     "13.0 g"
    ],
    "hint": "Find the molar mass of NaHCO<sub>3</sub>, then multiply moles by g mol⁻¹.",
@@ -63569,8 +63569,8 @@
   "why": [
    "",
    "This counts only one PO₄ (3 + 1 + 4). There are two phosphate groups.",
-   "This doubles P but not O (3 + 2 + 4). The 2 multiplies O too: 4 × 2 = 8 O.",
-   "This doubles O but not P (3 + 1 + 8). The 2 multiplies P too: 2 P."
+   "This doubles P but not O (3 + 2 + 4). The 2 outside multiplies every atom inside the parentheses.",
+   "This doubles O but not P (3 + 1 + 8). The 2 outside multiplies every atom inside the parentheses."
   ],
   "html": {
    "prompt": "Bone mineral contains calcium phosphate, Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>. How many atoms in total are in one formula unit?",
@@ -63585,8 +63585,8 @@
    "why": [
     "",
     "This counts only one PO<sub>4</sub> (3 + 1 + 4). There are two phosphate groups.",
-    "This doubles P but not O (3 + 2 + 4). The 2 multiplies O too: 4 × 2 = 8 O.",
-    "This doubles O but not P (3 + 1 + 8). The 2 multiplies P too: 2 P."
+    "This doubles P but not O (3 + 2 + 4). The 2 outside multiplies every atom inside the parentheses.",
+    "This doubles O but not P (3 + 1 + 8). The 2 outside multiplies every atom inside the parentheses."
    ]
   },
   "from": {
@@ -63672,7 +63672,7 @@
   "made": "easy-2026-12",
   "exam": "final",
   "type": "finalboss-mc",
-  "difficulty": 1,
+  "difficulty": 2,
   "calc": false,
   "prompt": "What is the equilibrium constant expression for this reaction?",
   "choices": [
@@ -63806,7 +63806,7 @@
    "",
    "Shifting left would make even more N₂. The system shifts away from what was added.",
    "K stays the same, but the mixture is no longer at equilibrium. It shifts until it is again.",
-   "The shift is to the right, but K does not change. Only a temperature change changes K."
+   "Adding or removing a substance never changes K. Only a temperature change changes K."
   ],
   "html": {
    "prompt": "More N<sub>2</sub> is added to this mixture at equilibrium. Which way does the equilibrium shift?",
@@ -63822,7 +63822,7 @@
     "",
     "Shifting left would make even more N<sub>2</sub>. The system shifts away from what was added.",
     "K stays the same, but the mixture is no longer at equilibrium. It shifts until it is again.",
-    "The shift is to the right, but K does not change. Only a temperature change changes K."
+    "Adding or removing a substance never changes K. Only a temperature change changes K."
    ]
   },
   "data": {
@@ -63931,7 +63931,7 @@
   "why": [
    "",
    "Left would be the shift for cooling, or for heating an exothermic reaction. Here heat is a reactant.",
-   "Heating speeds both reactions, but it also shifts the equilibrium (and changes K). Only a catalyst gives no shift.",
+   "Heating speeds both reactions, but it also shifts the equilibrium (and changes K). A catalyst is what speeds both reactions with no shift.",
    "Heat counts in Le Chatelier's principle: treat it like a reactant or product."
   ],
   "html": {
@@ -63947,7 +63947,7 @@
    "why": [
     "",
     "Left would be the shift for cooling, or for heating an exothermic reaction. Here heat is a reactant.",
-    "Heating speeds both reactions, but it also shifts the equilibrium (and changes K). Only a catalyst gives no shift.",
+    "Heating speeds both reactions, but it also shifts the equilibrium (and changes K). A catalyst is what speeds both reactions with no shift.",
     "Heat counts in Le Chatelier's principle: treat it like a reactant or product."
    ]
   },
@@ -64277,7 +64277,7 @@
   "why": [
    "",
    "Shifting left is for adding a product or removing a reactant. SCN⁻ is a reactant.",
-   "Shifting right makes more of the red product, so the color gets darker, not lighter.",
+   "Think about which substance is red. Does this shift make more of it or less?",
    "Aqueous ions appear in K. Changing their amount does shift the equilibrium."
   ],
   "html": {
@@ -64293,7 +64293,7 @@
    "why": [
     "",
     "Shifting left is for adding a product or removing a reactant. SCN<sup>−</sup> is a reactant.",
-    "Shifting right makes more of the red product, so the color gets darker, not lighter.",
+    "Think about which substance is red. Does this shift make more of it or less?",
     "Aqueous ions appear in K. Changing their amount does shift the equilibrium."
    ]
   },
@@ -64385,7 +64385,7 @@
   "prompt": "Which substance is an Arrhenius base?",
   "choices": [
    "KOH",
-   "NH₃",
+   "CH₃COOH (acetic acid)",
    "CH₃OH (methanol)",
    "HCl"
   ],
@@ -64394,7 +64394,7 @@
   "explain": "KOH breaks apart in water into K⁺ and OH⁻, so it is an Arrhenius base.",
   "why": [
    "",
-   "NH₃ is a Brønsted–Lowry base (it accepts H⁺), but it has no OH⁻ to release, so it is not an Arrhenius base.",
+   "Acetic acid has an O–H in its formula, but in water it gives away H⁺, not OH⁻. It is an acid.",
    "Methanol's OH is bonded to carbon in a molecule. It does not release OH⁻ ions, so it is not a base.",
    "HCl releases H⁺ in water. It is an Arrhenius acid, not a base."
   ],
@@ -64402,7 +64402,7 @@
    "prompt": "Which substance is an Arrhenius base?",
    "choices": [
     "KOH",
-    "NH<sub>3</sub>",
+    "CH<sub>3</sub>COOH (acetic acid)",
     "CH<sub>3</sub>OH (methanol)",
     "HCl"
    ],
@@ -64410,7 +64410,7 @@
    "explain": "<b>KOH</b> breaks apart in water into K<sup>+</sup> and OH<sup>−</sup>, so it is an Arrhenius base.",
    "why": [
     "",
-    "NH<sub>3</sub> is a Brønsted–Lowry base (it accepts H<sup>+</sup>), but it has no OH<sup>−</sup> to release, so it is not an Arrhenius base.",
+    "Acetic acid has an O–H in its formula, but in water it gives away H<sup>+</sup>, not OH<sup>−</sup>. It is an acid.",
     "Methanol's OH is bonded to carbon in a molecule. It does not release OH<sup>−</sup> ions, so it is not a base.",
     "HCl releases H<sup>+</sup> in water. It is an Arrhenius acid, not a base."
    ]
@@ -64446,7 +64446,7 @@
   ],
   "answer": "OH⁻",
   "hint": "A conjugate base is what is left after the acid gives away ONE H⁺.",
-  "explain": "Take one H⁺ off H₂O and you get OH⁻.",
+  "explain": "A conjugate base is what is left after an acid gives away one H⁺. Take one H⁺ off H₂O and you get OH⁻.",
   "why": [
    "",
    "H₃O⁺ is water plus an H⁺: that is the conjugate acid of water.",
@@ -64462,7 +64462,7 @@
     "H<sup>+</sup>"
    ],
    "hint": "A conjugate base is what is left after the acid gives away ONE H<sup>+</sup>.",
-   "explain": "Take one H<sup>+</sup> off H<sub>2</sub>O and you get <b>OH<sup>−</sup></b>.",
+   "explain": "A conjugate base is what is left after an acid gives away one H<sup>+</sup>. Take one H<sup>+</sup> off H<sub>2</sub>O and you get <b>OH<sup>−</sup></b>.",
    "why": [
     "",
     "H<sub>3</sub>O<sup>+</sup> is water plus an H<sup>+</sup>: that is the conjugate acid of water.",
@@ -64563,8 +64563,8 @@
    "HNO₃"
   ],
   "answer": "Ba(OH)₂",
-  "hint": "Check the strong bases on the green sheet: group 1 hydroxides plus Ca, Sr and Ba hydroxides.",
-  "explain": "Ba(OH)₂ is on the green sheet list of strong bases; it breaks apart completely into Ba²⁺ and OH⁻.",
+  "hint": "A strong base releases OH⁻ completely in water. Rule out the acid and anything whose OH is not an ion.",
+  "explain": "Ba(OH)₂ is one of the strong bases (group 1 hydroxides plus Ca, Sr and Ba hydroxides); it breaks apart completely into Ba²⁺ and OH⁻.",
   "why": [
    "",
    "NH₃ is a weak base. Only a small fraction of it reacts with water to make OH⁻.",
@@ -64579,8 +64579,8 @@
     "C<sub>2</sub>H<sub>5</sub>OH (ethanol)",
     "HNO<sub>3</sub>"
    ],
-   "hint": "Check the strong bases on the green sheet: group 1 hydroxides plus Ca, Sr and Ba hydroxides.",
-   "explain": "<b>Ba(OH)<sub>2</sub></b> is on the green sheet list of strong bases; it breaks apart completely into Ba<sup>2+</sup> and OH<sup>−</sup>.",
+   "hint": "A strong base releases OH<sup>−</sup> completely in water. Rule out the acid and anything whose OH is not an ion.",
+   "explain": "<b>Ba(OH)<sub>2</sub></b> is one of the strong bases (group 1 hydroxides plus Ca, Sr and Ba hydroxides); it breaks apart completely into Ba<sup>2+</sup> and OH<sup>−</sup>.",
    "why": [
     "",
     "NH<sub>3</sub> is a weak base. Only a small fraction of it reacts with water to make OH<sup>−</sup>.",
@@ -64669,7 +64669,7 @@
   "choices": [
    "Strongly basic",
    "Strongly acidic",
-   "Weakly acidic",
+   "Weakly basic",
    "Neutral"
   ],
   "answer": "Strongly basic",
@@ -64678,7 +64678,7 @@
   "why": [
    "",
    "A bigger pH number means LESS acidic. Strong acids have low pH values, like 1 or 2.",
-   "Acids have pH below 7. A pH of 12 is on the basic side.",
+   "A pH just above 7, like 8, is weakly basic. Look at how far 12 is from 7.",
    "Neutral is pH 7. A pH of 12 is far from neutral."
   ],
   "html": {
@@ -64686,7 +64686,7 @@
    "choices": [
     "Strongly basic",
     "Strongly acidic",
-    "Weakly acidic",
+    "Weakly basic",
     "Neutral"
    ],
    "hint": "On the pH scale, 7 is neutral. Which side is above 7?",
@@ -64694,7 +64694,7 @@
    "why": [
     "",
     "A bigger pH number means LESS acidic. Strong acids have low pH values, like 1 or 2.",
-    "Acids have pH below 7. A pH of 12 is on the basic side.",
+    "A pH just above 7, like 8, is weakly basic. Look at how far 12 is from 7.",
     "Neutral is pH 7. A pH of 12 is far from neutral."
    ]
   },
@@ -64705,7 +64705,7 @@
   }
  },
  {
-  "id": "finalexam-285c5cd6",
+  "id": "finalexam-095f5ff1",
   "skill": "finalexam.3a.acids",
   "courses": [
    "3A"
@@ -64720,37 +64720,37 @@
   "type": "mc",
   "difficulty": 1,
   "calc": true,
-  "prompt": "A solution has [H₃O⁺] = 1 × 10⁻⁹ M. What is its pH, and is it acidic or basic?",
+  "prompt": "A solution has [H₃O⁺] = 1.0 × 10⁻⁹ M. What is its pH, and is it acidic or basic?",
   "choices": [
-   "pH 9, basic",
-   "pH 9, acidic",
-   "pH 5, basic",
-   "pH −9, acidic"
+   "pH 9.00, basic",
+   "pH 9.00, acidic",
+   "pH 5.00, basic",
+   "pH −9.00, acidic"
   ],
-  "answer": "pH 9, basic",
+  "answer": "pH 9.00, basic",
   "hint": "pH = −log[H₃O⁺]. For an exact power of 10, the pH is the exponent with its sign flipped.",
-  "explain": "pH = −log(1 × 10⁻⁹) = 9. A pH above 7 is basic.",
+  "explain": "pH = −log(1.0 × 10⁻⁹) = 9.00. A pH above 7 is basic.",
   "why": [
    "",
-   "The pH 9 is right, but a pH above 7 is basic, not acidic.",
-   "5 is 14 − 9. That would be the pH if 1 × 10⁻⁹ M were [OH⁻], not [H₃O⁺].",
-   "The minus sign in pH = −log cancels the negative exponent, so pH is +9, not −9."
+   "Compare this pH to 7. Which side of 7 is acidic?",
+   "5.00 is 14 − 9. That would be the pH if 1.0 × 10⁻⁹ M were [OH⁻], not [H₃O⁺].",
+   "This drops the minus sign in front of the log. pH = −log[H₃O⁺]."
   ],
   "html": {
-   "prompt": "A solution has [H<sub>3</sub>O<sup>+</sup>] = 1 × 10<sup>−9</sup> M. What is its pH, and is it acidic or basic?",
+   "prompt": "A solution has [H<sub>3</sub>O<sup>+</sup>] = 1.0 × 10<sup>−9</sup> M. What is its pH, and is it acidic or basic?",
    "choices": [
-    "pH 9, basic",
-    "pH 9, acidic",
-    "pH 5, basic",
-    "pH −9, acidic"
+    "pH 9.00, basic",
+    "pH 9.00, acidic",
+    "pH 5.00, basic",
+    "pH −9.00, acidic"
    ],
    "hint": "pH = −log[H<sub>3</sub>O<sup>+</sup>]. For an exact power of 10, the pH is the exponent with its sign flipped.",
-   "explain": "pH = −log(1 × 10<sup>−9</sup>) = <b>9</b>. A pH above 7 is <b>basic</b>.",
+   "explain": "pH = −log(1.0 × 10<sup>−9</sup>) = <b>9.00</b>. A pH above 7 is <b>basic</b>.",
    "why": [
     "",
-    "The pH 9 is right, but a pH above 7 is basic, not acidic.",
-    "5 is 14 − 9. That would be the pH if 1 × 10<sup>−9</sup> M were [OH<sup>−</sup>], not [H<sub>3</sub>O<sup>+</sup>].",
-    "The minus sign in pH = −log cancels the negative exponent, so pH is +9, not −9."
+    "Compare this pH to 7. Which side of 7 is acidic?",
+    "5.00 is 14 − 9. That would be the pH if 1.0 × 10<sup>−9</sup> M were [OH<sup>−</sup>], not [H<sub>3</sub>O<sup>+</sup>].",
+    "This drops the minus sign in front of the log. pH = −log[H<sub>3</sub>O<sup>+</sup>]."
    ]
   },
   "from": {
@@ -64789,7 +64789,7 @@
    "",
    "Equal [H₃O⁺] and [OH⁻] only happens in neutral water (1 × 10⁻⁷ M each).",
    "This multiplies 10⁻¹⁴ by 10⁻⁴. Divide instead: subtract the exponents.",
-   "The sign of the exponent was dropped. A concentration this huge is impossible; it must be 10⁻¹⁰."
+   "The sign of the exponent was dropped. A concentration this huge is impossible."
   ],
   "html": {
    "prompt": "At 25 °C, a solution has [H<sub>3</sub>O<sup>+</sup>] = 1 × 10<sup>−4</sup> M. What is [OH<sup>−</sup>]?",
@@ -64805,7 +64805,7 @@
     "",
     "Equal [H<sub>3</sub>O<sup>+</sup>] and [OH<sup>−</sup>] only happens in neutral water (1 × 10<sup>−7</sup> M each).",
     "This multiplies 10<sup>−14</sup> by 10<sup>−4</sup>. Divide instead: subtract the exponents.",
-    "The sign of the exponent was dropped. A concentration this huge is impossible; it must be 10<sup>−10</sup>."
+    "The sign of the exponent was dropped. A concentration this huge is impossible."
    ]
   },
   "from": {
@@ -64843,8 +64843,8 @@
   "why": [
    "",
    "H₂ gas forms when an acid reacts with a metal, not with a hydroxide base.",
-   "The ions were swapped wrongly. K⁺ pairs with Cl⁻, and H⁺ pairs with OH⁻.",
-   "Water forms, but the salt KCl also forms. Its ions stay in the solution."
+   "These are not the partners that form. Pair each positive ion with the negative ion from the other compound.",
+   "Water does form, but a neutralization makes two products. What happens to the other two ions?"
   ],
   "html": {
    "prompt": "Hydrochloric acid is neutralized by potassium hydroxide. What are the products?",
@@ -64859,8 +64859,8 @@
    "why": [
     "",
     "H<sub>2</sub> gas forms when an acid reacts with a metal, not with a hydroxide base.",
-    "The ions were swapped wrongly. K<sup>+</sup> pairs with Cl<sup>−</sup>, and H<sup>+</sup> pairs with OH<sup>−</sup>.",
-    "Water forms, but the salt KCl also forms. Its ions stay in the solution."
+    "These are not the partners that form. Pair each positive ion with the negative ion from the other compound.",
+    "Water does form, but a neutralization makes two products. What happens to the other two ions?"
    ]
   },
   "from": {
@@ -65035,7 +65035,7 @@
   }
  },
  {
-  "id": "finalexam-78b1a6cd",
+  "id": "finalexam-dfa5c80f",
   "skill": "finalexam.3a.moles",
   "courses": [
    "3A"
@@ -65050,7 +65050,7 @@
   "type": "mc",
   "difficulty": 1,
   "calc": true,
-  "prompt": "An athlete drinks water. How many moles of water is this? Mass of water 45.0 g H₂O 18.02 g/mol",
+  "prompt": "An athlete drinks a glass of water. How many moles of water are in the glass? Mass of water 45.0 g H₂O 18.02 g/mol",
   "choices": [
    "2.50 mol",
    "811 mol",
@@ -65067,7 +65067,7 @@
    "This uses the grams as if they were moles. Grams must be divided by the molar mass first."
   ],
   "html": {
-   "prompt": "An athlete drinks water. How many moles of water is this? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">Mass of water</span> <span class=\"qv\">45.0 g</span></span> <span class=\"qd\"><span class=\"qk\">H<sub>2</sub>O</span> <span class=\"qv\">18.02 g/mol</span></span></span>",
+   "prompt": "An athlete drinks a glass of water. How many moles of water are in the glass? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">Mass of water</span> <span class=\"qv\">45.0 g</span></span> <span class=\"qd\"><span class=\"qk\">H<sub>2</sub>O</span> <span class=\"qv\">18.02 g/mol</span></span></span>",
    "choices": [
     "2.50 mol",
     "811 mol",
@@ -65173,8 +65173,8 @@
   "why": [
    "",
    "This counts only one nitrate. The 2 outside the parentheses means two NO₃⁻ ions.",
-   "This adds the subscripts (3 + 2). The outside subscript multiplies: 3 × 2.",
-   "This is the total of all atoms (1 Ca + 2 N + 6 O), not just the oxygen atoms."
+   "This adds the subscripts (3 + 2). The subscript outside the parentheses multiplies; it does not add.",
+   "This is the total of all the atoms in the formula, not just the oxygen atoms."
   ],
   "html": {
    "prompt": "How many oxygen atoms are in one formula unit of calcium nitrate, Ca(NO<sub>3</sub>)<sub>2</sub>?",
@@ -65189,8 +65189,8 @@
    "why": [
     "",
     "This counts only one nitrate. The 2 outside the parentheses means two NO<sub>3</sub><sup>−</sup> ions.",
-    "This adds the subscripts (3 + 2). The outside subscript multiplies: 3 × 2.",
-    "This is the total of all atoms (1 Ca + 2 N + 6 O), not just the oxygen atoms."
+    "This adds the subscripts (3 + 2). The subscript outside the parentheses multiplies; it does not add.",
+    "This is the total of all the atoms in the formula, not just the oxygen atoms."
    ]
   },
   "from": {
@@ -65255,7 +65255,7 @@
   }
  },
  {
-  "id": "finalexam-089a50b4",
+  "id": "finalexam-60ded9c3",
   "skill": "finalexam.3a.moles",
   "courses": [
    "3A"
@@ -65272,14 +65272,14 @@
   "calc": true,
   "prompt": "What is the mass percent of oxygen in water, H₂O? (H 1.008, O 16.00)",
   "choices": [
-   "88.81%",
+   "88.79%",
    "11.19%",
    "33.33%",
-   "94.07%"
+   "94.06%"
   ],
-  "answer": "88.81%",
+  "answer": "88.79%",
   "hint": "Percent = (mass of O in one mole ÷ molar mass of the compound) × 100.",
-  "explain": "Molar mass of H₂O = 2(1.008) + 16.00 = 18.02 g/mol. % O = 16.00 ÷ 18.02 × 100 = 88.81%.",
+  "explain": "Molar mass of H₂O = 2(1.008) + 16.00 = 18.02 g/mol. % O = 16.00 ÷ 18.02 × 100 = 88.79%.",
   "why": [
    "",
    "This is the percent of hydrogen, not oxygen.",
@@ -65289,13 +65289,13 @@
   "html": {
    "prompt": "What is the mass percent of oxygen in water, H<sub>2</sub>O? (H 1.008, O 16.00)",
    "choices": [
-    "88.81%",
+    "88.79%",
     "11.19%",
     "33.33%",
-    "94.07%"
+    "94.06%"
    ],
    "hint": "Percent = (mass of O in one mole ÷ molar mass of the compound) × 100.",
-   "explain": "Molar mass of H<sub>2</sub>O = 2(1.008) + 16.00 = 18.02 g/mol. % O = 16.00 ÷ 18.02 × 100 = <b>88.81%</b>.",
+   "explain": "Molar mass of H<sub>2</sub>O = 2(1.008) + 16.00 = 18.02 g/mol. % O = 16.00 ÷ 18.02 × 100 = <b>88.79%</b>.",
    "why": [
     "",
     "This is the percent of hydrogen, not oxygen.",
@@ -65333,7 +65333,7 @@
    "103 kPa"
   ],
   "answer": "99.3 kPa",
-  "hint": "One atm is about 101 kPa, so the answer should be a little less than 101 kPa.",
+  "hint": "Multiply by the number of kPa in 1 atm, and check that atm cancels.",
   "explain": "kPa = 0.980 atm × 101.325 kPa/atm = 99.3 kPa.",
   "why": [
    "",
@@ -65349,7 +65349,7 @@
     "0.00967 kPa",
     "103 kPa"
    ],
-   "hint": "One atm is about 101 kPa, so the answer should be a little less than 101 kPa.",
+   "hint": "Multiply by the number of kPa in 1 atm, and check that atm cancels.",
    "explain": "kPa = 0.980 atm × 101.325 kPa/atm = <b>99.3 kPa</b>.",
    "why": [
     "",
@@ -65389,7 +65389,7 @@
   ],
   "answer": "298 K",
   "hint": "Gas laws need the Kelvin scale. How do you change °C to K?",
-  "explain": "K = °C + 273 = 25 + 273 = 298 K.",
+  "explain": "Gas laws need kelvins, which start at absolute zero. K = °C + 273 = 25 + 273 = 298 K.",
   "why": [
    "",
    "This uses the Celsius number without changing it to kelvins.",
@@ -65405,7 +65405,7 @@
     "77 K"
    ],
    "hint": "Gas laws need the Kelvin scale. How do you change °C to K?",
-   "explain": "K = °C + 273 = 25 + 273 = <b>298 K</b>.",
+   "explain": "Gas laws need kelvins, which start at absolute zero. K = °C + 273 = 25 + 273 = <b>298 K</b>.",
    "why": [
     "",
     "This uses the Celsius number without changing it to kelvins.",
@@ -65443,11 +65443,11 @@
    "3.00 L"
   ],
   "answer": "4.00 L",
-  "hint": "Boyle's law: P₁V₁ = P₂V₂. Lower pressure means the volume gets bigger.",
+  "hint": "Boyle's law: P₁V₁ = P₂V₂. Solve for V₂.",
   "explain": "V₂ = P₁V₁ ÷ P₂ = (1.00 atm)(3.00 L) ÷ 0.750 atm = 4.00 L. The bag puffs up.",
   "why": [
    "",
-   "This multiplies by 0.750 ÷ 1.00, the flipped ratio. Lower pressure should give a larger volume.",
+   "This multiplies by 0.750 ÷ 1.00, the flipped ratio. Check the direction: what does a lower pressure do to the volume?",
    "This divides 0.750 by 3.00. Solve P₁V₁ = P₂V₂ for V₂.",
    "This assumes the volume does not change. Only the temperature is constant; the pressure drops."
   ],
@@ -65459,11 +65459,11 @@
     "0.250 L",
     "3.00 L"
    ],
-   "hint": "Boyle's law: P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub>. Lower pressure means the volume gets bigger.",
+   "hint": "Boyle's law: P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub>. Solve for V<sub>2</sub>.",
    "explain": "V<sub>2</sub> = P<sub>1</sub>V<sub>1</sub> ÷ P<sub>2</sub> = (1.00 atm)(3.00 L) ÷ 0.750 atm = <b>4.00 L</b>. The bag puffs up.",
    "why": [
     "",
-    "This multiplies by 0.750 ÷ 1.00, the flipped ratio. Lower pressure should give a larger volume.",
+    "This multiplies by 0.750 ÷ 1.00, the flipped ratio. Check the direction: what does a lower pressure do to the volume?",
     "This divides 0.750 by 3.00. Solve P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub> for V<sub>2</sub>.",
     "This assumes the volume does not change. Only the temperature is constant; the pressure drops."
    ]
@@ -65499,7 +65499,7 @@
   ],
   "answer": "2.67 L",
   "hint": "Charles's law: V₁/T₁ = V₂/T₂. Change both temperatures to kelvins first.",
-  "explain": "T₁ = 27 + 273 = 300 K and T₂ = 127 + 273 = 400 K. V₂ = 2.00 L × 400 K ÷ 300 K = 2.67 L.",
+  "explain": "T₁ = 27 + 273 = 300. K and T₂ = 127 + 273 = 400. K. V₂ = 2.00 L × 400. K ÷ 300. K = 2.67 L.",
   "why": [
    "",
    "This uses Celsius temperatures (2.00 × 127 ÷ 27). Gas laws need kelvins.",
@@ -65515,7 +65515,7 @@
     "0.425 L"
    ],
    "hint": "Charles's law: V<sub>1</sub>/T<sub>1</sub> = V<sub>2</sub>/T<sub>2</sub>. Change both temperatures to kelvins first.",
-   "explain": "T<sub>1</sub> = 27 + 273 = 300 K and T<sub>2</sub> = 127 + 273 = 400 K. V<sub>2</sub> = 2.00 L × 400 K ÷ 300 K = <b>2.67 L</b>.",
+   "explain": "T<sub>1</sub> = 27 + 273 = 300. K and T<sub>2</sub> = 127 + 273 = 400. K. V<sub>2</sub> = 2.00 L × 400. K ÷ 300. K = <b>2.67 L</b>.",
    "why": [
     "",
     "This uses Celsius temperatures (2.00 × 127 ÷ 27). Gas laws need kelvins.",
@@ -65585,7 +65585,7 @@
   }
  },
  {
-  "id": "finalexam-d0a735fd",
+  "id": "finalexam-8c09249e",
   "skill": "finalexam.3a.gases",
   "courses": [
    "3A"
@@ -65600,7 +65600,7 @@
   "type": "mc",
   "difficulty": 1,
   "calc": true,
-  "prompt": "Air in the lungs is a mixture of gases. What is the total pressure? PO₂ 180 mmHg PN₂ 560 mmHg PH₂O 47 mmHg",
+  "prompt": "Air in the lungs is a mixture of gases. What is the total pressure? PO₂ 182 mmHg PN₂ 558 mmHg PH₂O 47 mmHg",
   "choices": [
    "787 mmHg",
    "740 mmHg",
@@ -65609,7 +65609,7 @@
   ],
   "answer": "787 mmHg",
   "hint": "Dalton's law: each gas adds its own partial pressure to the total.",
-  "explain": "Dalton's law: each gas adds its own push, so the total is the sum of the partial pressures. P_total = 180 + 560 + 47 = 787 mmHg.",
+  "explain": "Dalton's law: each gas adds its own push, so the total is the sum of the partial pressures. P_total = 182 + 558 + 47 = 787 mmHg.",
   "why": [
    "",
    "This leaves out the water vapor. Water vapor is a gas in the mixture, so it adds to the total.",
@@ -65617,7 +65617,7 @@
    "This averages the three pressures. Partial pressures are added, not averaged."
   ],
   "html": {
-   "prompt": "Air in the lungs is a mixture of gases. What is the total pressure? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">P<sub>O<sub>2</sub></sub></span> <span class=\"qv\">180 mmHg</span></span> <span class=\"qd\"><span class=\"qk\">P<sub>N<sub>2</sub></sub></span> <span class=\"qv\">560 mmHg</span></span> <span class=\"qd\"><span class=\"qk\">P<sub>H<sub>2</sub>O</sub></span> <span class=\"qv\">47 mmHg</span></span></span>",
+   "prompt": "Air in the lungs is a mixture of gases. What is the total pressure? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">P<sub>O<sub>2</sub></sub></span> <span class=\"qv\">182 mmHg</span></span> <span class=\"qd\"><span class=\"qk\">P<sub>N<sub>2</sub></sub></span> <span class=\"qv\">558 mmHg</span></span> <span class=\"qd\"><span class=\"qk\">P<sub>H<sub>2</sub>O</sub></span> <span class=\"qv\">47 mmHg</span></span></span>",
    "choices": [
     "787 mmHg",
     "740 mmHg",
@@ -65625,7 +65625,7 @@
     "262 mmHg"
    ],
    "hint": "Dalton's law: each gas adds its own partial pressure to the total.",
-   "explain": "Dalton's law: each gas adds its own push, so the total is the sum of the partial pressures. P<sub>total</sub> = 180 + 560 + 47 = <b>787 mmHg</b>.",
+   "explain": "Dalton's law: each gas adds its own push, so the total is the sum of the partial pressures. P<sub>total</sub> = 182 + 558 + 47 = <b>787 mmHg</b>.",
    "why": [
     "",
     "This leaves out the water vapor. Water vapor is a gas in the mixture, so it adds to the total.",
@@ -65708,7 +65708,7 @@
   "made": "easy-2026-12",
   "exam": "final",
   "type": "mc",
-  "difficulty": 1,
+  "difficulty": 2,
   "calc": true,
   "prompt": "A 5.00 L oxygen tank holds 0.500 mol of O₂ at 27 °C. What is the pressure in the tank? (R = 0.08206 L·atm/(mol·K))",
   "choices": [
@@ -65719,10 +65719,10 @@
   ],
   "answer": "2.46 atm",
   "hint": "Use PV = nRT, solved for P. Temperature must be in kelvins.",
-  "explain": "T = 27 + 273 = 300 K. P = nRT ÷ V = (0.500 mol)(0.08206)(300 K) ÷ 5.00 L = 2.46 atm.",
+  "explain": "T = 27 + 273 = 300. K. P = nRT ÷ V = (0.500 mol)(0.08206)(300. K) ÷ 5.00 L = 2.46 atm.",
   "why": [
    "",
-   "This uses 27 °C instead of 300 K. PV = nRT needs kelvins.",
+   "This uses 27 °C instead of 300. K. PV = nRT needs kelvins.",
    "This finds nRT but forgets to divide by the volume, 5.00 L.",
    "This calculates V ÷ nRT, the upside-down form. P = nRT ÷ V."
   ],
@@ -65735,10 +65735,10 @@
     "0.406 atm"
    ],
    "hint": "Use PV = nRT, solved for P. Temperature must be in kelvins.",
-   "explain": "T = 27 + 273 = 300 K. P = nRT ÷ V = (0.500 mol)(0.08206)(300 K) ÷ 5.00 L = <b>2.46 atm</b>.",
+   "explain": "T = 27 + 273 = 300. K. P = nRT ÷ V = (0.500 mol)(0.08206)(300. K) ÷ 5.00 L = <b>2.46 atm</b>.",
    "why": [
     "",
-    "This uses 27 °C instead of 300 K. PV = nRT needs kelvins.",
+    "This uses 27 °C instead of 300. K. PV = nRT needs kelvins.",
     "This finds nRT but forgets to divide by the volume, 5.00 L.",
     "This calculates V ÷ nRT, the upside-down form. P = nRT ÷ V."
    ]
@@ -65763,7 +65763,7 @@
   "made": "easy-2026-12",
   "exam": "final",
   "type": "mc",
-  "difficulty": 1,
+  "difficulty": 2,
   "calc": true,
   "prompt": "A baby bottle of formula is warmed to body temperature. Treat the formula as water. How much heat does it absorb? Mass 150. g Temperature 25.0 °C to 37.0 °C c 4.184 J/(g·°C)",
   "choices": [
@@ -66080,7 +66080,7 @@
   }
  },
  {
-  "id": "finalexam-09c31110",
+  "id": "finalexam-5e45e39b",
   "skill": "finalexam.3a.energy",
   "courses": [
    "3A"
@@ -66095,16 +66095,16 @@
   "type": "mc",
   "difficulty": 1,
   "calc": true,
-  "prompt": "How much heat is needed to melt 2.50 mol of ice at 0 °C? (ΔH_fus = 6.02 kJ/mol)",
+  "prompt": "How much heat is needed to melt 3.50 mol of ice at 0 °C? (ΔH_fus = 6.02 kJ/mol)",
   "choices": [
-   "15.1 kJ",
-   "2.41 kJ",
-   "0.415 kJ",
-   "102 kJ"
+   "21.1 kJ",
+   "1.72 kJ",
+   "0.581 kJ",
+   "142 kJ"
   ],
-  "answer": "15.1 kJ",
+  "answer": "21.1 kJ",
   "hint": "For a phase change use q = n·ΔH, with n in moles.",
-  "explain": "q = n·ΔH_fus = 2.50 mol × 6.02 kJ/mol = 15.1 kJ.",
+  "explain": "q = n·ΔH_fus = 3.50 mol × 6.02 kJ/mol = 21.1 kJ.",
   "why": [
    "",
    "This divides ΔH by the moles. Multiply: q = n × ΔH.",
@@ -66112,15 +66112,15 @@
    "This uses ΔH_vap, 40.7 kJ/mol. Melting uses the heat of fusion."
   ],
   "html": {
-   "prompt": "How much heat is needed to melt 2.50 mol of ice at 0 °C? (ΔH<sub>fus</sub> = 6.02 kJ/mol)",
+   "prompt": "How much heat is needed to melt 3.50 mol of ice at 0 °C? (ΔH<sub>fus</sub> = 6.02 kJ/mol)",
    "choices": [
-    "15.1 kJ",
-    "2.41 kJ",
-    "0.415 kJ",
-    "102 kJ"
+    "21.1 kJ",
+    "1.72 kJ",
+    "0.581 kJ",
+    "142 kJ"
    ],
    "hint": "For a phase change use q = n·ΔH, with n in moles.",
-   "explain": "q = n·ΔH<sub>fus</sub> = 2.50 mol × 6.02 kJ/mol = <b>15.1 kJ</b>.",
+   "explain": "q = n·ΔH<sub>fus</sub> = 3.50 mol × 6.02 kJ/mol = <b>21.1 kJ</b>.",
    "why": [
     "",
     "This divides ΔH by the moles. Multiply: q = n × ΔH.",
@@ -66135,7 +66135,7 @@
   }
  },
  {
-  "id": "finalexam-4e7a3990",
+  "id": "finalexam-2fce7fac",
   "skill": "finalexam.3a.energy",
   "courses": [
    "3A"
@@ -66148,18 +66148,18 @@
   "made": "easy-2026-12",
   "exam": "final",
   "type": "mc",
-  "difficulty": 1,
+  "difficulty": 2,
   "calc": true,
-  "prompt": "How much heat is needed to boil away water at 100 °C? Mass of water 36.0 g ΔH_vap 40.7 kJ/mol H₂O 18.02 g/mol",
+  "prompt": "How much heat is needed to boil away water at 100 °C? Mass of water 54.1 g ΔH_vap 40.7 kJ/mol H₂O 18.02 g/mol",
   "choices": [
-   "81.3 kJ",
-   "1.47×10³ kJ",
-   "12.0 kJ",
-   "2.64×10⁴ kJ"
+   "122 kJ",
+   "2.20×10³ kJ",
+   "18.1 kJ",
+   "3.97×10⁴ kJ"
   ],
-  "answer": "81.3 kJ",
+  "answer": "122 kJ",
   "hint": "ΔH_vap is per mole. Change grams to moles first, then use q = n·ΔH.",
-  "explain": "n = 36.0 g ÷ 18.02 g/mol = 1.998 mol. q = n·ΔH_vap = 1.998 mol × 40.7 kJ/mol = 81.3 kJ.",
+  "explain": "n = 54.1 g ÷ 18.02 g/mol = 3.00 mol. q = n·ΔH_vap = 3.00 mol × 40.7 kJ/mol = 122 kJ.",
   "why": [
    "",
    "This multiplies grams by ΔH (q = m·ΔH). ΔH is in kJ/mol, so use moles: q = n·ΔH.",
@@ -66167,15 +66167,15 @@
    "This multiplies by the molar mass instead of dividing. Grams ÷ g/mol gives moles."
   ],
   "html": {
-   "prompt": "How much heat is needed to boil away water at 100 °C? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">Mass of water</span> <span class=\"qv\">36.0 g</span></span> <span class=\"qd\"><span class=\"qk\">ΔH<sub>vap</sub></span> <span class=\"qv\">40.7 kJ/mol</span></span> <span class=\"qd\"><span class=\"qk\">H<sub>2</sub>O</span> <span class=\"qv\">18.02 g/mol</span></span></span>",
+   "prompt": "How much heat is needed to boil away water at 100 °C? <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">Mass of water</span> <span class=\"qv\">54.1 g</span></span> <span class=\"qd\"><span class=\"qk\">ΔH<sub>vap</sub></span> <span class=\"qv\">40.7 kJ/mol</span></span> <span class=\"qd\"><span class=\"qk\">H<sub>2</sub>O</span> <span class=\"qv\">18.02 g/mol</span></span></span>",
    "choices": [
-    "81.3 kJ",
-    "1.47×10<sup>3</sup> kJ",
-    "12.0 kJ",
-    "2.64×10<sup>4</sup> kJ"
+    "122 kJ",
+    "2.20×10<sup>3</sup> kJ",
+    "18.1 kJ",
+    "3.97×10<sup>4</sup> kJ"
    ],
    "hint": "ΔH<sub>vap</sub> is per mole. Change grams to moles first, then use q = n·ΔH.",
-   "explain": "n = 36.0 g ÷ 18.02 g/mol = 1.998 mol. q = n·ΔH<sub>vap</sub> = 1.998 mol × 40.7 kJ/mol = <b>81.3 kJ</b>.",
+   "explain": "n = 54.1 g ÷ 18.02 g/mol = 3.00 mol. q = n·ΔH<sub>vap</sub> = 3.00 mol × 40.7 kJ/mol = <b>122 kJ</b>.",
    "why": [
     "",
     "This multiplies grams by ΔH (q = m·ΔH). ΔH is in kJ/mol, so use moles: q = n·ΔH.",
@@ -66187,6 +66187,776 @@
    "game": "finalexam",
    "list": "BANK.3A",
    "index": 930
+  }
+ },
+ {
+  "id": "finalexam-ece95cba",
+  "skill": "finalexam.3a.atoms",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-2",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 2,
+  "calc": false,
+  "prompt": "Which two ions have the same total number of electrons?",
+  "choices": [
+   "Na⁺ and O²⁻",
+   "Na⁺ and K⁺",
+   "O²⁻ and S²⁻",
+   "K⁺ and F⁻"
+  ],
+  "answer": "Na⁺ and O²⁻",
+  "hint": "Do not compare the charges. Start from each atomic number, then take away electrons for a + charge or add them for a − charge.",
+  "explain": "Na⁺: 11 − 1 = 10 electrons. O²⁻: 8 + 2 = 10 electrons. Na⁺ and O²⁻ both have 10, the same as neon.",
+  "why": [
+   "",
+   "Same charge does not mean same number of electrons. Na⁺ has 10 and K⁺ has 18.",
+   "Same charge does not mean same number of electrons. O²⁻ has 10 and S²⁻ has 18.",
+   "Both match a noble gas, but not the same one. K⁺ has 18 (like argon) and F⁻ has 10 (like neon)."
+  ],
+  "html": {
+   "prompt": "Which two ions have the same total number of electrons?",
+   "choices": [
+    "Na<sup>+</sup> and O<sup>2−</sup>",
+    "Na<sup>+</sup> and K<sup>+</sup>",
+    "O<sup>2−</sup> and S<sup>2−</sup>",
+    "K<sup>+</sup> and F<sup>−</sup>"
+   ],
+   "hint": "Do not compare the charges. Start from each atomic number, then take away electrons for a + charge or add them for a − charge.",
+   "explain": "Na<sup>+</sup>: 11 − 1 = 10 electrons. O<sup>2−</sup>: 8 + 2 = 10 electrons. <b>Na<sup>+</sup> and O<sup>2−</sup></b> both have 10, the same as neon.",
+   "why": [
+    "",
+    "Same charge does not mean same number of electrons. Na⁺ has 10 and K⁺ has 18.",
+    "Same charge does not mean same number of electrons. O²⁻ has 10 and S²⁻ has 18.",
+    "Both match a noble gas, but not the same one. K⁺ has 18 (like argon) and F⁻ has 10 (like neon)."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 931
+  }
+ },
+ {
+  "id": "finalexam-3def1a1f",
+  "skill": "finalexam.3a.atoms",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-2",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 2,
+  "calc": false,
+  "prompt": "Which ion has the same number of electrons as Al³⁺?",
+  "choices": [
+   "N³⁻",
+   "Fe³⁺",
+   "P³⁻",
+   "Ca²⁺"
+  ],
+  "answer": "N³⁻",
+  "hint": "Al has atomic number 13. How many electrons are left after it loses 3? Then count the electrons in each choice.",
+  "explain": "Al³⁺: 13 − 3 = 10 electrons. N³⁻: 7 + 3 = 10 electrons. A positive ion and a negative ion can have the same number of electrons.",
+  "why": [
+   "",
+   "Same 3+ charge, but Fe³⁺ has 26 − 3 = 23 electrons. The charge only tells you how many were lost.",
+   "P³⁻ has 15 + 3 = 18 electrons, like argon. Al³⁺ has 10, like neon.",
+   "Ca²⁺ has 20 − 2 = 18 electrons, like argon. Al³⁺ has 10, like neon."
+  ],
+  "html": {
+   "prompt": "Which ion has the same number of electrons as Al<sup>3+</sup>?",
+   "choices": [
+    "N<sup>3−</sup>",
+    "Fe<sup>3+</sup>",
+    "P<sup>3−</sup>",
+    "Ca<sup>2+</sup>"
+   ],
+   "hint": "Al has atomic number 13. How many electrons are left after it loses 3? Then count the electrons in each choice.",
+   "explain": "Al<sup>3+</sup>: 13 − 3 = 10 electrons. <b>N<sup>3−</sup></b>: 7 + 3 = 10 electrons. A positive ion and a negative ion can have the same number of electrons.",
+   "why": [
+    "",
+    "Same 3+ charge, but Fe³⁺ has 26 − 3 = 23 electrons. The charge only tells you how many were lost.",
+    "P³⁻ has 15 + 3 = 18 electrons, like argon. Al³⁺ has 10, like neon.",
+    "Ca²⁺ has 20 − 2 = 18 electrons, like argon. Al³⁺ has 10, like neon."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 932
+  }
+ },
+ {
+  "id": "finalexam-599e7822",
+  "skill": "finalexam.3a.acids",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 2,
+  "calc": true,
+  "prompt": "A window cleaner has [OH⁻] = 4.0 × 10⁻⁵ M at 25 °C. What is its pH?",
+  "choices": [
+   "9.60",
+   "4.40",
+   "8.60",
+   "9.40"
+  ],
+  "answer": "9.60",
+  "hint": "You are given OH⁻, so −log gives you pOH first. There is one more step to get pH.",
+  "explain": "pOH = −log(4.0 × 10⁻⁵) = 4.40. Then pH = 14.00 − 4.40 = 9.60. Quick check: a cleaner with extra OH⁻ should be basic, so the pH must be above 7.",
+  "why": [
+   "",
+   "4.40 is the pOH. You are one step short: pH = 14.00 − pOH.",
+   "This uses pOH = 5.40. The 4.0 in front makes the pOH less than 5, not more than 5.",
+   "This uses pOH = 4.60. The log of 4.0 is 0.60, so subtract 0.60 from 5 to get pOH."
+  ],
+  "html": {
+   "prompt": "A window cleaner has [OH<sup>−</sup>] = 4.0 × 10<sup>−5</sup> M at 25 °C. What is its pH?",
+   "choices": [
+    "9.60",
+    "4.40",
+    "8.60",
+    "9.40"
+   ],
+   "hint": "You are given OH<sup>−</sup>, so −log gives you pOH first. There is one more step to get pH.",
+   "explain": "pOH = −log(4.0 × 10<sup>−5</sup>) = 4.40. Then pH = 14.00 − 4.40 = <b>9.60</b>. Quick check: a cleaner with extra OH<sup>−</sup> should be basic, so the pH must be above 7.",
+   "why": [
+    "",
+    "4.40 is the pOH. You are one step short: pH = 14.00 − pOH.",
+    "This uses pOH = 5.40. The 4.0 in front makes the pOH less than 5, not more than 5.",
+    "This uses pOH = 4.60. The log of 4.0 is 0.60, so subtract 0.60 from 5 to get pOH."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 933
+  }
+ },
+ {
+  "id": "finalexam-4c0794af",
+  "skill": "finalexam.3a.acids",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 2,
+  "calc": true,
+  "prompt": "A urine sample has [OH⁻] = 2.5 × 10⁻⁸ M at 25 °C. Which choice gives its pH and describes it correctly?",
+  "choices": [
+   "pH 6.40, acidic",
+   "pH 7.60, basic",
+   "pH 6.40, basic",
+   "pH 7.60, acidic"
+  ],
+  "answer": "pH 6.40, acidic",
+  "hint": "−log[OH⁻] gives pOH, not pH. Find the pH before you decide if it is acidic or basic.",
+  "explain": "pOH = −log(2.5 × 10⁻⁸) = 7.60. Then pH = 14.00 − 7.60 = 6.40. The pH is below 7, so the sample is acidic.",
+  "why": [
+   "",
+   "7.60 is the pOH. Stopping there makes an acidic sample look basic.",
+   "Compare this pH to 7. Which side of 7 is basic?",
+   "7.60 is the pOH, and a pH of 7.60 would be basic, not acidic."
+  ],
+  "html": {
+   "prompt": "A urine sample has [OH<sup>−</sup>] = 2.5 × 10<sup>−8</sup> M at 25 °C. Which choice gives its pH and describes it correctly?",
+   "choices": [
+    "pH 6.40, acidic",
+    "pH 7.60, basic",
+    "pH 6.40, basic",
+    "pH 7.60, acidic"
+   ],
+   "hint": "−log[OH<sup>−</sup>] gives pOH, not pH. Find the pH before you decide if it is acidic or basic.",
+   "explain": "pOH = −log(2.5 × 10<sup>−8</sup>) = 7.60. Then pH = 14.00 − 7.60 = <b>6.40</b>. The pH is below 7, so the sample is <b>acidic</b>.",
+   "why": [
+    "",
+    "7.60 is the pOH. Stopping there makes an acidic sample look basic.",
+    "Compare this pH to 7. Which side of 7 is basic?",
+    "7.60 is the pOH, and a pH of 7.60 would be basic, not acidic."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 934
+  }
+ },
+ {
+  "id": "finalexam-37a56eae",
+  "skill": "finalexam.3a.equilibrium",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 2,
+  "calc": false,
+  "prompt": "This reaction has K = 8.5 × 10⁴. A(aq) ⇌ B(aq)How do the amounts of A and B compare at equilibrium?",
+  "choices": [
+   "There is much more B than A",
+   "There are equal amounts, because it is at equilibrium",
+   "There is much more A than B",
+   "There is only B, with no A left"
+  ],
+  "answer": "There is much more B than A",
+  "hint": "At equilibrium the rates are equal. The amounts depend on K, and K = [B] / [A].",
+  "explain": "K = [B]/[A] = 85,000, so [B] is 85,000 times as big as [A]: much more B than A. Large K means mostly products.",
+  "why": [
+   "",
+   "At equilibrium the forward and reverse RATES are equal. For this reaction, the amounts are equal only when K = 1.",
+   "That would be a very small K (much less than 1). Is this K large or small?",
+   "Equilibrium always has some of everything. There is very little A left, but it is not zero."
+  ],
+  "html": {
+   "prompt": "This reaction has K = 8.5 × 10<sup>4</sup>. <span class=\"qeq\">A(aq) ⇌ B(aq)</span>How do the amounts of A and B compare at equilibrium?",
+   "choices": [
+    "There is much more B than A",
+    "There are equal amounts, because it is at equilibrium",
+    "There is much more A than B",
+    "There is only B, with no A left"
+   ],
+   "hint": "At equilibrium the <i>rates</i> are equal. The amounts depend on K, and K = [B] / [A].",
+   "explain": "K = <span class=\"frac\"><span class=\"nu\">[B]</span><span class=\"fs\">/</span><span class=\"de\">[A]</span></span> = 85,000, so [B] is 85,000 times as big as [A]: <b>much more B than A</b>. Large K means mostly products.",
+   "why": [
+    "",
+    "At equilibrium the forward and reverse RATES are equal. For this reaction, the amounts are equal only when K = 1.",
+    "That would be a very small K (much less than 1). Is this K large or small?",
+    "Equilibrium always has some of everything. There is very little A left, but it is not zero."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 935
+  }
+ },
+ {
+  "id": "finalexam-9ec1b415",
+  "skill": "finalexam.3a.stoich",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-11",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 2,
+  "calc": true,
+  "prompt": "5.00 mol N₂ reacts with excess H₂, and 7.00 mol NH₃ is collected. N₂(g) + 3 H₂(g) &rarr; 2 NH₃(g)What is the percent yield?",
+  "choices": [
+   "70.0%",
+   "140.%",
+   "71.4%",
+   "35.0%"
+  ],
+  "answer": "70.0%",
+  "hint": "Find the theoretical yield first. How many moles of NH₃ could 5.00 mol N₂ make?",
+  "explain": "Theoretical yield: 5.00 mol N₂ × (2 mol NH₃ / 1 mol N₂) = 10.0 mol NH₃. Percent yield = 7.00 mol/10.0 mol × 100 = 70.0%.",
+  "why": [
+   "",
+   "This compares NH₃ to N₂ and skips the 2:1 mole ratio. A percent yield over 100% is your warning sign to go back and check.",
+   "This is 5.00 ÷ 7.00, which is flipped and skips the mole ratio. Use actual NH₃ ÷ theoretical NH₃.",
+   "This uses 20.0 mol as the theoretical yield, so the 2:1 mole ratio was used twice. Use it once."
+  ],
+  "html": {
+   "prompt": "5.00 mol N<sub>2</sub> reacts with excess H<sub>2</sub>, and 7.00 mol NH<sub>3</sub> is collected. <span class=\"qeq\">N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) &rarr; 2 NH<sub>3</sub>(g)</span>What is the percent yield?",
+   "choices": [
+    "70.0%",
+    "140.%",
+    "71.4%",
+    "35.0%"
+   ],
+   "hint": "Find the theoretical yield first. How many moles of NH<sub>3</sub> could 5.00 mol N<sub>2</sub> make?",
+   "explain": "Theoretical yield: 5.00 mol N<sub>2</sub> × (2 mol NH<sub>3</sub> / 1 mol N<sub>2</sub>) = 10.0 mol NH<sub>3</sub>. Percent yield = <span class=\"frac\"><span class=\"nu\">7.00 mol</span><span class=\"fs\">/</span><span class=\"de\">10.0 mol</span></span> × 100 = <b>70.0%</b>.",
+   "why": [
+    "",
+    "This compares NH₃ to N₂ and skips the 2:1 mole ratio. A percent yield over 100% is your warning sign to go back and check.",
+    "This is 5.00 ÷ 7.00, which is flipped and skips the mole ratio. Use actual NH₃ ÷ theoretical NH₃.",
+    "This uses 20.0 mol as the theoretical yield, so the 2:1 mole ratio was used twice. Use it once."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 936
+  }
+ },
+ {
+  "id": "finalexam-dd39d339",
+  "skill": "finalexam.3a.nuclear",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-14",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "A dental assistant takes X-rays of patients all day. Which choice protects the assistant the best from the X-rays?",
+  "choices": [
+   "Standing behind a lead-lined wall",
+   "Wearing nitrile gloves and a lab coat",
+   "Wearing a mask and a plastic face shield",
+   "Opening a window for better airflow"
+  ],
+  "answer": "Standing behind a lead-lined wall",
+  "hint": "X-rays go right through skin, cloth and plastic. What kind of material can stop them?",
+  "explain": "X-rays are high-energy and pass through light materials. A thick, dense material such as lead absorbs them, and standing farther away helps too.",
+  "why": [
+   "",
+   "Gloves and a lab coat protect you from chemicals and germs. X-rays pass right through them.",
+   "A mask and face shield stop droplets and splashes. X-rays pass right through thin plastic.",
+   "Airflow helps with fumes. X-rays are energy, not a gas, so fresh air does nothing to them."
+  ],
+  "html": {
+   "prompt": "A dental assistant takes X-rays of patients all day. Which choice protects the assistant the best from the X-rays?",
+   "choices": [
+    "Standing behind a lead-lined wall",
+    "Wearing nitrile gloves and a lab coat",
+    "Wearing a mask and a plastic face shield",
+    "Opening a window for better airflow"
+   ],
+   "hint": "X-rays go right through skin, cloth and plastic. What kind of material can stop them?",
+   "explain": "X-rays are high-energy and pass through light materials. A thick, dense material such as <b>lead</b> absorbs them, and standing farther away helps too.",
+   "why": [
+    "",
+    "Gloves and a lab coat protect you from chemicals and germs. X-rays pass right through them.",
+    "A mask and face shield stop droplets and splashes. X-rays pass right through thin plastic.",
+    "Airflow helps with fumes. X-rays are energy, not a gas, so fresh air does nothing to them."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 937
+  }
+ },
+ {
+  "id": "finalexam-a9699e47",
+  "skill": "finalexam.3a.energy",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-7",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "Which statement describes this reaction? 2 HgO(s) + energy &rarr; 2 Hg(l) + O₂(g)",
+  "choices": [
+   "Endothermic, because energy is absorbed",
+   "Exothermic, because energy is released",
+   "Exothermic, because energy is written in the equation",
+   "Endothermic, because the products have less energy than the reactants"
+  ],
+  "answer": "Endothermic, because energy is absorbed",
+  "hint": "Which side of the arrow is the energy on? Is it going in or coming out?",
+  "explain": "Energy is on the reactant side, so it goes in. The reaction absorbs energy, which makes it endothermic (ΔH is positive).",
+  "why": [
+   "",
+   "If energy were released, it would be written on the product side, after the arrow.",
+   "Both types can have energy written in the equation. What matters is which side of the arrow it is on.",
+   "Check the reason. If a reaction takes energy in, do the products end up with more energy or less?"
+  ],
+  "html": {
+   "prompt": "Which statement describes this reaction? <span class=\"qeq\">2 HgO(s) + energy &rarr; 2 Hg(l) + O<sub>2</sub>(g)</span>",
+   "choices": [
+    "Endothermic, because energy is absorbed",
+    "Exothermic, because energy is released",
+    "Exothermic, because energy is written in the equation",
+    "Endothermic, because the products have less energy than the reactants"
+   ],
+   "hint": "Which side of the arrow is the energy on? Is it going in or coming out?",
+   "explain": "Energy is on the reactant side, so it goes in. The reaction absorbs energy, which makes it <b>endothermic</b> (ΔH is positive).",
+   "why": [
+    "",
+    "If energy were released, it would be written on the product side, after the arrow.",
+    "Both types can have energy written in the equation. What matters is which side of the arrow it is on.",
+    "Check the reason. If a reaction takes energy in, do the products end up with more energy or less?"
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 938
+  }
+ },
+ {
+  "id": "finalexam-77d3885b",
+  "skill": "finalexam.3a.naming",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-4",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "What is the formula of the compound that forms when magnesium and sulfur combine?",
+  "choices": [
+   "MgS",
+   "MgS₂",
+   "Mg₂S",
+   "Mg₂S₂"
+  ],
+  "answer": "MgS",
+  "hint": "Find the charge of each ion from its group. What is the smallest number of each ion that makes the charges add up to zero?",
+  "explain": "Mg (group 2) forms Mg²⁺ and S (group 16) forms S²⁻. One of each gives (2+) + (2−) = 0, so the formula is MgS.",
+  "why": [
+   "",
+   "Two S²⁻ ions would give 4−, but one Mg²⁺ is only 2+. The charges do not cancel.",
+   "Two Mg²⁺ ions would give 4+, but one S²⁻ is only 2−. The charges do not cancel.",
+   "The charges cancel, but ionic formulas use the lowest whole-number ratio. Can 2:2 be reduced?"
+  ],
+  "html": {
+   "prompt": "What is the formula of the compound that forms when magnesium and sulfur combine?",
+   "choices": [
+    "MgS",
+    "MgS<sub>2</sub>",
+    "Mg<sub>2</sub>S",
+    "Mg<sub>2</sub>S<sub>2</sub>"
+   ],
+   "hint": "Find the charge of each ion from its group. What is the smallest number of each ion that makes the charges add up to zero?",
+   "explain": "Mg (group 2) forms Mg<sup>2+</sup> and S (group 16) forms S<sup>2−</sup>. One of each gives (2+) + (2−) = 0, so the formula is <b>MgS</b>.",
+   "why": [
+    "",
+    "Two S²⁻ ions would give 4−, but one Mg²⁺ is only 2+. The charges do not cancel.",
+    "Two Mg²⁺ ions would give 4+, but one S²⁻ is only 2−. The charges do not cancel.",
+    "The charges cancel, but ionic formulas use the lowest whole-number ratio. Can 2:2 be reduced?"
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 939
+  }
+ },
+ {
+  "id": "finalexam-a4ab02ca",
+  "skill": "finalexam.3a.gases",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-8",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 2,
+  "calc": true,
+  "prompt": "A 5.00 L tank of helium has a pressure of 2.40 atm at 27.0 °C. How many moles of helium are in the tank?",
+  "choices": [
+   "0.487 mol",
+   "2.05 mol",
+   "5.42 mol",
+   "0.00481 mol"
+  ],
+  "answer": "0.487 mol",
+  "hint": "Start with PV = nRT and divide both sides by RT to get n alone. Use R = 0.08206 L atm mol⁻¹ K⁻¹ and T in kelvins.",
+  "explain": "T = 27.0 + 273.15 = 300.15 K. n = PV/RT = (2.40 atm)(5.00 L) / (0.08206 × 300.15 K) = 0.487 mol.",
+  "why": [
+   "",
+   "This is RT ÷ PV, which is upside down. To get n alone, divide PV by RT.",
+   "This uses 27.0 °C. Gas laws need kelvins: 27.0 + 273.15 = 300.15 K.",
+   "This uses R = 8.314. With atm and L, use R = 0.08206."
+  ],
+  "html": {
+   "prompt": "A 5.00 L tank of helium has a pressure of 2.40 atm at 27.0 °C. How many moles of helium are in the tank?",
+   "choices": [
+    "0.487 mol",
+    "2.05 mol",
+    "5.42 mol",
+    "0.00481 mol"
+   ],
+   "hint": "Start with PV = nRT and divide both sides by RT to get n alone. Use R = 0.08206 L atm mol⁻¹ K⁻¹ and T in kelvins.",
+   "explain": "T = 27.0 + 273.15 = 300.15 K. n = <span class=\"frac\"><span class=\"nu\">PV</span><span class=\"fs\">/</span><span class=\"de\">RT</span></span> = (2.40 atm)(5.00 L) / (0.08206 × 300.15 K) = <b>0.487 mol</b>.",
+   "why": [
+    "",
+    "This is RT ÷ PV, which is upside down. To get n alone, divide PV by RT.",
+    "This uses 27.0 °C. Gas laws need kelvins: 27.0 + 273.15 = 300.15 K.",
+    "This uses R = 8.314. With atm and L, use R = 0.08206."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 940
+  }
+ },
+ {
+  "id": "finalexam-68fca158",
+  "skill": "finalexam.3a.solutions",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-9",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 2,
+  "calc": true,
+  "prompt": "A student needs to make 250. mL of 0.500 M NaCl from a 5.00 M stock solution. The student calculates that 2,500 mL of stock is needed. What went wrong?",
+  "choices": [
+   "The ratio is flipped. Only 25.0 mL of stock is needed.",
+   "Nothing. A stronger stock needs a larger volume.",
+   "The student stopped too early. 125 mL of stock is needed.",
+   "The student forgot to subtract. 2,250 mL of stock is needed."
+  ],
+  "answer": "The ratio is flipped. Only 25.0 mL of stock is needed.",
+  "hint": "Can you pour 2,500 mL of stock into a 250. mL solution? The stock is 10 times stronger than what you need.",
+  "explain": "V₁ = M₂V₂/M₁ = (0.500 M)(250. mL) / (5.00 M) = 25.0 mL. When you dilute, the stock volume is always smaller than the final volume, because you add water to it.",
+  "why": [
+   "",
+   "It is the other way around. The stronger the stock, the LESS of it you need.",
+   "125 is only M₂V₂ = 0.500 × 250. You still need to divide by the stock concentration, 5.00 M.",
+   "Subtracting tells you how much water to add, and only after you have the right stock volume. The stock can never be more than the final 250. mL."
+  ],
+  "html": {
+   "prompt": "A student needs to make 250. mL of 0.500 M NaCl from a 5.00 M stock solution. The student calculates that 2,500 mL of stock is needed. What went wrong?",
+   "choices": [
+    "The ratio is flipped. Only 25.0 mL of stock is needed.",
+    "Nothing. A stronger stock needs a larger volume.",
+    "The student stopped too early. 125 mL of stock is needed.",
+    "The student forgot to subtract. 2,250 mL of stock is needed."
+   ],
+   "hint": "Can you pour 2,500 mL of stock into a 250. mL solution? The stock is 10 times stronger than what you need.",
+   "explain": "V<sub>1</sub> = <span class=\"frac\"><span class=\"nu\">M<sub>2</sub>V<sub>2</sub></span><span class=\"fs\">/</span><span class=\"de\">M<sub>1</sub></span></span> = (0.500 M)(250. mL) / (5.00 M) = <b>25.0 mL</b>. When you dilute, the stock volume is always smaller than the final volume, because you add water to it.",
+   "why": [
+    "",
+    "It is the other way around. The stronger the stock, the LESS of it you need.",
+    "125 is only M₂V₂ = 0.500 × 250. You still need to divide by the stock concentration, 5.00 M.",
+    "Subtracting tells you how much water to add, and only after you have the right stock volume. The stock can never be more than the final 250. mL."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 941
+  }
+ },
+ {
+  "id": "finalexam-ae8e626d",
+  "skill": "finalexam.3a.stoich",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-11",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 2,
+  "calc": true,
+  "prompt": "How many grams of NaCl form when 7.09 g of Cl₂ reacts completely with sodium? (Cl₂ = 70.90 g/mol, NaCl = 58.44 g/mol) 2 Na(s) + Cl₂(g) &rarr; 2 NaCl(s)",
+  "choices": [
+   "11.7 g",
+   "5.84 g",
+   "2.92 g",
+   "14.2 g"
+  ],
+  "answer": "11.7 g",
+  "hint": "Grams to moles, mole ratio, moles to grams. What are the coefficients of Cl₂ and NaCl?",
+  "explain": "7.09 g Cl₂ × (1 mol / 70.90 g) = 0.100 mol Cl₂. Then × (2 mol NaCl / 1 mol Cl₂) = 0.200 mol NaCl. Then × 58.44 g/mol = 11.7 g NaCl.",
+  "why": [
+   "",
+   "This skips the mole ratio. Each mole of Cl₂ makes 2 moles of NaCl.",
+   "This flips the mole ratio (1/2 in place of 2/1). There should be more moles of NaCl than Cl₂.",
+   "This doubles the grams of Cl₂. The coefficients compare moles, not grams."
+  ],
+  "html": {
+   "prompt": "How many grams of NaCl form when 7.09 g of Cl<sub>2</sub> reacts completely with sodium? (Cl<sub>2</sub> = 70.90 g/mol, NaCl = 58.44 g/mol) <span class=\"qeq\">2 Na(s) + Cl<sub>2</sub>(g) &rarr; 2 NaCl(s)</span>",
+   "choices": [
+    "11.7 g",
+    "5.84 g",
+    "2.92 g",
+    "14.2 g"
+   ],
+   "hint": "Grams to moles, mole ratio, moles to grams. What are the coefficients of Cl<sub>2</sub> and NaCl?",
+   "explain": "7.09 g Cl<sub>2</sub> × (1 mol / 70.90 g) = 0.100 mol Cl<sub>2</sub>. Then × (2 mol NaCl / 1 mol Cl<sub>2</sub>) = 0.200 mol NaCl. Then × 58.44 g/mol = <b>11.7 g</b> NaCl.",
+   "why": [
+    "",
+    "This skips the mole ratio. Each mole of Cl₂ makes 2 moles of NaCl.",
+    "This flips the mole ratio (1/2 in place of 2/1). There should be more moles of NaCl than Cl₂.",
+    "This doubles the grams of Cl₂. The coefficients compare moles, not grams."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 942
+  }
+ },
+ {
+  "id": "finalexam-8f924967",
+  "skill": "finalexam.3a.equilibrium",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-13",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 2,
+  "calc": false,
+  "prompt": "An antacid tablet fizzes when it reacts in water. Which setup makes it react the fastest?",
+  "choices": [
+   "A crushed tablet in warm water",
+   "A whole tablet in warm water",
+   "A crushed tablet in cold water",
+   "A whole tablet in cold water, in a room with higher air pressure"
+  ],
+  "answer": "A crushed tablet in warm water",
+  "hint": "Faster reactions need more collisions with enough energy. Which two changes help with that here?",
+  "explain": "Warm water makes particles move faster and collide with more energy, and crushing gives more surface area for collisions. Crushed and warm has both.",
+  "why": [
+   "",
+   "Warm water helps, but a whole tablet has less surface area than a crushed one.",
+   "Crushing helps, but cold particles move slower and collide with less energy.",
+   "Pressure speeds up reactions when the REACTANTS are gases. Here they are a solid and a liquid."
+  ],
+  "html": {
+   "prompt": "An antacid tablet fizzes when it reacts in water. Which setup makes it react the fastest?",
+   "choices": [
+    "A crushed tablet in warm water",
+    "A whole tablet in warm water",
+    "A crushed tablet in cold water",
+    "A whole tablet in cold water, in a room with higher air pressure"
+   ],
+   "hint": "Faster reactions need more collisions with enough energy. Which two changes help with that here?",
+   "explain": "Warm water makes particles move faster and collide with more energy, and crushing gives more surface area for collisions. <b>Crushed and warm</b> has both.",
+   "why": [
+    "",
+    "Warm water helps, but a whole tablet has less surface area than a crushed one.",
+    "Crushing helps, but cold particles move slower and collide with less energy.",
+    "Pressure speeds up reactions when the REACTANTS are gases. Here they are a solid and a liquid."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 943
+  }
+ },
+ {
+  "id": "finalexam-b950ccf7",
+  "skill": "finalexam.3a.acids",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "acs-traps",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 1,
+  "calc": false,
+  "prompt": "What is the conjugate base in this reaction? HCOOH + NH₃ ⇌ HCOO⁻ + NH₄⁺",
+  "choices": [
+   "HCOO⁻",
+   "HCOOH",
+   "NH₃",
+   "NH₄⁺"
+  ],
+  "answer": "HCOO⁻",
+  "hint": "Find the acid first (it gives away H⁺). The conjugate base is what is left of it on the other side of the arrow.",
+  "explain": "HCOOH gives an H⁺ to NH₃, so HCOOH is the acid. What is left, HCOO⁻, is its conjugate base.",
+  "why": [
+   "",
+   "HCOOH is the acid. Its conjugate base is what it becomes after it loses H⁺.",
+   "NH₃ is the base that accepts the H⁺. The conjugate base is what is left of the ACID.",
+   "NH₄⁺ is the conjugate ACID. It formed when NH₃ gained an H⁺."
+  ],
+  "html": {
+   "prompt": "What is the conjugate base in this reaction? <span class=\"qeq\">HCOOH + NH<sub>3</sub> ⇌ HCOO<sup>−</sup> + NH<sub>4</sub><sup>+</sup></span>",
+   "choices": [
+    "HCOO<sup>−</sup>",
+    "HCOOH",
+    "NH<sub>3</sub>",
+    "NH<sub>4</sub><sup>+</sup>"
+   ],
+   "hint": "Find the acid first (it gives away H<sup>+</sup>). The conjugate base is what is left of it on the other side of the arrow.",
+   "explain": "HCOOH gives an H<sup>+</sup> to NH<sub>3</sub>, so HCOOH is the acid. What is left, <b>HCOO<sup>−</sup></b>, is its conjugate base.",
+   "why": [
+    "",
+    "HCOOH is the acid. Its conjugate base is what it becomes after it loses H⁺.",
+    "NH₃ is the base that accepts the H⁺. The conjugate base is what is left of the ACID.",
+    "NH₄⁺ is the conjugate ACID. It formed when NH₃ gained an H⁺."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 944
   }
  }
 ]
