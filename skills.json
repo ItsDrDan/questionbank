@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-14",
  "note": "One entry per game mode. kind: generated = made by code each time; static = fixed list; mixed = both. bankSkills = matching questions in bank/.",
  "skills": [
   {
@@ -7804,6 +7804,127 @@
    ],
    "pictures": true,
    "url": "https://itsdrdan.github.io/labpractical/"
+  },
+  {
+   "id": "molekyway.school",
+   "game": "molekyway",
+   "mode": "school",
+   "title": "Flight School (5 easy targets, no timer)",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-review"
+   ],
+   "kind": "static",
+   "answerTypes": [
+    "multiple-choice"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/molekyway/?school=1",
+   "bankSkills": [
+    "finalexam.3a.measure",
+    "finalexam.3a.atoms",
+    "finalexam.3a.electrons",
+    "finalexam.3a.matter",
+    "finalexam.3a.naming",
+    "finalexam.3a.moles",
+    "finalexam.3a.bonding",
+    "finalexam.3a.energy",
+    "finalexam.3a.gases",
+    "finalexam.3a.solutions",
+    "finalexam.3a.reactions",
+    "finalexam.3a.stoich",
+    "finalexam.3a.acids",
+    "finalexam.3a.equilibrium",
+    "finalexam.3a.nuclear"
+   ],
+   "note": "Shows Final Boss 3A items from the bank (easy, no calculator). Has no questions of its own."
+  },
+  {
+   "id": "molekyway.planet",
+   "game": "molekyway",
+   "mode": "planet",
+   "title": "Planet missions (one planet per chapter; ?planet=1 to 14)",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-1",
+    "3A-2",
+    "3A-3",
+    "3A-4",
+    "3A-5",
+    "3A-6",
+    "3A-7",
+    "3A-8",
+    "3A-9",
+    "3A-10",
+    "3A-11",
+    "3A-12",
+    "3A-13",
+    "3A-14"
+   ],
+   "kind": "static",
+   "answerTypes": [
+    "multiple-choice",
+    "numeric",
+    "typed name or formula"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/molekyway/?planet=1",
+   "bankSkills": [],
+   "note": "Shows every CHEM 3A bank item of type mc, number or text for the planet’s chapter (QB.get by chapter). Has no questions of its own."
+  },
+  {
+   "id": "molekyway.boss",
+   "game": "molekyway",
+   "mode": "boss",
+   "title": "Lord Entropy (final boss, all chapters)",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-1",
+    "3A-2",
+    "3A-3",
+    "3A-4",
+    "3A-5",
+    "3A-6",
+    "3A-7",
+    "3A-8",
+    "3A-9",
+    "3A-10",
+    "3A-11",
+    "3A-12",
+    "3A-13",
+    "3A-14",
+    "3A-review"
+   ],
+   "kind": "static",
+   "answerTypes": [
+    "multiple-choice"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/molekyway/?boss=1",
+   "bankSkills": [
+    "finalexam.3a.measure",
+    "finalexam.3a.atoms",
+    "finalexam.3a.electrons",
+    "finalexam.3a.matter",
+    "finalexam.3a.naming",
+    "finalexam.3a.moles",
+    "finalexam.3a.bonding",
+    "finalexam.3a.energy",
+    "finalexam.3a.gases",
+    "finalexam.3a.solutions",
+    "finalexam.3a.reactions",
+    "finalexam.3a.stoich",
+    "finalexam.3a.acids",
+    "finalexam.3a.equilibrium",
+    "finalexam.3a.nuclear"
+   ],
+   "note": "Shows Final Boss 3A items from the bank. Has no questions of its own."
   }
  ]
 }
