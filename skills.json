@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "One entry per game mode. kind: generated = made by code each time; static = fixed list; mixed = both. bankSkills = matching questions in bank/.",
  "skills": [
   {
@@ -8510,6 +8510,131 @@
     "finalexam.3a.nuclear"
    ],
    "note": "Made by code each time from real decays (the three natural decay series, and light isotopes): a nuclear equation with the product missing; the student taps the new element and picks its mass number (alpha, beta, positron emission, electron capture). Decay-series cases add a shield test (paper, aluminum, lead in front of a Geiger counter) to tell alpha from beta. Lab tests (solubility, bulb, litmus, flame, acid) then pick one of 10 substances. bankSkills are the nearest bank topics, not the same questions."
+  },
+  {
+   "id": "periodicpursuit.ion",
+   "game": "periodicpursuit",
+   "mode": "ion",
+   "title": "Ion Pursuit (4 stops on a board of ions)",
+   "courses": [
+    "3A",
+    "1A"
+   ],
+   "chapters": [
+    "3A-4",
+    "1A-2"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "click (tile picker)",
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/periodicpursuit/",
+   "bankSkills": [
+    "finalexam.3a.naming",
+    "finalexam.1a.atoms"
+   ],
+   "note": "Made by code each time: three witness clues about one ion on a board of 25 ions (29 in CHEM 1A): charge, how many ions balance it, cation or anion, polyatomic, oxygen count, name ending, name, the Roman numeral from a formula. Exactly one ion fits all three. Each wrong pick says what the tapped ion is."
+  },
+  {
+   "id": "periodicpursuit.mol",
+   "game": "periodicpursuit",
+   "mode": "mol",
+   "title": "Molecule Pursuit (4 stops: shape, polarity, attractions)",
+   "courses": [
+    "3A",
+    "1A"
+   ],
+   "chapters": [
+    "3A-6",
+    "1A-7",
+    "1A-10"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "click (tile picker)",
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/periodicpursuit/",
+   "bankSkills": [
+    "finalexam.3a.bonding",
+    "finalexam.1a.bonding"
+   ],
+   "note": "Made by code each time: three witness clues about one molecule (12 in CHEM 3A, 16 in CHEM 1A): shape, bond angle, electron groups, lone pairs on the central atom, polar or nonpolar, strongest attraction, valence electron count."
+  },
+  {
+   "id": "periodicpursuit.rxn",
+   "game": "periodicpursuit",
+   "mode": "rxn",
+   "title": "Reaction Pursuit (4 stops: reaction type and missing product)",
+   "courses": [
+    "3A",
+    "1A"
+   ],
+   "chapters": [
+    "3A-10",
+    "1A-4"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "click (tile picker)",
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/periodicpursuit/",
+   "bankSkills": [
+    "finalexam.3a.reactions",
+    "finalexam.1a.reactions"
+   ],
+   "note": "Drawn from 19 balanced equations in five types (combination, decomposition, single displacement, double displacement, combustion). One product is missing: the student taps the type and picks the product from four formulas. A reason for each wrong type and each wrong product."
+  },
+  {
+   "id": "periodicpursuit.quantum",
+   "game": "periodicpursuit",
+   "mode": "quantum",
+   "title": "Quantum Address (4 stops: subshells and quantum numbers)",
+   "courses": [
+    "1A"
+   ],
+   "chapters": [
+    "1A-6"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "click (tile picker)",
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/periodicpursuit/",
+   "bankSkills": [
+    "finalexam.1a.quantum"
+   ],
+   "note": "Made by code each time: three witness clues about one of 12 subshells (1s to 5p, with 4f): n, l, ml, orbitals, electron capacity, orbital shape, filling order, and where an element's last electron goes."
+  },
+  {
+   "id": "periodicpursuit.fg",
+   "game": "periodicpursuit",
+   "mode": "fg",
+   "title": "Functional Group Pursuit (4 stops: 17 functional groups)",
+   "courses": [
+    "3B"
+   ],
+   "chapters": [
+    "3B-1"
+   ],
+   "kind": "generated",
+   "answerTypes": [
+    "click (tile picker)",
+    "multiple-choice"
+   ],
+   "pictures": true,
+   "url": "https://itsdrdan.github.io/periodicpursuit/",
+   "bankSkills": [
+    "finalexam.3b.structure"
+   ],
+   "note": "Made by code each time: three witness clues about one of 17 functional groups (the Functional Group Flashcards list): name, key feature, a sample formula, atoms present, C=O, -OH, oxygen count."
   },
   {
    "id": "periodicpursuit.chief",
