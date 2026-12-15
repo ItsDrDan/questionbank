@@ -8509,7 +8509,7 @@
    "bankSkills": [
     "finalexam.3a.nuclear"
    ],
-   "note": "Made by code each time from real decays (the three natural decay series, and light isotopes): a nuclear equation with the product missing; the student taps the new element and picks its mass number (alpha, beta, positron emission, electron capture). Decay-series cases add a shield test (paper, aluminum, lead in front of a Geiger counter) to tell alpha from beta. Lab tests (solubility, bulb, litmus, flame, acid) then pick one of 10 substances. bankSkills are the nearest bank topics, not the same questions."
+   "note": "Made by code each time from real decays (the three natural decay series, and light isotopes): a nuclear equation with the product missing; the student taps the new element and picks its mass number (alpha, beta, positron emission, electron capture). Decay-series cases add a shield test (the student drags paper, aluminum or lead in front of a Geiger counter) to tell alpha from beta. Lab tests (solubility, bulb, litmus, flame, acid) then pick one of 10 substances. bankSkills are the nearest bank topics, not the same questions."
   },
   {
    "id": "periodicpursuit.ion",
@@ -8535,21 +8535,25 @@
     "finalexam.3a.naming",
     "finalexam.1a.atoms"
    ],
-   "note": "Made by code each time: three witness clues about one ion on a board of 25 ions (29 in CHEM 1A): charge, how many ions balance it, cation or anion, polyatomic, oxygen count, name ending, name, the Roman numeral from a formula. Exactly one ion fits all three. Each wrong pick says what the tapped ion is."
+   "note": "Made by code each time: three witness clues about one ion on a board of 29 ions: charge, how many ions balance it, cation or anion, polyatomic, oxygen count, name ending, name, the Roman numeral from a formula. Exactly one ion fits all three. In CHEM 3A the four less common ions (perchlorate, chlorite, hypochlorite and permanganate) come up less often. A wrong pick shows the formula only, so the name is not given away. The first case on the line is a training run: no clock, a note on every clue."
   },
   {
    "id": "periodicpursuit.mol",
    "game": "periodicpursuit",
    "mode": "mol",
-   "title": "Molecule Pursuit (4 stops: shape, polarity, attractions)",
+   "title": "Molecule Pursuit (4 stops: shape, polarity, attractions; CHEM 3B: molecules of metabolism)",
    "courses": [
     "3A",
-    "1A"
+    "1A",
+    "3B"
    ],
    "chapters": [
     "3A-6",
     "1A-7",
-    "1A-10"
+    "1A-10",
+    "3B-4",
+    "3B-6",
+    "3B-13"
    ],
    "kind": "generated",
    "answerTypes": [
@@ -8560,22 +8564,30 @@
    "url": "https://itsdrdan.github.io/periodicpursuit/",
    "bankSkills": [
     "finalexam.3a.bonding",
-    "finalexam.1a.bonding"
+    "finalexam.1a.bonding",
+    "finalexam.3b.metabolism",
+    "finalexam.3b.alcohols",
+    "finalexam.3b.acids"
    ],
-   "note": "Made by code each time: three witness clues about one molecule (12 in CHEM 3A, 16 in CHEM 1A): shape, bond angle, electron groups, lone pairs on the central atom, polar or nonpolar, strongest attraction, valence electron count."
+   "note": "Made by code each time: three witness clues about one molecule (12 in CHEM 3A, 16 in CHEM 1A): shape, bond angle, electron groups, lone pairs on the central atom, polar or nonpolar, strongest attraction, valence electron count. In CHEM 3B the board is 12 molecules from metabolism (ethanol, acetaldehyde, acetate, pyruvate, lactate, succinate, fumarate, malate, oxaloacetate and more): functional group, carbon count, charge at body pH, and one reaction clue (oxidation or reduction, hydration or dehydration, hydrolysis or esterification, acid to conjugate base)."
   },
   {
    "id": "periodicpursuit.rxn",
    "game": "periodicpursuit",
    "mode": "rxn",
-   "title": "Reaction Pursuit (4 stops: reaction type and missing product)",
+   "title": "Reaction Pursuit (4 stops: reaction type, missing product, Scheme 2 follow-up; CHEM 3B: organic reaction types)",
    "courses": [
     "3A",
-    "1A"
+    "1A",
+    "3B"
    ],
    "chapters": [
     "3A-10",
-    "1A-4"
+    "1A-4",
+    "3B-4",
+    "3B-5",
+    "3B-6",
+    "3B-7"
    ],
    "kind": "generated",
    "answerTypes": [
@@ -8586,9 +8598,13 @@
    "url": "https://itsdrdan.github.io/periodicpursuit/",
    "bankSkills": [
     "finalexam.3a.reactions",
-    "finalexam.1a.reactions"
+    "finalexam.1a.reactions",
+    "finalexam.3b.alcohols",
+    "finalexam.3b.carbonyls",
+    "finalexam.3b.acids",
+    "finalexam.3b.amines"
    ],
-   "note": "Drawn from 19 balanced equations in five types (combination, decomposition, single displacement, double displacement, combustion). One product is missing: the student taps the type and picks the product from four formulas. A reason for each wrong type and each wrong product."
+   "note": "Drawn from 39 balanced equations in five types (combination, decomposition, single displacement, double displacement, combustion). One product is missing: the student taps the type and picks the product from four formulas, then answers a follow-up on Scheme 2 from Experiment 10 (precipitation, acid-base, gas evolution, redox, combustion) from the equation with states. A reason for each wrong type, product and Scheme 2 pick. In CHEM 3B the board is six organic reaction types (oxidation, reduction, addition, hydrolysis, condensation, acid-base) with 20 equations written with [O] and [H]; no Scheme 2 there."
   },
   {
    "id": "periodicpursuit.quantum",
@@ -8622,7 +8638,9 @@
     "3B"
    ],
    "chapters": [
-    "3B-1"
+    "3B-1",
+    "3B-4",
+    "3B-6"
    ],
    "kind": "generated",
    "answerTypes": [
@@ -8632,9 +8650,11 @@
    "pictures": true,
    "url": "https://itsdrdan.github.io/periodicpursuit/",
    "bankSkills": [
-    "finalexam.3b.structure"
+    "finalexam.3b.structure",
+    "finalexam.3b.alcohols",
+    "finalexam.3b.acids"
    ],
-   "note": "Made by code each time: three witness clues about one of 17 functional groups (the Functional Group Flashcards list): name, key feature, a sample formula, atoms present, C=O, -OH, oxygen count."
+   "note": "Made by code each time: three witness clues about one of 17 functional groups (the Functional Group Flashcards list): name, key feature, a sample formula, atoms present, C=O, -OH, oxygen count, benzene ring, multiple bond. Most stops add one reaction clue from metabolism (oxidation with [O], reduction with [H], addition, hydrolysis, acid or base at body pH). A wrong pick shows the formula only."
   },
   {
    "id": "periodicpursuit.chief",
