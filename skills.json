@@ -8189,6 +8189,76 @@
    "note": "Shows every CHEM 3A bank item of type mc, number or text for the chosen chapter (QB.get by chapter). Has no questions of its own."
   },
   {
+   "id": "trailmixture.daily",
+   "game": "trailmixture",
+   "mode": "daily",
+   "title": "Daily Trail (one short leg a day, a new chapter each day, streak)",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-1",
+    "3A-2",
+    "3A-3",
+    "3A-4",
+    "3A-5",
+    "3A-6",
+    "3A-7",
+    "3A-8",
+    "3A-9",
+    "3A-10",
+    "3A-11",
+    "3A-12",
+    "3A-13",
+    "3A-14"
+   ],
+   "kind": "static",
+   "answerTypes": [
+    "multiple-choice",
+    "numeric",
+    "typed name or formula"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/trailmixture/?daily=1",
+   "bankSkills": [],
+   "note": "Shows CHEM 3A bank items for the chapter of the day (the chapter rotates by date). Has no questions of its own. Add course=1A for the CHEM 1A trail."
+  },
+  {
+   "id": "trailmixture.detour",
+   "game": "trailmixture",
+   "mode": "detour",
+   "title": "Weak-Spot Detour (the chapters this student misses most)",
+   "courses": [
+    "3A"
+   ],
+   "chapters": [
+    "3A-1",
+    "3A-2",
+    "3A-3",
+    "3A-4",
+    "3A-5",
+    "3A-6",
+    "3A-7",
+    "3A-8",
+    "3A-9",
+    "3A-10",
+    "3A-11",
+    "3A-12",
+    "3A-13",
+    "3A-14"
+   ],
+   "kind": "static",
+   "answerTypes": [
+    "multiple-choice",
+    "numeric",
+    "typed name or formula"
+   ],
+   "pictures": false,
+   "url": "https://itsdrdan.github.io/trailmixture/?detour=1",
+   "bankSkills": [],
+   "note": "Shows CHEM 3A bank items from up to three chapters with the lowest first-try score on this device. Opens the home screen if there is no score yet. Has no questions of its own."
+  },
+  {
    "id": "trailmixture.summit",
    "game": "trailmixture",
    "mode": "summit",
