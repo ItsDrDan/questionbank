@@ -233,7 +233,7 @@ function rule(item) {
     return one(c => SHAPES[c] ? `${c} needs ${SHAPES[c].map(([G, L]) => `${G} electron groups with ${L} lone pair${L === 1 ? '' : 's'}`).join(' or ')}. This atom has ${g} (${b} bonded + ${l} lone pair${l === 1 ? '' : 's'}).` : ''); }
   if (/Find: Central hybridization/.test(p) && (m = ex.match(/= (\d) groups/))) return one(c => HYB[c] ? `${c} goes with ${HYB[c]} electron groups. This atom has ${m[1]}.` : '');
   if (/Find: Molecule polarity/.test(p)) return one(c => c === 'Polar' ? 'Polar needs bond dipoles that don’t cancel. Here identical outer atoms sit symmetrically around the center, so they cancel.' : 'Nonpolar needs the bond dipoles to cancel. Here lone pairs or different outer atoms make the shape lopsided, so they don’t.');
-  if (/Find: Magnetic behavior/.test(p)) { const occ = (ex.match(/Correct MO occupation: ([^.]*)/) || [])[1] || ''; const un = (occ.match(/↑(?!↓)/g) || []).length + (occ.replace(/↑↓/g, '').match(/↓/g) || []).length;
+  if (/Find: Magnetic behavior/.test(p)) { const occ = (ex.match(/Correct MO occupation: ([^.]*)/) || [])[1] || ''; const un = (occ.match(/↑(?!↓)/g) || []).length + (occ.match(/(?<!↑)↓/g) || []).length;
     return one(c => c === 'Paramagnetic' ? 'Paramagnetic needs at least one unpaired electron. Fill the MO diagram: every electron here ends up paired.' : `Diamagnetic needs every electron paired. Fill the MO diagram: ${un ? un + ' electron' + (un > 1 ? 's are' : ' is') : 'some electrons are'} left unpaired.`); }
   if (/Which metal is it\?/.test(p) && (m = ex.match(/([\d.]+) g\/cm³ is closest/))) { const d = {}; for (const x of p.matchAll(/(Iron|Copper|Silver|Lead|Gold) ([\d.]+) g\/cm³/g)) d[x[1]] = x[2];
     return one(c => d[c] ? `${c} has a density of ${d[c]} g/cm³. Your density is ${m[1]} g/cm³ (mass ÷ the volume the water rose).` : ''); }
@@ -887,5 +887,5 @@ function reason(item, picked, ctx) {
   const p = plain(picked), i = (item.choices || []).findIndex(c => plain(c) === p);
   return i >= 0 ? (w[i] || '') : '';
 }
-window.QBWhy = { reasons, reason, version: "2026-12-15" };
+window.QBWhy = { reasons, reason, version: "2026-12-16" };
 })();

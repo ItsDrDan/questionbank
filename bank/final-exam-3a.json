@@ -66958,5 +66958,665 @@
    "list": "BANK.3A",
    "index": 944
   }
+ },
+ {
+  "id": "finalexam-7b1327b1",
+  "skill": "finalexam.3a.measure",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-1",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "original",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 3,
+  "calc": true,
+  "prompt": "A drug is ordered at 0.0250 g per kg of body mass. The patient weighs 154 lb, and the pharmacy stocks the drug as 125 mg per 5.00 mL. What volume should be given? (1 kg = 2.205 lb)",
+  "choices": [
+   "69.8 mL",
+   "14.0 mL",
+   "0.0698 mL",
+   "340. mL"
+  ],
+  "answer": "69.8 mL",
+  "hint": "Chain the steps: lb → kg → g of drug → mg of drug → mL. Write the units on every factor so you can see them cancel.",
+  "explain": "154 lb × 1 kg/2.205 lb = 69.84 kg. 69.84 kg × 0.0250 g/1 kg = 1.746 g = 1746 mg. 1746 mg × 5.00 mL/125 mg = 69.8 mL.",
+  "why": [
+   "",
+   "This treats the stock as 125 mg in 1 mL. The label says 125 mg in every 5.00 mL.",
+   "The dose came out in grams, but the stock is labeled in milligrams. One unit change is missing.",
+   "This multiplies by 2.205 to change lb to kg. A kilogram is bigger than a pound, so the number of kg must be smaller."
+  ],
+  "html": {
+   "prompt": "A drug is ordered at 0.0250 g per kg of body mass. The patient weighs 154 lb, and the pharmacy stocks the drug as 125 mg per 5.00 mL. What volume should be given? (1 kg = 2.205 lb)",
+   "choices": [
+    "69.8 mL",
+    "14.0 mL",
+    "0.0698 mL",
+    "340. mL"
+   ],
+   "hint": "Chain the steps: lb → kg → g of drug → mg of drug → mL. Write the units on every factor so you can see them cancel.",
+   "explain": "154 lb × <span class=\"frac\"><span class=\"nu\">1 kg</span><span class=\"fs\">/</span><span class=\"de\">2.205 lb</span></span> = 69.84 kg. 69.84 kg × <span class=\"frac\"><span class=\"nu\">0.0250 g</span><span class=\"fs\">/</span><span class=\"de\">1 kg</span></span> = 1.746 g = 1746 mg. 1746 mg × <span class=\"frac\"><span class=\"nu\">5.00 mL</span><span class=\"fs\">/</span><span class=\"de\">125 mg</span></span> = <b>69.8 mL</b>.",
+   "why": [
+    "",
+    "This treats the stock as 125 mg in 1 mL. The label says 125 mg in every 5.00 mL.",
+    "The dose came out in grams, but the stock is labeled in milligrams. One unit change is missing.",
+    "This multiplies by 2.205 to change lb to kg. A kilogram is bigger than a pound, so the number of kg must be smaller."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 945
+  }
+ },
+ {
+  "id": "finalexam-7308960c",
+  "skill": "finalexam.3a.measure",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-1",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "original",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 3,
+  "calc": true,
+  "prompt": "A small gold bar measures 2.50 cm × 1.20 in × 10.0 mm. The density of gold is 19.3 g/cm³. What is the mass of the bar? (1 in = 2.54 cm)",
+  "choices": [
+   "147 g",
+   "57.9 g",
+   "1470 g",
+   "0.395 g"
+  ],
+  "answer": "147 g",
+  "hint": "All three sides must be in cm before you multiply them. Then use mass = density × volume.",
+  "explain": "1.20 in = 3.048 cm and 10.0 mm = 1.00 cm. Volume = 2.50 cm × 3.048 cm × 1.00 cm = 7.62 cm³. Mass = 7.62 cm³ × 19.3 g/1 cm³ = 147 g.",
+  "why": [
+   "",
+   "This uses 1.20 as if it were already in cm. That side is in inches.",
+   "This uses 10.0 as if it were in cm. That side is in millimeters.",
+   "This divides the volume by the density. Check the units: cm³ ÷ (g/cm³) does not give grams."
+  ],
+  "html": {
+   "prompt": "A small gold bar measures 2.50 cm × 1.20 in × 10.0 mm. The density of gold is 19.3 g/cm<sup>3</sup>. What is the mass of the bar? (1 in = 2.54 cm)",
+   "choices": [
+    "147 g",
+    "57.9 g",
+    "1470 g",
+    "0.395 g"
+   ],
+   "hint": "All three sides must be in cm before you multiply them. Then use mass = density × volume.",
+   "explain": "1.20 in = 3.048 cm and 10.0 mm = 1.00 cm. Volume = 2.50 cm × 3.048 cm × 1.00 cm = 7.62 cm<sup>3</sup>. Mass = 7.62 cm<sup>3</sup> × <span class=\"frac\"><span class=\"nu\">19.3 g</span><span class=\"fs\">/</span><span class=\"de\">1 cm<sup>3</sup></span></span> = <b>147 g</b>.",
+   "why": [
+    "",
+    "This uses 1.20 as if it were already in cm. That side is in inches.",
+    "This uses 10.0 as if it were in cm. That side is in millimeters.",
+    "This divides the volume by the density. Check the units: cm³ ÷ (g/cm³) does not give grams."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 946
+  }
+ },
+ {
+  "id": "finalexam-88281aff",
+  "skill": "finalexam.3a.measure",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-1",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "original",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 3,
+  "calc": true,
+  "prompt": "One liter of paint covers 8.5 m². How many liters are needed to cover a wall with an area of 2.40 × 10⁵ cm²?",
+  "choices": [
+   "2.8 L",
+   "280 L",
+   "2.0 × 10² L",
+   "0.35 L"
+  ],
+  "answer": "2.8 L",
+  "hint": "The area unit is squared, so the cm-to-m factor has to be used twice (or squared).",
+  "explain": "2.40 × 10⁵ cm² × 1 m/100 cm × 1 m/100 cm = 24.0 m². 24.0 m² × 1 L/8.5 m² = 2.8 L.",
+  "why": [
+   "",
+   "This divides by 100 only once. For cm² to m², the factor is used twice.",
+   "This multiplies the area by 8.5. Check the units: m² × m²/L does not give liters.",
+   "This is 8.5 ÷ 24.0, which is upside down. Liters must end up on top."
+  ],
+  "html": {
+   "prompt": "One liter of paint covers 8.5 m<sup>2</sup>. How many liters are needed to cover a wall with an area of 2.40 × 10<sup>5</sup> cm<sup>2</sup>?",
+   "choices": [
+    "2.8 L",
+    "280 L",
+    "2.0 × 10<sup>2</sup> L",
+    "0.35 L"
+   ],
+   "hint": "The area unit is squared, so the cm-to-m factor has to be used twice (or squared).",
+   "explain": "2.40 × 10<sup>5</sup> cm<sup>2</sup> × <span class=\"frac\"><span class=\"nu\">1 m</span><span class=\"fs\">/</span><span class=\"de\">100 cm</span></span> × <span class=\"frac\"><span class=\"nu\">1 m</span><span class=\"fs\">/</span><span class=\"de\">100 cm</span></span> = 24.0 m<sup>2</sup>. 24.0 m<sup>2</sup> × <span class=\"frac\"><span class=\"nu\">1 L</span><span class=\"fs\">/</span><span class=\"de\">8.5 m<sup>2</sup></span></span> = <b>2.8 L</b>.",
+   "why": [
+    "",
+    "This divides by 100 only once. For cm² to m², the factor is used twice.",
+    "This multiplies the area by 8.5. Check the units: m² × m²/L does not give liters.",
+    "This is 8.5 ÷ 24.0, which is upside down. Liters must end up on top."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 947
+  }
+ },
+ {
+  "id": "finalexam-76c79694",
+  "skill": "finalexam.3a.measure",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-1",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "original",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 3,
+  "calc": true,
+  "prompt": "A car travels at 65 mi/h. What is its speed in m/s? (1 mi = 1.609 km)",
+  "choices": [
+   "29 m/s",
+   "1.0 × 10⁵ m/s",
+   "1.7 × 10³ m/s",
+   "1.5 × 10² m/s"
+  ],
+  "answer": "29 m/s",
+  "hint": "Two units change: miles to meters on top, and hours to seconds on the bottom.",
+  "explain": "65 mi/1 h × 1609 m/1 mi × 1 h/3600 s = 29 m/s.",
+  "why": [
+   "",
+   "The miles were changed to meters, but the hours were never changed to seconds.",
+   "The time was changed only from hours to minutes. There is one more step to reach seconds.",
+   "Both factors are upside down here. Check that mi and h cancel."
+  ],
+  "html": {
+   "prompt": "A car travels at 65 mi/h. What is its speed in m/s? (1 mi = 1.609 km)",
+   "choices": [
+    "29 m/s",
+    "1.0 × 10<sup>5</sup> m/s",
+    "1.7 × 10<sup>3</sup> m/s",
+    "1.5 × 10<sup>2</sup> m/s"
+   ],
+   "hint": "Two units change: miles to meters on top, and hours to seconds on the bottom.",
+   "explain": "<span class=\"frac\"><span class=\"nu\">65 mi</span><span class=\"fs\">/</span><span class=\"de\">1 h</span></span> × <span class=\"frac\"><span class=\"nu\">1609 m</span><span class=\"fs\">/</span><span class=\"de\">1 mi</span></span> × <span class=\"frac\"><span class=\"nu\">1 h</span><span class=\"fs\">/</span><span class=\"de\">3600 s</span></span> = <b>29 m/s</b>.",
+   "why": [
+    "",
+    "The miles were changed to meters, but the hours were never changed to seconds.",
+    "The time was changed only from hours to minutes. There is one more step to reach seconds.",
+    "Both factors are upside down here. Check that mi and h cancel."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 948
+  }
+ },
+ {
+  "id": "finalexam-c954a105",
+  "skill": "finalexam.3a.measure",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-1",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "original",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 3,
+  "calc": true,
+  "prompt": "A metal sample has a mass of 0.0452 kg. It raises the water level in a graduated cylinder from 20.5 mL to 26.3 mL. What is the density of the metal, with the correct number of significant figures?",
+  "choices": [
+   "7.8 g/cm³",
+   "7.79 g/cm³",
+   "1.7 g/cm³",
+   "0.0078 g/cm³"
+  ],
+  "answer": "7.8 g/cm³",
+  "hint": "The volume of the metal is the change in the water level. Do that subtraction first and look at how many significant figures it has.",
+  "explain": "Mass = 45.2 g. Volume = 26.3 mL − 20.5 mL = 5.8 mL (two significant figures). Density = 45.2 g/5.8 mL = 7.8 g/cm³.",
+  "why": [
+   "",
+   "The math is right, but the subtraction leaves only two significant figures in the volume.",
+   "This divides by the final water level. The metal takes up only the change in level.",
+   "The mass was left in kilograms. The answer is asked for in g/cm³."
+  ],
+  "html": {
+   "prompt": "A metal sample has a mass of 0.0452 kg. It raises the water level in a graduated cylinder from 20.5 mL to 26.3 mL. What is the density of the metal, with the correct number of significant figures?",
+   "choices": [
+    "7.8 g/cm<sup>3</sup>",
+    "7.79 g/cm<sup>3</sup>",
+    "1.7 g/cm<sup>3</sup>",
+    "0.0078 g/cm<sup>3</sup>"
+   ],
+   "hint": "The volume of the metal is the change in the water level. Do that subtraction first and look at how many significant figures it has.",
+   "explain": "Mass = 45.2 g. Volume = 26.3 mL − 20.5 mL = 5.8 mL (two significant figures). Density = <span class=\"frac\"><span class=\"nu\">45.2 g</span><span class=\"fs\">/</span><span class=\"de\">5.8 mL</span></span> = <b>7.8 g/cm<sup>3</sup></b>.",
+   "why": [
+    "",
+    "The math is right, but the subtraction leaves only two significant figures in the volume.",
+    "This divides by the final water level. The metal takes up only the change in level.",
+    "The mass was left in kilograms. The answer is asked for in g/cm³."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 949
+  }
+ },
+ {
+  "id": "finalexam-8017d744",
+  "skill": "finalexam.3a.measure",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-1",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "original",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 3,
+  "calc": true,
+  "prompt": "A red blood cell is 7.5 µm across. How many red blood cells would fit side by side across 1.00 cm?",
+  "choices": [
+   "1.3 × 10³",
+   "1.3 × 10⁵",
+   "13",
+   "7.5 × 10⁻⁴"
+  ],
+  "answer": "1.3 × 10³",
+  "hint": "Put both lengths in the same unit first. 1 µm = 10⁻⁶ m and 1 cm = 10⁻² m.",
+  "explain": "1.00 cm = 1.00 × 10⁴ µm. 1.00 × 10⁴ µm/7.5 µm = 1.3 × 10³ cells.",
+  "why": [
+   "",
+   "This uses 10⁶ µm, which is the number of micrometers in a meter, not in a centimeter.",
+   "This uses 100 µm in 1 cm. The step from centi (10⁻²) to micro (10⁻⁶) is bigger than that.",
+   "This is the width of one cell in cm. The question asks for a count of cells."
+  ],
+  "html": {
+   "prompt": "A red blood cell is 7.5 µm across. How many red blood cells would fit side by side across 1.00 cm?",
+   "choices": [
+    "1.3 × 10<sup>3</sup>",
+    "1.3 × 10<sup>5</sup>",
+    "13",
+    "7.5 × 10<sup>−4</sup>"
+   ],
+   "hint": "Put both lengths in the same unit first. 1 µm = 10<sup>−6</sup> m and 1 cm = 10<sup>−2</sup> m.",
+   "explain": "1.00 cm = 1.00 × 10<sup>4</sup> µm. <span class=\"frac\"><span class=\"nu\">1.00 × 10<sup>4</sup> µm</span><span class=\"fs\">/</span><span class=\"de\">7.5 µm</span></span> = <b>1.3 × 10<sup>3</sup></b> cells.",
+   "why": [
+    "",
+    "This uses 10⁶ µm, which is the number of micrometers in a meter, not in a centimeter.",
+    "This uses 100 µm in 1 cm. The step from centi (10⁻²) to micro (10⁻⁶) is bigger than that.",
+    "This is the width of one cell in cm. The question asks for a count of cells."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 950
+  }
+ },
+ {
+  "id": "finalexam-6e30cff9",
+  "skill": "finalexam.3a.atoms",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-2",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "original",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 3,
+  "calc": true,
+  "prompt": "Rubidium has two natural isotopes, with masses 84.912 amu and 86.909 amu. Its average atomic mass is 85.468 amu. What percent of rubidium atoms are the lighter isotope?",
+  "choices": [
+   "72.2%",
+   "27.8%",
+   "50.0%",
+   "97.7%"
+  ],
+  "answer": "72.2%",
+  "hint": "Let x be the fraction that is the lighter isotope. Then the heavier one is 1 − x, and the weighted average must equal 85.468.",
+  "explain": "84.912x + 86.909(1 − x) = 85.468, so 1.997x = 1.441 and x = 0.722. 72.2% is the lighter isotope. Check: the average is closer to 84.912, so the lighter isotope must be the more common one.",
+  "why": [
+   "",
+   "This is the percent of the heavier isotope. Which mass is the average closer to?",
+   "Equal amounts would give an average halfway between the two masses, 85.91 amu.",
+   "This is one mass divided by the other. Abundance comes from the weighted average."
+  ],
+  "html": {
+   "prompt": "Rubidium has two natural isotopes, with masses 84.912 amu and 86.909 amu. Its average atomic mass is 85.468 amu. What percent of rubidium atoms are the <b>lighter</b> isotope?",
+   "choices": [
+    "72.2%",
+    "27.8%",
+    "50.0%",
+    "97.7%"
+   ],
+   "hint": "Let x be the fraction that is the lighter isotope. Then the heavier one is 1 − x, and the weighted average must equal 85.468.",
+   "explain": "84.912x + 86.909(1 − x) = 85.468, so 1.997x = 1.441 and x = 0.722. <b>72.2%</b> is the lighter isotope. Check: the average is closer to 84.912, so the lighter isotope must be the more common one.",
+   "why": [
+    "",
+    "This is the percent of the heavier isotope. Which mass is the average closer to?",
+    "Equal amounts would give an average halfway between the two masses, 85.91 amu.",
+    "This is one mass divided by the other. Abundance comes from the weighted average."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 951
+  }
+ },
+ {
+  "id": "finalexam-1fc525dc",
+  "skill": "finalexam.3a.atoms",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-2",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "original",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 3,
+  "calc": false,
+  "prompt": "An ion has 18 electrons, 20 neutrons and a 2− charge. Which symbol is correct?",
+  "choices": [
+   "³⁶S²⁻",
+   "⁴⁰Ca²⁺",
+   "³⁸Ar",
+   "³⁴S²⁻"
+  ],
+  "answer": "³⁶S²⁻",
+  "hint": "A 2− charge means two more electrons than protons. Find the protons first, then the mass number.",
+  "explain": "2− charge: protons = 18 − 2 = 16, which is sulfur. Mass number = 16 + 20 = 36. The ion is ³⁶S²⁻.",
+  "why": [
+   "",
+   "This ion does have 18 electrons and 20 neutrons, but look at the sign of its charge.",
+   "This sets the number of protons equal to the number of electrons. That is true only for a neutral atom.",
+   "The mass number counts protons and neutrons. Electrons are not part of it."
+  ],
+  "html": {
+   "prompt": "An ion has 18 electrons, 20 neutrons and a 2− charge. Which symbol is correct?",
+   "choices": [
+    "<sup>36</sup>S<sup>2−</sup>",
+    "<sup>40</sup>Ca<sup>2+</sup>",
+    "<sup>38</sup>Ar",
+    "<sup>34</sup>S<sup>2−</sup>"
+   ],
+   "hint": "A 2− charge means two more electrons than protons. Find the protons first, then the mass number.",
+   "explain": "2− charge: protons = 18 − 2 = 16, which is sulfur. Mass number = 16 + 20 = 36. The ion is <b><sup>36</sup>S<sup>2−</sup></b>.",
+   "why": [
+    "",
+    "This ion does have 18 electrons and 20 neutrons, but look at the sign of its charge.",
+    "This sets the number of protons equal to the number of electrons. That is true only for a neutral atom.",
+    "The mass number counts protons and neutrons. Electrons are not part of it."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 952
+  }
+ },
+ {
+  "id": "finalexam-220724ab",
+  "skill": "finalexam.3a.atoms",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-2",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "original",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 3,
+  "calc": false,
+  "prompt": "Which atom has the same number of neutrons as ³⁹K? (Atomic numbers: Ar 18, K 19, Ca 20)",
+  "choices": [
+   "⁴⁰Ca",
+   "⁴⁰Ar",
+   "⁴¹K",
+   "³⁹Ca"
+  ],
+  "answer": "⁴⁰Ca",
+  "hint": "Neutrons = mass number − atomic number. Find that for potassium-39, then for each choice.",
+  "explain": "³⁹K: 39 − 19 = 20 neutrons. ⁴⁰Ca: 40 − 20 = 20 neutrons.",
+  "why": [
+   "",
+   "40 − 18 = 22 neutrons.",
+   "Same element, so the same number of protons. The neutrons are 41 − 19 = 22.",
+   "Same mass number is not the same number of neutrons. 39 − 20 = 19."
+  ],
+  "html": {
+   "prompt": "Which atom has the same number of neutrons as <sup>39</sup>K? (Atomic numbers: Ar 18, K 19, Ca 20)",
+   "choices": [
+    "<sup>40</sup>Ca",
+    "<sup>40</sup>Ar",
+    "<sup>41</sup>K",
+    "<sup>39</sup>Ca"
+   ],
+   "hint": "Neutrons = mass number − atomic number. Find that for potassium-39, then for each choice.",
+   "explain": "<sup>39</sup>K: 39 − 19 = 20 neutrons. <b><sup>40</sup>Ca</b>: 40 − 20 = 20 neutrons.",
+   "why": [
+    "",
+    "40 − 18 = 22 neutrons.",
+    "Same element, so the same number of protons. The neutrons are 41 − 19 = 22.",
+    "Same mass number is not the same number of neutrons. 39 − 20 = 19."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 953
+  }
+ },
+ {
+  "id": "finalexam-9f06a045",
+  "skill": "finalexam.3a.atoms",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-2",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "original",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 3,
+  "calc": false,
+  "prompt": "Chlorine has two natural isotopes, ³⁵Cl and ³⁷Cl. Its average atomic mass is 35.45 amu. Which statement is correct?",
+  "choices": [
+   "About three of every four chlorine atoms are ³⁵Cl.",
+   "Most chlorine atoms have a mass of 35.45 amu.",
+   "The two isotopes are about equally common.",
+   "About three of every four chlorine atoms are ³⁷Cl."
+  ],
+  "answer": "About three of every four chlorine atoms are ³⁵Cl.",
+  "hint": "The average sits closer to the mass of the more common isotope. How far is 35.45 from 35, compared with the whole gap from 35 to 37?",
+  "explain": "35.45 is about one quarter of the way from 35 to 37. So about one quarter of the atoms are ³⁷Cl and about three quarters are ³⁵Cl.",
+  "why": [
+   "",
+   "No single atom has the average mass. Each atom is one isotope or the other.",
+   "Equal amounts would give an average halfway between, about 36 amu.",
+   "That would pull the average up to about 36.5 amu."
+  ],
+  "html": {
+   "prompt": "Chlorine has two natural isotopes, <sup>35</sup>Cl and <sup>37</sup>Cl. Its average atomic mass is 35.45 amu. Which statement is correct?",
+   "choices": [
+    "About three of every four chlorine atoms are <sup>35</sup>Cl.",
+    "Most chlorine atoms have a mass of 35.45 amu.",
+    "The two isotopes are about equally common.",
+    "About three of every four chlorine atoms are <sup>37</sup>Cl."
+   ],
+   "hint": "The average sits closer to the mass of the more common isotope. How far is 35.45 from 35, compared with the whole gap from 35 to 37?",
+   "explain": "35.45 is about one quarter of the way from 35 to 37. So about one quarter of the atoms are <sup>37</sup>Cl and <b>about three quarters are <sup>35</sup>Cl</b>.",
+   "why": [
+    "",
+    "No single atom has the average mass. Each atom is one isotope or the other.",
+    "Equal amounts would give an average halfway between, about 36 amu.",
+    "That would pull the average up to about 36.5 amu."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 954
+  }
+ },
+ {
+  "id": "finalexam-4ec84979",
+  "skill": "finalexam.3a.atoms",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-2",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "original",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 3,
+  "calc": true,
+  "prompt": "Silicon has three natural isotopes: 27.977 amu (92.23%), 28.976 amu (4.68%) and 29.974 amu (3.09%). What is the average atomic mass of silicon?",
+  "choices": [
+   "28.09 amu",
+   "28.98 amu",
+   "27.98 amu",
+   "29.97 amu"
+  ],
+  "answer": "28.09 amu",
+  "hint": "Change each percent to a decimal, multiply it by that isotope’s mass, and add the three results.",
+  "explain": "(27.977)(0.9223) + (28.976)(0.0468) + (29.974)(0.0309) = 25.803 + 1.356 + 0.926 = 28.09 amu.",
+  "why": [
+   "",
+   "This is the plain average of the three masses. It ignores how common each isotope is.",
+   "This is only the most common isotope. The other two pull the average up a little.",
+   "This is only the heaviest isotope, which is the least common one."
+  ],
+  "html": {
+   "prompt": "Silicon has three natural isotopes: 27.977 amu (92.23%), 28.976 amu (4.68%) and 29.974 amu (3.09%). What is the average atomic mass of silicon?",
+   "choices": [
+    "28.09 amu",
+    "28.98 amu",
+    "27.98 amu",
+    "29.97 amu"
+   ],
+   "hint": "Change each percent to a decimal, multiply it by that isotope’s mass, and add the three results.",
+   "explain": "(27.977)(0.9223) + (28.976)(0.0468) + (29.974)(0.0309) = 25.803 + 1.356 + 0.926 = <b>28.09 amu</b>.",
+   "why": [
+    "",
+    "This is the plain average of the three masses. It ignores how common each isotope is.",
+    "This is only the most common isotope. The other two pull the average up a little.",
+    "This is only the heaviest isotope, which is the least common one."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 955
+  }
+ },
+ {
+  "id": "finalexam-b954a3e2",
+  "skill": "finalexam.3a.atoms",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-2",
+   "3A-review"
+  ],
+  "origin": "original",
+  "made": "original",
+  "exam": "final",
+  "type": "mc",
+  "difficulty": 3,
+  "calc": false,
+  "prompt": "An atom has a mass number of 79 and 45 neutrons. Its common ion has 36 electrons. What is the ion? (Atomic numbers: Se 34, Br 35, Kr 36)",
+  "choices": [
+   "⁷⁹Se²⁻",
+   "⁷⁹Se²⁺",
+   "⁷⁹Br⁻",
+   "⁷⁹Kr"
+  ],
+  "answer": "⁷⁹Se²⁻",
+  "hint": "Protons = mass number − neutrons. That tells you the element. Then compare electrons with protons to get the charge.",
+  "explain": "Protons = 79 − 45 = 34, which is selenium. 36 electrons is two more than 34 protons, so the charge is 2−: ⁷⁹Se²⁻.",
+  "why": [
+   "",
+   "Right element. With more electrons than protons, is the charge positive or negative?",
+   "This ion has 36 electrons, but bromine has 35 protons. That would leave 44 neutrons, not 45.",
+   "This reads the 36 electrons as 36 protons. Find the protons from the mass number and the neutrons."
+  ],
+  "html": {
+   "prompt": "An atom has a mass number of 79 and 45 neutrons. Its common ion has 36 electrons. What is the ion? (Atomic numbers: Se 34, Br 35, Kr 36)",
+   "choices": [
+    "<sup>79</sup>Se<sup>2−</sup>",
+    "<sup>79</sup>Se<sup>2+</sup>",
+    "<sup>79</sup>Br<sup>−</sup>",
+    "<sup>79</sup>Kr"
+   ],
+   "hint": "Protons = mass number − neutrons. That tells you the element. Then compare electrons with protons to get the charge.",
+   "explain": "Protons = 79 − 45 = 34, which is selenium. 36 electrons is two more than 34 protons, so the charge is 2−: <b><sup>79</sup>Se<sup>2−</sup></b>.",
+   "why": [
+    "",
+    "Right element. With more electrons than protons, is the charge positive or negative?",
+    "This ion has 36 electrons, but bromine has 35 protons. That would leave 44 neutrons, not 45.",
+    "This reads the 36 electrons as 36 protons. Find the protons from the mass number and the neutrons."
+   ]
+  },
+  "from": {
+   "game": "finalexam",
+   "list": "BANK.3A",
+   "index": 956
+  }
  }
 ]
