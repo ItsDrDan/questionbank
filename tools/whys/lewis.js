@@ -37,8 +37,8 @@ function whyFor(it) {
   if (skill === 'bond-category') {
     const d = (ex.match(/ΔEN = ([\d.]+)/) || [])[1]; if (!d) return;
     return it.choices.map(c => one(c, c => /^Nonpolar/i.test(c) ? `Nonpolar covalent needs ΔEN of 0.4 or less. Here ΔEN = ${d}, so electrons are shared unevenly.`
-      : /^Polar/i.test(c) ? `Polar covalent needs ΔEN greater than 0.4. Here ΔEN = ${d}, so the electrons are shared about equally.`
-      : /^Ionic/i.test(c) ? `Ionic needs a very large ΔEN (a metal with a nonmetal). Here ΔEN = ${d}.` : ''));
+      : /^Polar/i.test(c) ? (+d > 2 ? `Polar covalent covers ΔEN above 0.4 up to 2.0. Here ΔEN = ${d} is above 2.0, so the bond counts as ionic.` : `Polar covalent needs ΔEN greater than 0.4. Here ΔEN = ${d}, so the electrons are shared about equally.`)
+      : /^Ionic/i.test(c) ? `Ionic needs ΔEN greater than 2.0. Here ΔEN = ${d}, so the electrons are shared, not transferred.` : ''));
   }
   if (skill === 'polarity-trends') {
     const p = strip(it.prompt), check = (ex.match(/Yellow-sheet check:\s*(.*)$/) || [])[1] || '';

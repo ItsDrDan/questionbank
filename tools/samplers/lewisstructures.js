@@ -102,7 +102,7 @@ module.exports = async (page, ctx) => {
       const mgeoms = ['Linear', 'Bent', 'Trigonal planar', 'Tetrahedral', 'Trigonal pyramidal', 'Trigonal bipyramidal', 'Seesaw', 'T-shaped', 'Octahedral', 'Square pyramidal', 'Square planar'];
       const verify = (c, x) => {
         L.setup(c, 'geometry', x); renderQuestion();
-        x.centers.forEach(id => { const v = geometryFor(x.g, id); $('domains-' + id).value = v.domains; $('lone-' + id).value = v.lp; $('eg-' + id).value = v.shape[0]; $('mg-' + id).value = v.shape[1]; });
+        x.centers.forEach(id => { const v = geometryFor(x.g, id); $('domains-' + id).value = v.domains; $('lone-' + id).value = v.lp; $('eg-' + id).value = v.shape[0]; $('mg-' + id).value = v.shape[1]; if ($('ang-' + id)) $('ang-' + id).value = angleWant(v); });   /* 3A also asks for the ideal angle (game v13.1) */
         check(); return L.ok();
       };
       const groups = [
@@ -125,7 +125,7 @@ module.exports = async (page, ctx) => {
           for (const [x, id] of L.shuffled(cands)) {
             if (n >= per[kind]) break;
             const v = geometryFor(x.g, id), where = L.centerText(x, id), lab = L.label(x);
-            const angle = v.shape[2], ex = v.domains + ' electron groups (' + v.n + ' bonded atom' + (v.n === 1 ? '' : 's') + ' + ' + v.lp + ' lone pair' + (v.lp === 1 ? '' : 's') + ') → basic geometry <b>' + shapeLabel(v.shape[0]) + '</b>; molecular shape <b>' + shapeLabel(v.shape[1]) + '</b> (ideal angles ' + angle + ').';
+            const angle = (c === '3A' && angleWant(v)) || v.shape[2], ex = v.domains + ' electron groups (' + v.n + ' bonded atom' + (v.n === 1 ? '' : 's') + ' + ' + v.lp + ' lone pair' + (v.lp === 1 ? '' : 's') + ') → basic geometry <b>' + shapeLabel(v.shape[0]) + '</b>; molecular shape <b>' + shapeLabel(v.shape[1]) + '</b> (ideal angles ' + angle + ').';
             const hint = 'Electron groups = bonded atoms + lone pairs on that atom; a double or triple bond counts as one group.';
             let r;
             if (kind === 'shape') r = { type: 'mc', prompt: 'Using VSEPR theory, what is the <b>molecular shape</b> around ' + where + ' in ' + lab + '?', choices: mgeoms.map(shapeLabel), answer: shapeLabel(v.shape[1]) };
@@ -185,11 +185,13 @@ module.exports = async (page, ctx) => {
               prompt: given + ' What is the electronegativity difference (ΔEN) for the ' + b.a + '–' + b.b + ' bond?', answer: d,
               hint: 'Subtract the smaller electronegativity from the larger one.',
               explain: '|' + ea + ' − ' + eb + '| = <b>' + d.toFixed(1) + '</b>; ' + higher(b) + ' is the more electronegative (δ−) end.' });
-            out.push({ slug: 'bond-category', list: 'bond-category-' + c, courses, chapters, type: 'mc', ok: okm[x.id],
-              prompt: given + ' Using the rule that a bond with ΔEN of 0.4 or less is nonpolar covalent, classify the ' + b.a + '–' + b.b + ' bond.',
-              choices: ['Nonpolar covalent', 'Polar covalent'], answer: bondCategory(d),
-              hint: 'Find ΔEN = larger EN − smaller EN, then compare it with 0.4.',
-              explain: 'ΔEN = ' + d.toFixed(1) + (d <= 0.4 ? ' ≤ 0.4, so the bond is <b>nonpolar covalent</b>.' : ' > 0.4, so the bond is <b>polar covalent</b>; ' + higher(b) + ' is δ−.') });
+            const ion = c === '3A';   /* game v13.2: CHEM 3A uses nonpolar (≤ 0.4) / polar (≤ 2.0) / ionic (> 2.0); CHEM 1A keeps two */
+            out.push({ slug: 'bond-category', list: 'bond-category-' + c, courses: ion ? ['3A'] : courses, chapters: ion ? ['3A-6'] : chapters, type: 'mc', ok: okm[x.id],   /* 1A has no ionic cut-off */
+              prompt: given + (ion ? ' Using the class rule (ΔEN of 0.4 or less is nonpolar covalent, up to 2.0 is polar covalent, more than 2.0 is ionic), classify the '
+                : ' Using the rule that a bond with ΔEN of 0.4 or less is nonpolar covalent, classify the ') + b.a + '–' + b.b + ' bond.',
+              choices: ion ? ['Nonpolar covalent', 'Polar covalent', 'Ionic'] : ['Nonpolar covalent', 'Polar covalent'], answer: bondCategory(d),
+              hint: ion ? 'Find ΔEN = larger EN − smaller EN, then compare it with 0.4 and 2.0.' : 'Find ΔEN = larger EN − smaller EN, then compare it with 0.4.',
+              explain: 'ΔEN = ' + d.toFixed(1) + (d <= 0.4 ? ' ≤ 0.4, so the bond is <b>nonpolar covalent</b>.' : ion && d > 2 ? ' > 2.0, so the bond is <b>ionic</b>: ' + higher(b) + ' becomes the negative ion.' : ' > 0.4' + (ion ? ' and ≤ 2.0' : '') + ', so the bond is <b>polar covalent</b>; ' + higher(b) + ' is δ−.') });
           });
         });
       }
