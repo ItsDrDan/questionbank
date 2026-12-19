@@ -3195,561 +3195,24 @@
   }
  },
  {
-  "id": "metabolism-6973dbab",
+  "id": "metabolism-35230dcc",
   "skill": "metabolism.count",
   "courses": [
    "3B"
   ],
   "chapters": [
-   "3B-14"
+   "3B-15"
   ],
   "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Lactic acid fermentation</b>, one glucose → 2 lactate (a muscle without enough O<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>). Fill in the net totals.</p></div><p>Answer this part: <b>Net ATP</b></p>",
-  "answer": 2,
-  "hint": "Glycolysis makes 2 NADH, but reducing 2 pyruvate to lactate uses them both up.",
-  "explain": "Net 2 ATP, no net NADH (it is recycled to NAD+ so glycolysis can keep going), no CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Using 2.5 ATP per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>, how many ATP does <b style=\"font-weight:900\">one turn</b> of the citric acid cycle give in total?</p></div><p><b>ATP</b></p>",
+  "answer": 10,
+  "hint": "3 NADH × 2.5 + 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 + 1 GTP.",
+  "explain": "7.5 + 1.5 + 1 = 10 ATP per acetyl CoA.",
   "origin": "original",
   "from": {
    "game": "metabolism",
    "list": "sample:count",
    "index": 0
-  }
- },
- {
-  "id": "metabolism-25436e63",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Lactic acid fermentation</b>, one glucose → 2 lactate (a muscle without enough O<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>). Fill in the net totals.</p></div><p>Answer this part: <b>Net NADH</b></p>",
-  "answer": 0,
-  "hint": "Glycolysis makes 2 NADH, but reducing 2 pyruvate to lactate uses them both up.",
-  "explain": "Net 2 ATP, no net NADH (it is recycled to NAD+ so glycolysis can keep going), no CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 1
-  }
- },
- {
-  "id": "metabolism-e92c333a",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Lactic acid fermentation</b>, one glucose → 2 lactate (a muscle without enough O<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>). Fill in the net totals.</p></div><p>Answer this part: <b>CO2</b></p>",
-  "answer": 0,
-  "hint": "Glycolysis makes 2 NADH, but reducing 2 pyruvate to lactate uses them both up.",
-  "explain": "Net 2 ATP, no net NADH (it is recycled to NAD+ so glycolysis can keep going), no CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 2
-  }
- },
- {
-  "id": "metabolism-895746c1",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14",
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">2 pyruvate → 2 acetyl CoA</b> (pyruvate dehydrogenase). Fill in what is made.</p></div><p>Answer this part: <b>NADH</b></p>",
-  "answer": 2,
-  "hint": "Each pyruvate loses one carbon as CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> and is oxidized once.",
-  "explain": "One NADH and one CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> per pyruvate, so 2 and 2 per glucose. No ATP is made directly.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 3
-  }
- },
- {
-  "id": "metabolism-fc295cf9",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14",
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">2 pyruvate → 2 acetyl CoA</b> (pyruvate dehydrogenase). Fill in what is made.</p></div><p>Answer this part: <b>CO2</b></p>",
-  "answer": 2,
-  "hint": "Each pyruvate loses one carbon as CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> and is oxidized once.",
-  "explain": "One NADH and one CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> per pyruvate, so 2 and 2 per glucose. No ATP is made directly.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 4
-  }
- },
- {
-  "id": "metabolism-74d2e9e6",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14",
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">2 pyruvate → 2 acetyl CoA</b> (pyruvate dehydrogenase). Fill in what is made.</p></div><p>Answer this part: <b>ATP made directly</b></p>",
-  "answer": 0,
-  "hint": "Each pyruvate loses one carbon as CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> and is oxidized once.",
-  "explain": "One NADH and one CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> per pyruvate, so 2 and 2 per glucose. No ATP is made directly.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 5
-  }
- },
- {
-  "id": "metabolism-6ca69176",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Glycolysis</b>, one glucose → 2 pyruvate. Fill in the totals.</p></div><p>Answer this part: <b>ATP spent</b></p>",
-  "answer": 2,
-  "hint": "Two ATP are spent to prepare glucose. After the split there are two 3-carbon halves, and each half makes 2 ATP and 1 NADH.",
-  "explain": "2 ATP in, 4 ATP out, net 2 ATP, plus 2 NADH.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 6
-  }
- },
- {
-  "id": "metabolism-5ef6b9dd",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Glycolysis</b>, one glucose → 2 pyruvate. Fill in the totals.</p></div><p>Answer this part: <b>ATP made</b></p>",
-  "answer": 4,
-  "hint": "Two ATP are spent to prepare glucose. After the split there are two 3-carbon halves, and each half makes 2 ATP and 1 NADH.",
-  "explain": "2 ATP in, 4 ATP out, net 2 ATP, plus 2 NADH.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 7
-  }
- },
- {
-  "id": "metabolism-28f68dd7",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Glycolysis</b>, one glucose → 2 pyruvate. Fill in the totals.</p></div><p>Answer this part: <b>Net ATP</b></p>",
-  "answer": 2,
-  "hint": "Two ATP are spent to prepare glucose. After the split there are two 3-carbon halves, and each half makes 2 ATP and 1 NADH.",
-  "explain": "2 ATP in, 4 ATP out, net 2 ATP, plus 2 NADH.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 8
-  }
- },
- {
-  "id": "metabolism-b208dc09",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Glycolysis</b>, one glucose → 2 pyruvate. Fill in the totals.</p></div><p>Answer this part: <b>NADH</b></p>",
-  "answer": 2,
-  "hint": "Two ATP are spent to prepare glucose. After the split there are two 3-carbon halves, and each half makes 2 ATP and 1 NADH.",
-  "explain": "2 ATP in, 4 ATP out, net 2 ATP, plus 2 NADH.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 9
-  }
- },
- {
-  "id": "metabolism-ac5f2396",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14",
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Complete oxidation of <b style=\"font-weight:900\">one glucose</b> (glycolysis + pyruvate oxidation + 2 turns of the cycle). Fill in the totals <em style=\"font-style:italic\">before</em> electron transport.</p></div><p>Answer this part: <b>NADH</b></p>",
-  "answer": 10,
-  "hint": "Add glycolysis (2 NADH, 2 ATP), pyruvate oxidation (2 NADH, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>) and two turns (6 NADH, 2 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 2 GTP, 4 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
-  "explain": "10 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 4 ATP/GTP and 6 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>: all six glucose carbons leave as CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 10
-  }
- },
- {
-  "id": "metabolism-b21da53d",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14",
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Complete oxidation of <b style=\"font-weight:900\">one glucose</b> (glycolysis + pyruvate oxidation + 2 turns of the cycle). Fill in the totals <em style=\"font-style:italic\">before</em> electron transport.</p></div><p>Answer this part: <b>FADH2</b></p>",
-  "answer": 2,
-  "hint": "Add glycolysis (2 NADH, 2 ATP), pyruvate oxidation (2 NADH, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>) and two turns (6 NADH, 2 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 2 GTP, 4 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
-  "explain": "10 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 4 ATP/GTP and 6 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>: all six glucose carbons leave as CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 11
-  }
- },
- {
-  "id": "metabolism-7006822c",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14",
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Complete oxidation of <b style=\"font-weight:900\">one glucose</b> (glycolysis + pyruvate oxidation + 2 turns of the cycle). Fill in the totals <em style=\"font-style:italic\">before</em> electron transport.</p></div><p>Answer this part: <b>ATP + GTP made directly</b></p>",
-  "answer": 4,
-  "hint": "Add glycolysis (2 NADH, 2 ATP), pyruvate oxidation (2 NADH, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>) and two turns (6 NADH, 2 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 2 GTP, 4 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
-  "explain": "10 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 4 ATP/GTP and 6 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>: all six glucose carbons leave as CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 12
-  }
- },
- {
-  "id": "metabolism-dcb440cf",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14",
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Complete oxidation of <b style=\"font-weight:900\">one glucose</b> (glycolysis + pyruvate oxidation + 2 turns of the cycle). Fill in the totals <em style=\"font-style:italic\">before</em> electron transport.</p></div><p>Answer this part: <b>CO2</b></p>",
-  "answer": 6,
-  "hint": "Add glycolysis (2 NADH, 2 ATP), pyruvate oxidation (2 NADH, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>) and two turns (6 NADH, 2 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 2 GTP, 4 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
-  "explain": "10 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 4 ATP/GTP and 6 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>: all six glucose carbons leave as CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 13
-  }
- },
- {
-  "id": "metabolism-b2d3fe50",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14",
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Two turns</b> of the citric acid cycle (all the acetyl CoA from one glucose). Fill in the totals.</p></div><p>Answer this part: <b>NADH</b></p>",
-  "answer": 6,
-  "hint": "One glucose gives 2 acetyl CoA, so double one turn (3 NADH, 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 1 GTP, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
-  "explain": "Two turns: 6 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 2 GTP and 4 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 14
-  }
- },
- {
-  "id": "metabolism-cabadb4d",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14",
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Two turns</b> of the citric acid cycle (all the acetyl CoA from one glucose). Fill in the totals.</p></div><p>Answer this part: <b>FADH2</b></p>",
-  "answer": 2,
-  "hint": "One glucose gives 2 acetyl CoA, so double one turn (3 NADH, 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 1 GTP, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
-  "explain": "Two turns: 6 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 2 GTP and 4 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 15
-  }
- },
- {
-  "id": "metabolism-41c98381",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14",
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Two turns</b> of the citric acid cycle (all the acetyl CoA from one glucose). Fill in the totals.</p></div><p>Answer this part: <b>GTP</b></p>",
-  "answer": 2,
-  "hint": "One glucose gives 2 acetyl CoA, so double one turn (3 NADH, 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 1 GTP, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
-  "explain": "Two turns: 6 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 2 GTP and 4 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 16
-  }
- },
- {
-  "id": "metabolism-097be2aa",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14",
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Two turns</b> of the citric acid cycle (all the acetyl CoA from one glucose). Fill in the totals.</p></div><p>Answer this part: <b>CO2</b></p>",
-  "answer": 4,
-  "hint": "One glucose gives 2 acetyl CoA, so double one turn (3 NADH, 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 1 GTP, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
-  "explain": "Two turns: 6 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 2 GTP and 4 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 17
-  }
- },
- {
-  "id": "metabolism-a83b5160",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Alcoholic fermentation</b> in yeast, one glucose → ethanol. Fill in the totals.</p></div><p>Answer this part: <b>Ethanol</b></p>",
-  "answer": 2,
-  "hint": "Each pyruvate loses one CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> to become acetaldehyde, which NADH reduces to ethanol.",
-  "explain": "2 ethanol, 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> and 2 ATP per glucose. The CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> makes bread rise.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 18
-  }
- },
- {
-  "id": "metabolism-ca13ccd2",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Alcoholic fermentation</b> in yeast, one glucose → ethanol. Fill in the totals.</p></div><p>Answer this part: <b>CO2</b></p>",
-  "answer": 2,
-  "hint": "Each pyruvate loses one CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> to become acetaldehyde, which NADH reduces to ethanol.",
-  "explain": "2 ethanol, 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> and 2 ATP per glucose. The CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> makes bread rise.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 19
-  }
- },
- {
-  "id": "metabolism-b0c76a99",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Alcoholic fermentation</b> in yeast, one glucose → ethanol. Fill in the totals.</p></div><p>Answer this part: <b>Net ATP</b></p>",
-  "answer": 2,
-  "hint": "Each pyruvate loses one CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> to become acetaldehyde, which NADH reduces to ethanol.",
-  "explain": "2 ethanol, 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> and 2 ATP per glucose. The CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> makes bread rise.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 20
-  }
- },
- {
-  "id": "metabolism-4c23a7af",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-14",
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Using <b style=\"font-weight:900\">2.5 ATP per NADH</b>, how many ATP come from the <b style=\"font-weight:900\">2 NADH made in glycolysis</b> once they reach electron transport?</p></div><p><b>ATP</b></p>",
-  "answer": 5,
-  "hint": "Multiply the NADH by 2.5.",
-  "explain": "2 × 2.5 = 5 ATP.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 21
-  }
- },
- {
-  "id": "metabolism-c318e195",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">One <b style=\"font-weight:900\">turn</b> of the citric acid cycle (one acetyl CoA in). Fill in what it makes.</p></div><p>Answer this part: <b>NADH</b></p>",
-  "answer": 3,
-  "hint": "Three oxidations use NAD+, one uses FAD, one step makes GTP, and both acetyl carbons’ worth of CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> leave.",
-  "explain": "Per turn: 3 NADH, 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 1 GTP and 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 22
-  }
- },
- {
-  "id": "metabolism-84b27c30",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">One <b style=\"font-weight:900\">turn</b> of the citric acid cycle (one acetyl CoA in). Fill in what it makes.</p></div><p>Answer this part: <b>FADH2</b></p>",
-  "answer": 1,
-  "hint": "Three oxidations use NAD+, one uses FAD, one step makes GTP, and both acetyl carbons’ worth of CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> leave.",
-  "explain": "Per turn: 3 NADH, 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 1 GTP and 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 23
-  }
- },
- {
-  "id": "metabolism-fd1552a4",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">One <b style=\"font-weight:900\">turn</b> of the citric acid cycle (one acetyl CoA in). Fill in what it makes.</p></div><p>Answer this part: <b>GTP</b></p>",
-  "answer": 1,
-  "hint": "Three oxidations use NAD+, one uses FAD, one step makes GTP, and both acetyl carbons’ worth of CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> leave.",
-  "explain": "Per turn: 3 NADH, 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 1 GTP and 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 24
-  }
- },
- {
-  "id": "metabolism-1f2b5c30",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">One <b style=\"font-weight:900\">turn</b> of the citric acid cycle (one acetyl CoA in). Fill in what it makes.</p></div><p>Answer this part: <b>CO2</b></p>",
-  "answer": 2,
-  "hint": "Three oxidations use NAD+, one uses FAD, one step makes GTP, and both acetyl carbons’ worth of CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> leave.",
-  "explain": "Per turn: 3 NADH, 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 1 GTP and 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 25
   }
  },
  {
@@ -3770,7 +3233,7 @@
   "from": {
    "game": "metabolism",
    "list": "sample:count",
-   "index": 26
+   "index": 1
   }
  },
  {
@@ -3792,7 +3255,7 @@
   "from": {
    "game": "metabolism",
    "list": "sample:count",
-   "index": 27
+   "index": 2
   }
  },
  {
@@ -3814,7 +3277,7 @@
   "from": {
    "game": "metabolism",
    "list": "sample:count",
-   "index": 28
+   "index": 3
   }
  },
  {
@@ -3835,28 +3298,7 @@
   "from": {
    "game": "metabolism",
    "list": "sample:count",
-   "index": 29
-  }
- },
- {
-  "id": "metabolism-35230dcc",
-  "skill": "metabolism.count",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Using 2.5 ATP per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>, how many ATP does <b style=\"font-weight:900\">one turn</b> of the citric acid cycle give in total?</p></div><p><b>ATP</b></p>",
-  "answer": 10,
-  "hint": "3 NADH × 2.5 + 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 + 1 GTP.",
-  "explain": "7.5 + 1.5 + 1 = 10 ATP per acetyl CoA.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:count",
-   "index": 30
+   "index": 4
   }
  },
  {
@@ -3877,7 +3319,7 @@
   "from": {
    "game": "metabolism",
    "list": "sample:count",
-   "index": 31
+   "index": 5
   }
  },
  {
@@ -3898,7 +3340,655 @@
   "from": {
    "game": "metabolism",
    "list": "sample:count",
+   "index": 6
+  }
+ },
+ {
+  "id": "metabolism-4c23a7af",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14",
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Using <b style=\"font-weight:900\">2.5 ATP per NADH</b>, how many ATP come from the <b style=\"font-weight:900\">2 NADH made in glycolysis</b> once they reach electron transport?</p></div><p><b>ATP</b></p>",
+  "answer": 5,
+  "hint": "Multiply the NADH by 2.5.",
+  "explain": "2 × 2.5 = 5 ATP.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 7
+  }
+ },
+ {
+  "id": "metabolism-a83b5160",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Alcoholic fermentation</b> in yeast, one glucose → ethanol. Fill in the totals.</p></div><p>Answer this part: <b>Ethanol</b></p>",
+  "answer": 2,
+  "hint": "Each pyruvate loses one CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> to become acetaldehyde, which NADH reduces to ethanol.",
+  "explain": "2 ethanol, 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> and 2 ATP per glucose. The CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> makes bread rise.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 8
+  }
+ },
+ {
+  "id": "metabolism-ca13ccd2",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Alcoholic fermentation</b> in yeast, one glucose → ethanol. Fill in the totals.</p></div><p>Answer this part: <b>CO2</b></p>",
+  "answer": 2,
+  "hint": "Each pyruvate loses one CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> to become acetaldehyde, which NADH reduces to ethanol.",
+  "explain": "2 ethanol, 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> and 2 ATP per glucose. The CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> makes bread rise.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 9
+  }
+ },
+ {
+  "id": "metabolism-b0c76a99",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Alcoholic fermentation</b> in yeast, one glucose → ethanol. Fill in the totals.</p></div><p>Answer this part: <b>Net ATP</b></p>",
+  "answer": 2,
+  "hint": "Each pyruvate loses one CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> to become acetaldehyde, which NADH reduces to ethanol.",
+  "explain": "2 ethanol, 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> and 2 ATP per glucose. The CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> makes bread rise.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 10
+  }
+ },
+ {
+  "id": "metabolism-c318e195",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">One <b style=\"font-weight:900\">turn</b> of the citric acid cycle (one acetyl CoA in). Fill in what it makes.</p></div><p>Answer this part: <b>NADH</b></p>",
+  "answer": 3,
+  "hint": "Three oxidations use NAD+, one uses FAD, one step makes GTP, and both acetyl carbons’ worth of CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> leave.",
+  "explain": "Per turn: 3 NADH, 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 1 GTP and 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 11
+  }
+ },
+ {
+  "id": "metabolism-84b27c30",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">One <b style=\"font-weight:900\">turn</b> of the citric acid cycle (one acetyl CoA in). Fill in what it makes.</p></div><p>Answer this part: <b>FADH2</b></p>",
+  "answer": 1,
+  "hint": "Three oxidations use NAD+, one uses FAD, one step makes GTP, and both acetyl carbons’ worth of CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> leave.",
+  "explain": "Per turn: 3 NADH, 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 1 GTP and 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 12
+  }
+ },
+ {
+  "id": "metabolism-fd1552a4",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">One <b style=\"font-weight:900\">turn</b> of the citric acid cycle (one acetyl CoA in). Fill in what it makes.</p></div><p>Answer this part: <b>GTP</b></p>",
+  "answer": 1,
+  "hint": "Three oxidations use NAD+, one uses FAD, one step makes GTP, and both acetyl carbons’ worth of CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> leave.",
+  "explain": "Per turn: 3 NADH, 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 1 GTP and 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 13
+  }
+ },
+ {
+  "id": "metabolism-1f2b5c30",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">One <b style=\"font-weight:900\">turn</b> of the citric acid cycle (one acetyl CoA in). Fill in what it makes.</p></div><p>Answer this part: <b>CO2</b></p>",
+  "answer": 2,
+  "hint": "Three oxidations use NAD+, one uses FAD, one step makes GTP, and both acetyl carbons’ worth of CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> leave.",
+  "explain": "Per turn: 3 NADH, 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 1 GTP and 2 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 14
+  }
+ },
+ {
+  "id": "metabolism-b2d3fe50",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14",
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Two turns</b> of the citric acid cycle (all the acetyl CoA from one glucose). Fill in the totals.</p></div><p>Answer this part: <b>NADH</b></p>",
+  "answer": 6,
+  "hint": "One glucose gives 2 acetyl CoA, so double one turn (3 NADH, 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 1 GTP, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
+  "explain": "Two turns: 6 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 2 GTP and 4 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 15
+  }
+ },
+ {
+  "id": "metabolism-cabadb4d",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14",
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Two turns</b> of the citric acid cycle (all the acetyl CoA from one glucose). Fill in the totals.</p></div><p>Answer this part: <b>FADH2</b></p>",
+  "answer": 2,
+  "hint": "One glucose gives 2 acetyl CoA, so double one turn (3 NADH, 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 1 GTP, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
+  "explain": "Two turns: 6 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 2 GTP and 4 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 16
+  }
+ },
+ {
+  "id": "metabolism-41c98381",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14",
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Two turns</b> of the citric acid cycle (all the acetyl CoA from one glucose). Fill in the totals.</p></div><p>Answer this part: <b>GTP</b></p>",
+  "answer": 2,
+  "hint": "One glucose gives 2 acetyl CoA, so double one turn (3 NADH, 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 1 GTP, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
+  "explain": "Two turns: 6 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 2 GTP and 4 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 17
+  }
+ },
+ {
+  "id": "metabolism-097be2aa",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14",
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Two turns</b> of the citric acid cycle (all the acetyl CoA from one glucose). Fill in the totals.</p></div><p>Answer this part: <b>CO2</b></p>",
+  "answer": 4,
+  "hint": "One glucose gives 2 acetyl CoA, so double one turn (3 NADH, 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 1 GTP, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
+  "explain": "Two turns: 6 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 2 GTP and 4 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 18
+  }
+ },
+ {
+  "id": "metabolism-895746c1",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14",
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">2 pyruvate → 2 acetyl CoA</b> (pyruvate dehydrogenase). Fill in what is made.</p></div><p>Answer this part: <b>NADH</b></p>",
+  "answer": 2,
+  "hint": "Each pyruvate loses one carbon as CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> and is oxidized once.",
+  "explain": "One NADH and one CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> per pyruvate, so 2 and 2 per glucose. No ATP is made directly.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 19
+  }
+ },
+ {
+  "id": "metabolism-fc295cf9",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14",
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">2 pyruvate → 2 acetyl CoA</b> (pyruvate dehydrogenase). Fill in what is made.</p></div><p>Answer this part: <b>CO2</b></p>",
+  "answer": 2,
+  "hint": "Each pyruvate loses one carbon as CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> and is oxidized once.",
+  "explain": "One NADH and one CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> per pyruvate, so 2 and 2 per glucose. No ATP is made directly.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 20
+  }
+ },
+ {
+  "id": "metabolism-74d2e9e6",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14",
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">2 pyruvate → 2 acetyl CoA</b> (pyruvate dehydrogenase). Fill in what is made.</p></div><p>Answer this part: <b>ATP made directly</b></p>",
+  "answer": 0,
+  "hint": "Each pyruvate loses one carbon as CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub> and is oxidized once.",
+  "explain": "One NADH and one CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub> per pyruvate, so 2 and 2 per glucose. No ATP is made directly.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 21
+  }
+ },
+ {
+  "id": "metabolism-ac5f2396",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14",
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Complete oxidation of <b style=\"font-weight:900\">one glucose</b> (glycolysis + pyruvate oxidation + 2 turns of the cycle). Fill in the totals <em style=\"font-style:italic\">before</em> electron transport.</p></div><p>Answer this part: <b>NADH</b></p>",
+  "answer": 10,
+  "hint": "Add glycolysis (2 NADH, 2 ATP), pyruvate oxidation (2 NADH, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>) and two turns (6 NADH, 2 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 2 GTP, 4 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
+  "explain": "10 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 4 ATP/GTP and 6 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>: all six glucose carbons leave as CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 22
+  }
+ },
+ {
+  "id": "metabolism-b21da53d",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14",
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Complete oxidation of <b style=\"font-weight:900\">one glucose</b> (glycolysis + pyruvate oxidation + 2 turns of the cycle). Fill in the totals <em style=\"font-style:italic\">before</em> electron transport.</p></div><p>Answer this part: <b>FADH2</b></p>",
+  "answer": 2,
+  "hint": "Add glycolysis (2 NADH, 2 ATP), pyruvate oxidation (2 NADH, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>) and two turns (6 NADH, 2 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 2 GTP, 4 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
+  "explain": "10 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 4 ATP/GTP and 6 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>: all six glucose carbons leave as CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 23
+  }
+ },
+ {
+  "id": "metabolism-7006822c",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14",
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Complete oxidation of <b style=\"font-weight:900\">one glucose</b> (glycolysis + pyruvate oxidation + 2 turns of the cycle). Fill in the totals <em style=\"font-style:italic\">before</em> electron transport.</p></div><p>Answer this part: <b>ATP + GTP made directly</b></p>",
+  "answer": 4,
+  "hint": "Add glycolysis (2 NADH, 2 ATP), pyruvate oxidation (2 NADH, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>) and two turns (6 NADH, 2 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 2 GTP, 4 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
+  "explain": "10 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 4 ATP/GTP and 6 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>: all six glucose carbons leave as CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 24
+  }
+ },
+ {
+  "id": "metabolism-dcb440cf",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14",
+   "3B-15"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Complete oxidation of <b style=\"font-weight:900\">one glucose</b> (glycolysis + pyruvate oxidation + 2 turns of the cycle). Fill in the totals <em style=\"font-style:italic\">before</em> electron transport.</p></div><p>Answer this part: <b>CO2</b></p>",
+  "answer": 6,
+  "hint": "Add glycolysis (2 NADH, 2 ATP), pyruvate oxidation (2 NADH, 2 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>) and two turns (6 NADH, 2 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>, 2 GTP, 4 CO<sub style=\"font-size:13.75px;line-height:0px\">2</sub>).",
+  "explain": "10 NADH, 2 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, 4 ATP/GTP and 6 CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>: all six glucose carbons leave as CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 25
+  }
+ },
+ {
+  "id": "metabolism-6ca69176",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Glycolysis</b>, one glucose → 2 pyruvate. Fill in the totals.</p></div><p>Answer this part: <b>ATP spent</b></p>",
+  "answer": 2,
+  "hint": "Two ATP are spent to prepare glucose. After the split there are two 3-carbon halves, and each half makes 2 ATP and 1 NADH.",
+  "explain": "2 ATP in, 4 ATP out, net 2 ATP, plus 2 NADH.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 26
+  }
+ },
+ {
+  "id": "metabolism-5ef6b9dd",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Glycolysis</b>, one glucose → 2 pyruvate. Fill in the totals.</p></div><p>Answer this part: <b>ATP made</b></p>",
+  "answer": 4,
+  "hint": "Two ATP are spent to prepare glucose. After the split there are two 3-carbon halves, and each half makes 2 ATP and 1 NADH.",
+  "explain": "2 ATP in, 4 ATP out, net 2 ATP, plus 2 NADH.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 27
+  }
+ },
+ {
+  "id": "metabolism-28f68dd7",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Glycolysis</b>, one glucose → 2 pyruvate. Fill in the totals.</p></div><p>Answer this part: <b>Net ATP</b></p>",
+  "answer": 2,
+  "hint": "Two ATP are spent to prepare glucose. After the split there are two 3-carbon halves, and each half makes 2 ATP and 1 NADH.",
+  "explain": "2 ATP in, 4 ATP out, net 2 ATP, plus 2 NADH.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 28
+  }
+ },
+ {
+  "id": "metabolism-b208dc09",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Glycolysis</b>, one glucose → 2 pyruvate. Fill in the totals.</p></div><p>Answer this part: <b>NADH</b></p>",
+  "answer": 2,
+  "hint": "Two ATP are spent to prepare glucose. After the split there are two 3-carbon halves, and each half makes 2 ATP and 1 NADH.",
+  "explain": "2 ATP in, 4 ATP out, net 2 ATP, plus 2 NADH.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 29
+  }
+ },
+ {
+  "id": "metabolism-6973dbab",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Lactic acid fermentation</b>, one glucose → 2 lactate (a muscle without enough O<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>). Fill in the net totals.</p></div><p>Answer this part: <b>Net ATP</b></p>",
+  "answer": 2,
+  "hint": "Glycolysis makes 2 NADH, but reducing 2 pyruvate to lactate uses them both up.",
+  "explain": "Net 2 ATP, no net NADH (it is recycled to NAD+ so glycolysis can keep going), no CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 30
+  }
+ },
+ {
+  "id": "metabolism-25436e63",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Lactic acid fermentation</b>, one glucose → 2 lactate (a muscle without enough O<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>). Fill in the net totals.</p></div><p>Answer this part: <b>Net NADH</b></p>",
+  "answer": 0,
+  "hint": "Glycolysis makes 2 NADH, but reducing 2 pyruvate to lactate uses them both up.",
+  "explain": "Net 2 ATP, no net NADH (it is recycled to NAD+ so glycolysis can keep going), no CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
+   "index": 31
+  }
+ },
+ {
+  "id": "metabolism-e92c333a",
+  "skill": "metabolism.count",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-14"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">Lactic acid fermentation</b>, one glucose → 2 lactate (a muscle without enough O<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>). Fill in the net totals.</p></div><p>Answer this part: <b>CO2</b></p>",
+  "answer": 0,
+  "hint": "Glycolysis makes 2 NADH, but reducing 2 pyruvate to lactate uses them both up.",
+  "explain": "Net 2 ATP, no net NADH (it is recycled to NAD+ so glycolysis can keep going), no CO<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:count",
    "index": 32
+  }
+ },
+ {
+  "id": "metabolism-63926839",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "mc",
+  "prompt": "<div><div style=\"color:rgb(38, 50, 106);font-size:20.8px;font-weight:800;text-align:center;line-height:32.24px;display:flex;background-color:rgb(238, 240, 254);border-radius:10px;padding:14px 12px;margin:0px 0px 12px 0px;gap:6px 12px;flex-wrap:wrap;justify-content:center;align-items:center\"><span style=\"white-space:nowrap;display:block;max-width:100%\">CH<sub style=\"font-size:17.3333px;line-height:0px\">3</sub>(CH<sub style=\"font-size:17.3333px;line-height:0px\">2</sub>)<sub style=\"font-size:17.3333px;line-height:0px\">12</sub>COOH</span></div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">During the complete β-oxidation of this fatty acid, how many <b style=\"font-weight:900\">acetyl CoA</b>, <b style=\"font-weight:900\">NADH</b> and <b style=\"font-weight:900\">FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub></b> are produced? (in that order)</p></div>",
+  "choices": [
+   "7, 8, 8",
+   "7, 7, 7",
+   "7, 6, 6",
+   "6, 5, 5"
+  ],
+  "answer": "7, 6, 6",
+  "why": [
+   "The last turn releases two acetyl CoA at once, so there is one fewer turn than acetyl CoA. Each turn makes 1 NADH and 1 FADH₂.",
+   "The last turn releases two acetyl CoA at once, so there is one fewer turn than acetyl CoA. Each turn makes 1 NADH and 1 FADH₂.",
+   "",
+   "Count the carbons: CH₃ + 12 CH₂ + COOH = 14, not 12."
+  ],
+  "hint": "First count all the carbons, including the CH₃ and the COOH carbon.",
+  "explain": "Carbons: 1 (CH₃) + 12 (CH₂) + 1 (COOH) = <b style=\"font-weight:700\">14</b>. Acetyl CoA = 14 ÷ 2 = 7. Turns = 7 − 1 = 6, each making 1 NADH and 1 FADH₂.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 0
+  }
+ },
+ {
+  "id": "metabolism-767a7356",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">oleic acid</b> (18 carbons, 1 cis C=C double bond). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation. Each C=C skips one FAD step (one less FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>).</p></div><p><b>ATP (net)</b></p>",
+  "answer": 118.5,
+  "hint": "9 acetyl CoA × 10 + 8 NADH × 2.5 + 7 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
+  "explain": "90 + 20 + 10.5 − 2 = <b style=\"font-weight:700\">118.5 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 1
+  }
+ },
+ {
+  "id": "metabolism-379511b3",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "mc",
+  "prompt": "<div><div style=\"color:rgb(38, 50, 106);font-size:20.8px;font-weight:800;text-align:center;line-height:32.24px;display:flex;background-color:rgb(238, 240, 254);border-radius:10px;padding:14px 12px;margin:0px 0px 12px 0px;gap:6px 12px;flex-wrap:wrap;justify-content:center;align-items:center\"><span style=\"white-space:nowrap;display:block;max-width:100%\">CH<sub style=\"font-size:17.3333px;line-height:0px\">3</sub>(CH<sub style=\"font-size:17.3333px;line-height:0px\">2</sub>)<sub style=\"font-size:17.3333px;line-height:0px\">14</sub>COOH</span></div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">During the complete β-oxidation of this fatty acid, how many <b style=\"font-weight:900\">acetyl CoA</b>, <b style=\"font-weight:900\">NADH</b> and <b style=\"font-weight:900\">FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub></b> are produced? (in that order)</p></div>",
+  "choices": [
+   "8, 9, 9",
+   "8, 7, 7",
+   "8, 8, 8",
+   "7, 6, 6"
+  ],
+  "answer": "8, 7, 7",
+  "why": [
+   "The last turn releases two acetyl CoA at once, so there is one fewer turn than acetyl CoA. Each turn makes 1 NADH and 1 FADH₂.",
+   "",
+   "The last turn releases two acetyl CoA at once, so there is one fewer turn than acetyl CoA. Each turn makes 1 NADH and 1 FADH₂.",
+   "Count the carbons: CH₃ + 14 CH₂ + COOH = 16, not 14."
+  ],
+  "hint": "First count all the carbons, including the CH₃ and the COOH carbon.",
+  "explain": "Carbons: 1 (CH₃) + 14 (CH₂) + 1 (COOH) = <b style=\"font-weight:700\">16</b>. Acetyl CoA = 16 ÷ 2 = 8. Turns = 8 − 1 = 7, each making 1 NADH and 1 FADH₂.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 2
   }
  },
  {
@@ -3921,7 +4011,7 @@
   "from": {
    "game": "metabolism",
    "list": "sample:fatty",
-   "index": 0
+   "index": 3
   }
  },
  {
@@ -3944,493 +4034,7 @@
   "from": {
    "game": "metabolism",
    "list": "sample:fatty",
-   "index": 1
-  }
- },
- {
-  "id": "metabolism-cc69b995",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">arachidic acid</b> (20 carbons). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation.</p></div><p><b>ATP (net)</b></p>",
-  "answer": 134,
-  "hint": "10 acetyl CoA × 10 + 9 NADH × 2.5 + 9 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
-  "explain": "100 + 22.5 + 13.5 − 2 = <b style=\"font-weight:700\">134 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 2
-  }
- },
- {
-  "id": "metabolism-21e1351c",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">linoleic acid</b> (18 carbons, 2 cis C=C double bonds). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation. Each C=C skips one FAD step (one less FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>).</p></div><p><b>ATP (net)</b></p>",
-  "answer": 117,
-  "hint": "9 acetyl CoA × 10 + 8 NADH × 2.5 + 6 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
-  "explain": "90 + 20 + 9 − 2 = <b style=\"font-weight:700\">117 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 3
-  }
- },
- {
-  "id": "metabolism-717d497f",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">myristic acid</b> (14 carbons). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation.</p></div><p><b>ATP (net)</b></p>",
-  "answer": 92,
-  "hint": "7 acetyl CoA × 10 + 6 NADH × 2.5 + 6 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
-  "explain": "70 + 15 + 9 − 2 = <b style=\"font-weight:700\">92 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
    "index": 4
-  }
- },
- {
-  "id": "metabolism-63926839",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "mc",
-  "prompt": "<div><div style=\"color:rgb(38, 50, 106);font-size:20.8px;font-weight:800;text-align:center;line-height:32.24px;display:flex;background-color:rgb(238, 240, 254);border-radius:10px;padding:14px 12px;margin:0px 0px 12px 0px;gap:6px 12px;flex-wrap:wrap;justify-content:center;align-items:center\"><span style=\"white-space:nowrap;display:block;max-width:100%\">CH<sub style=\"font-size:17.3333px;line-height:0px\">3</sub>(CH<sub style=\"font-size:17.3333px;line-height:0px\">2</sub>)<sub style=\"font-size:17.3333px;line-height:0px\">12</sub>COOH</span></div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">During the complete β-oxidation of this fatty acid, how many <b style=\"font-weight:900\">acetyl CoA</b>, <b style=\"font-weight:900\">NADH</b> and <b style=\"font-weight:900\">FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub></b> are produced? (in that order)</p></div>",
-  "choices": [
-   "6, 5, 5",
-   "7, 7, 7",
-   "7, 6, 6",
-   "7, 8, 8"
-  ],
-  "answer": "7, 6, 6",
-  "why": [
-   "Count the carbons: CH₃ + 12 CH₂ + COOH = 14, not 12.",
-   "The last turn releases two acetyl CoA at once, so there is one fewer turn than acetyl CoA. Each turn makes 1 NADH and 1 FADH₂.",
-   "",
-   "The last turn releases two acetyl CoA at once, so there is one fewer turn than acetyl CoA. Each turn makes 1 NADH and 1 FADH₂."
-  ],
-  "hint": "First count all the carbons, including the CH₃ and the COOH carbon.",
-  "explain": "Carbons: 1 (CH₃) + 12 (CH₂) + 1 (COOH) = <b style=\"font-weight:700\">14</b>. Acetyl CoA = 14 ÷ 2 = 7. Turns = 7 − 1 = 6, each making 1 NADH and 1 FADH₂.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 5
-  }
- },
- {
-  "id": "metabolism-379511b3",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "mc",
-  "prompt": "<div><div style=\"color:rgb(38, 50, 106);font-size:20.8px;font-weight:800;text-align:center;line-height:32.24px;display:flex;background-color:rgb(238, 240, 254);border-radius:10px;padding:14px 12px;margin:0px 0px 12px 0px;gap:6px 12px;flex-wrap:wrap;justify-content:center;align-items:center\"><span style=\"white-space:nowrap;display:block;max-width:100%\">CH<sub style=\"font-size:17.3333px;line-height:0px\">3</sub>(CH<sub style=\"font-size:17.3333px;line-height:0px\">2</sub>)<sub style=\"font-size:17.3333px;line-height:0px\">14</sub>COOH</span></div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">During the complete β-oxidation of this fatty acid, how many <b style=\"font-weight:900\">acetyl CoA</b>, <b style=\"font-weight:900\">NADH</b> and <b style=\"font-weight:900\">FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub></b> are produced? (in that order)</p></div>",
-  "choices": [
-   "8, 8, 8",
-   "8, 7, 7",
-   "8, 9, 9",
-   "7, 6, 6"
-  ],
-  "answer": "8, 7, 7",
-  "why": [
-   "The last turn releases two acetyl CoA at once, so there is one fewer turn than acetyl CoA. Each turn makes 1 NADH and 1 FADH₂.",
-   "",
-   "The last turn releases two acetyl CoA at once, so there is one fewer turn than acetyl CoA. Each turn makes 1 NADH and 1 FADH₂.",
-   "Count the carbons: CH₃ + 14 CH₂ + COOH = 16, not 14."
-  ],
-  "hint": "First count all the carbons, including the CH₃ and the COOH carbon.",
-  "explain": "Carbons: 1 (CH₃) + 14 (CH₂) + 1 (COOH) = <b style=\"font-weight:700\">16</b>. Acetyl CoA = 16 ÷ 2 = 8. Turns = 8 − 1 = 7, each making 1 NADH and 1 FADH₂.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 6
-  }
- },
- {
-  "id": "metabolism-767a7356",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">oleic acid</b> (18 carbons, 1 cis C=C double bond). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation. Each C=C skips one FAD step (one less FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>).</p></div><p><b>ATP (net)</b></p>",
-  "answer": 118.5,
-  "hint": "9 acetyl CoA × 10 + 8 NADH × 2.5 + 7 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
-  "explain": "90 + 20 + 10.5 − 2 = <b style=\"font-weight:700\">118.5 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 7
-  }
- },
- {
-  "id": "metabolism-7e2701ad",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of palmitic acid</b> (16 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Acetyl CoA</b></p>",
-  "answer": 8,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "16 ÷ 2 = 8 acetyl CoA, made in 7 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 7 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 8
-  }
- },
- {
-  "id": "metabolism-3f3dcb19",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of palmitic acid</b> (16 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Turns of β-oxidation</b></p>",
-  "answer": 7,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "16 ÷ 2 = 8 acetyl CoA, made in 7 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 7 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 9
-  }
- },
- {
-  "id": "metabolism-79645a71",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of palmitic acid</b> (16 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>NADH</b></p>",
-  "answer": 7,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "16 ÷ 2 = 8 acetyl CoA, made in 7 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 7 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 10
-  }
- },
- {
-  "id": "metabolism-c992e007",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of palmitic acid</b> (16 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>FADH2</b></p>",
-  "answer": 7,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "16 ÷ 2 = 8 acetyl CoA, made in 7 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 7 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 11
-  }
- },
- {
-  "id": "metabolism-2669bad2",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of arachidic acid</b> (20 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Acetyl CoA</b></p>",
-  "answer": 10,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "20 ÷ 2 = 10 acetyl CoA, made in 9 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 9 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 12
-  }
- },
- {
-  "id": "metabolism-85e8e04c",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of arachidic acid</b> (20 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Turns of β-oxidation</b></p>",
-  "answer": 9,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "20 ÷ 2 = 10 acetyl CoA, made in 9 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 9 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 13
-  }
- },
- {
-  "id": "metabolism-3e7628ac",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of arachidic acid</b> (20 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>NADH</b></p>",
-  "answer": 9,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "20 ÷ 2 = 10 acetyl CoA, made in 9 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 9 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 14
-  }
- },
- {
-  "id": "metabolism-fbb29472",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of arachidic acid</b> (20 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>FADH2</b></p>",
-  "answer": 9,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "20 ÷ 2 = 10 acetyl CoA, made in 9 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 9 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 15
-  }
- },
- {
-  "id": "metabolism-4a59f88c",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">stearic acid</b> (18 carbons). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation.</p></div><p><b>ATP (net)</b></p>",
-  "answer": 120,
-  "hint": "9 acetyl CoA × 10 + 8 NADH × 2.5 + 8 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
-  "explain": "90 + 20 + 12 − 2 = <b style=\"font-weight:700\">120 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 16
-  }
- },
- {
-  "id": "metabolism-a604c6fe",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">lauric acid</b> (12 carbons). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation.</p></div><p><b>ATP (net)</b></p>",
-  "answer": 78,
-  "hint": "6 acetyl CoA × 10 + 5 NADH × 2.5 + 5 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
-  "explain": "60 + 12.5 + 7.5 − 2 = <b style=\"font-weight:700\">78 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 17
-  }
- },
- {
-  "id": "metabolism-14038828",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of capric acid</b> (10 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Acetyl CoA</b></p>",
-  "answer": 5,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "10 ÷ 2 = 5 acetyl CoA, made in 4 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 4 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 18
-  }
- },
- {
-  "id": "metabolism-4e4d6e4f",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of capric acid</b> (10 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Turns of β-oxidation</b></p>",
-  "answer": 4,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "10 ÷ 2 = 5 acetyl CoA, made in 4 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 4 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 19
-  }
- },
- {
-  "id": "metabolism-8d159b10",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of capric acid</b> (10 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>NADH</b></p>",
-  "answer": 4,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "10 ÷ 2 = 5 acetyl CoA, made in 4 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 4 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 20
-  }
- },
- {
-  "id": "metabolism-9d6fbcc3",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of capric acid</b> (10 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>FADH2</b></p>",
-  "answer": 4,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "10 ÷ 2 = 5 acetyl CoA, made in 4 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 4 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 21
-  }
- },
- {
-  "id": "metabolism-ad7b8155",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">palmitoleic acid</b> (16 carbons, 1 cis C=C double bond). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation. Each C=C skips one FAD step (one less FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>).</p></div><p><b>ATP (net)</b></p>",
-  "answer": 104.5,
-  "hint": "8 acetyl CoA × 10 + 7 NADH × 2.5 + 6 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
-  "explain": "80 + 17.5 + 9 − 2 = <b style=\"font-weight:700\">104.5 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 22
   }
  },
  {
@@ -4446,17 +4050,17 @@
   "type": "mc",
   "prompt": "<div><div style=\"color:rgb(38, 50, 106);font-size:20.8px;font-weight:800;text-align:center;line-height:32.24px;display:flex;background-color:rgb(238, 240, 254);border-radius:10px;padding:14px 12px;margin:0px 0px 12px 0px;gap:6px 12px;flex-wrap:wrap;justify-content:center;align-items:center\"><span style=\"white-space:nowrap;display:block;max-width:100%\">CH<sub style=\"font-size:17.3333px;line-height:0px\">3</sub>(CH<sub style=\"font-size:17.3333px;line-height:0px\">2</sub>)<sub style=\"font-size:17.3333px;line-height:0px\">10</sub>COOH</span></div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">During the complete β-oxidation of this fatty acid, how many <b style=\"font-weight:900\">acetyl CoA</b>, <b style=\"font-weight:900\">NADH</b> and <b style=\"font-weight:900\">FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub></b> are produced? (in that order)</p></div>",
   "choices": [
-   "6, 6, 6",
    "5, 4, 4",
-   "6, 7, 7",
-   "6, 5, 5"
+   "6, 5, 5",
+   "6, 6, 6",
+   "6, 7, 7"
   ],
   "answer": "6, 5, 5",
   "why": [
-   "The last turn releases two acetyl CoA at once, so there is one fewer turn than acetyl CoA. Each turn makes 1 NADH and 1 FADH₂.",
    "Count the carbons: CH₃ + 10 CH₂ + COOH = 12, not 10.",
+   "",
    "The last turn releases two acetyl CoA at once, so there is one fewer turn than acetyl CoA. Each turn makes 1 NADH and 1 FADH₂.",
-   ""
+   "The last turn releases two acetyl CoA at once, so there is one fewer turn than acetyl CoA. Each turn makes 1 NADH and 1 FADH₂."
   ],
   "hint": "First count all the carbons, including the CH₃ and the COOH carbon.",
   "explain": "Carbons: 1 (CH₃) + 10 (CH₂) + 1 (COOH) = <b style=\"font-weight:700\">12</b>. Acetyl CoA = 12 ÷ 2 = 6. Turns = 6 − 1 = 5, each making 1 NADH and 1 FADH₂.",
@@ -4464,227 +4068,7 @@
   "from": {
    "game": "metabolism",
    "list": "sample:fatty",
-   "index": 23
-  }
- },
- {
-  "id": "metabolism-5f84710b",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">capric acid</b> (10 carbons). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation.</p></div><p><b>ATP (net)</b></p>",
-  "answer": 64,
-  "hint": "5 acetyl CoA × 10 + 4 NADH × 2.5 + 4 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
-  "explain": "50 + 10 + 6 − 2 = <b style=\"font-weight:700\">64 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 24
-  }
- },
- {
-  "id": "metabolism-50e970e3",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">palmitic acid</b> (16 carbons). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation.</p></div><p><b>ATP (net)</b></p>",
-  "answer": 106,
-  "hint": "8 acetyl CoA × 10 + 7 NADH × 2.5 + 7 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
-  "explain": "80 + 17.5 + 10.5 − 2 = <b style=\"font-weight:700\">106 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 25
-  }
- },
- {
-  "id": "metabolism-7838143c",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of myristic acid</b> (14 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Acetyl CoA</b></p>",
-  "answer": 7,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "14 ÷ 2 = 7 acetyl CoA, made in 6 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 6 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 26
-  }
- },
- {
-  "id": "metabolism-0600ba4d",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of myristic acid</b> (14 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Turns of β-oxidation</b></p>",
-  "answer": 6,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "14 ÷ 2 = 7 acetyl CoA, made in 6 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 6 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 27
-  }
- },
- {
-  "id": "metabolism-3dbdc3b5",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of myristic acid</b> (14 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>NADH</b></p>",
-  "answer": 6,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "14 ÷ 2 = 7 acetyl CoA, made in 6 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 6 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 28
-  }
- },
- {
-  "id": "metabolism-1f477867",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of myristic acid</b> (14 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>FADH2</b></p>",
-  "answer": 6,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "14 ÷ 2 = 7 acetyl CoA, made in 6 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 6 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 29
-  }
- },
- {
-  "id": "metabolism-ffd2eaea",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of lauric acid</b> (12 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Acetyl CoA</b></p>",
-  "answer": 6,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "12 ÷ 2 = 6 acetyl CoA, made in 5 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 5 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 30
-  }
- },
- {
-  "id": "metabolism-31b95571",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of lauric acid</b> (12 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Turns of β-oxidation</b></p>",
-  "answer": 5,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "12 ÷ 2 = 6 acetyl CoA, made in 5 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 5 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 31
-  }
- },
- {
-  "id": "metabolism-0b57800c",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of lauric acid</b> (12 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>NADH</b></p>",
-  "answer": 5,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "12 ÷ 2 = 6 acetyl CoA, made in 5 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 5 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 32
-  }
- },
- {
-  "id": "metabolism-2abcf934",
-  "skill": "metabolism.fatty",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-15",
-   "3B-16"
-  ],
-  "type": "number",
-  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of lauric acid</b> (12 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>FADH2</b></p>",
-  "answer": 5,
-  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
-  "explain": "12 ÷ 2 = 6 acetyl CoA, made in 5 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 5 of each.",
-  "origin": "original",
-  "from": {
-   "game": "metabolism",
-   "list": "sample:fatty",
-   "index": 33
+   "index": 5
   }
  },
  {
@@ -4706,7 +4090,7 @@
   "from": {
    "game": "metabolism",
    "list": "sample:fatty",
-   "index": 34
+   "index": 6
   }
  },
  {
@@ -4728,7 +4112,7 @@
   "from": {
    "game": "metabolism",
    "list": "sample:fatty",
-   "index": 35
+   "index": 7
   }
  },
  {
@@ -4750,7 +4134,7 @@
   "from": {
    "game": "metabolism",
    "list": "sample:fatty",
-   "index": 36
+   "index": 8
   }
  },
  {
@@ -4768,6 +4152,622 @@
   "answer": 8,
   "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
   "explain": "18 ÷ 2 = 9 acetyl CoA, made in 8 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 8 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 9
+  }
+ },
+ {
+  "id": "metabolism-21e1351c",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">linoleic acid</b> (18 carbons, 2 cis C=C double bonds). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation. Each C=C skips one FAD step (one less FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>).</p></div><p><b>ATP (net)</b></p>",
+  "answer": 117,
+  "hint": "9 acetyl CoA × 10 + 8 NADH × 2.5 + 6 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
+  "explain": "90 + 20 + 9 − 2 = <b style=\"font-weight:700\">117 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 10
+  }
+ },
+ {
+  "id": "metabolism-4a59f88c",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">stearic acid</b> (18 carbons). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation.</p></div><p><b>ATP (net)</b></p>",
+  "answer": 120,
+  "hint": "9 acetyl CoA × 10 + 8 NADH × 2.5 + 8 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
+  "explain": "90 + 20 + 12 − 2 = <b style=\"font-weight:700\">120 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 11
+  }
+ },
+ {
+  "id": "metabolism-ad7b8155",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">palmitoleic acid</b> (16 carbons, 1 cis C=C double bond). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation. Each C=C skips one FAD step (one less FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub>).</p></div><p><b>ATP (net)</b></p>",
+  "answer": 104.5,
+  "hint": "8 acetyl CoA × 10 + 7 NADH × 2.5 + 6 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
+  "explain": "80 + 17.5 + 9 − 2 = <b style=\"font-weight:700\">104.5 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 12
+  }
+ },
+ {
+  "id": "metabolism-cc69b995",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">arachidic acid</b> (20 carbons). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation.</p></div><p><b>ATP (net)</b></p>",
+  "answer": 134,
+  "hint": "10 acetyl CoA × 10 + 9 NADH × 2.5 + 9 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
+  "explain": "100 + 22.5 + 13.5 − 2 = <b style=\"font-weight:700\">134 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 13
+  }
+ },
+ {
+  "id": "metabolism-717d497f",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">myristic acid</b> (14 carbons). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation.</p></div><p><b>ATP (net)</b></p>",
+  "answer": 92,
+  "hint": "7 acetyl CoA × 10 + 6 NADH × 2.5 + 6 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
+  "explain": "70 + 15 + 9 − 2 = <b style=\"font-weight:700\">92 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 14
+  }
+ },
+ {
+  "id": "metabolism-7838143c",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of myristic acid</b> (14 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Acetyl CoA</b></p>",
+  "answer": 7,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "14 ÷ 2 = 7 acetyl CoA, made in 6 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 6 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 15
+  }
+ },
+ {
+  "id": "metabolism-0600ba4d",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of myristic acid</b> (14 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Turns of β-oxidation</b></p>",
+  "answer": 6,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "14 ÷ 2 = 7 acetyl CoA, made in 6 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 6 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 16
+  }
+ },
+ {
+  "id": "metabolism-3dbdc3b5",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of myristic acid</b> (14 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>NADH</b></p>",
+  "answer": 6,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "14 ÷ 2 = 7 acetyl CoA, made in 6 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 6 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 17
+  }
+ },
+ {
+  "id": "metabolism-1f477867",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of myristic acid</b> (14 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>FADH2</b></p>",
+  "answer": 6,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "14 ÷ 2 = 7 acetyl CoA, made in 6 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 6 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 18
+  }
+ },
+ {
+  "id": "metabolism-5f84710b",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">capric acid</b> (10 carbons). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation.</p></div><p><b>ATP (net)</b></p>",
+  "answer": 64,
+  "hint": "5 acetyl CoA × 10 + 4 NADH × 2.5 + 4 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
+  "explain": "50 + 10 + 6 − 2 = <b style=\"font-weight:700\">64 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 19
+  }
+ },
+ {
+  "id": "metabolism-ffd2eaea",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of lauric acid</b> (12 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Acetyl CoA</b></p>",
+  "answer": 6,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "12 ÷ 2 = 6 acetyl CoA, made in 5 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 5 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 20
+  }
+ },
+ {
+  "id": "metabolism-31b95571",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of lauric acid</b> (12 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Turns of β-oxidation</b></p>",
+  "answer": 5,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "12 ÷ 2 = 6 acetyl CoA, made in 5 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 5 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 21
+  }
+ },
+ {
+  "id": "metabolism-0b57800c",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of lauric acid</b> (12 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>NADH</b></p>",
+  "answer": 5,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "12 ÷ 2 = 6 acetyl CoA, made in 5 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 5 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 22
+  }
+ },
+ {
+  "id": "metabolism-2abcf934",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of lauric acid</b> (12 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>FADH2</b></p>",
+  "answer": 5,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "12 ÷ 2 = 6 acetyl CoA, made in 5 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 5 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 23
+  }
+ },
+ {
+  "id": "metabolism-7e2701ad",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of palmitic acid</b> (16 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Acetyl CoA</b></p>",
+  "answer": 8,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "16 ÷ 2 = 8 acetyl CoA, made in 7 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 7 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 24
+  }
+ },
+ {
+  "id": "metabolism-3f3dcb19",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of palmitic acid</b> (16 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Turns of β-oxidation</b></p>",
+  "answer": 7,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "16 ÷ 2 = 8 acetyl CoA, made in 7 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 7 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 25
+  }
+ },
+ {
+  "id": "metabolism-79645a71",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of palmitic acid</b> (16 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>NADH</b></p>",
+  "answer": 7,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "16 ÷ 2 = 8 acetyl CoA, made in 7 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 7 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 26
+  }
+ },
+ {
+  "id": "metabolism-c992e007",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of palmitic acid</b> (16 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>FADH2</b></p>",
+  "answer": 7,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "16 ÷ 2 = 8 acetyl CoA, made in 7 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 7 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 27
+  }
+ },
+ {
+  "id": "metabolism-a604c6fe",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">lauric acid</b> (12 carbons). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation.</p></div><p><b>ATP (net)</b></p>",
+  "answer": 78,
+  "hint": "6 acetyl CoA × 10 + 5 NADH × 2.5 + 5 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
+  "explain": "60 + 12.5 + 7.5 − 2 = <b style=\"font-weight:700\">78 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 28
+  }
+ },
+ {
+  "id": "metabolism-50e970e3",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\">Total ATP from <b style=\"font-weight:900\">palmitic acid</b> (16 carbons). Use 10 ATP per acetyl CoA, 2.5 per NADH and 1.5 per FADH<sub style=\"font-size:16.2667px;line-height:0px\">2</sub> from β-oxidation, and subtract the 2 ATP spent on activation.</p></div><p><b>ATP (net)</b></p>",
+  "answer": 106,
+  "hint": "8 acetyl CoA × 10 + 7 NADH × 2.5 + 7 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub> × 1.5 − 2.",
+  "explain": "80 + 17.5 + 10.5 − 2 = <b style=\"font-weight:700\">106 ATP</b>. Compare 32 ATP per glucose: fat gives far more ATP per carbon.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 29
+  }
+ },
+ {
+  "id": "metabolism-14038828",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of capric acid</b> (10 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Acetyl CoA</b></p>",
+  "answer": 5,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "10 ÷ 2 = 5 acetyl CoA, made in 4 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 4 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 30
+  }
+ },
+ {
+  "id": "metabolism-4e4d6e4f",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of capric acid</b> (10 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Turns of β-oxidation</b></p>",
+  "answer": 4,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "10 ÷ 2 = 5 acetyl CoA, made in 4 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 4 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 31
+  }
+ },
+ {
+  "id": "metabolism-8d159b10",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of capric acid</b> (10 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>NADH</b></p>",
+  "answer": 4,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "10 ÷ 2 = 5 acetyl CoA, made in 4 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 4 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 32
+  }
+ },
+ {
+  "id": "metabolism-9d6fbcc3",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of capric acid</b> (10 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>FADH2</b></p>",
+  "answer": 4,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "10 ÷ 2 = 5 acetyl CoA, made in 4 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 4 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 33
+  }
+ },
+ {
+  "id": "metabolism-2669bad2",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of arachidic acid</b> (20 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Acetyl CoA</b></p>",
+  "answer": 10,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "20 ÷ 2 = 10 acetyl CoA, made in 9 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 9 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 34
+  }
+ },
+ {
+  "id": "metabolism-85e8e04c",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of arachidic acid</b> (20 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>Turns of β-oxidation</b></p>",
+  "answer": 9,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "20 ÷ 2 = 10 acetyl CoA, made in 9 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 9 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 35
+  }
+ },
+ {
+  "id": "metabolism-3e7628ac",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of arachidic acid</b> (20 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>NADH</b></p>",
+  "answer": 9,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "20 ÷ 2 = 10 acetyl CoA, made in 9 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 9 of each.",
+  "origin": "original",
+  "from": {
+   "game": "metabolism",
+   "list": "sample:fatty",
+   "index": 36
+  }
+ },
+ {
+  "id": "metabolism-fbb29472",
+  "skill": "metabolism.fatty",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-15",
+   "3B-16"
+  ],
+  "type": "number",
+  "prompt": "<div><p style=\"font-size:19.52px;font-weight:650;line-height:29.28px;margin:0px 0px 0px 0px\"><b style=\"font-weight:900\">β-Oxidation of arachidic acid</b> (20 carbons, saturated). Fill in the counts for breaking it all the way down to acetyl CoA.</p></div><p>Answer this part: <b>FADH2</b></p>",
+  "answer": 9,
+  "hint": "Each turn cuts off 2 carbons as acetyl CoA. The last turn leaves two acetyl CoA at once, so turns = acetyl CoA − 1. Every turn makes 1 NADH and 1 FADH<sub style=\"font-size:13.75px;line-height:0px\">2</sub>.",
+  "explain": "20 ÷ 2 = 10 acetyl CoA, made in 9 turns. Each turn gives 1 NADH and 1 FADH<sub style=\"font-size:13.8667px;line-height:0px\">2</sub>, so 9 of each.",
   "origin": "original",
   "from": {
    "game": "metabolism",

@@ -1876,7 +1876,7 @@
   ]
  },
  {
-  "id": "chem1bready-4b64f5d3",
+  "id": "chem1bready-901c3c6c",
   "skill": "bridge.math-gym",
   "courses": [
    "1A",
@@ -1892,7 +1892,7 @@
   "origin": "original",
   "type": "mc",
   "title": "5% rule",
-  "prompt": "You used x ≈ √(Kc) and found x is 2% of c. Is the shortcut OK?",
+  "prompt": "You used x ≈ √(K × c) and found x is 2% of c. Is the shortcut OK?",
   "answer": "Yes, under 5%",
   "choices": [
    "Yes, under 5%",
@@ -1905,12 +1905,6 @@
    "game": "chem1bready",
    "list": "MG_CONCEPTS",
    "index": 9
-  },
-  "why": [
-   "",
-   "The usual cutoff is 5%.",
-   "x can’t be zero if the reaction happens at all.",
-   "The test is the 5% check, not K > 1; small K is when the shortcut works."
-  ]
+  }
  }
 ]

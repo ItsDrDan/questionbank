@@ -825,8 +825,8 @@
   "choices": [
    "Less than 0.50 M",
    "0.50 M",
-   "1.00 M",
-   "More than 1.00 M"
+   "1.0 M",
+   "More than 1.0 M"
   ],
   "answer": "0.50 M",
   "why": [
@@ -1274,7 +1274,7 @@
   }
  },
  {
-  "id": "acidbase-1b5b6da4",
+  "id": "acidbase-346e7949",
   "skill": "acidbase.ph",
   "courses": [
    "3A"
@@ -1283,170 +1283,17 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>2.15 g HCl and 1.76 g Ca(OH)₂ are mixed in 0.700 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Ca(OH)₂ → CaCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Ca(OH)₂ 74.10 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 1.786,
-  "tolerance": 0.0005599109742441209,
+  "prompt": "<p>2.26 g HCl and 1.50 g Ca(OH)₂ are mixed in 0.700 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Ca(OH)₂ → CaCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Ca(OH)₂ 74.10 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 1.513,
+  "tolerance": 0.0006609391936549901,
   "sigfigs": 4,
-  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume.",
-  "explain": "H⁺: 2.15 ÷ 36.46 = 0.0590 mol. OH⁻: 2 × (1.76 ÷ 74.10) = 0.0475 mol. H⁺ is in excess by 0.0115 mol ÷ 0.700 L = 0.0164 M → pH = <b>1.786</b>.",
+  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume. A subtraction keeps the decimal place, not the sig figs, so the excess may have fewer sig figs.",
+  "explain": "H⁺: 2.26 ÷ 36.46 = 0.06199 mol. OH⁻: 2 × (1.50 ÷ 74.10) = 0.04049 mol (keep extra digits). H⁺ is in excess by 0.02150 mol ÷ 0.700 L = 0.03071 M → pH = <b>1.513</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
    "list": "sample:ph",
    "index": 2
-  }
- },
- {
-  "id": "acidbase-987d2d85",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>How many times more H⁺ is in a solution at pH 3 than at pH 4?</p>",
-  "choices": [
-   "10×",
-   "1× (the same)",
-   "100×",
-   "2×"
-  ],
-  "answer": "10×",
-  "why": [
-   "",
-   "Different pH values always mean different [H⁺].",
-   "That would be 2 pH units apart. These are 1 apart.",
-   "pH is a log scale: each 1 pH step is 10×, not 1× more."
-  ],
-  "hint": "Compare the exponents in the [H⁺] corner. Each pH unit is a power of 10.",
-  "explain": "Each pH unit is a 10× change in [H⁺]. 1 unit apart → 10 = 10× more H⁺ at the lower pH.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 3
-  }
- },
- {
-  "id": "acidbase-2520c8d5",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>A test tube with red cabbage juice looks like the tube on the left. Using the standards, estimate its pH to the nearest 0.5.</p><div><div style=\"display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center\"><div style=\"background: rgb(169, 73, 152); width: 34px; height: 96px;background-color:rgb(169, 73, 152);border-right:3px solid rgb(138, 154, 166);border-bottom:3px solid rgb(138, 154, 166);border-left:3px solid rgb(138, 154, 166);border-radius:6px 6px 18px 18px\" role=\"img\" aria-label=\"Unknown tube, purple color\"></div><div style=\"display:flex;gap:4px;flex-wrap:wrap;justify-content:center\"><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(212, 46, 91); width: 22px; height: 56px;display:flex;background-color:rgb(212, 46, 91);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">2</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(224, 69, 123); width: 22px; height: 56px;display:flex;background-color:rgb(224, 69, 123);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">3</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(196, 71, 137); width: 22px; height: 56px;display:flex;background-color:rgb(196, 71, 137);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">4</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(169, 73, 152); width: 22px; height: 56px;display:flex;background-color:rgb(169, 73, 152);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">5</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(139, 78, 171); width: 22px; height: 56px;display:flex;background-color:rgb(139, 78, 171);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">6</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(106, 85, 194); width: 22px; height: 56px;display:flex;background-color:rgb(106, 85, 194);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">7</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(77, 104, 203); width: 22px; height: 56px;display:flex;background-color:rgb(77, 104, 203);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">8</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(59, 125, 191); width: 22px; height: 56px;display:flex;background-color:rgb(59, 125, 191);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">9</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(50, 147, 156); width: 22px; height: 56px;display:flex;background-color:rgb(50, 147, 156);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">10</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(68, 169, 113); width: 22px; height: 56px;display:flex;background-color:rgb(68, 169, 113);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">11</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(111, 191, 63); width: 22px; height: 56px;display:flex;background-color:rgb(111, 191, 63);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">12</small></span></div></div></div>",
-  "choices": [
-   "2.0",
-   "10.0",
-   "8.0",
-   "5.0"
-  ],
-  "answer": "5.0",
-  "why": [
-   "A pH 2.0 tube would be red, not purple.",
-   "A pH 10.0 tube would be green, not purple.",
-   "A pH 8.0 tube would be blue, not purple.",
-   ""
-  ],
-  "hint": "Find the standard with the closest color; if it is between two, use the half step.",
-  "explain": "The tube's purple color matches pH 5.0 on the standards.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 4
-  }
- },
- {
-  "id": "acidbase-0023c1d3",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>A test tube with red cabbage juice looks like the tube on the left. Using the standards, estimate its pH to the nearest 0.5.</p><div><div style=\"display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center\"><div style=\"background: rgb(55, 136, 173); width: 34px; height: 96px;background-color:rgb(55, 136, 173);border-right:3px solid rgb(138, 154, 166);border-bottom:3px solid rgb(138, 154, 166);border-left:3px solid rgb(138, 154, 166);border-radius:6px 6px 18px 18px\" role=\"img\" aria-label=\"Unknown tube, green color\"></div><div style=\"display:flex;gap:4px;flex-wrap:wrap;justify-content:center\"><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(212, 46, 91); width: 22px; height: 56px;display:flex;background-color:rgb(212, 46, 91);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">2</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(224, 69, 123); width: 22px; height: 56px;display:flex;background-color:rgb(224, 69, 123);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">3</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(196, 71, 137); width: 22px; height: 56px;display:flex;background-color:rgb(196, 71, 137);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">4</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(169, 73, 152); width: 22px; height: 56px;display:flex;background-color:rgb(169, 73, 152);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">5</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(139, 78, 171); width: 22px; height: 56px;display:flex;background-color:rgb(139, 78, 171);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">6</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(106, 85, 194); width: 22px; height: 56px;display:flex;background-color:rgb(106, 85, 194);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">7</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(77, 104, 203); width: 22px; height: 56px;display:flex;background-color:rgb(77, 104, 203);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">8</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(59, 125, 191); width: 22px; height: 56px;display:flex;background-color:rgb(59, 125, 191);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">9</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(50, 147, 156); width: 22px; height: 56px;display:flex;background-color:rgb(50, 147, 156);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">10</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(68, 169, 113); width: 22px; height: 56px;display:flex;background-color:rgb(68, 169, 113);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">11</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(111, 191, 63); width: 22px; height: 56px;display:flex;background-color:rgb(111, 191, 63);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">12</small></span></div></div></div>",
-  "choices": [
-   "5.0",
-   "8.0",
-   "9.5",
-   "6.0"
-  ],
-  "answer": "9.5",
-  "why": [
-   "A pH 5.0 tube would be purple, not green.",
-   "A pH 8.0 tube would be blue, not green.",
-   "",
-   "A pH 6.0 tube would be purple, not green."
-  ],
-  "hint": "Find the standard with the closest color; if it is between two, use the half step.",
-  "explain": "The tube's green color matches pH 9.5 on the standards.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 5
-  }
- },
- {
-  "id": "acidbase-47f70f8c",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>A solution has [OH⁻] = 0.0044 M. Is it acidic, basic, or neutral?</p>",
-  "choices": [
-   "Acidic",
-   "Basic",
-   "Neutral"
-  ],
-  "answer": "Basic",
-  "why": [
-   "Acidic needs [H⁺] above 10⁻⁷ M. Here [H⁺] = 2.3 × 10⁻¹² M.",
-   "",
-   "Neutral means [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M. [OH⁻] is 0.0044 M."
-  ],
-  "hint": "Compare to neutral water, 1.0 × 10⁻⁷ M. More H⁺ than that = acidic; more OH⁻ = basic.",
-  "explain": "[OH⁻] > 10⁻⁷ M, so OH⁻ is above neutral: basic. ([H⁺] = 2.3 × 10⁻¹² M.)",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 6
-  }
- },
- {
-  "id": "acidbase-6ba136a2",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>🧪 From the lab practical · Exp 12a <b style=\"font-weight:900\">5.69 g Sr(OH)₂</b> is dissolved to make <b style=\"font-weight:900\">0.750 L</b> of solution. What is the pH?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Sr(OH)₂ = 121.63 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 13.096,
-  "tolerance": 0.00007635927000610873,
-  "sigfigs": 5,
-  "hint": "Sr(OH)₂ = 121.63 g/mol, and each one gives 2 OH⁻. Find pOH, then pH = 14 − pOH.",
-  "explain": "5.69 ÷ 121.63 ÷ 0.750 = 0.062375 M Sr(OH)₂ → [OH⁻] = 2 × that = 0.12475 M (keep extra digits). pOH = 0.9040, pH = 14 − pOH = <b>13.096</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 7
   }
  },
  {
@@ -1461,20 +1308,175 @@
   "type": "mc",
   "prompt": "<p>Which indicator result tells you a solution is <b style=\"font-weight:900\">basic</b>?</p>",
   "choices": [
-   "Phenolphthalein turns pink",
-   "Litmus turns red",
    "Litmus stays purple",
-   "Phenolphthalein stays colorless"
+   "Phenolphthalein turns pink",
+   "Phenolphthalein stays colorless",
+   "Litmus turns red"
   ],
   "answer": "Phenolphthalein turns pink",
   "why": [
-   "",
-   "Red litmus means acid.",
    "Purple litmus is the in-between color near neutral.",
-   "Colorless phenolphthalein means acidic or neutral."
+   "",
+   "Colorless phenolphthalein means acidic or neutral.",
+   "Red litmus means acid."
   ],
   "hint": "Litmus: red/blue. Phenolphthalein: colorless/pink.",
   "explain": "Phenolphthalein is pink in base (above pH 8.2).",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 3
+  }
+ },
+ {
+  "id": "acidbase-29c8d37d",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>A test tube with red cabbage juice looks like the tube on the left. Using the standards, estimate its pH to the nearest 0.5.</p><div><div style=\"display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center\"><div style=\"background: rgb(183, 72, 145); width: 34px; height: 96px;background-color:rgb(183, 72, 145);border-right:3px solid rgb(138, 154, 166);border-bottom:3px solid rgb(138, 154, 166);border-left:3px solid rgb(138, 154, 166);border-radius:6px 6px 18px 18px\" role=\"img\" aria-label=\"Unknown tube, purple color\"></div><div style=\"display:flex;gap:4px;flex-wrap:wrap;justify-content:center\"><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(206, 35, 74); width: 22px; height: 56px;display:flex;background-color:rgb(206, 35, 74);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">2</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(218, 58, 107); width: 22px; height: 56px;display:flex;background-color:rgb(218, 58, 107);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">3</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(210, 70, 130); width: 22px; height: 56px;display:flex;background-color:rgb(210, 70, 130);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">4</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(183, 72, 145); width: 22px; height: 56px;display:flex;background-color:rgb(183, 72, 145);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">5</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(155, 74, 159); width: 22px; height: 56px;display:flex;background-color:rgb(155, 74, 159);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">6</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(109, 94, 184); width: 22px; height: 56px;display:flex;background-color:rgb(109, 94, 184);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">7</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(63, 114, 208); width: 22px; height: 56px;display:flex;background-color:rgb(63, 114, 208);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">8</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(52, 143, 161); width: 22px; height: 56px;display:flex;background-color:rgb(52, 143, 161);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">9</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(62, 166, 119); width: 22px; height: 56px;display:flex;background-color:rgb(62, 166, 119);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">10</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(95, 183, 82); width: 22px; height: 56px;display:flex;background-color:rgb(95, 183, 82);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">11</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(140, 195, 60); width: 22px; height: 56px;display:flex;background-color:rgb(140, 195, 60);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">12</small></span></div></div></div>",
+  "choices": [
+   "9.0",
+   "2.0",
+   "11.0",
+   "5.0"
+  ],
+  "answer": "5.0",
+  "why": [
+   "A pH 9.0 tube would be blue-green, not purple.",
+   "A pH 2.0 tube would be red, not purple.",
+   "A pH 11.0 tube would be green, not purple.",
+   ""
+  ],
+  "hint": "Find the standard with the closest color; if it is between two, use the half step.",
+  "explain": "The tube's purple color matches pH 5.0 on the standards.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 4
+  }
+ },
+ {
+  "id": "acidbase-1dc0ed94",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>pH 10 vs. pH 7: how much more basic is pH 10?</p>",
+  "choices": [
+   "1000× more basic",
+   "100× more basic",
+   "30× more basic",
+   "3× more basic than pH 7"
+  ],
+  "answer": "1000× more basic",
+  "why": [
+   "",
+   "That is 2 units. 10 − 7 = 3 units.",
+   "Multiply by 10 for each unit: 10³ = 1000.",
+   "pH is a log scale; 3 units is 10³, not 3."
+  ],
+  "hint": "Count the pH units; each one is 10×.",
+  "explain": "3 pH units apart: 10 × 10 × 10 = 1000×.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 5
+  }
+ },
+ {
+  "id": "acidbase-8e6f61c9",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>Arterial blood should be pH 7.35–7.45. A patient's blood is pH 7.30. This is…</p>",
+  "choices": [
+   "Acidosis",
+   "Neutral",
+   "Normal",
+   "Alkalosis"
+  ],
+  "answer": "Acidosis",
+  "why": [
+   "",
+   "Neutral is exactly 7.00; blood is judged against its own normal range.",
+   "Normal is 7.35–7.45; 7.30 is below.",
+   "Alkalosis is above 7.45 (too basic)."
+  ],
+  "hint": "Below the normal range is more acidic than normal.",
+  "explain": "7.30 is below 7.35: the blood is too acidic (acidosis), even though 7.30 is above 7.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 6
+  }
+ },
+ {
+  "id": "acidbase-5794c5d3",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>🧪 From the lab practical · Exp 12a <b style=\"font-weight:900\">1.72 g HCl</b> is dissolved in water to make <b style=\"font-weight:900\">0.750 L</b> of solution. What is the pH?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl = 36.46 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 1.201,
+  "tolerance": 0.0008326402997502081,
+  "sigfigs": 4,
+  "hint": "G HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
+  "explain": "1.72 ÷ 36.46 ÷ 0.750 = 0.062900 M (keep extra digits). pH = −log(0.062900) = <b>1.201</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 7
+  }
+ },
+ {
+  "id": "acidbase-268b1407",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>A test tube with red cabbage juice looks like the tube on the left. Using the standards, estimate its pH to the nearest 0.5.</p><div><div style=\"display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center\"><div style=\"background: rgb(63, 114, 208); width: 34px; height: 96px;background-color:rgb(63, 114, 208);border-right:3px solid rgb(138, 154, 166);border-bottom:3px solid rgb(138, 154, 166);border-left:3px solid rgb(138, 154, 166);border-radius:6px 6px 18px 18px\" role=\"img\" aria-label=\"Unknown tube, blue color\"></div><div style=\"display:flex;gap:4px;flex-wrap:wrap;justify-content:center\"><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(206, 35, 74); width: 22px; height: 56px;display:flex;background-color:rgb(206, 35, 74);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">2</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(218, 58, 107); width: 22px; height: 56px;display:flex;background-color:rgb(218, 58, 107);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">3</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(210, 70, 130); width: 22px; height: 56px;display:flex;background-color:rgb(210, 70, 130);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">4</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(183, 72, 145); width: 22px; height: 56px;display:flex;background-color:rgb(183, 72, 145);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">5</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(155, 74, 159); width: 22px; height: 56px;display:flex;background-color:rgb(155, 74, 159);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">6</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(109, 94, 184); width: 22px; height: 56px;display:flex;background-color:rgb(109, 94, 184);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">7</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(63, 114, 208); width: 22px; height: 56px;display:flex;background-color:rgb(63, 114, 208);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">8</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(52, 143, 161); width: 22px; height: 56px;display:flex;background-color:rgb(52, 143, 161);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">9</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(62, 166, 119); width: 22px; height: 56px;display:flex;background-color:rgb(62, 166, 119);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">10</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(95, 183, 82); width: 22px; height: 56px;display:flex;background-color:rgb(95, 183, 82);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">11</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(140, 195, 60); width: 22px; height: 56px;display:flex;background-color:rgb(140, 195, 60);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">12</small></span></div></div></div>",
+  "choices": [
+   "8.0",
+   "10.0",
+   "2.0",
+   "6.0"
+  ],
+  "answer": "8.0",
+  "why": [
+   "",
+   "A pH 10.0 tube would be blue-green, not blue.",
+   "A pH 2.0 tube would be red, not blue.",
+   "A pH 6.0 tube would be purple, not blue."
+  ],
+  "hint": "Find the standard with the closest color; if it is between two, use the half step.",
+  "explain": "The tube's blue color matches pH 8.0 on the standards.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -1483,7 +1485,7 @@
   }
  },
  {
-  "id": "acidbase-8d6d6972",
+  "id": "acidbase-0d972de7",
   "skill": "acidbase.ph",
   "courses": [
    "3A"
@@ -1491,42 +1493,28 @@
   "chapters": [
    "3A-12"
   ],
-  "type": "number",
-  "prompt": "<p>🧪 From the lab practical · Exp 12a The pH of <b style=\"font-weight:900\">orange juice</b> was measured as <b style=\"font-weight:900\">4.16</b>. Calculate [H₃O⁺].</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
-  "answer": 0.000069,
-  "unit": "M",
-  "tolerance": 0.012,
-  "sigfigs": 2,
-  "hint": "[H₃O⁺] = 10^(−pH). The number of decimal places in pH = the number of sig figs in the concentration.",
-  "explain": "10<sup>−4.16</sup> = <b>6.9 × 10⁻⁵ M</b> (2 decimal places in pH → 2 sig figs).",
+  "type": "mc",
+  "prompt": "<p>Human blood is pH 7.40. How would you describe it?</p>",
+  "choices": [
+   "Slightly acidic",
+   "Exactly neutral",
+   "Strongly basic",
+   "Slightly basic"
+  ],
+  "answer": "Slightly basic",
+  "why": [
+   "Acidic means below 7.00. Blood is above 7.",
+   "Neutral is exactly 7.00. Blood is 7.40.",
+   "Strongly basic is far above 7 (like bleach, 12.5). Blood is only 0.40 above.",
+   ""
+  ],
+  "hint": "Below 7 is acidic, above 7 is basic. How far from 7 is it?",
+  "explain": "7.40 is just above 7.00, so [OH⁻] is a little higher than [H⁺]: slightly basic. Normal arterial blood is 7.35–7.45.",
   "origin": "original",
   "from": {
    "game": "acidbase",
    "list": "sample:ph",
    "index": 9
-  }
- },
- {
-  "id": "acidbase-9613d233",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>2.72 g HCl and 4.03 g Ba(OH)₂ are mixed in 0.700 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Ba(OH)₂ → BaCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Ba(OH)₂ 171.35 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 1.405,
-  "tolerance": 0.0007117444839857651,
-  "sigfigs": 4,
-  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume.",
-  "explain": "H⁺: 2.72 ÷ 36.46 = 0.0746 mol. OH⁻: 2 × (4.03 ÷ 171.35) = 0.0470 mol. H⁺ is in excess by 0.0276 mol ÷ 0.700 L = 0.0394 M → pH = <b>1.405</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 10
   }
  },
  {
@@ -1542,15 +1530,15 @@
   "prompt": "<p>At about what pH does phenolphthalein <b style=\"font-weight:900\">first</b> turn pink?</p>",
   "choices": [
    "About 5.0",
-   "Exactly 7.0",
    "About 8.2",
+   "Exactly 7.0",
    "About 12.0"
   ],
   "answer": "About 8.2",
   "why": [
    "pH 5 is acidic; phenolphthalein is colorless in acid.",
-   "At pH 7 (neutral) phenolphthalein is still colorless.",
    "",
+   "At pH 7 (neutral) phenolphthalein is still colorless.",
    "It is already pink well before pH 12."
   ],
   "hint": "Watch the beaker as you pass pH 8.",
@@ -1559,11 +1547,11 @@
   "from": {
    "game": "acidbase",
    "list": "sample:ph",
-   "index": 11
+   "index": 10
   }
  },
  {
-  "id": "acidbase-fe20e8dc",
+  "id": "acidbase-2a56bfb8",
   "skill": "acidbase.ph",
   "courses": [
    "3A"
@@ -1572,7 +1560,7 @@
    "3A-12"
   ],
   "type": "mc",
-  "prompt": "<p>A solution has [H⁺] = 6.6 × 10⁻⁸ M. Is it acidic, basic, or neutral?</p>",
+  "prompt": "<p>A solution has [H⁺] = 1.3 × 10⁻¹¹ M. Is it acidic, basic, or neutral?</p>",
   "choices": [
    "Acidic",
    "Basic",
@@ -1580,54 +1568,21 @@
   ],
   "answer": "Basic",
   "why": [
-   "Acidic needs [H⁺] above 10⁻⁷ M. Here [OH⁻] = 1.5 × 10⁻⁷ M.",
+   "Acidic needs [H⁺] above 10⁻⁷ M. Here [OH⁻] = 7.7 × 10⁻⁴ M.",
    "",
-   "Neutral means [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M. [H⁺] is 6.6 × 10⁻⁸ M."
+   "Neutral means [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M. [H⁺] is 1.3 × 10⁻¹¹ M."
   ],
   "hint": "Compare to neutral water, 1.0 × 10⁻⁷ M. More H⁺ than that = acidic; more OH⁻ = basic.",
-  "explain": "[H⁺] < 10⁻⁷ M, so H⁺ is below neutral and OH⁻ is above: basic. ([OH⁻] = 1.5 × 10⁻⁷ M.)",
+  "explain": "[H⁺] < 10⁻⁷ M, so H⁺ is below neutral and OH⁻ is above: basic. ([OH⁻] = 7.7 × 10⁻⁴ M.)",
   "origin": "original",
   "from": {
    "game": "acidbase",
    "list": "sample:ph",
-   "index": 12
+   "index": 11
   }
  },
  {
-  "id": "acidbase-76693031",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>At pH 11.00, what is the pOH?</p>",
-  "choices": [
-   "3.00",
-   "25.00",
-   "7.00",
-   "11.00"
-  ],
-  "answer": "3.00",
-  "why": [
-   "",
-   "Subtract, don't add: pOH = 14.00 − pH.",
-   "pOH is 7.00 only when the solution is neutral (pH 7.00).",
-   "That is the pH. pOH = 14.00 − pH."
-  ],
-  "hint": "pH + pOH = 14.00 at 25 °C.",
-  "explain": "pOH = 14.00 − pH = 14.00 − 11.00 = 3.00.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 13
-  }
- },
- {
-  "id": "acidbase-fc64c869",
+  "id": "acidbase-cb234a8e",
   "skill": "acidbase.ph",
   "courses": [
    "3A"
@@ -1636,17 +1591,188 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>🧪 From the lab practical · Exp 12a <b style=\"font-weight:900\">3.40 g HCl</b> is dissolved in water to make <b style=\"font-weight:900\">0.500 L</b> of solution. What is the pH?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl = 36.46 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 0.729,
-  "tolerance": 0.0013717434842249658,
-  "sigfigs": 3,
-  "hint": "G HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
-  "explain": "3.40 ÷ 36.46 ÷ 0.500 = 0.18651 M (keep extra digits). pH = −log(0.18651) = <b>0.729</b>.",
+  "prompt": "<p>2.72 g HCl and 5.80 g Sr(OH)₂ are mixed in 0.500 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Sr(OH)₂ → SrCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Sr(OH)₂ 121.63 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 12.618,
+  "tolerance": 0.00007925194167062925,
+  "sigfigs": 5,
+  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume. A subtraction keeps the decimal place, not the sig figs, so the excess may have fewer sig figs.",
+  "explain": "H⁺: 2.72 ÷ 36.46 = 0.07460 mol. OH⁻: 2 × (5.80 ÷ 121.63) = 0.09537 mol (keep extra digits). OH⁻ is in excess by 0.02077 mol ÷ 0.500 L = 0.04154 M → pOH = 1.382, pH = <b>12.618</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 12
+  }
+ },
+ {
+  "id": "acidbase-6ec0438d",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>What is the pH of 0.843 g Ca(OH)₂ dissolved in 1.000 L of total solution?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Molar mass Ca(OH)₂ = 74.10 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 12.357,
+  "tolerance": 0.00008092587197539856,
+  "sigfigs": 5,
+  "hint": "Grams → mol (÷ 74.10) → M (÷ 1.000 L) → [OH⁻] (strong base, × 2 OH⁻) → pOH, then pH = 14.00 − pOH. Three sig figs → 3 decimal places. Keep an extra digit in the middle steps.",
+  "explain": "0.843 g ÷ 74.10 g/mol = 0.01138 mol ÷ 1.000 L = 0.01138 M Ca(OH)₂ (keep extra digits). [OH⁻] = 2 × 0.01138 = 0.02275 M → pOH = 1.643 → pH = <b>12.357</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 13
+  }
+ },
+ {
+  "id": "acidbase-44f5737b",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>As you add acid to water, [H⁺] goes up. What happens to [OH⁻]?</p>",
+  "choices": [
+   "It goes down",
+   "It becomes zero",
+   "It goes up too",
+   "It stays the same"
+  ],
+  "answer": "It goes down",
+  "why": [
+   "",
+   "[OH⁻] gets very small but never zero.",
+   "If both went up, their product would grow past 1.0 × 10⁻¹⁴. They move in opposite directions.",
+   "The product must stay 1.0 × 10⁻¹⁴, so [OH⁻] must change."
+  ],
+  "hint": "[H⁺][OH⁻] = 1.0 × 10⁻¹⁴ always.",
+  "explain": "[H⁺] × [OH⁻] stays 1.0 × 10⁻¹⁴, so when one goes up the other must go down (inverse relationship).",
   "origin": "original",
   "from": {
    "game": "acidbase",
    "list": "sample:ph",
    "index": 14
+  }
+ },
+ {
+  "id": "acidbase-c3369e33",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>1.04 g HCl and 1.61 g Ba(OH)₂ are mixed in 0.500 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Ba(OH)₂ → BaCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Ba(OH)₂ 171.35 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 1.71,
+  "tolerance": 0.005847959064327486,
+  "sigfigs": 3,
+  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume. A subtraction keeps the decimal place, not the sig figs, so the excess may have fewer sig figs.",
+  "explain": "H⁺: 1.04 ÷ 36.46 = 0.02852 mol. OH⁻: 2 × (1.61 ÷ 171.35) = 0.01879 mol (keep extra digits). H⁺ is in excess by 0.009732 mol ÷ 0.500 L = 0.01946 M (the subtraction leaves 2 sig figs, so 2 decimal places in the pH) → pH = <b>1.71</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 15
+  }
+ },
+ {
+  "id": "acidbase-ef27d296",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>🧪 From the lab practical · Exp 12a <b style=\"font-weight:900\">1.87 g HCl</b> is dissolved in water to make <b style=\"font-weight:900\">0.750 L</b> of solution. What is the pH?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl = 36.46 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 1.165,
+  "tolerance": 0.000858369957081545,
+  "sigfigs": 4,
+  "hint": "G HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
+  "explain": "1.87 ÷ 36.46 ÷ 0.750 = 0.068385 M (keep extra digits). pH = −log(0.068385) = <b>1.165</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 16
+  }
+ },
+ {
+  "id": "acidbase-f73635cd",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>2.55 g HCl and 3.12 g Sr(OH)₂ are mixed in 0.500 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Sr(OH)₂ → SrCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Sr(OH)₂ 121.63 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 1.429,
+  "tolerance": 0.0006997907627711685,
+  "sigfigs": 4,
+  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume. A subtraction keeps the decimal place, not the sig figs, so the excess may have fewer sig figs.",
+  "explain": "H⁺: 2.55 ÷ 36.46 = 0.06994 mol. OH⁻: 2 × (3.12 ÷ 121.63) = 0.05130 mol (keep extra digits). H⁺ is in excess by 0.01864 mol ÷ 0.500 L = 0.03727 M → pH = <b>1.429</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 17
+  }
+ },
+ {
+  "id": "acidbase-e0c368e9",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>🧪 From the lab practical · Exp 12a A solution has [OH⁻] = <b style=\"font-weight:900\">4.12 × 10<sup style=\"font-size:16.6667px;line-height:24.1667px\">−7</sup> M</b>. What is its pH?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 7.615,
+  "tolerance": 0.0001313198949441891,
+  "sigfigs": 4,
+  "hint": "pOH = −log[OH⁻], then pH = 14 − pOH. 3 sig figs in the concentration → 3 decimal places in the pH.",
+  "explain": "pOH = −log(4.12 × 10<sup>−7</sup>) = 6.385; pH = 14 − 6.385 = <b>7.615</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 18
+  }
+ },
+ {
+  "id": "acidbase-08138994",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>🧪 From the lab practical · Exp 12a A solution has [OH⁻] = <b style=\"font-weight:900\">1.77 × 10<sup style=\"font-size:16.6667px;line-height:24.1667px\">−8</sup> M</b>. What is its pH?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 6.248,
+  "tolerance": 0.00016005137644046092,
+  "sigfigs": 4,
+  "hint": "pOH = −log[OH⁻], then pH = 14 − pOH. 3 sig figs in the concentration → 3 decimal places in the pH.",
+  "explain": "pOH = −log(1.77 × 10<sup>−8</sup>) = 7.752; pH = 14 − 7.752 = <b>6.248</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 19
   }
  },
  {
@@ -1661,17 +1787,17 @@
   "type": "mc",
   "prompt": "<p>What is [H⁺] in pure water at 25 °C?</p>",
   "choices": [
-   "0 M (no ions)",
-   "1.0 × 10⁻¹⁴ M",
+   "7.0 M",
    "1.0 × 10⁻⁷ M",
-   "7.0 M"
+   "0 M (no ions)",
+   "1.0 × 10⁻¹⁴ M"
   ],
   "answer": "1.0 × 10⁻⁷ M",
   "why": [
-   "Water autoionizes: a few molecules act as acids and a few as bases.",
-   "1.0 × 10⁻¹⁴ is K<sub>w</sub>, the product [H⁺][OH⁻], not [H⁺] itself.",
+   "7 is the pH, not the concentration. [H⁺] = 10⁻⁷ M.",
    "",
-   "7 is the pH, not the concentration. [H⁺] = 10⁻⁷ M."
+   "Water autoionizes: a few molecules act as acids and a few as bases.",
+   "1.0 × 10⁻¹⁴ is K<sub>w</sub>, the product [H⁺][OH⁻], not [H⁺] itself."
   ],
   "hint": "In neutral water [H⁺] = [OH⁻], and [H⁺][OH⁻] = 1.0 × 10⁻¹⁴.",
   "explain": "Water autoionizes a tiny bit. [H⁺] = [OH⁻] = x and x² = 1.0 × 10⁻¹⁴, so x = 1.0 × 10⁻⁷ M.",
@@ -1679,11 +1805,11 @@
   "from": {
    "game": "acidbase",
    "list": "sample:ph",
-   "index": 15
+   "index": 20
   }
  },
  {
-  "id": "acidbase-17ffd7b4",
+  "id": "acidbase-1fefa4aa",
   "skill": "acidbase.ph",
   "courses": [
    "3A"
@@ -1692,31 +1818,31 @@
    "3A-12"
   ],
   "type": "mc",
-  "prompt": "<p>How many times more H⁺ is in a solution at pH 9 than at pH 10?</p>",
+  "prompt": "<p>At pH 10.00, what is the pOH?</p>",
   "choices": [
-   "10×",
-   "1× (the same)",
-   "2×",
-   "100×"
+   "10.00",
+   "7.00",
+   "4.00",
+   "24.00"
   ],
-  "answer": "10×",
+  "answer": "4.00",
   "why": [
+   "That is the pH. pOH = 14.00 − pH.",
+   "pOH is 7.00 only when the solution is neutral (pH 7.00).",
    "",
-   "Different pH values always mean different [H⁺].",
-   "pH is a log scale: each 1 pH step is 10×, not 1× more.",
-   "That would be 2 pH units apart. These are 1 apart."
+   "Subtract, don't add: pOH = 14.00 − pH."
   ],
-  "hint": "Compare the exponents in the [H⁺] corner. Each pH unit is a power of 10.",
-  "explain": "Each pH unit is a 10× change in [H⁺]. 1 unit apart → 10 = 10× more H⁺ at the lower pH.",
+  "hint": "pH + pOH = 14.00 at 25 °C.",
+  "explain": "pOH = 14.00 − pH = 14.00 − 10.00 = 4.00.",
   "origin": "original",
   "from": {
    "game": "acidbase",
    "list": "sample:ph",
-   "index": 16
+   "index": 21
   }
  },
  {
-  "id": "acidbase-8e6f61c9",
+  "id": "acidbase-c81eac36",
   "skill": "acidbase.ph",
   "courses": [
    "3A"
@@ -1725,31 +1851,31 @@
    "3A-12"
   ],
   "type": "mc",
-  "prompt": "<p>Arterial blood should be pH 7.35–7.45. A patient's blood is pH 7.30. This is…</p>",
+  "prompt": "<p>🧪 From the lab practical · Exp 12a A few drops of red cabbage juice are added to a household product and it turns <b style=\"font-weight:900\">green</b>. About what pH is it?</p><div><div style=\"display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center\"><div style=\"background: rgb(75, 181, 75); width: 34px; height: 96px;background-color:rgb(75, 181, 75);border-right:3px solid rgb(138, 154, 166);border-bottom:3px solid rgb(138, 154, 166);border-left:3px solid rgb(138, 154, 166);border-radius:6px 6px 18px 18px\" role=\"img\" aria-label=\"A test tube with green liquid\"></div></div></div>",
   "choices": [
-   "Normal",
-   "Neutral",
-   "Acidosis",
-   "Alkalosis"
+   "pH 3–4",
+   "pH 9–10",
+   "pH 11–12",
+   "pH 13–14"
   ],
-  "answer": "Acidosis",
+  "answer": "pH 11–12",
   "why": [
-   "Normal is 7.35–7.45; 7.30 is below.",
-   "Neutral is exactly 7.00; blood is judged against its own normal range.",
+   "Red cabbage is pink at about pH 3–4, not green.",
+   "Red cabbage is blue-green at about pH 9–10, not green.",
    "",
-   "Alkalosis is above 7.45 (too basic)."
+   "Red cabbage is yellow at about pH 13–14, not green."
   ],
-  "hint": "Below the normal range is more acidic than normal.",
-  "explain": "7.30 is below 7.35: the blood is too acidic (acidosis), even though 7.30 is above 7.",
+  "hint": "Red cabbage: red/pink in acid → purple near neutral → blue, green, then yellow as it gets more basic.",
+  "explain": "Green → about <b>pH 11–12</b> (basic).",
   "origin": "original",
   "from": {
    "game": "acidbase",
    "list": "sample:ph",
-   "index": 17
+   "index": 22
   }
  },
  {
-  "id": "acidbase-3c8048f9",
+  "id": "acidbase-587ca275",
   "skill": "acidbase.ph",
   "courses": [
    "3A"
@@ -1758,7 +1884,7 @@
    "3A-12"
   ],
   "type": "mc",
-  "prompt": "<p>A solution has [H⁺] = 0.0049 M. Is it acidic, basic, or neutral?</p>",
+  "prompt": "<p>A solution has [H⁺] = 0.0041 M. Is it acidic, basic, or neutral?</p>",
   "choices": [
    "Acidic",
    "Basic",
@@ -1767,20 +1893,20 @@
   "answer": "Acidic",
   "why": [
    "",
-   "Basic needs [OH⁻] above 10⁻⁷ M. Here [OH⁻] = 2.0 × 10⁻¹² M.",
-   "Neutral means [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M. [H⁺] is 0.0049 M."
+   "Basic needs [OH⁻] above 10⁻⁷ M. Here [OH⁻] = 2.4 × 10⁻¹² M.",
+   "Neutral means [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M. [H⁺] is 0.0041 M."
   ],
   "hint": "Compare to neutral water, 1.0 × 10⁻⁷ M. More H⁺ than that = acidic; more OH⁻ = basic.",
-  "explain": "[H⁺] > 10⁻⁷ M, so H⁺ is above neutral: acidic. ([OH⁻] = 2.0 × 10⁻¹² M.)",
+  "explain": "[H⁺] > 10⁻⁷ M, so H⁺ is above neutral: acidic. ([OH⁻] = 2.4 × 10⁻¹² M.)",
   "origin": "original",
   "from": {
    "game": "acidbase",
    "list": "sample:ph",
-   "index": 18
+   "index": 23
   }
  },
  {
-  "id": "acidbase-226b0db5",
+  "id": "acidbase-7007d0db",
   "skill": "acidbase.ph",
   "courses": [
    "3A"
@@ -1789,31 +1915,62 @@
    "3A-12"
   ],
   "type": "mc",
-  "prompt": "<p>How many times more H⁺ is in a solution at pH 10 than at pH 13?</p>",
+  "prompt": "<p>A solution has [H⁺] = 7.4 × 10⁻¹¹ M. Is it acidic, basic, or neutral?</p>",
   "choices": [
-   "100×",
-   "1,000×",
-   "10,000×",
-   "3×"
+   "Acidic",
+   "Basic",
+   "Neutral"
   ],
-  "answer": "1,000×",
+  "answer": "Basic",
   "why": [
-   "That would be 2 pH units apart. These are 3 apart.",
+   "Acidic needs [H⁺] above 10⁻⁷ M. Here [OH⁻] = 1.4 × 10⁻⁴ M.",
    "",
-   "That would be 4 pH units apart. These are 3 apart.",
-   "pH is a log scale: each 1 pH step is 10×, not 1× more."
+   "Neutral means [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M. [H⁺] is 7.4 × 10⁻¹¹ M."
   ],
-  "hint": "Compare the exponents in the [H⁺] corner. Each pH unit is a power of 10.",
-  "explain": "Each pH unit is a 10× change in [H⁺]. 3 units apart → 10³ = 1,000× more H⁺ at the lower pH.",
+  "hint": "Compare to neutral water, 1.0 × 10⁻⁷ M. More H⁺ than that = acidic; more OH⁻ = basic.",
+  "explain": "[H⁺] < 10⁻⁷ M, so H⁺ is below neutral and OH⁻ is above: basic. ([OH⁻] = 1.4 × 10⁻⁴ M.)",
   "origin": "original",
   "from": {
    "game": "acidbase",
    "list": "sample:ph",
-   "index": 19
+   "index": 24
   }
  },
  {
-  "id": "acidbase-97b732c4",
+  "id": "acidbase-023904ab",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>At 25 °C, pH + pOH equals…</p>",
+  "choices": [
+   "0",
+   "7.00",
+   "14.00",
+   "1.0 × 10⁻¹⁴"
+  ],
+  "answer": "14.00",
+  "why": [
+   "pH and pOH are both positive for normal solutions.",
+   "7.00 is the pH of neutral water, not the sum.",
+   "",
+   "That is the product [H⁺][OH⁻] (K<sub>w</sub>), not pH + pOH."
+  ],
+  "hint": "Take −log of [H⁺][OH⁻] = 1.0 × 10⁻¹⁴.",
+  "explain": "−log(1.0 × 10⁻¹⁴) = 14.00, so pH + pOH = 14.00.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 25
+  }
+ },
+ {
+  "id": "acidbase-b41cb7d3",
   "skill": "acidbase.ph",
   "courses": [
    "3A"
@@ -1822,17 +1979,204 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>What is the pH of 5.68 g KOH dissolved in 0.750 L of total solution?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Molar mass KOH = 56.11 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 13.13,
-  "tolerance": 0.00007616153846153845,
+  "prompt": "<p>What is the pH of 4.89 g Sr(OH)₂ dissolved in 0.750 L of total solution?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Molar mass Sr(OH)₂ = 121.63 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 13.03,
+  "tolerance": 0.00007674604758250192,
   "sigfigs": 5,
-  "hint": "Grams → mol (÷ 56.11) → M (÷ 0.750 L) → [OH⁻] (strong base) → pOH, then pH = 14.00 − pOH. Three sig figs → 3 decimal places.",
-  "explain": "5.68 g ÷ 56.11 g/mol = 0.101 mol ÷ 0.750 L = 0.135 M KOH. [OH⁻] = 0.135 = 0.135 M → pOH = 0.870 → pH = <b>13.130</b>.",
+  "hint": "Grams → mol (÷ 121.63) → M (÷ 0.750 L) → [OH⁻] (strong base, × 2 OH⁻) → pOH, then pH = 14.00 − pOH. Three sig figs → 3 decimal places. Keep an extra digit in the middle steps.",
+  "explain": "4.89 g ÷ 121.63 g/mol = 0.04020 mol ÷ 0.750 L = 0.05361 M Sr(OH)₂ (keep extra digits). [OH⁻] = 2 × 0.05361 = 0.1072 M → pOH = 0.970 → pH = <b>13.030</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
    "list": "sample:ph",
-   "index": 20
+   "index": 26
+  }
+ },
+ {
+  "id": "acidbase-c5aff92b",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>How many times more H⁺ is in a solution at pH 10 than at pH 11?</p>",
+  "choices": [
+   "100×",
+   "1× (the same)",
+   "2×",
+   "10×"
+  ],
+  "answer": "10×",
+  "why": [
+   "That would be 2 pH units apart. These are 1 apart.",
+   "Different pH values always mean different [H⁺].",
+   "pH is a log scale: each 1 pH step is 10×, not 1× more.",
+   ""
+  ],
+  "hint": "Compare the exponents in the [H⁺] corner. Each pH unit is a power of 10.",
+  "explain": "Each pH unit is a 10× change in [H⁺]. 1 unit apart → 10 = 10× more H⁺ at the lower pH.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 27
+  }
+ },
+ {
+  "id": "acidbase-3fba3131",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>2.85 g HCl and 4.94 g Ba(OH)₂ are mixed in 0.500 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Ba(OH)₂ → BaCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Ba(OH)₂ 171.35 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 1.387,
+  "tolerance": 0.0007209812545061282,
+  "sigfigs": 4,
+  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume. A subtraction keeps the decimal place, not the sig figs, so the excess may have fewer sig figs.",
+  "explain": "H⁺: 2.85 ÷ 36.46 = 0.07817 mol. OH⁻: 2 × (4.94 ÷ 171.35) = 0.05766 mol (keep extra digits). H⁺ is in excess by 0.02051 mol ÷ 0.500 L = 0.04102 M → pH = <b>1.387</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 28
+  }
+ },
+ {
+  "id": "acidbase-8e113435",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>A solution has [OH⁻] = 9.7 × 10⁻¹² M. Is it acidic, basic, or neutral?</p>",
+  "choices": [
+   "Acidic",
+   "Basic",
+   "Neutral"
+  ],
+  "answer": "Acidic",
+  "why": [
+   "",
+   "Basic needs [OH⁻] above 10⁻⁷ M. Here [OH⁻] = 9.7 × 10⁻¹² M.",
+   "Neutral means [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M. [OH⁻] is 9.7 × 10⁻¹² M."
+  ],
+  "hint": "Compare to neutral water, 1.0 × 10⁻⁷ M. More H⁺ than that = acidic; more OH⁻ = basic.",
+  "explain": "[OH⁻] < 10⁻⁷ M, so OH⁻ is below neutral and H⁺ is above: acidic. ([H⁺] = 0.0010 M.)",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 29
+  }
+ },
+ {
+  "id": "acidbase-5343c643",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>A solution has [OH⁻] = 7.0 × 10⁻¹¹ M. Is it acidic, basic, or neutral?</p>",
+  "choices": [
+   "Acidic",
+   "Basic",
+   "Neutral"
+  ],
+  "answer": "Acidic",
+  "why": [
+   "",
+   "Basic needs [OH⁻] above 10⁻⁷ M. Here [OH⁻] = 7.0 × 10⁻¹¹ M.",
+   "Neutral means [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M. [OH⁻] is 7.0 × 10⁻¹¹ M."
+  ],
+  "hint": "Compare to neutral water, 1.0 × 10⁻⁷ M. More H⁺ than that = acidic; more OH⁻ = basic.",
+  "explain": "[OH⁻] < 10⁻⁷ M, so OH⁻ is below neutral and H⁺ is above: acidic. ([H⁺] = 1.4 × 10⁻⁴ M.)",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 30
+  }
+ },
+ {
+  "id": "acidbase-06961db9",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>🧪 From the lab practical · Exp 12a <b style=\"font-weight:900\">2.58 g HCl</b> is dissolved in water to make <b style=\"font-weight:900\">0.500 L</b> of solution. What is the pH?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl = 36.46 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 0.849,
+  "tolerance": 0.0011778574793875147,
+  "sigfigs": 3,
+  "hint": "G HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
+  "explain": "2.58 ÷ 36.46 ÷ 0.500 = 0.14152 M (keep extra digits). pH = −log(0.14152) = <b>0.849</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 31
+  }
+ },
+ {
+  "id": "acidbase-7e997ff9",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>🧪 From the lab practical · Exp 12a <b style=\"font-weight:900\">1.13 g HCl</b> is dissolved in water to make <b style=\"font-weight:900\">0.500 L</b> of solution. What is the pH?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl = 36.46 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 1.208,
+  "tolerance": 0.0008278153973509933,
+  "sigfigs": 4,
+  "hint": "G HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
+  "explain": "1.13 ÷ 36.46 ÷ 0.500 = 0.061986 M (keep extra digits). pH = −log(0.061986) = <b>1.208</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 32
+  }
+ },
+ {
+  "id": "acidbase-e03a9ef1",
+  "skill": "acidbase.ph",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>2.20 g HCl and 2.69 g Ca(OH)₂ are mixed in 0.500 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Ca(OH)₂ → CaCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Ca(OH)₂ 74.10 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 12.39,
+  "tolerance": 0.00008071033091202581,
+  "sigfigs": 5,
+  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume. A subtraction keeps the decimal place, not the sig figs, so the excess may have fewer sig figs.",
+  "explain": "H⁺: 2.20 ÷ 36.46 = 0.06034 mol. OH⁻: 2 × (2.69 ÷ 74.10) = 0.07260 mol (keep extra digits). OH⁻ is in excess by 0.01226 mol ÷ 0.500 L = 0.02453 M → pOH = 1.610, pH = <b>12.390</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:ph",
+   "index": 33
   }
  },
  {
@@ -1849,401 +2193,18 @@
   "choices": [
    "3 (pH = 6.824)",
    "0 (pH = 7)",
-   "2 (pH = 6.82)",
-   "1 (pH = 6.8)"
+   "1 (pH = 6.8)",
+   "2 (pH = 6.82)"
   ],
   "answer": "2 (pH = 6.82)",
   "why": [
    "Only 2 sig figs in 1.5, so only 2 decimal places.",
    "Rounding to a whole number throws away measured digits.",
-   "",
-   "Count sig figs in 1.5 × 10⁻⁷: two (1 and 5). So 2 decimal places."
+   "Count sig figs in 1.5 × 10⁻⁷: two (1 and 5). So 2 decimal places.",
+   ""
   ],
   "hint": "Log rule: decimal places in the log = sig figs in the number.",
   "explain": "1.5 has 2 sig figs, so the pH gets 2 decimal places: 6.82.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 21
-  }
- },
- {
-  "id": "acidbase-0d972de7",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>Human blood is pH 7.40. How would you describe it?</p>",
-  "choices": [
-   "Strongly basic",
-   "Slightly basic",
-   "Slightly acidic",
-   "Exactly neutral"
-  ],
-  "answer": "Slightly basic",
-  "why": [
-   "Strongly basic is far above 7 (like bleach, 12.5). Blood is only 0.40 above.",
-   "",
-   "Acidic means below 7.00. Blood is above 7.",
-   "Neutral is exactly 7.00. Blood is 7.40."
-  ],
-  "hint": "Below 7 is acidic, above 7 is basic. How far from 7 is it?",
-  "explain": "7.40 is just above 7.00, so [OH⁻] is a little higher than [H⁺]: slightly basic. Normal arterial blood is 7.35–7.45.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 22
-  }
- },
- {
-  "id": "acidbase-c8dbdc6b",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>2.28 g HCl and 5.72 g Sr(OH)₂ are mixed in 0.500 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Sr(OH)₂ → SrCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Sr(OH)₂ 121.64 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 12.8,
-  "tolerance": 0.000078125078125,
-  "sigfigs": 5,
-  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume.",
-  "explain": "H⁺: 2.28 ÷ 36.46 = 0.0625 mol. OH⁻: 2 × (5.72 ÷ 121.64) = 0.0940 mol. OH⁻ is in excess by 0.0315 mol ÷ 0.500 L = 0.0630 M → pOH = 1.200, pH = <b>12.800</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 23
-  }
- },
- {
-  "id": "acidbase-e8c4cab6",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>What is the pH of 4.19 g HBr dissolved in 0.500 L of total solution?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Molar mass HBr = 80.91 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 0.985,
-  "tolerance": 0.0010152294416243654,
-  "sigfigs": 3,
-  "hint": "Grams → mol (÷ 80.91) → M (÷ 0.500 L) → [H⁺] (strong acid, 1 : 1) → pH = −log[H⁺]. Three sig figs → 3 decimal places.",
-  "explain": "4.19 g ÷ 80.91 g/mol = 0.0518 mol ÷ 0.500 L = 0.104 M HBr. [H⁺] = 0.104 M → pH = <b>0.985</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 24
-  }
- },
- {
-  "id": "acidbase-8c171e06",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>🧪 From the lab practical · Exp 12a A few drops of red cabbage juice are added to a household product and it turns <b style=\"font-weight:900\">yellow</b>. About what pH is it?</p><div><div style=\"display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center\"><div style=\"background: rgb(232, 207, 47); width: 34px; height: 96px;background-color:rgb(232, 207, 47);border-right:3px solid rgb(138, 154, 166);border-bottom:3px solid rgb(138, 154, 166);border-left:3px solid rgb(138, 154, 166);border-radius:6px 6px 18px 18px\" role=\"img\" aria-label=\"A test tube with yellow liquid\"></div></div></div>",
-  "choices": [
-   "pH 1–2",
-   "pH 8",
-   "pH 9–10",
-   "pH 13–14"
-  ],
-  "answer": "pH 13–14",
-  "why": [
-   "Red cabbage is red at about pH 1–2, not yellow.",
-   "Red cabbage is blue at about pH 8, not yellow.",
-   "Red cabbage is blue-green at about pH 9–10, not yellow.",
-   ""
-  ],
-  "hint": "Red cabbage: red/pink in acid → purple near neutral → blue, green, then yellow as it gets more basic.",
-  "explain": "Yellow → about <b>pH 13–14</b> (basic).",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 25
-  }
- },
- {
-  "id": "acidbase-b1dc076b",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>At pH 3.00, what is the pOH?</p>",
-  "choices": [
-   "11.00",
-   "3.00",
-   "7.00",
-   "17.00"
-  ],
-  "answer": "11.00",
-  "why": [
-   "",
-   "That is the pH. pOH = 14.00 − pH.",
-   "pOH is 7.00 only when the solution is neutral (pH 7.00).",
-   "Subtract, don't add: pOH = 14.00 − pH."
-  ],
-  "hint": "pH + pOH = 14.00 at 25 °C.",
-  "explain": "pOH = 14.00 − pH = 14.00 − 3.00 = 11.00.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 26
-  }
- },
- {
-  "id": "acidbase-9c2ba163",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>A solution has [OH⁻] = 6.1 × 10⁻¹⁰ M. Is it acidic, basic, or neutral?</p>",
-  "choices": [
-   "Acidic",
-   "Basic",
-   "Neutral"
-  ],
-  "answer": "Acidic",
-  "why": [
-   "",
-   "Basic needs [OH⁻] above 10⁻⁷ M. Here [OH⁻] = 6.1 × 10⁻¹⁰ M.",
-   "Neutral means [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M. [OH⁻] is 6.1 × 10⁻¹⁰ M."
-  ],
-  "hint": "Compare to neutral water, 1.0 × 10⁻⁷ M. More H⁺ than that = acidic; more OH⁻ = basic.",
-  "explain": "[OH⁻] < 10⁻⁷ M, so OH⁻ is below neutral and H⁺ is above: acidic. ([H⁺] = 1.6 × 10⁻⁵ M.)",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 27
-  }
- },
- {
-  "id": "acidbase-1dc0ed94",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>pH 10 vs. pH 7: how much more basic is pH 10?</p>",
-  "choices": [
-   "3× more basic than pH 7",
-   "1000× more basic",
-   "30× more basic",
-   "100× more basic"
-  ],
-  "answer": "1000× more basic",
-  "why": [
-   "pH is a log scale; 3 units is 10³, not 3.",
-   "",
-   "Multiply by 10 for each unit: 10³ = 1000.",
-   "That is 2 units. 10 − 7 = 3 units."
-  ],
-  "hint": "Count the pH units; each one is 10×.",
-  "explain": "3 pH units apart: 10 × 10 × 10 = 1000×.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 28
-  }
- },
- {
-  "id": "acidbase-072301f5",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>How many times more H⁺ is in a solution at pH 9 than at pH 12?</p>",
-  "choices": [
-   "10,000×",
-   "100×",
-   "3×",
-   "1,000×"
-  ],
-  "answer": "1,000×",
-  "why": [
-   "That would be 4 pH units apart. These are 3 apart.",
-   "That would be 2 pH units apart. These are 3 apart.",
-   "pH is a log scale: each 1 pH step is 10×, not 1× more.",
-   ""
-  ],
-  "hint": "Compare the exponents in the [H⁺] corner. Each pH unit is a power of 10.",
-  "explain": "Each pH unit is a 10× change in [H⁺]. 3 units apart → 10³ = 1,000× more H⁺ at the lower pH.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 29
-  }
- },
- {
-  "id": "acidbase-3d374aae",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>🧪 From the lab practical · Exp 12a A few drops of red cabbage juice are added to a household product and it turns <b style=\"font-weight:900\">green</b>. Is the product acidic, about neutral, or basic?</p><div><div style=\"display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center\"><div style=\"background: rgb(75, 181, 75); width: 34px; height: 96px;background-color:rgb(75, 181, 75);border-right:3px solid rgb(138, 154, 166);border-bottom:3px solid rgb(138, 154, 166);border-left:3px solid rgb(138, 154, 166);border-radius:6px 6px 18px 18px\" role=\"img\" aria-label=\"A test tube with green liquid\"></div></div></div>",
-  "choices": [
-   "Acidic",
-   "About neutral",
-   "Basic"
-  ],
-  "answer": "Basic",
-  "why": [
-   "Acidic would be red or pink (about pH 1–4). Green is about pH 11–12.",
-   "About neutral would be purple (about pH 5–7). Green is about pH 11–12.",
-   ""
-  ],
-  "hint": "Red cabbage: red/pink in acid → purple near neutral → blue, green, then yellow as it gets more basic.",
-  "explain": "Green → about <b>pH 11–12</b> (basic).",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 30
-  }
- },
- {
-  "id": "acidbase-0b80f64c",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>A solution has [H⁺] = 9.5 × 10⁻⁴ M. Is it acidic, basic, or neutral?</p>",
-  "choices": [
-   "Acidic",
-   "Basic",
-   "Neutral"
-  ],
-  "answer": "Acidic",
-  "why": [
-   "",
-   "Basic needs [OH⁻] above 10⁻⁷ M. Here [OH⁻] = 1.1 × 10⁻¹¹ M.",
-   "Neutral means [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M. [H⁺] is 9.5 × 10⁻⁴ M."
-  ],
-  "hint": "Compare to neutral water, 1.0 × 10⁻⁷ M. More H⁺ than that = acidic; more OH⁻ = basic.",
-  "explain": "[H⁺] > 10⁻⁷ M, so H⁺ is above neutral: acidic. ([OH⁻] = 1.1 × 10⁻¹¹ M.)",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 31
-  }
- },
- {
-  "id": "acidbase-c649fa63",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>At pH 4.00, what is the pOH?</p>",
-  "choices": [
-   "18.00",
-   "7.00",
-   "4.00",
-   "10.00"
-  ],
-  "answer": "10.00",
-  "why": [
-   "Subtract, don't add: pOH = 14.00 − pH.",
-   "pOH is 7.00 only when the solution is neutral (pH 7.00).",
-   "That is the pH. pOH = 14.00 − pH.",
-   ""
-  ],
-  "hint": "pH + pOH = 14.00 at 25 °C.",
-  "explain": "pOH = 14.00 − pH = 14.00 − 4.00 = 10.00.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 32
-  }
- },
- {
-  "id": "acidbase-1b708c0a",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>🧪 From the lab practical · Exp 12a <b style=\"font-weight:900\">2.13 g HCl</b> is dissolved in water to make <b style=\"font-weight:900\">0.750 L</b> of solution. What is the pH?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl = 36.46 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 1.108,
-  "tolerance": 0.00090252797833935,
-  "sigfigs": 4,
-  "hint": "G HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
-  "explain": "2.13 ÷ 36.46 ÷ 0.750 = 0.077894 M (keep extra digits). pH = −log(0.077894) = <b>1.108</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:ph",
-   "index": 33
-  }
- },
- {
-  "id": "acidbase-083aff81",
-  "skill": "acidbase.ph",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>What is the pH of 3.80 g HNO₃ dissolved in 0.250 L of total solution?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Molar mass HNO₃ = 63.02 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 0.618,
-  "tolerance": 0.0016181245954692556,
-  "sigfigs": 3,
-  "hint": "Grams → mol (÷ 63.02) → M (÷ 0.250 L) → [H⁺] (strong acid, 1 : 1) → pH = −log[H⁺]. Three sig figs → 3 decimal places.",
-  "explain": "3.80 g ÷ 63.02 g/mol = 0.0603 mol ÷ 0.250 L = 0.241 M HNO₃. [H⁺] = 0.241 M → pH = <b>0.618</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -2252,7 +2213,7 @@
   }
  },
  {
-  "id": "acidbase-ca32cf16",
+  "id": "acidbase-8ec7cf91",
   "skill": "acidbase.ph",
   "courses": [
    "3A"
@@ -2260,13 +2221,23 @@
   "chapters": [
    "3A-12"
   ],
-  "type": "number",
-  "prompt": "<p>🧪 From the lab practical · Exp 12a A solution has [H₃O⁺] = <b style=\"font-weight:900\">0.0059 M</b>. What is its pH?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 2.23,
-  "tolerance": 0.0044843094170403585,
-  "sigfigs": 3,
-  "hint": "pH = −log[H₃O⁺]. 2 sig figs in the concentration → 2 decimal places in the pH.",
-  "explain": "pH = −log(0.0059) = <b>2.23</b>.",
+  "type": "mc",
+  "prompt": "<p>🧪 From the lab practical · Exp 12a Mai adds red cabbage juice to a household product and holds the test tube between the two closest-matching <b style=\"font-weight:900\">standard solutions</b>. Its color is between the two. How should Mai record the pH of the test tube?</p><div><div style=\"display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center\"><div style=\"display:flex;gap:4px;flex-wrap:wrap;justify-content:center\"><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(221, 85, 144); width: 22px; height: 56px;display:flex;background-color:rgb(221, 85, 144);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">pH 3</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(203, 88, 156); width: 22px; height: 56px;display:flex;background-color:rgb(203, 88, 156);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">Test tube</small></span><span style=\"font-size:12px;font-weight:800;line-height:17.4px;display:flex;flex-direction:column;align-items:center\"><span style=\"background: rgb(184, 90, 168); width: 22px; height: 56px;display:flex;background-color:rgb(184, 90, 168);border-right:2px solid rgb(138, 154, 166);border-bottom:2px solid rgb(138, 154, 166);border-left:2px solid rgb(138, 154, 166);border-radius:5px 5px 13px 13px;flex-direction:column;align-items:center\"></span><small style=\"font-size:10px;line-height:14.5px;display:block\">pH 4</small></span></div></div></div>",
+  "choices": [
+   "2.5",
+   "3",
+   "3.5",
+   "4"
+  ],
+  "answer": "3.5",
+  "why": [
+   "pH 2.5 is outside the two standards. The color sits between pH 3 and pH 4.",
+   "pH 3 is the standard on one side. The color is between the two standards, so the pH is between them too.",
+   "",
+   "pH 4 is the standard on the other side. The color is between the two, so estimate between them."
+  ],
+  "hint": "The standards are whole pH units apart. If the color falls between them, estimate between them (one decimal place), like reading between marks on a scale.",
+  "explain": "It falls between pH 3 and pH 4, so record about <b>pH 3.5</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -2299,7 +2270,7 @@
   }
  },
  {
-  "id": "acidbase-1fc49619",
+  "id": "acidbase-77a50756",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -2307,14 +2278,23 @@
   "chapters": [
    "3A-12"
   ],
-  "type": "number",
-  "prompt": "<p>A solution has pH = 2.99. What is [H⁺]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
-  "answer": 0.001,
-  "unit": "M",
-  "tolerance": 0.012,
-  "sigfigs": 2,
-  "hint": "[H⁺] = 10<sup>−pH</sup>. Two decimal places in the pH → 2 sig figs in [H⁺].",
-  "explain": "[H⁺] = 10<sup>−2.99</sup> = <b>0.0010 M</b>. 2 decimal places in pH → 2 sig figs.",
+  "type": "mc",
+  "prompt": "<p>🩺 Patient case Stomach acid is about pH 2.0 and blood is pH 7.4. About how many times more H⁺ is in stomach acid?</p>",
+  "choices": [
+   "25,000×",
+   "2,500,000×",
+   "5.4×",
+   "250,000×"
+  ],
+  "answer": "250,000×",
+  "why": [
+   "That is one pH unit too few (10<sup>4.4</sup>).",
+   "That is one pH unit too many (10<sup>6.4</sup>).",
+   "pH is a log scale: subtracting pH values gives the exponent, not the ratio.",
+   ""
+  ],
+  "hint": "Each pH unit is 10×. Find the difference, then use 10<sup>difference</sup>.",
+  "explain": "7.4 − 2.0 = 5.4 pH units, so 10<sup>5.4</sup> ≈ 250,000× more H⁺. That is why the stomach lining needs protection.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -2323,7 +2303,7 @@
   }
  },
  {
-  "id": "acidbase-f04fe806",
+  "id": "acidbase-d27a4392",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -2332,17 +2312,501 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>[H⁺] = 4.13 × 10⁻⁴ M. What is the pH?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 3.384,
-  "tolerance": 0.0002955085697399527,
-  "sigfigs": 4,
-  "hint": "pH = −log[H⁺]. Then round: decimal places in pH = sig figs in [H⁺].",
-  "explain": "pH = −log(4.13 × 10⁻⁴) = <b>3.384</b>. 3 sig figs in [H⁺] → 3 decimal places in pH. Acidic.",
+  "prompt": "<p>[H⁺] = 0.0083 M. What is [OH⁻]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
+  "answer": 1.2e-12,
+  "unit": "M",
+  "tolerance": 0.012,
+  "sigfigs": 2,
+  "hint": "[H⁺][OH⁻] = 1.0 × 10⁻¹⁴, so [OH⁻] = 1.0 × 10⁻¹⁴ ÷ [H⁺].",
+  "explain": "[OH⁻] = 1.0 × 10⁻¹⁴ ÷ 0.0083 = <b>1.2 × 10⁻¹² M</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
    "list": "sample:calc",
    "index": 2
+  }
+ },
+ {
+  "id": "acidbase-dc2fb16e",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>2.23 g HCl and 5.56 g Sr(OH)₂ are mixed in 0.700 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Sr(OH)₂ → SrCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Sr(OH)₂ 121.63 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 12.636,
+  "tolerance": 0.00007913904716682495,
+  "sigfigs": 5,
+  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume. A subtraction keeps the decimal place, not the sig figs, so the excess may have fewer sig figs.",
+  "explain": "H⁺: 2.23 ÷ 36.46 = 0.06116 mol. OH⁻: 2 × (5.56 ÷ 121.63) = 0.09142 mol (keep extra digits). OH⁻ is in excess by 0.03026 mol ÷ 0.700 L = 0.04323 M → pOH = 1.364, pH = <b>12.636</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 3
+  }
+ },
+ {
+  "id": "acidbase-8ba041cd",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>[H⁺] = 3.9 × 10⁻⁴ M. What is the pH?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 3.41,
+  "tolerance": 0.0029325542521994132,
+  "sigfigs": 3,
+  "hint": "pH = −log[H⁺]. Then round: decimal places in pH = sig figs in [H⁺].",
+  "explain": "pH = −log(3.9 × 10⁻⁴) = <b>3.41</b>. 2 sig figs in [H⁺] → 2 decimal places in pH. Acidic.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 4
+  }
+ },
+ {
+  "id": "acidbase-514717c5",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>🩺 Patient case Stomach acid is about pH 1.8 and blood is pH 7.4. About how many times more H⁺ is in stomach acid?</p>",
+  "choices": [
+   "40,000×",
+   "4,000,000×",
+   "5.6×",
+   "400,000×"
+  ],
+  "answer": "400,000×",
+  "why": [
+   "That is one pH unit too few (10<sup>4.6</sup>).",
+   "That is one pH unit too many (10<sup>6.6</sup>).",
+   "pH is a log scale: subtracting pH values gives the exponent, not the ratio.",
+   ""
+  ],
+  "hint": "Each pH unit is 10×. Find the difference, then use 10<sup>difference</sup>.",
+  "explain": "7.4 − 1.8 = 5.6 pH units, so 10<sup>5.6</sup> ≈ 400,000× more H⁺. That is why the stomach lining needs protection.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 5
+  }
+ },
+ {
+  "id": "acidbase-9c1ac409",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>A solution has pH = 4.29. What is [H⁺]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
+  "answer": 0.000051,
+  "unit": "M",
+  "tolerance": 0.012,
+  "sigfigs": 2,
+  "hint": "[H⁺] = 10<sup>−pH</sup>. Two decimal places in the pH → 2 sig figs in [H⁺].",
+  "explain": "[H⁺] = 10<sup>−4.29</sup> = <b>5.1 × 10⁻⁵ M</b>. 2 decimal places in pH → 2 sig figs.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 6
+  }
+ },
+ {
+  "id": "acidbase-e319307e",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>A patient's blood has [H₃O⁺] = 2.51 × 10⁻⁸ M. What is the pH, and is it acidosis, alkalosis, or normal? (Normal arterial blood: 7.35–7.45.)</p>",
+  "choices": [
+   "pH 7.600: acidosis (too acidic)",
+   "pH 6.400: alkalosis (too basic)",
+   "pH 7.600: alkalosis (too basic)",
+   "pH 7.600: normal"
+  ],
+  "answer": "pH 7.600: alkalosis (too basic)",
+  "why": [
+   "The pH 7.600 is right, but compare it with 7.35–7.45: it is alkalosis (too basic).",
+   "6.400 is 14 − pH (the pOH). pH = −log[H₃O⁺] = 7.600.",
+   "",
+   "The pH 7.600 is right, but compare it with 7.35–7.45: it is alkalosis (too basic)."
+  ],
+  "hint": "pH = −log[H₃O⁺] (3 sig figs → 3 decimal places). Below 7.35 = acidosis; above 7.45 = alkalosis.",
+  "explain": "pH = −log(2.51 × 10⁻⁸) = 7.600, which is above 7.35–7.45: alkalosis (too basic).",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 7
+  }
+ },
+ {
+  "id": "acidbase-8eb0780e",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>A patient's blood has [H₃O⁺] = 6.31 × 10⁻⁸ M. What is the pH, and is it acidosis, alkalosis, or normal? (Normal arterial blood: 7.35–7.45.)</p>",
+  "choices": [
+   "pH 7.200: alkalosis (too basic)",
+   "pH 7.200: acidosis (too acidic)",
+   "pH 7.200: normal",
+   "pH 6.800: acidosis (too acidic)"
+  ],
+  "answer": "pH 7.200: acidosis (too acidic)",
+  "why": [
+   "The pH 7.200 is right, but compare it with 7.35–7.45: it is acidosis (too acidic).",
+   "",
+   "The pH 7.200 is right, but compare it with 7.35–7.45: it is acidosis (too acidic).",
+   "6.800 is 14 − pH (the pOH). pH = −log[H₃O⁺] = 7.200."
+  ],
+  "hint": "pH = −log[H₃O⁺] (3 sig figs → 3 decimal places). Below 7.35 = acidosis; above 7.45 = alkalosis.",
+  "explain": "pH = −log(6.31 × 10⁻⁸) = 7.200, which is below 7.35–7.45: acidosis (too acidic).",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 8
+  }
+ },
+ {
+  "id": "acidbase-8c355a44",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>A solution has pOH = 2.54. What is [H₃O⁺]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
+  "answer": 3.5e-12,
+  "unit": "M",
+  "tolerance": 0.012,
+  "sigfigs": 2,
+  "hint": "Two steps: pH = 14.00 − pOH, then [H₃O⁺] = 10<sup>−pH</sup>.",
+  "explain": "pH = 14.00 − 2.54 = 11.46; [H₃O⁺] = 10<sup>−11.46</sup> = <b>3.5 × 10⁻¹² M</b>. Basic.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 9
+  }
+ },
+ {
+  "id": "acidbase-274730f9",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>What is the pH of 7.10 × 10⁻⁴ M Ca(OH)₂(aq)?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 11.152,
+  "tolerance": 0.00008967010401721663,
+  "sigfigs": 5,
+  "hint": "Ca(OH)₂ is a strong base and each unit releases <b>2</b> OH⁻. Find [OH⁻], then pOH, then pH = 14.00 − pOH.",
+  "explain": "[OH⁻] = 2 × 7.10 × 10⁻⁴ = 0.001420 M (keep the extra digit until the end); pOH = 2.848; pH = 14.00 − 2.848 = <b>11.152</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 10
+  }
+ },
+ {
+  "id": "acidbase-bc27e312",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>What is the pH of 0.78 M HBr(aq)?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 0.11,
+  "tolerance": 0.09090918181818182,
+  "sigfigs": 2,
+  "hint": "HBr is a strong acid: it ionizes 100%, so [H⁺] = [HBr].",
+  "explain": "HBr is strong, so [H⁺] = 0.78 M. pH = −log(0.78) = <b>0.11</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 11
+  }
+ },
+ {
+  "id": "acidbase-34f8f14f",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>A solution has pOH = 12.28. What is [H₃O⁺]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
+  "answer": 0.019,
+  "unit": "M",
+  "tolerance": 0.012,
+  "sigfigs": 2,
+  "hint": "Two steps: pH = 14.00 − pOH, then [H₃O⁺] = 10<sup>−pH</sup>.",
+  "explain": "pH = 14.00 − 12.28 = 1.72; [H₃O⁺] = 10<sup>−1.72</sup> = <b>0.019 M</b>. Acidic.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 12
+  }
+ },
+ {
+  "id": "acidbase-c5e4916a",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>A solution has pH = 8.44. What is [H⁺]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
+  "answer": 3.6e-9,
+  "unit": "M",
+  "tolerance": 0.012,
+  "sigfigs": 2,
+  "hint": "[H⁺] = 10<sup>−pH</sup>. Two decimal places in the pH → 2 sig figs in [H⁺].",
+  "explain": "[H⁺] = 10<sup>−8.44</sup> = <b>3.6 × 10⁻⁹ M</b>. 2 decimal places in pH → 2 sig figs.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 13
+  }
+ },
+ {
+  "id": "acidbase-330e619c",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>A solution has pOH = 7.87. What is [H₃O⁺]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
+  "answer": 7.4e-7,
+  "unit": "M",
+  "tolerance": 0.012,
+  "sigfigs": 2,
+  "hint": "Two steps: pH = 14.00 − pOH, then [H₃O⁺] = 10<sup>−pH</sup>.",
+  "explain": "pH = 14.00 − 7.87 = 6.13; [H₃O⁺] = 10<sup>−6.13</sup> = <b>7.4 × 10⁻⁷ M</b>. Acidic.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 14
+  }
+ },
+ {
+  "id": "acidbase-431ee6ee",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>What is the pH of 0.00518 M LiOH(aq)?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 11.714,
+  "tolerance": 0.00008536802117124808,
+  "sigfigs": 5,
+  "hint": "LiOH is a strong base. Find [OH⁻], then pOH, then pH = 14.00 − pOH.",
+  "explain": "[OH⁻] = 0.00518 = 0.00518 M; pOH = 2.286; pH = 14.00 − 2.286 = <b>11.714</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 15
+  }
+ },
+ {
+  "id": "acidbase-7eb8ca19",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>[H⁺] = 0.0038 M. What is the pH?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 2.42,
+  "tolerance": 0.004132235537190082,
+  "sigfigs": 3,
+  "hint": "pH = −log[H⁺]. Then round: decimal places in pH = sig figs in [H⁺].",
+  "explain": "pH = −log(0.0038) = <b>2.42</b>. 2 sig figs in [H⁺] → 2 decimal places in pH. Acidic.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 16
+  }
+ },
+ {
+  "id": "acidbase-48614c77",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "mc",
+  "prompt": "<p>A patient's blood has [H₃O⁺] = 4.17 × 10⁻⁸ M. What is the pH, and is it acidosis, alkalosis, or normal? (Normal arterial blood: 7.35–7.45.)</p>",
+  "choices": [
+   "pH 7.380: acidosis (too acidic)",
+   "pH 6.620: normal",
+   "pH 7.380: normal",
+   "pH 7.380: alkalosis (too basic)"
+  ],
+  "answer": "pH 7.380: normal",
+  "why": [
+   "The pH 7.380 is right, but compare it with 7.35–7.45: it is normal.",
+   "6.620 is 14 − pH (the pOH). pH = −log[H₃O⁺] = 7.380.",
+   "",
+   "The pH 7.380 is right, but compare it with 7.35–7.45: it is normal."
+  ],
+  "hint": "pH = −log[H₃O⁺] (3 sig figs → 3 decimal places). Below 7.35 = acidosis; above 7.45 = alkalosis.",
+  "explain": "pH = −log(4.17 × 10⁻⁸) = 7.380, which is inside 7.35–7.45: normal.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 17
+  }
+ },
+ {
+  "id": "acidbase-3c17b843",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>[OH⁻] = 8.1 × 10⁻⁹ M. What is the pOH?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 8.09,
+  "tolerance": 0.0012360951792336219,
+  "sigfigs": 3,
+  "hint": "pOH = −log[OH⁻]. Decimal places = sig figs in [OH⁻].",
+  "explain": "pOH = −log(8.1 × 10⁻⁹) = <b>8.09</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 18
+  }
+ },
+ {
+  "id": "acidbase-1185b2ac",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>[H⁺] = 5.4 × 10⁻¹² M. What is the pH?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 11.27,
+  "tolerance": 0.0008873123336291037,
+  "sigfigs": 4,
+  "hint": "pH = −log[H⁺]. Then round: decimal places in pH = sig figs in [H⁺].",
+  "explain": "pH = −log(5.4 × 10⁻¹²) = <b>11.27</b>. 2 sig figs in [H⁺] → 2 decimal places in pH. Basic.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 19
+  }
+ },
+ {
+  "id": "acidbase-03ff1580",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>[OH⁻] = 7.0 × 10⁻⁷ M. What is the pOH?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 6.15,
+  "tolerance": 0.0016260178861788616,
+  "sigfigs": 3,
+  "hint": "pOH = −log[OH⁻]. Decimal places = sig figs in [OH⁻].",
+  "explain": "pOH = −log(7.0 × 10⁻⁷) = <b>6.15</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 20
+  }
+ },
+ {
+  "id": "acidbase-65424f05",
+  "skill": "acidbase.calc",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-12"
+  ],
+  "type": "number",
+  "prompt": "<p>[H⁺] = 3.6 × 10⁻⁹ M. What is [OH⁻]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
+  "answer": 0.0000028,
+  "unit": "M",
+  "tolerance": 0.012,
+  "sigfigs": 2,
+  "hint": "[H⁺][OH⁻] = 1.0 × 10⁻¹⁴, so [OH⁻] = 1.0 × 10⁻¹⁴ ÷ [H⁺].",
+  "explain": "[OH⁻] = 1.0 × 10⁻¹⁴ ÷ 3.6 × 10⁻⁹ = <b>2.8 × 10⁻⁶ M</b>.",
+  "origin": "original",
+  "from": {
+   "game": "acidbase",
+   "list": "sample:calc",
+   "index": 21
   }
  },
  {
@@ -2358,480 +2822,19 @@
   "prompt": "<p>A patient's blood has [H₃O⁺] = 3.16 × 10⁻⁸ M. What is the pH, and is it acidosis, alkalosis, or normal? (Normal arterial blood: 7.35–7.45.)</p>",
   "choices": [
    "pH 6.500: alkalosis (too basic)",
+   "pH 7.500: alkalosis (too basic)",
    "pH 7.500: normal",
-   "pH 7.500: acidosis (too acidic)",
-   "pH 7.500: alkalosis (too basic)"
+   "pH 7.500: acidosis (too acidic)"
   ],
   "answer": "pH 7.500: alkalosis (too basic)",
   "why": [
    "6.500 is 14 − pH (the pOH). pH = −log[H₃O⁺] = 7.500.",
+   "",
    "The pH 7.500 is right, but compare it with 7.35–7.45: it is alkalosis (too basic).",
-   "The pH 7.500 is right, but compare it with 7.35–7.45: it is alkalosis (too basic).",
-   ""
+   "The pH 7.500 is right, but compare it with 7.35–7.45: it is alkalosis (too basic)."
   ],
   "hint": "pH = −log[H₃O⁺] (3 sig figs → 3 decimal places). Below 7.35 = acidosis; above 7.45 = alkalosis.",
   "explain": "pH = −log(3.16 × 10⁻⁸) = 7.500, which is above 7.35–7.45: alkalosis (too basic).",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 3
-  }
- },
- {
-  "id": "acidbase-77a50756",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>🩺 Patient case Stomach acid is about pH 2.0 and blood is pH 7.4. About how many times more H⁺ is in stomach acid?</p>",
-  "choices": [
-   "250,000×",
-   "25,000×",
-   "5.4×",
-   "2,500,000×"
-  ],
-  "answer": "250,000×",
-  "why": [
-   "",
-   "That is one pH unit too few (10<sup>4.4</sup>).",
-   "pH is a log scale: subtracting pH values gives the exponent, not the ratio.",
-   "That is one pH unit too many (10<sup>6.4</sup>)."
-  ],
-  "hint": "Each pH unit is 10×. Find the difference, then use 10<sup>difference</sup>.",
-  "explain": "7.4 − 2.0 = 5.4 pH units, so 10<sup>5.4</sup> ≈ 250,000× more H⁺. That is why the stomach lining needs protection.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 4
-  }
- },
- {
-  "id": "acidbase-962d541d",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>What is the pH of 5.39 g HCl dissolved in 1.000 L of total solution?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Molar mass HCl = 36.46 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 0.83,
-  "tolerance": 0.001204820481927711,
-  "sigfigs": 3,
-  "hint": "Grams → mol (÷ 36.46) → M (÷ 1.000 L) → [H⁺] (strong acid, 1 : 1) → pH = −log[H⁺]. Three sig figs → 3 decimal places.",
-  "explain": "5.39 g ÷ 36.46 g/mol = 0.148 mol ÷ 1.000 L = 0.148 M HCl. [H⁺] = 0.148 M → pH = <b>0.830</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 5
-  }
- },
- {
-  "id": "acidbase-514717c5",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "mc",
-  "prompt": "<p>🩺 Patient case Stomach acid is about pH 1.8 and blood is pH 7.4. About how many times more H⁺ is in stomach acid?</p>",
-  "choices": [
-   "400,000×",
-   "5.6×",
-   "4,000,000×",
-   "40,000×"
-  ],
-  "answer": "400,000×",
-  "why": [
-   "",
-   "pH is a log scale: subtracting pH values gives the exponent, not the ratio.",
-   "That is one pH unit too many (10<sup>6.6</sup>).",
-   "That is one pH unit too few (10<sup>4.6</sup>)."
-  ],
-  "hint": "Each pH unit is 10×. Find the difference, then use 10<sup>difference</sup>.",
-  "explain": "7.4 − 1.8 = 5.6 pH units, so 10<sup>5.6</sup> ≈ 400,000× more H⁺. That is why the stomach lining needs protection.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 6
-  }
- },
- {
-  "id": "acidbase-00fb890f",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>[OH⁻] = 0.0032 M. What is the <b style=\"font-weight:900\">pH</b>?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 11.51,
-  "tolerance": 0.0008688105994787142,
-  "sigfigs": 4,
-  "hint": "Two steps: pOH = −log[OH⁻], then pH = 14.00 − pOH.",
-  "explain": "pOH = −log(0.0032) = 2.49; pH = 14.00 − 2.49 = <b>11.51</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 7
-  }
- },
- {
-  "id": "acidbase-c9365499",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>[OH⁻] = 5.17 × 10⁻¹¹ M. What is the pOH?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 10.287,
-  "tolerance": 0.00009721016817342275,
-  "sigfigs": 5,
-  "hint": "pOH = −log[OH⁻]. Decimal places = sig figs in [OH⁻].",
-  "explain": "pOH = −log(5.17 × 10⁻¹¹) = <b>10.287</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 8
-  }
- },
- {
-  "id": "acidbase-67b92669",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>[H⁺] = 7.0 × 10⁻⁷ M. What is [OH⁻]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
-  "answer": 1.4e-8,
-  "unit": "M",
-  "tolerance": 0.012,
-  "sigfigs": 2,
-  "hint": "[H⁺][OH⁻] = 1.0 × 10⁻¹⁴, so [OH⁻] = 1.0 × 10⁻¹⁴ ÷ [H⁺].",
-  "explain": "[OH⁻] = 1.0 × 10⁻¹⁴ ÷ 7.0 × 10⁻⁷ = <b>1.4 × 10⁻⁸ M</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 9
-  }
- },
- {
-  "id": "acidbase-322974e8",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>[H⁺] = 5.72 × 10⁻⁶ M. What is the pH?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 5.243,
-  "tolerance": 0.00019073068853709706,
-  "sigfigs": 4,
-  "hint": "pH = −log[H⁺]. Then round: decimal places in pH = sig figs in [H⁺].",
-  "explain": "pH = −log(5.72 × 10⁻⁶) = <b>5.243</b>. 3 sig figs in [H⁺] → 3 decimal places in pH. Acidic.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 10
-  }
- },
- {
-  "id": "acidbase-2dd123c4",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>[H⁺] = 7.7 × 10⁻⁸ M. What is the pH?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 7.11,
-  "tolerance": 0.0014064711673699014,
-  "sigfigs": 3,
-  "hint": "pH = −log[H⁺]. Then round: decimal places in pH = sig figs in [H⁺].",
-  "explain": "pH = −log(7.7 × 10⁻⁸) = <b>7.11</b>. 2 sig figs in [H⁺] → 2 decimal places in pH. Basic.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 11
-  }
- },
- {
-  "id": "acidbase-4a53c1b9",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>A solution has pH = 3.44. What is [H⁺]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
-  "answer": 0.00036,
-  "unit": "M",
-  "tolerance": 0.012,
-  "sigfigs": 2,
-  "hint": "[H⁺] = 10<sup>−pH</sup>. Two decimal places in the pH → 2 sig figs in [H⁺].",
-  "explain": "[H⁺] = 10<sup>−3.44</sup> = <b>3.6 × 10⁻⁴ M</b>. 2 decimal places in pH → 2 sig figs.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 12
-  }
- },
- {
-  "id": "acidbase-cc4bed14",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>[H⁺] = 1.2 × 10⁻⁵ M. What is the pH?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 4.92,
-  "tolerance": 0.0020325223577235775,
-  "sigfigs": 3,
-  "hint": "pH = −log[H⁺]. Then round: decimal places in pH = sig figs in [H⁺].",
-  "explain": "pH = −log(1.2 × 10⁻⁵) = <b>4.92</b>. 2 sig figs in [H⁺] → 2 decimal places in pH. Acidic.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 13
-  }
- },
- {
-  "id": "acidbase-83514910",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>What is the pH of 0.0058 M HClO₄(aq)?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 2.24,
-  "tolerance": 0.004464290178571428,
-  "sigfigs": 3,
-  "hint": "HClO₄ is a strong acid: it ionizes 100%, so [H⁺] = [HClO₄].",
-  "explain": "HClO₄ is strong, so [H⁺] = 0.0058 M. pH = −log(0.0058) = <b>2.24</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 14
-  }
- },
- {
-  "id": "acidbase-f9b172e1",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>1.21 g HCl and 3.43 g Sr(OH)₂ are mixed in 1.000 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Sr(OH)₂ → SrCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Sr(OH)₂ 121.64 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 12.366,
-  "tolerance": 0.00008086697396086042,
-  "sigfigs": 5,
-  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume.",
-  "explain": "H⁺: 1.21 ÷ 36.46 = 0.0332 mol. OH⁻: 2 × (3.43 ÷ 121.64) = 0.0564 mol. OH⁻ is in excess by 0.0232 mol ÷ 1.000 L = 0.0232 M → pOH = 1.634, pH = <b>12.366</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 15
-  }
- },
- {
-  "id": "acidbase-63353dd2",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>2.80 g HCl and 2.65 g Sr(OH)₂ are mixed in 0.700 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Sr(OH)₂ → SrCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Sr(OH)₂ 121.64 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 1.324,
-  "tolerance": 0.0007552877643504532,
-  "sigfigs": 4,
-  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume.",
-  "explain": "H⁺: 2.80 ÷ 36.46 = 0.0768 mol. OH⁻: 2 × (2.65 ÷ 121.64) = 0.0436 mol. H⁺ is in excess by 0.0332 mol ÷ 0.700 L = 0.0475 M → pH = <b>1.324</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 16
-  }
- },
- {
-  "id": "acidbase-1b49a659",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>[OH⁻] = 3.6 × 10⁻⁹ M. What is the <b style=\"font-weight:900\">pH</b>?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 5.56,
-  "tolerance": 0.0017985629496402877,
-  "sigfigs": 3,
-  "hint": "Two steps: pOH = −log[OH⁻], then pH = 14.00 − pOH.",
-  "explain": "pOH = −log(3.6 × 10⁻⁹) = 8.44; pH = 14.00 − 8.44 = <b>5.56</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 17
-  }
- },
- {
-  "id": "acidbase-cc941c84",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>A solution has pH = 7.29. What is [H⁺]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
-  "answer": 5.1e-8,
-  "unit": "M",
-  "tolerance": 0.012,
-  "sigfigs": 2,
-  "hint": "[H⁺] = 10<sup>−pH</sup>. Two decimal places in the pH → 2 sig figs in [H⁺].",
-  "explain": "[H⁺] = 10<sup>−7.29</sup> = <b>5.1 × 10⁻⁸ M</b>. 2 decimal places in pH → 2 sig figs.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 18
-  }
- },
- {
-  "id": "acidbase-0c1a4036",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>[OH⁻] = 2.68 × 10⁻⁹ M. What is the <b style=\"font-weight:900\">pH</b>?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 5.428,
-  "tolerance": 0.0001842301031687546,
-  "sigfigs": 4,
-  "hint": "Two steps: pOH = −log[OH⁻], then pH = 14.00 − pOH.",
-  "explain": "pOH = −log(2.68 × 10⁻⁹) = 8.572; pH = 14.00 − 8.572 = <b>5.428</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 19
-  }
- },
- {
-  "id": "acidbase-9c0acecb",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>[H⁺] = 6.64 × 10⁻⁵ M. What is the pH?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 4.178,
-  "tolerance": 0.00023934921014839635,
-  "sigfigs": 4,
-  "hint": "pH = −log[H⁺]. Then round: decimal places in pH = sig figs in [H⁺].",
-  "explain": "pH = −log(6.64 × 10⁻⁵) = <b>4.178</b>. 3 sig figs in [H⁺] → 3 decimal places in pH. Acidic.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 20
-  }
- },
- {
-  "id": "acidbase-7074137c",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>[OH⁻] = 7.44 × 10⁻⁵ M. What is the pOH?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 4.128,
-  "tolerance": 0.00024224830426356587,
-  "sigfigs": 4,
-  "hint": "pOH = −log[OH⁻]. Decimal places = sig figs in [OH⁻].",
-  "explain": "pOH = −log(7.44 × 10⁻⁵) = <b>4.128</b>.",
-  "origin": "original",
-  "from": {
-   "game": "acidbase",
-   "list": "sample:calc",
-   "index": 21
-  }
- },
- {
-  "id": "acidbase-fdadd91b",
-  "skill": "acidbase.calc",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-12"
-  ],
-  "type": "number",
-  "prompt": "<p>A solution has pH = 11.40. What is [H⁺]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
-  "answer": 4e-12,
-  "unit": "M",
-  "tolerance": 0.012,
-  "sigfigs": 2,
-  "hint": "[H⁺] = 10<sup>−pH</sup>. Two decimal places in the pH → 2 sig figs in [H⁺].",
-  "explain": "[H⁺] = 10<sup>−11.40</sup> = <b>4.0 × 10⁻¹² M</b>. 2 decimal places in pH → 2 sig figs.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -2840,7 +2843,7 @@
   }
  },
  {
-  "id": "acidbase-0fa935e5",
+  "id": "acidbase-57ee03fc",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -2849,13 +2852,12 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>A solution has pH = 4.86. What is [H⁺]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
-  "answer": 0.000014,
-  "unit": "M",
-  "tolerance": 0.012,
-  "sigfigs": 2,
-  "hint": "[H⁺] = 10<sup>−pH</sup>. Two decimal places in the pH → 2 sig figs in [H⁺].",
-  "explain": "[H⁺] = 10<sup>−4.86</sup> = <b>1.4 × 10⁻⁵ M</b>. 2 decimal places in pH → 2 sig figs.",
+  "prompt": "<p>[OH⁻] = 8.4 × 10⁻¹⁰ M. What is the pOH?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 9.08,
+  "tolerance": 0.0011013226872246696,
+  "sigfigs": 3,
+  "hint": "pOH = −log[OH⁻]. Decimal places = sig figs in [OH⁻].",
+  "explain": "pOH = −log(8.4 × 10⁻¹⁰) = <b>9.08</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -2864,7 +2866,7 @@
   }
  },
  {
-  "id": "acidbase-4ea858f5",
+  "id": "acidbase-4f8888dd",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -2872,23 +2874,13 @@
   "chapters": [
    "3A-12"
   ],
-  "type": "mc",
-  "prompt": "<p>A patient's blood has [H₃O⁺] = 2.82 × 10⁻⁸ M. What is the pH, and is it acidosis, alkalosis, or normal? (Normal arterial blood: 7.35–7.45.)</p>",
-  "choices": [
-   "pH 7.550: acidosis (too acidic)",
-   "pH 6.450: alkalosis (too basic)",
-   "pH 7.550: alkalosis (too basic)",
-   "pH 7.550: normal"
-  ],
-  "answer": "pH 7.550: alkalosis (too basic)",
-  "why": [
-   "The pH 7.550 is right, but compare it with 7.35–7.45: it is alkalosis (too basic).",
-   "6.450 is 14 − pH (the pOH). pH = −log[H₃O⁺] = 7.550.",
-   "",
-   "The pH 7.550 is right, but compare it with 7.35–7.45: it is alkalosis (too basic)."
-  ],
-  "hint": "pH = −log[H₃O⁺] (3 sig figs → 3 decimal places). Below 7.35 = acidosis; above 7.45 = alkalosis.",
-  "explain": "pH = −log(2.82 × 10⁻⁸) = 7.550, which is above 7.35–7.45: alkalosis (too basic).",
+  "type": "number",
+  "prompt": "<p>[OH⁻] = 0.0073 M. What is the <b style=\"font-weight:900\">pH</b>?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 11.86,
+  "tolerance": 0.0008431711635750422,
+  "sigfigs": 4,
+  "hint": "Two steps: pOH = −log[OH⁻], then pH = 14.00 − pOH.",
+  "explain": "pOH = −log(0.0073) = 2.14; pH = 14.00 − 2.14 = <b>11.86</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -2897,7 +2889,7 @@
   }
  },
  {
-  "id": "acidbase-bd9a0671",
+  "id": "acidbase-84ef29c3",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -2906,12 +2898,13 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>What is the pH of 7.10 × 10⁻⁴ M NaOH(aq)?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 10.851,
-  "tolerance": 0.00009215749700488433,
-  "sigfigs": 5,
-  "hint": "NaOH is a strong base. Find [OH⁻], then pOH, then pH = 14.00 − pOH.",
-  "explain": "[OH⁻] = 7.10 × 10⁻⁴ = 7.10 × 10⁻⁴ M; pOH = 3.149; pH = 14.00 − 3.149 = <b>10.851</b>.",
+  "prompt": "<p>A solution has pH = 1.15. What is [H⁺]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
+  "answer": 0.071,
+  "unit": "M",
+  "tolerance": 0.012,
+  "sigfigs": 2,
+  "hint": "[H⁺] = 10<sup>−pH</sup>. Two decimal places in the pH → 2 sig figs in [H⁺].",
+  "explain": "[H⁺] = 10<sup>−1.15</sup> = <b>0.071 M</b>. 2 decimal places in pH → 2 sig figs.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -2920,7 +2913,7 @@
   }
  },
  {
-  "id": "acidbase-f9d9924e",
+  "id": "acidbase-3bab8f6a",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -2929,12 +2922,12 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>2.11 g HCl and 5.14 g Sr(OH)₂ are mixed in 0.700 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Sr(OH)₂ → SrCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Sr(OH)₂ 121.64 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 12.58,
-  "tolerance": 0.00007949133545310015,
-  "sigfigs": 5,
-  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume.",
-  "explain": "H⁺: 2.11 ÷ 36.46 = 0.0579 mol. OH⁻: 2 × (5.14 ÷ 121.64) = 0.0845 mol. OH⁻ is in excess by 0.0266 mol ÷ 0.700 L = 0.0381 M → pOH = 1.420, pH = <b>12.580</b>.",
+  "prompt": "<p>[H⁺] = 6.3 × 10⁻¹⁰ M. What is the pH?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 9.2,
+  "tolerance": 0.0010869576086956522,
+  "sigfigs": 3,
+  "hint": "pH = −log[H⁺]. Then round: decimal places in pH = sig figs in [H⁺].",
+  "explain": "pH = −log(6.3 × 10⁻¹⁰) = <b>9.20</b>. 2 sig figs in [H⁺] → 2 decimal places in pH. Basic.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -2943,7 +2936,7 @@
   }
  },
  {
-  "id": "acidbase-253b94ca",
+  "id": "acidbase-c84acfa1",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -2952,13 +2945,12 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>[H⁺] = 7.80 × 10⁻⁴ M. What is [OH⁻]?</p><p style=\"font-size:0.9em\">Round to <b>3 significant figures</b>.</p>",
-  "answer": 1.28e-11,
-  "unit": "M",
-  "tolerance": 0.012,
-  "sigfigs": 3,
-  "hint": "[H⁺][OH⁻] = 1.0 × 10⁻¹⁴, so [OH⁻] = 1.0 × 10⁻¹⁴ ÷ [H⁺].",
-  "explain": "[OH⁻] = 1.0 × 10⁻¹⁴ ÷ 7.80 × 10⁻⁴ = <b>1.28 × 10⁻¹¹ M</b>.",
+  "prompt": "<p>What is the pH of 1.19 g Sr(OH)₂ dissolved in 1.000 L of total solution?</p><div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Molar mass Sr(OH)₂ = 121.63 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 12.292,
+  "tolerance": 0.00008135380735437683,
+  "sigfigs": 5,
+  "hint": "Grams → mol (÷ 121.63) → M (÷ 1.000 L) → [OH⁻] (strong base, × 2 OH⁻) → pOH, then pH = 14.00 − pOH. Three sig figs → 3 decimal places. Keep an extra digit in the middle steps.",
+  "explain": "1.19 g ÷ 121.63 g/mol = 0.009784 mol ÷ 1.000 L = 0.009784 M Sr(OH)₂ (keep extra digits). [OH⁻] = 2 × 0.009784 = 0.01957 M → pOH = 1.708 → pH = <b>12.292</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -2967,7 +2959,7 @@
   }
  },
  {
-  "id": "acidbase-6c65d909",
+  "id": "acidbase-a56e594e",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -2976,12 +2968,12 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>[OH⁻] = 0.00664 M. What is the <b style=\"font-weight:900\">pH</b>?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 11.822,
-  "tolerance": 0.00008458814075452546,
-  "sigfigs": 5,
-  "hint": "Two steps: pOH = −log[OH⁻], then pH = 14.00 − pOH.",
-  "explain": "pOH = −log(0.00664) = 2.178; pH = 14.00 − 2.178 = <b>11.822</b>.",
+  "prompt": "<p>[OH⁻] = 2.55 × 10⁻⁹ M. What is the pOH?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 8.593,
+  "tolerance": 0.00011637390899569416,
+  "sigfigs": 4,
+  "hint": "pOH = −log[OH⁻]. Decimal places = sig figs in [OH⁻].",
+  "explain": "pOH = −log(2.55 × 10⁻⁹) = <b>8.593</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -2990,7 +2982,7 @@
   }
  },
  {
-  "id": "acidbase-093287a6",
+  "id": "acidbase-a3b7fcc6",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -2999,12 +2991,13 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>What is the pH of 0.00162 M Sr(OH)₂(aq)?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 11.511,
-  "tolerance": 0.0000868735122925897,
-  "sigfigs": 5,
-  "hint": "Sr(OH)₂ is a strong base and each unit releases <b>2</b> OH⁻. Find [OH⁻], then pOH, then pH = 14.00 − pOH.",
-  "explain": "[OH⁻] = 2 × 0.00162 = 0.00324 M; pOH = 2.489; pH = 14.00 − 2.489 = <b>11.511</b>.",
+  "prompt": "<p>[H⁺] = 0.0067 M. What is [OH⁻]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
+  "answer": 1.5e-12,
+  "unit": "M",
+  "tolerance": 0.012,
+  "sigfigs": 2,
+  "hint": "[H⁺][OH⁻] = 1.0 × 10⁻¹⁴, so [OH⁻] = 1.0 × 10⁻¹⁴ ÷ [H⁺].",
+  "explain": "[OH⁻] = 1.0 × 10⁻¹⁴ ÷ 0.0067 = <b>1.5 × 10⁻¹² M</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -3013,7 +3006,7 @@
   }
  },
  {
-  "id": "acidbase-4f4ff9b3",
+  "id": "acidbase-bbdf7f09",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -3022,13 +3015,13 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>[H⁺] = 2.3 × 10⁻⁵ M. What is [OH⁻]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
-  "answer": 4.3e-10,
+  "prompt": "<p>[H⁺] = 1.1 × 10⁻⁶ M. What is [OH⁻]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
+  "answer": 9.1e-9,
   "unit": "M",
   "tolerance": 0.012,
   "sigfigs": 2,
   "hint": "[H⁺][OH⁻] = 1.0 × 10⁻¹⁴, so [OH⁻] = 1.0 × 10⁻¹⁴ ÷ [H⁺].",
-  "explain": "[OH⁻] = 1.0 × 10⁻¹⁴ ÷ 2.3 × 10⁻⁵ = <b>4.3 × 10⁻¹⁰ M</b>.",
+  "explain": "[OH⁻] = 1.0 × 10⁻¹⁴ ÷ 1.1 × 10⁻⁶ = <b>9.1 × 10⁻⁹ M</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -3037,7 +3030,7 @@
   }
  },
  {
-  "id": "acidbase-035f0be7",
+  "id": "acidbase-9080a5f5",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -3045,14 +3038,23 @@
   "chapters": [
    "3A-12"
   ],
-  "type": "number",
-  "prompt": "<p>A solution has pOH = 8.80. What is [H₃O⁺]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
-  "answer": 0.0000063,
-  "unit": "M",
-  "tolerance": 0.012,
-  "sigfigs": 2,
-  "hint": "Two steps: pH = 14.00 − pOH, then [H₃O⁺] = 10<sup>−pH</sup>.",
-  "explain": "pH = 14.00 − 8.80 = 5.20; [H₃O⁺] = 10<sup>−5.20</sup> = <b>6.3 × 10⁻⁶ M</b>. Acidic.",
+  "type": "mc",
+  "prompt": "<p>🩺 Patient case Stomach acid is about pH 2.2 and blood is pH 7.4. About how many times more H⁺ is in stomach acid?</p>",
+  "choices": [
+   "1,600,000×",
+   "5.2×",
+   "16,000×",
+   "160,000×"
+  ],
+  "answer": "160,000×",
+  "why": [
+   "That is one pH unit too many (10<sup>6.2</sup>).",
+   "pH is a log scale: subtracting pH values gives the exponent, not the ratio.",
+   "That is one pH unit too few (10<sup>4.2</sup>).",
+   ""
+  ],
+  "hint": "Each pH unit is 10×. Find the difference, then use 10<sup>difference</sup>.",
+  "explain": "7.4 − 2.2 = 5.2 pH units, so 10<sup>5.2</sup> ≈ 160,000× more H⁺. That is why the stomach lining needs protection.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -3061,7 +3063,7 @@
   }
  },
  {
-  "id": "acidbase-dda77c95",
+  "id": "acidbase-53aecd76",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -3070,12 +3072,12 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>A solution has pH = 9.62. What is the pOH?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 4.38,
-  "tolerance": 0.0022831073059360733,
+  "prompt": "<p>[OH⁻] = 1.8 × 10⁻⁶ M. What is the <b style=\"font-weight:900\">pH</b>?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 8.26,
+  "tolerance": 0.0012106549636803875,
   "sigfigs": 3,
-  "hint": "pH + pOH = 14.00.",
-  "explain": "pOH = 14.00 − 9.62 = <b>4.38</b>.",
+  "hint": "Two steps: pOH = −log[OH⁻], then pH = 14.00 − pOH.",
+  "explain": "pOH = −log(1.8 × 10⁻⁶) = 5.74; pH = 14.00 − 5.74 = <b>8.26</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -3084,7 +3086,7 @@
   }
  },
  {
-  "id": "acidbase-9c4a2a9f",
+  "id": "acidbase-6b64bd2c",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -3093,12 +3095,12 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>What is the pH of 8.77 × 10⁻⁴ M Ba(OH)₂(aq)?</p><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 11.244,
-  "tolerance": 0.00008893641053006048,
+  "prompt": "<p>1.28 g HCl and 4.27 g Ba(OH)₂ are mixed in 0.700 L of total solution. What is the pH?</p><div><div style=\"font-size:21px;font-weight:800;text-align:center;letter-spacing:0.21px;line-height:30.45px\">2 HCl + Ba(OH)₂ → BaCl₂ + 2 H₂O</div><div style=\"font-size:17px;font-weight:700;line-height:24.65px;display:flex;margin:8px 0px 0px 0px;gap:6px 14px;flex-wrap:wrap;justify-content:center\"><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">HCl 36.46 g/mol</span><span style=\"display:block;background-color:rgb(243, 248, 253);border-top:1px solid rgb(214, 228, 239);border-right:1px solid rgb(214, 228, 239);border-bottom:1px solid rgb(214, 228, 239);border-left:1px solid rgb(214, 228, 239);border-radius:10px;padding:3px 10px\">Ba(OH)₂ 171.35 g/mol</span></div></div><p style=\"font-size:0.9em\">Give <b>3 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 12.323,
+  "tolerance": 0.00008114915199220968,
   "sigfigs": 5,
-  "hint": "Ba(OH)₂ is a strong base and each unit releases <b>2</b> OH⁻. Find [OH⁻], then pOH, then pH = 14.00 − pOH.",
-  "explain": "[OH⁻] = 2 × 8.77 × 10⁻⁴ = 0.00175 M; pOH = 2.756; pH = 14.00 − 2.756 = <b>11.244</b>.",
+  "hint": "Find mol H⁺ (from HCl) and mol OH⁻ (2 per base). They cancel 1 : 1; whichever is left over sets the pH. Divide the leftover by the total volume. A subtraction keeps the decimal place, not the sig figs, so the excess may have fewer sig figs.",
+  "explain": "H⁺: 1.28 ÷ 36.46 = 0.03511 mol. OH⁻: 2 × (4.27 ÷ 171.35) = 0.04984 mol (keep extra digits). OH⁻ is in excess by 0.01473 mol ÷ 0.700 L = 0.02105 M → pOH = 1.677, pH = <b>12.323</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -3107,7 +3109,7 @@
   }
  },
  {
-  "id": "acidbase-a2d6a2ad",
+  "id": "acidbase-045c6919",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -3116,13 +3118,13 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>[H⁺] = 0.050 M. What is [OH⁻]?</p><p style=\"font-size:0.9em\">Round to <b>2 significant figures</b>.</p>",
-  "answer": 2e-13,
+  "prompt": "<p>[H⁺] = 8.22 × 10⁻⁷ M. What is [OH⁻]?</p><p style=\"font-size:0.9em\">Round to <b>3 significant figures</b>.</p>",
+  "answer": 1.22e-8,
   "unit": "M",
   "tolerance": 0.012,
-  "sigfigs": 2,
+  "sigfigs": 3,
   "hint": "[H⁺][OH⁻] = 1.0 × 10⁻¹⁴, so [OH⁻] = 1.0 × 10⁻¹⁴ ÷ [H⁺].",
-  "explain": "[OH⁻] = 1.0 × 10⁻¹⁴ ÷ 0.050 = <b>2.0 × 10⁻¹³ M</b>.",
+  "explain": "[OH⁻] = 1.0 × 10⁻¹⁴ ÷ 8.22 × 10⁻⁷ = <b>1.22 × 10⁻⁸ M</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -3131,7 +3133,7 @@
   }
  },
  {
-  "id": "acidbase-58eaada0",
+  "id": "acidbase-40893493",
   "skill": "acidbase.calc",
   "courses": [
    "3A"
@@ -3140,12 +3142,12 @@
    "3A-12"
   ],
   "type": "number",
-  "prompt": "<p>What is the pH of 0.0032 M NaOH(aq)?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
-  "answer": 11.51,
-  "tolerance": 0.0008688105994787142,
-  "sigfigs": 4,
-  "hint": "NaOH is a strong base. Find [OH⁻], then pOH, then pH = 14.00 − pOH.",
-  "explain": "[OH⁻] = 0.0032 = 0.0032 M; pOH = 2.49; pH = 14.00 − 2.49 = <b>11.51</b>.",
+  "prompt": "<p>[OH⁻] = 9.6 × 10⁻⁵ M. What is the pOH?</p><p style=\"font-size:0.9em\">Give <b>2 decimal places</b> (log rule: decimal places in a p-value = sig figs in the concentration).</p>",
+  "answer": 4.02,
+  "tolerance": 0.0024875646766169155,
+  "sigfigs": 3,
+  "hint": "pOH = −log[OH⁻]. Decimal places = sig figs in [OH⁻].",
+  "explain": "pOH = −log(9.6 × 10⁻⁵) = <b>4.02</b>.",
   "origin": "original",
   "from": {
    "game": "acidbase",

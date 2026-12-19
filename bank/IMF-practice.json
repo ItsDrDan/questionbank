@@ -859,7 +859,7 @@
    "The atoms around C are not all the same (H, N), so the pulls are unequal.",
    "C has no lone pairs. It is polar for a different reason.",
    "",
-   "Its bonds are polar: C and N have different electronegativities, so the C–N bonds are polar. The question is whether the shape lets the bond dipoles cancel."
+   "Its bonds are polar: C and N have different electronegativities, so the C–N bond is polar. The question is whether the shape lets the bond dipoles cancel."
   ],
   "from": {
    "game": "IMF",
@@ -5601,7 +5601,7 @@
   }
  },
  {
-  "id": "IMF-67cf7e50",
+  "id": "IMF-6657943c",
   "skill": "IMF.vapor",
   "courses": [
    "3A",
@@ -5612,18 +5612,22 @@
    "1A-10"
   ],
   "type": "mc",
-  "prompt": "<div><div style=\"display:flex;margin:6px 0px 6px 0px;gap:10px 26px;flex-wrap:wrap;justify-content:center;align-items:flow-end\"><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Pentane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">72.1 g/mol · 42 electrons</small></figcaption></figure><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>(CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>)<sub style=\"font-size:16.24px;line-height:0px\">6</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Octane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">114 g/mol · 66 electrons</small></figcaption></figure></div></div><div>At the same temperature, which has the <b style=\"font-weight:900\">higher vapor pressure</b>?</div>",
-  "answer": "Pentane, CH₃CH₂CH₂CH₂CH₃",
-  "hint": "First decide which liquid holds its molecules more tightly. That one has the LOWER vapor pressure.",
-  "explain": "Pentane: weaker attractions → more molecules escape → higher vapor pressure. Boiling points: octane 126 °C, pentane 36 °C.",
+  "prompt": "<div>Water boils at a lower temperature in Denver than in Fresno. Why?</div>",
+  "answer": "The air pressure is lower, and vapor pressure reaches it at a lower temperature",
+  "hint": "A liquid boils when its vapor pressure equals the pressure pushing down on it.",
+  "explain": "Boiling starts when vapor pressure = outside pressure. Less outside pressure → less heating needed.",
   "origin": "original",
   "choices": [
-   "Pentane, CH₃CH₂CH₂CH₂CH₃",
-   "Octane, CH₃(CH₂)₆CH₃"
+   "Water molecules are lighter at altitude, so they escape more easily",
+   "There is less oxygen in the air, so water boils more easily",
+   "Hydrogen bonds between water molecules are weaker at high altitude",
+   "The air pressure is lower, and vapor pressure reaches it at a lower temperature"
   ],
   "why": [
-   "",
-   "Strong forces hold molecules in the liquid, so fewer escape: strong forces → low vapor pressure. Octane has the stronger attractions, so pentane escapes more easily."
+   "A water molecule has the same mass everywhere.",
+   "Boiling does not need oxygen. The total air pressure is what matters.",
+   "Altitude does not change the forces between water molecules. It changes the pressure pushing on the liquid.",
+   ""
   ],
   "from": {
    "game": "IMF",
@@ -5632,7 +5636,7 @@
   }
  },
  {
-  "id": "IMF-24514326",
+  "id": "IMF-f26b9308",
   "skill": "IMF.vapor",
   "courses": [
    "3A",
@@ -5643,16 +5647,45 @@
    "1A-10"
   ],
   "type": "mc",
-  "prompt": "<div><div style=\"display:flex;margin:6px 0px 6px 0px;gap:10px 26px;flex-wrap:wrap;justify-content:center;align-items:flow-end\"><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Pentane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">72.1 g/mol · 42 electrons</small></figcaption></figure><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>(CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>)<sub style=\"font-size:16.24px;line-height:0px\">6</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Octane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">114 g/mol · 66 electrons</small></figcaption></figure></div></div><div>Why are the attractions between octane molecules stronger?</div>",
-  "answer": "Octane has a higher molar mass (more electrons)",
+  "prompt": "<div><div style=\"display:flex;margin:6px 0px 6px 0px;gap:10px 26px;flex-wrap:wrap;justify-content:center;align-items:flow-end\"><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>(CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>)<sub style=\"font-size:16.24px;line-height:0px\">6</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Octane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">114 g/mol · 66 electrons</small></figcaption></figure><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Pentane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">72.1 g/mol · 42 electrons</small></figcaption></figure></div></div><div>At the same temperature, which has the <b style=\"font-weight:900\">higher vapor pressure</b>?</div>",
+  "answer": "Pentane, CH₃CH₂CH₂CH₂CH₃",
+  "hint": "First decide which liquid holds its molecules more tightly. That one has the LOWER vapor pressure.",
+  "explain": "Pentane: weaker attractions → more molecules escape → higher vapor pressure. Boiling points: octane 126 °C, pentane 36 °C.",
+  "origin": "original",
+  "choices": [
+   "Octane, CH₃(CH₂)₆CH₃",
+   "Pentane, CH₃CH₂CH₂CH₂CH₃"
+  ],
+  "why": [
+   "Strong forces hold molecules in the liquid, so fewer escape: strong forces → low vapor pressure. Octane has the stronger attractions, so pentane escapes more easily.",
+   ""
+  ],
+  "from": {
+   "game": "IMF",
+   "list": "sample:vapor",
+   "index": 6
+  }
+ },
+ {
+  "id": "IMF-b496e48a",
+  "skill": "IMF.vapor",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-7"
+  ],
+  "type": "mc",
+  "prompt": "<div><div style=\"display:flex;margin:6px 0px 6px 0px;gap:10px 26px;flex-wrap:wrap;justify-content:center;align-items:flow-end\"><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>(CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>)<sub style=\"font-size:16.24px;line-height:0px\">6</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Octane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">114 g/mol · 66 electrons</small></figcaption></figure><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Pentane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">72.1 g/mol · 42 electrons</small></figcaption></figure></div></div><div>Why are the attractions between octane molecules stronger?</div>",
+  "answer": "Octane has a higher molar mass, so its dispersion forces are stronger",
   "hint": "Check each molecule: polar? H on N, O or F? What is its molar mass (how many electrons)?",
   "explain": "Both have the same kinds of forces (dispersion only). Octane has 66 electrons (114 g/mol) and pentane has 42 (72.1 g/mol). Higher molar mass means more electrons → a bigger, more polarizable cloud → stronger dispersion forces. Boiling points: octane 126 °C, pentane 36 °C.",
   "origin": "original",
   "choices": [
-   "Octane has a higher molar mass (more electrons)",
+   "Octane has a higher molar mass, so its dispersion forces are stronger",
    "Only octane has an H on N, O or F, so only it can hydrogen bond",
    "The covalent bonds inside octane are stronger",
-   "Only octane has dipole–dipole attractions"
+   "Only octane is polar, so only it has dipole–dipole attractions"
   ],
   "why": [
    "",
@@ -5663,7 +5696,7 @@
   "from": {
    "game": "IMF",
    "list": "sample:vapor",
-   "index": 6
+   "index": 7
   }
  },
  {
@@ -5692,7 +5725,7 @@
   "from": {
    "game": "IMF",
    "list": "sample:vapor",
-   "index": 7
+   "index": 8
   }
  },
  {
@@ -5711,118 +5744,21 @@
   "explain": "Both have the same kinds of forces (dispersion, dipole–dipole and hydrogen bonding). Ethanol has 26 electrons (46.1 g/mol) and methanol has 18 (32.0 g/mol). Higher molar mass means more electrons → a bigger, more polarizable cloud → stronger dispersion forces. Boiling points: ethanol 78 °C, methanol 65 °C.",
   "origin": "original",
   "choices": [
-   "Ethanol has a higher molar mass, so its dispersion forces are stronger",
-   "Only ethanol has an H on N, O or F, so only it can hydrogen bond",
    "Only ethanol has dipole–dipole attractions",
+   "Ethanol has a higher molar mass, so its dispersion forces are stronger",
+   "Only ethanol can hydrogen bond",
    "The covalent bonds inside ethanol are stronger and take more heat to break"
   ],
   "why": [
+   "Both molecules are polar, so both have dipole–dipole attractions.",
    "",
    "Both can hydrogen bond, so that cannot be the difference.",
-   "Both molecules are polar, so both have dipole–dipole attractions.",
    "Boiling pulls whole molecules apart from each other . No covalent bond breaks: the steam is still H₂O."
   ],
   "from": {
    "game": "IMF",
    "list": "sample:vapor",
-   "index": 8
-  }
- },
- {
-  "id": "IMF-6657943c",
-  "skill": "IMF.vapor",
-  "courses": [
-   "3A",
-   "1A"
-  ],
-  "chapters": [
-   "3A-7",
-   "1A-10"
-  ],
-  "type": "mc",
-  "prompt": "<div>Water boils at a lower temperature in Denver than in Fresno. Why?</div>",
-  "answer": "The air pressure is lower, and vapor pressure reaches it at a lower temperature",
-  "hint": "A liquid boils when its vapor pressure equals the pressure pushing down on it.",
-  "explain": "Boiling starts when vapor pressure = outside pressure. Less outside pressure → less heating needed.",
-  "origin": "original",
-  "choices": [
-   "The air pressure is lower, and vapor pressure reaches it at a lower temperature",
-   "Water molecules are lighter at altitude, so they escape more easily",
-   "Hydrogen bonds between water molecules are weaker at high altitude",
-   "There is less oxygen in the air, so water boils more easily"
-  ],
-  "why": [
-   "",
-   "A water molecule has the same mass everywhere.",
-   "Altitude does not change the forces between water molecules. It changes the pressure pushing on the liquid.",
-   "Boiling does not need oxygen. The total air pressure is what matters."
-  ],
-  "from": {
-   "game": "IMF",
-   "list": "sample:vapor",
    "index": 9
-  }
- },
- {
-  "id": "IMF-7410e176",
-  "skill": "IMF.vapor",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-7"
-  ],
-  "type": "mc",
-  "prompt": "<div>Rubbing alcohol on your skin feels cold as it evaporates. Why?</div>",
-  "answer": "Evaporation absorbs heat, taking energy from your skin",
-  "hint": "Vapor pressure counts the molecules that escape the liquid. Weaker attractions or a higher temperature → more escape.",
-  "explain": "Overcoming attractions takes energy, so evaporation is endothermic.",
-  "origin": "original",
-  "choices": [
-   "Evaporation releases heat into the air, away from your skin",
-   "The alcohol reacts with your skin and cools it chemically",
-   "Evaporation absorbs heat, taking energy from your skin"
-  ],
-  "why": [
-   "Breaking attractions takes energy in. It is condensation that releases heat.",
-   "It is a physical change: molecules just leave the liquid.",
-   ""
-  ],
-  "from": {
-   "game": "IMF",
-   "list": "sample:vapor",
-   "index": 10
-  }
- },
- {
-  "id": "IMF-cd5e8fbb",
-  "skill": "IMF.vapor",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-7"
-  ],
-  "type": "mc",
-  "prompt": "<div>You can smell perfume from across the room soon after the bottle is opened. Does perfume have a high or low vapor pressure?</div>",
-  "answer": "High: it is volatile, so many molecules escape into the air",
-  "hint": "Smelling it means its molecules escaped into the air. Is it volatile?",
-  "explain": "A volatile substance evaporates easily below its boiling point. Weak attractions let many molecules escape, so its vapor pressure is high.",
-  "origin": "original",
-  "choices": [
-   "Low: strong forces push its molecules out into the air",
-   "High: it is volatile, so many molecules escape into the air",
-   "Low: only a liquid at its boiling point has a vapor pressure"
-  ],
-  "why": [
-   "Strong forces hold molecules in the liquid, so fewer escape: strong forces → low vapor pressure.",
-   "",
-   "A volatile liquid has a vapor pressure below its boiling point too. That is why you can smell it."
-  ],
-  "from": {
-   "game": "IMF",
-   "list": "sample:vapor",
-   "index": 11
   }
  },
  {
@@ -5853,7 +5789,7 @@
   "from": {
    "game": "IMF",
    "list": "sample:vapor",
-   "index": 12
+   "index": 10
   }
  },
  {
@@ -5872,16 +5808,78 @@
   "explain": "Acetic acid has 32 electrons (60.1 g/mol) and acetone has 32 (58.1 g/mol). They are about the same size (similar molar mass and number of electrons), so their dispersion forces are similar. Only acetic acid has an H on O, so only it can hydrogen bond, and that decides it. Boiling points: acetic acid 118 °C, acetone 56 °C.",
   "origin": "original",
   "choices": [
-   "Only acetic acid has an H on N, O or F, so only it can hydrogen bond",
-   "Only acetic acid has dipole–dipole attractions",
+   "Only acetic acid is polar, so only it has dipole–dipole attractions",
    "The covalent bonds inside acetic acid are stronger",
-   "Acetic acid has a higher molar mass, so its dispersion forces are stronger"
+   "Acetic acid has a higher molar mass (more electrons)",
+   "Only acetic acid has an H on N, O or F, so only it can hydrogen bond"
+  ],
+  "why": [
+   "Both molecules are polar, so both have dipole–dipole attractions.",
+   "Boiling pulls whole molecules apart from each other . No covalent bond breaks: the steam is still H₂O.",
+   "Acetic acid has 32 electrons (60.1 g/mol) and acetone has 32 (58.1 g/mol). That is the same size, so size cannot explain it. Look at the type of force.",
+   ""
+  ],
+  "from": {
+   "game": "IMF",
+   "list": "sample:vapor",
+   "index": 11
+  }
+ },
+ {
+  "id": "IMF-7410e176",
+  "skill": "IMF.vapor",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-7"
+  ],
+  "type": "mc",
+  "prompt": "<div>Rubbing alcohol on your skin feels cold as it evaporates. Why?</div>",
+  "answer": "Evaporation absorbs heat, taking energy from your skin",
+  "hint": "Vapor pressure counts the molecules that escape the liquid. Weaker attractions or a higher temperature → more escape.",
+  "explain": "Overcoming attractions takes energy, so evaporation is endothermic.",
+  "origin": "original",
+  "choices": [
+   "Evaporation absorbs heat, taking energy from your skin",
+   "The alcohol reacts with your skin and cools it chemically",
+   "Evaporation releases heat into the air, away from your skin"
   ],
   "why": [
    "",
-   "Both molecules are polar, so both have dipole–dipole attractions.",
-   "Boiling pulls whole molecules apart from each other . No covalent bond breaks: the steam is still H₂O.",
-   "Acetic acid has 32 electrons (60.1 g/mol) and acetone has 32 (58.1 g/mol). That is the same size, so size cannot explain it. Look at the type of force."
+   "It is a physical change: molecules just leave the liquid.",
+   "Breaking attractions takes energy in. It is condensation that releases heat."
+  ],
+  "from": {
+   "game": "IMF",
+   "list": "sample:vapor",
+   "index": 12
+  }
+ },
+ {
+  "id": "IMF-cd5e8fbb",
+  "skill": "IMF.vapor",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-7"
+  ],
+  "type": "mc",
+  "prompt": "<div>You can smell perfume from across the room soon after the bottle is opened. Does perfume have a high or low vapor pressure?</div>",
+  "answer": "High: it is volatile, so many molecules escape into the air",
+  "hint": "Smelling it means its molecules escaped into the air. Is it volatile?",
+  "explain": "A volatile substance evaporates easily below its boiling point. Weak attractions let many molecules escape, so its vapor pressure is high.",
+  "origin": "original",
+  "choices": [
+   "Low: only a liquid at its boiling point has a vapor pressure",
+   "Low: strong forces push its molecules out into the air",
+   "High: it is volatile, so many molecules escape into the air"
+  ],
+  "why": [
+   "A volatile liquid has a vapor pressure below its boiling point too. That is why you can smell it.",
+   "Strong forces hold molecules in the liquid, so fewer escape: strong forces → low vapor pressure.",
+   ""
   ],
   "from": {
    "game": "IMF",
@@ -5905,16 +5903,16 @@
   "explain": "More molecules sit at the surface, positioned to escape. Raising the temperature also speeds up evaporation.",
   "origin": "original",
   "choices": [
-   "Pouring it into a deeper, narrower cup",
-   "Covering it with a lid",
+   "Spreading it out to increase the surface area",
    "Cooling the water",
-   "Spreading it out to increase the surface area"
+   "Covering it with a lid",
+   "Pouring it into a deeper, narrower cup"
   ],
   "why": [
-   "That shrinks the surface area, so fewer molecules are positioned to escape.",
-   "A lid traps the vapor. Molecules return to the liquid as fast as they leave (dynamic equilibrium), so the level stops dropping.",
+   "",
    "Cooler molecules move more slowly, so fewer have enough kinetic energy to escape. Cooling slows evaporation.",
-   ""
+   "A lid traps the vapor. Molecules return to the liquid as fast as they leave (dynamic equilibrium), so the level stops dropping.",
+   "That shrinks the surface area, so fewer molecules are positioned to escape."
   ],
   "from": {
    "game": "IMF",
@@ -5938,16 +5936,16 @@
   "explain": "This is a dynamic equilibrium: molecules keep leaving and returning, in equal numbers.",
   "origin": "original",
   "choices": [
-   "Condensation has stopped, so no molecules return to the liquid",
-   "Evaporation and condensation are happening at the same rate",
+   "Evaporation has stopped, because the air above is full",
    "All the water has evaporated",
-   "Evaporation has stopped, because the air above is full"
+   "Condensation has stopped, so no molecules return to the liquid",
+   "Evaporation and condensation are happening at the same rate"
   ],
   "why": [
-   "Both processes keep going, at equal rates.",
-   "",
+   "Molecules never stop escaping. They return to the liquid just as fast.",
    "Liquid remains. The gas above it holds as much vapor as it can at that temperature.",
-   "Molecules never stop escaping. They return to the liquid just as fast."
+   "Both processes keep going, at equal rates.",
+   ""
   ],
   "from": {
    "game": "IMF",
@@ -6076,15 +6074,15 @@
   "explain": "Liquid → solid is freezing.",
   "origin": "original",
   "choices": [
-   "Gas to liquid",
-   "Gas to solid",
    "Liquid to solid",
+   "Liquid to gas",
+   "Gas to solid",
    "Solid to liquid"
   ],
   "why": [
-   "Gas to liquid is condensation.",
-   "Gas to solid is deposition.",
    "",
+   "Liquid to gas is vaporization.",
+   "Gas to solid is deposition.",
    "Solid to liquid is melting, the reverse of freezing."
   ],
   "from": {
@@ -6094,7 +6092,7 @@
   }
  },
  {
-  "id": "IMF-f98557e3",
+  "id": "IMF-403039ea",
   "skill": "IMF.phasename",
   "courses": [
    "3A",
@@ -6105,130 +6103,27 @@
    "1A-10"
   ],
   "type": "mc",
-  "prompt": "<div>An ice cube turns to water in your hand. What is this phase change called?</div>",
-  "answer": "Melting (fusion)",
-  "hint": "It starts as a solid. What is it at the end?",
+  "prompt": "<div>Melting (fusion) is the change from…</div>",
+  "answer": "Solid to liquid",
+  "hint": "The Sticky Sheet lists all six phase changes.",
   "explain": "Solid → liquid is melting, also called fusion.",
   "origin": "original",
   "choices": [
-   "Sublimation",
-   "Freezing",
-   "Vaporization (boiling or evaporation)",
-   "Melting (fusion)"
+   "Solid to liquid",
+   "Gas to solid",
+   "Liquid to solid",
+   "Liquid to gas"
   ],
   "why": [
-   "Sublimation goes from solid to gas. Here a solid becomes a liquid.",
-   "That is the reverse: freezing goes from liquid to solid. Here a solid becomes a liquid.",
-   "Vaporization goes from liquid to gas. Here a solid becomes a liquid.",
-   ""
+   "",
+   "Gas to solid is deposition.",
+   "Liquid to solid is freezing, the reverse of melting.",
+   "Liquid to gas is vaporization."
   ],
   "from": {
    "game": "IMF",
    "list": "sample:phasename",
    "index": 4
-  }
- },
- {
-  "id": "IMF-d48a7376",
-  "skill": "IMF.phasename",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-7"
-  ],
-  "type": "mc",
-  "prompt": "<div>Dry ice turns straight into gas, with no puddle. What is this phase change called?</div>",
-  "answer": "Sublimation",
-  "hint": "It starts as a solid. What is it at the end?",
-  "explain": "Solid → gas is sublimation.",
-  "origin": "original",
-  "choices": [
-   "Condensation",
-   "Deposition",
-   "Sublimation",
-   "Melting (fusion)"
-  ],
-  "why": [
-   "Condensation goes from gas to liquid. Here a solid becomes a gas.",
-   "That is the reverse: deposition goes from gas to solid. Here a solid becomes a gas.",
-   "",
-   "Melting goes from solid to liquid. Here a solid becomes a gas."
-  ],
-  "from": {
-   "game": "IMF",
-   "list": "sample:phasename",
-   "index": 5
-  }
- },
- {
-  "id": "IMF-605da4e1",
-  "skill": "IMF.phasename",
-  "courses": [
-   "3A",
-   "1A"
-  ],
-  "chapters": [
-   "3A-7",
-   "1A-10"
-  ],
-  "type": "mc",
-  "prompt": "<div>Rubbing alcohol disappears from your skin. What is this phase change called?</div>",
-  "answer": "Vaporization (boiling or evaporation)",
-  "hint": "It starts as a liquid. What is it at the end?",
-  "explain": "Liquid → gas is vaporization, also called boiling or evaporation.",
-  "origin": "original",
-  "choices": [
-   "Melting (fusion)",
-   "Condensation",
-   "Freezing",
-   "Vaporization (boiling or evaporation)"
-  ],
-  "why": [
-   "Melting goes from solid to liquid. Here a liquid becomes a gas.",
-   "That is the reverse: condensation goes from gas to liquid. Here a liquid becomes a gas.",
-   "Freezing goes from liquid to solid. Here a liquid becomes a gas.",
-   ""
-  ],
-  "from": {
-   "game": "IMF",
-   "list": "sample:phasename",
-   "index": 6
-  }
- },
- {
-  "id": "IMF-5a1fd60a",
-  "skill": "IMF.phasename",
-  "courses": [
-   "3A",
-   "1A"
-  ],
-  "chapters": [
-   "3A-7",
-   "1A-10"
-  ],
-  "type": "mc",
-  "prompt": "<div>A bathroom mirror fogs up during a hot shower. What is this phase change called?</div>",
-  "answer": "Condensation",
-  "hint": "It starts as a gas. What is it at the end?",
-  "explain": "Gas → liquid is condensation.",
-  "origin": "original",
-  "choices": [
-   "Deposition",
-   "Vaporization (boiling or evaporation)",
-   "Condensation",
-   "Melting (fusion)"
-  ],
-  "why": [
-   "Deposition goes from gas to solid. Here a gas becomes a liquid.",
-   "That is the reverse: vaporization goes from liquid to gas. Here a gas becomes a liquid.",
-   "",
-   "Melting goes from solid to liquid. Here a gas becomes a liquid."
-  ],
-  "from": {
-   "game": "IMF",
-   "list": "sample:phasename",
-   "index": 7
   }
  },
  {
@@ -6249,25 +6144,58 @@
   "explain": "Solid → gas is sublimation.",
   "origin": "original",
   "choices": [
+   "Solid to gas",
    "Gas to liquid",
-   "Liquid to solid",
-   "Gas to solid",
-   "Solid to gas"
+   "Solid to liquid",
+   "Gas to solid"
   ],
   "why": [
+   "",
    "Gas to liquid is condensation.",
-   "Liquid to solid is freezing.",
-   "Gas to solid is deposition, the reverse of sublimation.",
-   ""
+   "Solid to liquid is melting.",
+   "Gas to solid is deposition, the reverse of sublimation."
   ],
   "from": {
    "game": "IMF",
    "list": "sample:phasename",
-   "index": 8
+   "index": 5
   }
  },
  {
-  "id": "IMF-93e8e64e",
+  "id": "IMF-f98557e3",
+  "skill": "IMF.phasename",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-7"
+  ],
+  "type": "mc",
+  "prompt": "<div>An ice cube turns to water in your hand. What is this phase change called?</div>",
+  "answer": "Melting (fusion)",
+  "hint": "It starts as a solid. What is it at the end?",
+  "explain": "Solid → liquid is melting, also called fusion.",
+  "origin": "original",
+  "choices": [
+   "Melting (fusion)",
+   "Deposition",
+   "Freezing",
+   "Condensation"
+  ],
+  "why": [
+   "",
+   "Deposition goes from gas to solid. Here a solid becomes a liquid.",
+   "That is the reverse: freezing goes from liquid to solid. Here a solid becomes a liquid.",
+   "Condensation goes from gas to liquid. Here a solid becomes a liquid."
+  ],
+  "from": {
+   "game": "IMF",
+   "list": "sample:phasename",
+   "index": 6
+  }
+ },
+ {
+  "id": "IMF-23df0245",
   "skill": "IMF.phasename",
   "courses": [
    "3A",
@@ -6278,21 +6206,89 @@
    "1A-10"
   ],
   "type": "mc",
-  "prompt": "<div>Melted candle wax hardens as it cools. What is this phase change called?</div>",
-  "answer": "Freezing",
-  "hint": "It starts as a liquid. What is it at the end?",
-  "explain": "Liquid → solid is freezing.",
+  "prompt": "<div>Condensation is the change from…</div>",
+  "answer": "Gas to liquid",
+  "hint": "The Sticky Sheet lists all six phase changes.",
+  "explain": "Gas → liquid is condensation.",
+  "origin": "original",
+  "choices": [
+   "Gas to liquid",
+   "Liquid to gas",
+   "Solid to gas",
+   "Gas to solid"
+  ],
+  "why": [
+   "",
+   "Liquid to gas is vaporization, the reverse of condensation.",
+   "Solid to gas is sublimation.",
+   "Gas to solid is deposition."
+  ],
+  "from": {
+   "game": "IMF",
+   "list": "sample:phasename",
+   "index": 7
+  }
+ },
+ {
+  "id": "IMF-3b8ec5b9",
+  "skill": "IMF.phasename",
+  "courses": [
+   "3A"
+  ],
+  "chapters": [
+   "3A-7"
+  ],
+  "type": "mc",
+  "prompt": "<div>Deposition is the change from…</div>",
+  "answer": "Gas to solid",
+  "hint": "The Sticky Sheet lists all six phase changes.",
+  "explain": "Gas → solid is deposition.",
+  "origin": "original",
+  "choices": [
+   "Liquid to gas",
+   "Gas to solid",
+   "Gas to liquid",
+   "Solid to gas"
+  ],
+  "why": [
+   "Liquid to gas is vaporization.",
+   "",
+   "Gas to liquid is condensation.",
+   "Solid to gas is sublimation, the reverse of deposition."
+  ],
+  "from": {
+   "game": "IMF",
+   "list": "sample:phasename",
+   "index": 8
+  }
+ },
+ {
+  "id": "IMF-aa8975ce",
+  "skill": "IMF.phasename",
+  "courses": [
+   "3A",
+   "1A"
+  ],
+  "chapters": [
+   "3A-7",
+   "1A-10"
+  ],
+  "type": "mc",
+  "prompt": "<div>A solid air freshener slowly shrinks away. What is this phase change called?</div>",
+  "answer": "Sublimation",
+  "hint": "It starts as a solid. What is it at the end?",
+  "explain": "Solid → gas is sublimation.",
   "origin": "original",
   "choices": [
    "Melting (fusion)",
-   "Deposition",
    "Vaporization (boiling or evaporation)",
-   "Freezing"
+   "Deposition",
+   "Sublimation"
   ],
   "why": [
-   "That is the reverse: melting goes from solid to liquid. Here a liquid becomes a solid.",
-   "Deposition goes from gas to solid. Here a liquid becomes a solid.",
-   "Vaporization goes from liquid to gas. Here a liquid becomes a solid.",
+   "Melting goes from solid to liquid. Here a solid becomes a gas.",
+   "Vaporization goes from liquid to gas. Here a solid becomes a gas.",
+   "That is the reverse: deposition goes from gas to solid. Here a solid becomes a gas.",
    ""
   ],
   "from": {
@@ -6305,10 +6301,12 @@
   "id": "IMF-faa0e77e",
   "skill": "IMF.phasename",
   "courses": [
-   "3A"
+   "3A",
+   "1A"
   ],
   "chapters": [
-   "3A-7"
+   "3A-7",
+   "1A-10"
   ],
   "type": "mc",
   "prompt": "<div>Iodine vapor forms crystals on a cold surface. What is this phase change called?</div>",
@@ -6318,15 +6316,15 @@
   "origin": "original",
   "choices": [
    "Condensation",
+   "Sublimation",
    "Freezing",
-   "Deposition",
-   "Sublimation"
+   "Deposition"
   ],
   "why": [
    "Condensation goes from gas to liquid. Here a gas becomes a solid.",
+   "That is the reverse: sublimation goes from solid to gas. Here a gas becomes a solid.",
    "Freezing goes from liquid to solid. Here a gas becomes a solid.",
-   "",
-   "That is the reverse: sublimation goes from solid to gas. Here a gas becomes a solid."
+   ""
   ],
   "from": {
    "game": "IMF",
@@ -6335,31 +6333,33 @@
   }
  },
  {
-  "id": "IMF-23df0245",
+  "id": "IMF-edd4d8fa",
   "skill": "IMF.phasename",
   "courses": [
-   "3A"
+   "3A",
+   "1A"
   ],
   "chapters": [
-   "3A-7"
+   "3A-7",
+   "1A-10"
   ],
   "type": "mc",
-  "prompt": "<div>Condensation is the change from…</div>",
-  "answer": "Gas to liquid",
-  "hint": "The Sticky Sheet lists all six phase changes.",
-  "explain": "Gas → liquid is condensation.",
+  "prompt": "<div>Butter turns to liquid in a warm pan. What is this phase change called?</div>",
+  "answer": "Melting (fusion)",
+  "hint": "It starts as a solid. What is it at the end?",
+  "explain": "Solid → liquid is melting, also called fusion.",
   "origin": "original",
   "choices": [
-   "Solid to gas",
-   "Liquid to gas",
-   "Gas to liquid",
-   "Solid to liquid"
+   "Freezing",
+   "Sublimation",
+   "Melting (fusion)",
+   "Vaporization (boiling or evaporation)"
   ],
   "why": [
-   "Solid to gas is sublimation.",
-   "Liquid to gas is vaporization, the reverse of condensation.",
+   "That is the reverse: freezing goes from liquid to solid. Here a solid becomes a liquid.",
+   "Sublimation goes from solid to gas. Here a solid becomes a liquid.",
    "",
-   "Solid to liquid is melting."
+   "Vaporization goes from liquid to gas. Here a solid becomes a liquid."
   ],
   "from": {
    "game": "IMF",
@@ -11435,7 +11435,7 @@
    "The atoms around C are not all the same (O, H), so the pulls are unequal.",
    "C has no lone pairs. It is polar for a different reason.",
    "",
-   "Its bonds are polar: C and O have different electronegativities, so the C–O bonds are polar. The question is whether the shape lets the bond dipoles cancel."
+   "Its bonds are polar: C and O have different electronegativities, so the C–O bond is polar. The question is whether the shape lets the bond dipoles cancel."
   ],
   "from": {
    "game": "IMF",
@@ -13424,35 +13424,6 @@
   }
  },
  {
-  "id": "IMF-f26b9308",
-  "skill": "IMF.vapor",
-  "courses": [
-   "1A"
-  ],
-  "chapters": [
-   "1A-10"
-  ],
-  "type": "mc",
-  "prompt": "<div><div style=\"display:flex;margin:6px 0px 6px 0px;gap:10px 26px;flex-wrap:wrap;justify-content:center;align-items:flow-end\"><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>(CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>)<sub style=\"font-size:16.24px;line-height:0px\">6</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Octane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">114 g/mol · 66 electrons</small></figcaption></figure><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Pentane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">72.1 g/mol · 42 electrons</small></figcaption></figure></div></div><div>At the same temperature, which has the <b style=\"font-weight:900\">higher vapor pressure</b>?</div>",
-  "answer": "Pentane, CH₃CH₂CH₂CH₂CH₃",
-  "hint": "First decide which liquid holds its molecules more tightly. That one has the LOWER vapor pressure.",
-  "explain": "Pentane: weaker attractions → more molecules escape → higher vapor pressure. Boiling points: octane 126 °C, pentane 36 °C.",
-  "origin": "original",
-  "choices": [
-   "Octane, CH₃(CH₂)₆CH₃",
-   "Pentane, CH₃CH₂CH₂CH₂CH₃"
-  ],
-  "why": [
-   "Strong forces hold molecules in the liquid, so fewer escape: strong forces → low vapor pressure. Octane has the stronger attractions, so pentane escapes more easily.",
-   ""
-  ],
-  "from": {
-   "game": "IMF",
-   "list": "sample:vapor",
-   "index": 20
-  }
- },
- {
   "id": "IMF-f5fbc1c0",
   "skill": "IMF.vapor",
   "courses": [
@@ -13482,7 +13453,7 @@
   "from": {
    "game": "IMF",
    "list": "sample:vapor",
-   "index": 21
+   "index": 20
   }
  },
  {
@@ -13511,7 +13482,7 @@
   "from": {
    "game": "IMF",
    "list": "sample:vapor",
-   "index": 22
+   "index": 21
   }
  },
  {
@@ -13544,7 +13515,7 @@
   "from": {
    "game": "IMF",
    "list": "sample:vapor",
-   "index": 23
+   "index": 22
   }
  },
  {
@@ -13573,7 +13544,7 @@
   "from": {
    "game": "IMF",
    "list": "sample:vapor",
-   "index": 24
+   "index": 23
   }
  },
  {
@@ -13606,7 +13577,7 @@
   "from": {
    "game": "IMF",
    "list": "sample:vapor",
-   "index": 25
+   "index": 24
   }
  },
  {
@@ -13635,7 +13606,7 @@
   "from": {
    "game": "IMF",
    "list": "sample:vapor",
-   "index": 26
+   "index": 25
   }
  },
  {
@@ -13668,7 +13639,69 @@
   "from": {
    "game": "IMF",
    "list": "sample:vapor",
+   "index": 26
+  }
+ },
+ {
+  "id": "IMF-67cf7e50",
+  "skill": "IMF.vapor",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-10"
+  ],
+  "type": "mc",
+  "prompt": "<div><div style=\"display:flex;margin:6px 0px 6px 0px;gap:10px 26px;flex-wrap:wrap;justify-content:center;align-items:flow-end\"><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Pentane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">72.1 g/mol · 42 electrons</small></figcaption></figure><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>(CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>)<sub style=\"font-size:16.24px;line-height:0px\">6</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Octane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">114 g/mol · 66 electrons</small></figcaption></figure></div></div><div>At the same temperature, which has the <b style=\"font-weight:900\">higher vapor pressure</b>?</div>",
+  "answer": "Pentane, CH₃CH₂CH₂CH₂CH₃",
+  "hint": "First decide which liquid holds its molecules more tightly. That one has the LOWER vapor pressure.",
+  "explain": "Pentane: weaker attractions → more molecules escape → higher vapor pressure. Boiling points: octane 126 °C, pentane 36 °C.",
+  "origin": "original",
+  "choices": [
+   "Pentane, CH₃CH₂CH₂CH₂CH₃",
+   "Octane, CH₃(CH₂)₆CH₃"
+  ],
+  "why": [
+   "",
+   "Strong forces hold molecules in the liquid, so fewer escape: strong forces → low vapor pressure. Octane has the stronger attractions, so pentane escapes more easily."
+  ],
+  "from": {
+   "game": "IMF",
+   "list": "sample:vapor",
    "index": 27
+  }
+ },
+ {
+  "id": "IMF-24514326",
+  "skill": "IMF.vapor",
+  "courses": [
+   "1A"
+  ],
+  "chapters": [
+   "1A-10"
+  ],
+  "type": "mc",
+  "prompt": "<div><div style=\"display:flex;margin:6px 0px 6px 0px;gap:10px 26px;flex-wrap:wrap;justify-content:center;align-items:flow-end\"><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Pentane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">72.1 g/mol · 42 electrons</small></figcaption></figure><figure style=\"text-align:center;display:flex;margin:0px 0px 0px 0px;gap:2px;flex-direction:column;align-items:center;max-width:100%;min-width:120px\"><div style=\"color:rgb(38, 50, 106);font-size:23.2px;font-weight:800;line-height:27.84px;background-color:rgb(246, 247, 252);border-top:2px solid rgb(227, 230, 240);border-right:2px solid rgb(227, 230, 240);border-bottom:2px solid rgb(227, 230, 240);border-left:2px solid rgb(227, 230, 240);border-radius:14px;padding:12px 16px\">CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub>(CH<sub style=\"font-size:16.24px;line-height:0px\">2</sub>)<sub style=\"font-size:16.24px;line-height:0px\">6</sub>CH<sub style=\"font-size:16.24px;line-height:0px\">3</sub></div><figcaption style=\"font-size:15.2px;line-height:19.76px\"><b style=\"font-weight:700\">Octane</b><br><small style=\"color:rgb(79, 90, 116);font-size:12.6667px;font-weight:700;line-height:16.4667px\">114 g/mol · 66 electrons</small></figcaption></figure></div></div><div>Why are the attractions between octane molecules stronger?</div>",
+  "answer": "Octane has a higher molar mass (more electrons)",
+  "hint": "Check each molecule: polar? H on N, O or F? What is its molar mass (how many electrons)?",
+  "explain": "Both have the same kinds of forces (dispersion only). Octane has 66 electrons (114 g/mol) and pentane has 42 (72.1 g/mol). Higher molar mass means more electrons → a bigger, more polarizable cloud → stronger dispersion forces. Boiling points: octane 126 °C, pentane 36 °C.",
+  "origin": "original",
+  "choices": [
+   "The covalent bonds inside octane are stronger",
+   "Only octane has an H on N, O or F, so only it can hydrogen bond",
+   "Octane has a higher molar mass (more electrons)",
+   "Only octane is polar, so only it has dipole–dipole attractions"
+  ],
+  "why": [
+   "Boiling pulls whole molecules apart from each other . No covalent bond breaks: the steam is still H₂O.",
+   "Neither one has an H on N, O or F, so neither hydrogen bonds.",
+   "",
+   "Octane is nonpolar. It has only C–C and C–H bonds, which are nonpolar."
+  ],
+  "from": {
+   "game": "IMF",
+   "list": "sample:vapor",
+   "index": 28
   }
  },
  {
@@ -13701,7 +13734,7 @@
   "from": {
    "game": "IMF",
    "list": "sample:vapor",
-   "index": 28
+   "index": 29
   }
  },
  {
@@ -13720,16 +13753,16 @@
   "explain": "Liquid → gas is vaporization, also called boiling or evaporation.",
   "origin": "original",
   "choices": [
-   "Gas to liquid",
    "Liquid to gas",
    "Liquid to solid",
-   "Solid to liquid"
+   "Solid to gas",
+   "Gas to liquid"
   ],
   "why": [
-   "Gas to liquid is condensation, the reverse of vaporization.",
    "",
    "Liquid to solid is freezing.",
-   "Solid to liquid is melting."
+   "Solid to gas is sublimation.",
+   "Gas to liquid is condensation, the reverse of vaporization."
   ],
   "from": {
    "game": "IMF",
@@ -13738,7 +13771,7 @@
   }
  },
  {
-  "id": "IMF-3b8ec5b9",
+  "id": "IMF-93e8e64e",
   "skill": "IMF.phasename",
   "courses": [
    "1A"
@@ -13747,60 +13780,27 @@
    "1A-10"
   ],
   "type": "mc",
-  "prompt": "<div>Deposition is the change from…</div>",
-  "answer": "Gas to solid",
-  "hint": "The Sticky Sheet lists all six phase changes.",
-  "explain": "Gas → solid is deposition.",
+  "prompt": "<div>Melted candle wax hardens as it cools. What is this phase change called?</div>",
+  "answer": "Freezing",
+  "hint": "It starts as a liquid. What is it at the end?",
+  "explain": "Liquid → solid is freezing.",
   "origin": "original",
   "choices": [
-   "Liquid to gas",
-   "Liquid to solid",
-   "Solid to gas",
-   "Gas to solid"
+   "Sublimation",
+   "Freezing",
+   "Melting (fusion)",
+   "Condensation"
   ],
   "why": [
-   "Liquid to gas is vaporization.",
-   "Liquid to solid is freezing.",
-   "Solid to gas is sublimation, the reverse of deposition.",
-   ""
+   "Sublimation goes from solid to gas. Here a liquid becomes a solid.",
+   "",
+   "That is the reverse: melting goes from solid to liquid. Here a liquid becomes a solid.",
+   "Condensation goes from gas to liquid. Here a liquid becomes a solid."
   ],
   "from": {
    "game": "IMF",
    "list": "sample:phasename",
    "index": 13
-  }
- },
- {
-  "id": "IMF-edd4d8fa",
-  "skill": "IMF.phasename",
-  "courses": [
-   "1A"
-  ],
-  "chapters": [
-   "1A-10"
-  ],
-  "type": "mc",
-  "prompt": "<div>Butter turns to liquid in a warm pan. What is this phase change called?</div>",
-  "answer": "Melting (fusion)",
-  "hint": "It starts as a solid. What is it at the end?",
-  "explain": "Solid → liquid is melting, also called fusion.",
-  "origin": "original",
-  "choices": [
-   "Freezing",
-   "Sublimation",
-   "Deposition",
-   "Melting (fusion)"
-  ],
-  "why": [
-   "That is the reverse: freezing goes from liquid to solid. Here a solid becomes a liquid.",
-   "Sublimation goes from solid to gas. Here a solid becomes a liquid.",
-   "Deposition goes from gas to solid. Here a solid becomes a liquid.",
-   ""
-  ],
-  "from": {
-   "game": "IMF",
-   "list": "sample:phasename",
-   "index": 14
   }
  },
  {
@@ -13821,19 +13821,19 @@
   "choices": [
    "Condensation",
    "Melting (fusion)",
-   "Deposition",
-   "Freezing"
+   "Freezing",
+   "Deposition"
   ],
   "why": [
    "Condensation goes from gas to liquid. Here a liquid becomes a solid.",
    "That is the reverse: melting goes from solid to liquid. Here a liquid becomes a solid.",
-   "Deposition goes from gas to solid. Here a liquid becomes a solid.",
-   ""
+   "",
+   "Deposition goes from gas to solid. Here a liquid becomes a solid."
   ],
   "from": {
    "game": "IMF",
    "list": "sample:phasename",
-   "index": 15
+   "index": 14
   }
  },
  {
@@ -18393,7 +18393,7 @@
   }
  },
  {
-  "id": "IMF-72d331f4",
+  "id": "IMF-32c7277f",
   "skill": "IMF.simpd",
   "courses": [
    "1A"
@@ -18403,14 +18403,14 @@
   ],
   "type": "mc",
   "prompt": "<div>CO₂ gas at 50 °C is squeezed harder and harder. Will it ever become a liquid?</div>",
-  "answer": "No. Above 31.1 °C it becomes a supercritical fluid instead",
+  "answer": "No. Above 31.0 °C it becomes a supercritical fluid instead",
   "hint": "Find the starting point on the diagram, then follow the path. Crossing a line is a phase change.",
   "explain": "Above the critical temperature, no amount of pressure makes a liquid.",
   "origin": "original",
   "choices": [
    "Yes. Enough pressure liquefies any gas, at any temperature",
    "Yes, once the pressure passes 5.11 atm (the triple point)",
-   "No. Above 31.1 °C it becomes a supercritical fluid instead"
+   "No. Above 31.0 °C it becomes a supercritical fluid instead"
   ],
   "why": [
    "Above the critical temperature, no amount of pressure makes a liquid.",
