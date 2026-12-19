@@ -89,6 +89,42 @@ function refineOrganicReactions(q) {
   return all.size ? [...all] : null;
 }
 
+// Final Boss 3B "metabolism" items: Final Boss files all of them under one topic, which build.js maps to Units 14-17.
+// Each item gets the one unit it belongs to (hub: 14 carbohydrate metabolism, incl. ATP, coenzymes, digestion, glycolysis,
+// pyruvate's fates, glycogen, gluconeogenesis; 15 citric acid cycle, electron transport, total ATP from glucose; 16 lipid
+// metabolism; 17 amino acid metabolism and the urea cycle). Hand-checked by id (2026-12-18); new items fall back to keywords.
+const META_UNIT_BY_ID = (() => { const by = {
+  '14': [
+    '15694358', '39902951', '292c2ddd', 'e22088a1', '1f84a9fe', 'e6aaf4e5', '5e1b359c', '737b5f1c',
+    'a861ebb2', '9b7de62a', '7fead632', 'c4910ad2', '83e56aab', '13247e64', 'bced613d', '45f22c96',
+    '567969fd', 'b17ee915', '69f6decf', '270b6d91', 'd17854df', 'f8cd57c6', 'dae44077', '9f34ea97',
+    '8d170730', '22d54ba2', 'ab240e0c', 'a045afb3', '1f3d32bb', '2c047292', '986a69a0', '24d4fc26',
+    '6ae33668', '7f9973a8', '7f3806f3', '361c9d16', '8a735d06', '0e0e0129', '2e92e71a', '5bc7b676',
+    '9aebeed5', '8ef1d450'],
+  '15': [
+    '23895066', '0ca35877', '916c5911', '7ed935d4', '4eb3ebb6', '6750560f', 'aefd316e', 'f7163c85',
+    'b1aa5a69', 'fd8b58e6', '1eea379c', '5f3a8cd2', 'd19b039d', '4d71dd21', '4707d2d9', '608c2fa1',
+    '2ce178c8', '6575143b', '50e1492a', 'a40f2847', 'ce0ab9b7', 'dde5f7b9', '7b7baea7', 'e580ec5b',
+    '0ae0b3a0', '571dadeb', '51680cb9', '826911f4', '3d8c6284', '7e30029a', '52f9f5da'],
+  '16': [
+    '40f6c88d', 'e1a0635c', 'f7045d8a', '9a0df489', 'c81eb1b8', 'd03d4d32', '6c5abc3a', '239b8731',
+    'ff4d02a9', '06d4ce10', '648a6fc7', 'b2f7b68f', 'b0027084', '90f244e8', '1af6ef93', '17f02b7d',
+    'a6437a64', '1fad14b3', 'ef6507d0', '03c9ac94', 'a65ab6b2', '353987d5', '655b7ee4', 'b877adf2',
+    '0a842883', '09e999cb', 'e24d5ec4', '33b4f59a', '8dc9e5b1', '444d5605', '284e9e2a', 'a77bd5d0'],
+  '17': [
+    'cc1fc2e6', 'e8d21bfd', '9ba35f37', '8b2341c9', 'f588ae04', 'cac0434b', 'e0ec240d', 'f0d93a15',
+    '7382f800', 'b6297d58', '8e9fa14b', '80648fc1', '73c3366e', '0863a50b']
+}; const m = {}; for (const [u, ids] of Object.entries(by)) for (const id of ids) m['finalexam-' + id] = u; return m; })();
+function refineMetabolism(q) {
+  if (META_UNIT_BY_ID[q.id]) return [META_UNIT_BY_ID[q.id]];
+  const t = (strip(q.prompt) + ' ' + strip(q.answer)).toLowerCase();
+  if (/urea|transamin|deaminat|amino acid|ammonia|nh₄|protein turnover|glucogenic|ketogenic/.test(t)) return ['17'];
+  if (/fatty|β-oxidation|beta-oxidation|ketone|keto(acid|sis)|carnitine|lipogenesis|bile|lipase|triacylglycerol|acyl coa|palmit|stear|oleic|lauric|myrist|capric|arachid|glycerol/.test(t)) return ['16'];
+  if (/citric acid cycle|electron transport|cytochrome|atp synthase|chemiosmotic|oxidative phosphorylation|complex i|coenzyme q|fadh₂|succinate|fumarate|malate|isocitrate|ketoglutarate|oxaloacetate|citrate/.test(t)) return ['15'];
+  if (/glycoly|glucose|glycogen|pyruvate|lactate|gluconeogenesis|cori|pentose|starch|amylase|digest|sucrase|lactase|maltase|ferment|insulin|glucagon/.test(t)) return ['14'];
+  return null;
+}
+
 /* Returns the refined chapter list for a bank item, or the original list when nothing better is known. */
 function refine(item) {
   if (!item || !Array.isArray(item.chapters) || !(item.courses || []).includes('3B')) return item && item.chapters;
@@ -96,6 +132,7 @@ function refine(item) {
   let units = null;
   if (game === 'functionalgroups') units = refineFunctionalGroups(item);
   else if (game === 'organicreactions') units = refineOrganicReactions(item);
+  else if (item.skill === 'finalexam.3b.metabolism') units = refineMetabolism(item);
   else if (game === 'organic') { const u = groupUnit(strip(item.answer)); units = ['1', ...(u ? [u] : [])]; }  // flashcards: Unit 1 + the group's own unit
   if (!units || !units.length) return item.chapters;
   const keep = item.chapters.filter(c => !/^3B-/.test(c));           // other courses' tags stay

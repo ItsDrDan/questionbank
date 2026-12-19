@@ -6285,10 +6285,10 @@
   "type": "mc",
   "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Denaturing agent: <b style=\"font-weight:900\">Rubbing alcohol (70% isopropyl alcohol) or ethanol</b>. Which interactions does it mainly disrupt?</p>",
   "choices": [
-   "Disulfide bonds only",
-   "Hydrogen bonds only",
    "Disulfide bonds and salt bridges",
-   "Hydrogen bonds and hydrophobic interactions"
+   "Hydrogen bonds only",
+   "Hydrogen bonds and salt bridges",
+   "Disulfide bonds only"
   ],
   "answer": "Hydrogen bonds only",
   "hint": "Heat and shaking break the weak attractions; pH changes alter charges; heavy metals grab –SH and –COO⁻ groups; reducing agents break –S–S–.",
@@ -6307,398 +6307,6 @@
   }
  },
  {
-  "id": "aminoacids-99d71424",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 542 170\" width=\"542\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Arg side chain next to Glu side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M508 18 C528 50 488 70 508 92 S528 140 508 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M508 18 C528 50 488 70 508 92 S528 140 508 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M508 18 C528 50 488 70 508 92 S528 140 508 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"69.8\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"471.5\" y1=\"92\" x2=\"501\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"307\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">(CH₂)₃–<tspan fill=\"#2e6fb5\">N</tspan>H–C(<tspan fill=\"#2e6fb5\">N</tspan>H₂)═<tspan fill=\"#2e6fb5\">N</tspan>H₂<tspan font-size=\"88%\" font-weight=\"900\" dy=\"-0.42em\" fill=\"#2e6fb5\">+</tspan><tspan dy=\"0.37em\">​</tspan></text><text x=\"341\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\"><tspan font-size=\"88%\" font-weight=\"900\" dy=\"-0.42em\" fill=\"#c0392b\">−</tspan><tspan dy=\"0.37em\">​</tspan><tspan fill=\"#c0392b\">OO</tspan>C–(CH₂)₂</text><line x1=\"309\" y1=\"92\" x2=\"339\" y2=\"92\" stroke=\"#8a6db8\" stroke-width=\"2.6\" stroke-dasharray=\"1 5\" stroke-linecap=\"round\"></line><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Arg</text><rect x=\"482\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"508\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Glu</text></svg></div>",
-  "choices": [
-   "Hydrogen bond",
-   "Salt bridge (ionic attraction)",
-   "Hydrophobic interaction",
-   "Disulfide bond (–S–S–)"
-  ],
-  "answer": "Salt bridge (ionic attraction)",
-  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
-  "explain": "Arg and Glu form a <b style=\"font-weight:700\">salt bridge</b>: the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
-  "origin": "original",
-  "why": [
-   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Arg and Glu form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
-   "",
-   "A hydrophobic interaction is between two nonpolar side chains. Arg and Glu form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
-   "A disulfide bond forms only between two cysteine –SH groups. Arg and Glu form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain."
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 15
-  }
- },
- {
-  "id": "aminoacids-1d147060",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which pair of side chains could form a <b style=\"font-weight:900\">salt bridge</b> in a folded protein?</p>",
-  "choices": [
-   "Ser and Asn",
-   "Asp and Glu",
-   "Lys and Arg",
-   "Arg and Asp"
-  ],
-  "answer": "Arg and Asp",
-  "hint": "You need one positive (basic) and one negative (acidic) side chain.",
-  "explain": "Arg and Asp can form a <b style=\"font-weight:700\">salt bridge</b>: the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
-  "origin": "original",
-  "why": [
-   "Ser is polar neutral and Asn is polar neutral. This interaction needs one + (Lys, Arg, His) and one − (Asp, Glu) side chain.",
-   "Asp is acidic and Glu is acidic. This interaction needs one + (Lys, Arg, His) and one − (Asp, Glu) side chain.",
-   "Lys is basic and Arg is basic. This interaction needs one + (Lys, Arg, His) and one − (Asp, Glu) side chain.",
-   ""
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 16
-  }
- },
- {
-  "id": "aminoacids-32e8683e",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 360 170\" width=\"360\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Val side chain next to Ala side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><ellipse cx=\"177\" cy=\"92\" rx=\"105.1216\" ry=\"40\" fill=\"#fff1d6\"></ellipse><text x=\"121\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"199\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"157\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"211\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"84\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M326 18 C346 50 306 70 326 92 S346 140 326 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M326 18 C346 50 306 70 326 92 S346 140 326 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M326 18 C346 50 306 70 326 92 S346 140 326 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"70.2\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"228.5\" y1=\"92\" x2=\"319\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"168\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH(CH₃)₂</text><text x=\"186\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">H₃C</text><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Val</text><rect x=\"300\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"326\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Ala</text></svg></div>",
-  "choices": [
-   "Disulfide bond (–S–S–)",
-   "Hydrogen bond",
-   "Hydrophobic interaction",
-   "Salt bridge (ionic attraction)"
-  ],
-  "answer": "Hydrophobic interaction",
-  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
-  "explain": "Val and Ala form a <b style=\"font-weight:700\">hydrophobic interaction</b>: nonpolar side chains cluster together, away from water, in the interior of the protein.",
-  "origin": "original",
-  "why": [
-   "A disulfide bond forms only between two cysteine –SH groups. Val and Ala form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
-   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Val and Ala form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
-   "",
-   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Val and Ala form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein."
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 17
-  }
- },
- {
-  "id": "aminoacids-c9aab4dc",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which side chain carries a <b style=\"font-weight:900\">positive</b> charge at pH 7.4 and could form a salt bridge?</p>",
-  "choices": [
-   "glutamic acid (Glu)",
-   "threonine (Thr)",
-   "phenylalanine (Phe)",
-   "lysine (Lys)"
-  ],
-  "answer": "lysine (Lys)",
-  "hint": "Acidic side chains (Asp, Glu) are –COO⁻; basic side chains (Lys, Arg) are positive.",
-  "explain": "<b style=\"font-weight:700\">lysine</b> is basic (positive at pH 7.4). A salt bridge pairs a positive side chain with a negative one.",
-  "origin": "original",
-  "why": [
-   "Glutamic acid (Glu) is acidic. A salt bridge needs opposite charges.",
-   "Threonine (Thr) is polar neutral. A salt bridge needs opposite charges.",
-   "Phenylalanine (Phe) is nonpolar. A salt bridge needs opposite charges.",
-   ""
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 18
-  }
- },
- {
-  "id": "aminoacids-cbd464e3",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">In a globular protein dissolved in water, where is the side chain of <b style=\"font-weight:900\">leucine (Leu)</b> most likely found?</p>",
-  "choices": [
-   "Buried inside the protein, away from water",
-   "On the outer surface, touching water"
-  ],
-  "answer": "Buried inside the protein, away from water",
-  "hint": "Nonpolar side chains avoid water (hydrophobic); polar and charged side chains attract water (hydrophilic).",
-  "explain": "Leu is nonpolar (hydrophobic), so it is most likely <b style=\"font-weight:700\">buried in the nonpolar interior</b>.",
-  "origin": "original",
-  "why": [
-   "",
-   "Nonpolar side chains avoid water and are buried inside. Only polar and charged ones face water."
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 19
-  }
- },
- {
-  "id": "aminoacids-c14954b9",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 360 170\" width=\"360\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Ala side chain next to Phe side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><ellipse cx=\"121\" cy=\"92\" rx=\"101.95759999999999\" ry=\"40\" fill=\"#fff1d6\"></ellipse><text x=\"99\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"173\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"101\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"199\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"84\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M326 18 C346 50 306 70 326 92 S346 140 326 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M326 18 C346 50 306 70 326 92 S346 140 326 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M326 18 C346 50 306 70 326 92 S346 140 326 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"69.5\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"221.5\" y1=\"92\" x2=\"319\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"112\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH₃</text><text x=\"130\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">C₆H₅–CH₂</text><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Ala</text><rect x=\"300\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"326\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Phe</text></svg></div>",
-  "choices": [
-   "Hydrogen bond",
-   "Salt bridge (ionic attraction)",
-   "Hydrophobic interaction",
-   "Disulfide bond (–S–S–)"
-  ],
-  "answer": "Hydrophobic interaction",
-  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
-  "explain": "Ala and Phe form a <b style=\"font-weight:700\">hydrophobic interaction</b>: nonpolar side chains cluster together, away from water, in the interior of the protein.",
-  "origin": "original",
-  "why": [
-   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Ala and Phe form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
-   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Ala and Phe form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
-   "",
-   "A disulfide bond forms only between two cysteine –SH groups. Ala and Phe form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein."
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 20
-  }
- },
- {
-  "id": "aminoacids-4c48da85",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 421 170\" width=\"421\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Tyr side chain next to Thr side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M387 18 C407 50 367 70 387 92 S407 140 387 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M387 18 C407 50 367 70 387 92 S407 140 387 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M387 18 C407 50 367 70 387 92 S407 140 387 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"69.8\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"351.1\" y1=\"92\" x2=\"380\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"205\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH₂–C₆H₄–<tspan fill=\"#c0392b\">O</tspan>–H</text><text x=\"239\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\"><tspan fill=\"#c0392b\">O</tspan>–CH(CH₃)</text><line x1=\"245\" y1=\"80\" x2=\"245\" y2=\"64\" stroke=\"#2d3f4b\" stroke-width=\"2\"></line><text x=\"245\" y=\"60\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">H</text><line x1=\"208\" y1=\"92\" x2=\"236\" y2=\"92\" stroke=\"#2e86c1\" stroke-width=\"2.6\" stroke-dasharray=\"2.5 4\"></line><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Tyr</text><rect x=\"361\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"387\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Thr</text></svg></div>",
-  "choices": [
-   "Salt bridge (ionic attraction)",
-   "Hydrogen bond",
-   "Hydrophobic interaction",
-   "Disulfide bond (–S–S–)"
-  ],
-  "answer": "Hydrogen bond",
-  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
-  "explain": "Tyr and Thr form a <b style=\"font-weight:700\">hydrogen bond</b>: the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
-  "origin": "original",
-  "why": [
-   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Tyr and Thr form a hydrogen bond : the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
-   "",
-   "A hydrophobic interaction is between two nonpolar side chains. Tyr and Thr form a hydrogen bond : the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
-   "A disulfide bond forms only between two cysteine –SH groups. Tyr and Thr form a hydrogen bond : the H of a polar –OH is attracted to a lone pair on an O of another polar side chain."
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 21
-  }
- },
- {
-  "id": "aminoacids-dac42d4f",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 458 170\" width=\"458\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Met side chain next to Ile side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><ellipse cx=\"216\" cy=\"92\" rx=\"185.1256\" ry=\"40\" fill=\"#fff1d6\"></ellipse><text x=\"137\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"311\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"196\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"358\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"84\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M424 18 C444 50 404 70 424 92 S444 140 424 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M424 18 C444 50 404 70 424 92 S444 140 424 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M424 18 C444 50 404 70 424 92 S444 140 424 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"69.8\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"388.1\" y1=\"92\" x2=\"417\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"207\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH₂CH₂–<tspan fill=\"#a8780a\">S</tspan>–CH₃</text><text x=\"225\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH₃CH₂–CH(CH₃)</text><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Met</text><rect x=\"398\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"424\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Ile</text></svg></div>",
-  "choices": [
-   "Hydrogen bond",
-   "Hydrophobic interaction",
-   "Salt bridge (ionic attraction)",
-   "Disulfide bond (–S–S–)"
-  ],
-  "answer": "Hydrophobic interaction",
-  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
-  "explain": "Met and Ile form a <b style=\"font-weight:700\">hydrophobic interaction</b>: nonpolar side chains cluster together, away from water, in the interior of the protein.",
-  "origin": "original",
-  "why": [
-   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Met and Ile form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
-   "",
-   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Met and Ile form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
-   "A disulfide bond forms only between two cysteine –SH groups. Met and Ile form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein."
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 22
-  }
- },
- {
-  "id": "aminoacids-4d8514d3",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Part of a membrane protein is an α-helix that crosses the nonpolar (lipid) interior of the cell membrane. Which side chain is most likely to face the lipids?</p>",
-  "choices": [
-   "lysine (Lys)",
-   "arginine (Arg)",
-   "asparagine (Asn)",
-   "methionine (Met)"
-  ],
-  "answer": "methionine (Met)",
-  "hint": "Like dissolves like: which side chain is nonpolar?",
-  "explain": "<b style=\"font-weight:700\">Met</b> is nonpolar, so it is stable next to the nonpolar fatty-acid tails. Charged and polar side chains are found where the protein meets water.",
-  "origin": "original",
-  "why": [
-   "Lysine (Lys) is basic. Only nonpolar side chains face the lipids.",
-   "Arginine (Arg) is basic. Only nonpolar side chains face the lipids.",
-   "Asparagine (Asn) is polar neutral. Only nonpolar side chains face the lipids.",
-   ""
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 23
-  }
- },
- {
-  "id": "aminoacids-7770d3a9",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which pair of side chains could form a <b style=\"font-weight:900\">hydrogen bond</b> in a folded protein?</p>",
-  "choices": [
-   "Ser and Thr",
-   "Val and Leu",
-   "Met and Ile",
-   "Phe and Ala"
-  ],
-  "answer": "Ser and Thr",
-  "hint": "Both side chains need polar groups such as –OH or C=O / –NH₂.",
-  "explain": "Ser and Thr can form a <b style=\"font-weight:700\">hydrogen bond</b>: the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
-  "origin": "original",
-  "why": [
-   "",
-   "Val is nonpolar and Leu is nonpolar. This interaction needs two polar side chains (–OH, –NH or amide).",
-   "Met is nonpolar and Ile is nonpolar. This interaction needs two polar side chains (–OH, –NH or amide).",
-   "Phe is nonpolar and Ala is nonpolar. This interaction needs two polar side chains (–OH, –NH or amide)."
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 24
-  }
- },
- {
-  "id": "aminoacids-848fd500",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Denaturing agent: <b style=\"font-weight:900\">Heavy-metal ions such as Hg²⁺, Pb²⁺ or Ag⁺</b>. Which interactions does it mainly disrupt?</p>",
-  "choices": [
-   "Disulfide bonds and salt bridges",
-   "Disulfide bonds only",
-   "Hydrogen bonds and salt bridges",
-   "Hydrogen bonds and hydrophobic interactions"
-  ],
-  "answer": "Disulfide bonds and salt bridges",
-  "hint": "Heat and shaking break the weak attractions; pH changes alter charges; heavy metals grab –SH and –COO⁻ groups; reducing agents break –S–S–.",
-  "explain": "Heavy-metal ions such as Hg²⁺, Pb²⁺ or Ag⁺ mainly disrupts <b style=\"font-weight:700\">disulfide bonds and salt bridges</b>. Peptide bonds are not broken, so the primary structure stays the same.",
-  "origin": "original",
-  "why": [
-   "",
-   "Heavy-metal ions such as Hg²⁺, Pb²⁺ or Ag⁺ mainly disrupts disulfide bonds and salt bridges . Peptide bonds are not broken, so the primary structure stays the same.",
-   "Heavy-metal ions such as Hg²⁺, Pb²⁺ or Ag⁺ mainly disrupts disulfide bonds and salt bridges . Peptide bonds are not broken, so the primary structure stays the same.",
-   "Heavy-metal ions such as Hg²⁺, Pb²⁺ or Ag⁺ mainly disrupts disulfide bonds and salt bridges . Peptide bonds are not broken, so the primary structure stays the same."
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 25
-  }
- },
- {
-  "id": "aminoacids-0066a83c",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 399 170\" width=\"399\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Asp side chain next to Lys side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M365 18 C385 50 345 70 365 92 S385 140 365 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M365 18 C385 50 345 70 365 92 S385 140 365 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M365 18 C385 50 345 70 365 92 S385 140 365 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"70.0\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"329.2\" y1=\"92\" x2=\"358\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"169\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH₂–C<tspan fill=\"#c0392b\">OO</tspan><tspan font-size=\"88%\" font-weight=\"900\" dy=\"-0.42em\" fill=\"#c0392b\">−</tspan><tspan dy=\"0.37em\">​</tspan></text><text x=\"203\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\"><tspan font-size=\"88%\" font-weight=\"900\" dy=\"-0.42em\" fill=\"#2e6fb5\">+</tspan><tspan dy=\"0.37em\">​</tspan>H₃<tspan fill=\"#2e6fb5\">N</tspan>–(CH₂)₄</text><line x1=\"171\" y1=\"92\" x2=\"201\" y2=\"92\" stroke=\"#8a6db8\" stroke-width=\"2.6\" stroke-dasharray=\"1 5\" stroke-linecap=\"round\"></line><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Asp</text><rect x=\"339\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"365\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Lys</text></svg></div>",
-  "choices": [
-   "Salt bridge (ionic attraction)",
-   "Disulfide bond (–S–S–)",
-   "Hydrophobic interaction",
-   "Hydrogen bond"
-  ],
-  "answer": "Salt bridge (ionic attraction)",
-  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
-  "explain": "Asp and Lys form a <b style=\"font-weight:700\">salt bridge</b>: the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
-  "origin": "original",
-  "why": [
-   "",
-   "A disulfide bond forms only between two cysteine –SH groups. Asp and Lys form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
-   "A hydrophobic interaction is between two nonpolar side chains. Asp and Lys form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
-   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Asp and Lys form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain."
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 26
-  }
- },
- {
   "id": "aminoacids-04f4304b",
   "skill": "aminoacids.r-group-interactions",
   "courses": [
@@ -6710,9 +6318,9 @@
   "type": "mc",
   "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which pair of side chains could form a <b style=\"font-weight:900\">disulfide bond</b> in a folded protein?</p>",
   "choices": [
-   "Lys and Asp",
-   "Ser and Ser",
+   "Val and Ile",
    "Met and Met",
+   "Lys and Asp",
    "Cys and Cys"
   ],
   "answer": "Cys and Cys",
@@ -6720,19 +6328,19 @@
   "explain": "Cys and Cys can form a <b style=\"font-weight:700\">disulfide bond</b>: two Cys –SH groups are oxidized to a covalent –S–S– bridge, the strongest of these interactions.",
   "origin": "original",
   "why": [
-   "Lys is basic and Asp is acidic. This interaction needs two Cys.",
-   "Ser is polar neutral and Ser is polar neutral. This interaction needs two Cys.",
+   "Val is nonpolar and Ile is nonpolar. This interaction needs two Cys.",
    "Met is nonpolar and Met is nonpolar. This interaction needs two Cys.",
+   "Lys is basic and Asp is acidic. This interaction needs two Cys.",
    ""
   ],
   "from": {
    "game": "aminoacids",
    "list": "sample:interact",
-   "index": 27
+   "index": 15
   }
  },
  {
-  "id": "aminoacids-fc196ddc",
+  "id": "aminoacids-8a911892",
   "skill": "aminoacids.r-group-interactions",
   "courses": [
    "3B"
@@ -6741,31 +6349,31 @@
    "3B-11"
   ],
   "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Part of a membrane protein is an α-helix that crosses the nonpolar (lipid) interior of the cell membrane. Which side chain is most likely to face the lipids?</p>",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 431 170\" width=\"431\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Glu side chain next to Lys side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M397 18 C417 50 377 70 397 92 S417 140 397 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M397 18 C417 50 377 70 397 92 S417 140 397 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M397 18 C417 50 377 70 397 92 S417 140 397 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"70.5\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"361.2\" y1=\"92\" x2=\"390\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"201\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">(CH₂)₂–C<tspan fill=\"#c0392b\">OO</tspan><tspan font-size=\"88%\" font-weight=\"900\" dy=\"-0.42em\" fill=\"#c0392b\">−</tspan><tspan dy=\"0.37em\">​</tspan></text><text x=\"235\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\"><tspan font-size=\"88%\" font-weight=\"900\" dy=\"-0.42em\" fill=\"#2e6fb5\">+</tspan><tspan dy=\"0.37em\">​</tspan>H₃<tspan fill=\"#2e6fb5\">N</tspan>–(CH₂)₄</text><line x1=\"203\" y1=\"92\" x2=\"233\" y2=\"92\" stroke=\"#8a6db8\" stroke-width=\"2.6\" stroke-dasharray=\"1 5\" stroke-linecap=\"round\"></line><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Glu</text><rect x=\"371\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"397\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Lys</text></svg></div>",
   "choices": [
-   "aspartic acid (Asp)",
-   "glutamic acid (Glu)",
-   "isoleucine (Ile)",
-   "serine (Ser)"
+   "Hydrophobic interaction",
+   "Disulfide bond (–S–S–)",
+   "Hydrogen bond",
+   "Salt bridge (ionic attraction)"
   ],
-  "answer": "isoleucine (Ile)",
-  "hint": "Like dissolves like: which side chain is nonpolar?",
-  "explain": "<b style=\"font-weight:700\">Ile</b> is nonpolar, so it is stable next to the nonpolar fatty-acid tails. Charged and polar side chains are found where the protein meets water.",
+  "answer": "Salt bridge (ionic attraction)",
+  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
+  "explain": "Glu and Lys form a <b style=\"font-weight:700\">salt bridge</b>: the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
   "origin": "original",
   "why": [
-   "Aspartic acid (Asp) is acidic. Only nonpolar side chains face the lipids.",
-   "Glutamic acid (Glu) is acidic. Only nonpolar side chains face the lipids.",
-   "",
-   "Serine (Ser) is polar neutral. Only nonpolar side chains face the lipids."
+   "A hydrophobic interaction is between two nonpolar side chains. Glu and Lys form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
+   "A disulfide bond forms only between two cysteine –SH groups. Glu and Lys form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
+   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Glu and Lys form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
+   ""
   ],
   "from": {
    "game": "aminoacids",
    "list": "sample:interact",
-   "index": 28
+   "index": 16
   }
  },
  {
-  "id": "aminoacids-4f592475",
+  "id": "aminoacids-46e4d8d8",
   "skill": "aminoacids.r-group-interactions",
   "courses": [
    "3B"
@@ -6774,31 +6382,93 @@
    "3B-11"
   ],
   "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 419 170\" width=\"419\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Val side chain next to Ile side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><ellipse cx=\"177\" cy=\"92\" rx=\"165.4184\" ry=\"40\" fill=\"#fff1d6\"></ellipse><text x=\"121\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"272\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"157\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"319\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"84\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M385 18 C405 50 365 70 385 92 S405 140 385 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M385 18 C405 50 365 70 385 92 S405 140 385 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M385 18 C405 50 365 70 385 92 S405 140 385 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"70.2\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"349.1\" y1=\"92\" x2=\"378\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"168\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH(CH₃)₂</text><text x=\"186\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH₃CH₂–CH(CH₃)</text><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Val</text><rect x=\"359\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"385\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Ile</text></svg></div>",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which side chain carries a <b style=\"font-weight:900\">positive</b> charge at pH 7.4 and could form a salt bridge?</p>",
+  "choices": [
+   "cysteine (Cys)",
+   "arginine (Arg)",
+   "aspartic acid (Asp)",
+   "alanine (Ala)"
+  ],
+  "answer": "arginine (Arg)",
+  "hint": "Acidic side chains (Asp, Glu) are –COO⁻; basic side chains (Lys, Arg) are positive.",
+  "explain": "<b style=\"font-weight:700\">arginine</b> is basic (positive at pH 7.4). A salt bridge pairs a positive side chain with a negative one.",
+  "origin": "original",
+  "why": [
+   "Cysteine (Cys) is polar neutral. A salt bridge needs opposite charges.",
+   "",
+   "Aspartic acid (Asp) is acidic. A salt bridge needs opposite charges.",
+   "Alanine (Ala) is nonpolar. A salt bridge needs opposite charges."
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 17
+  }
+ },
+ {
+  "id": "aminoacids-23d5bfd4",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">In a globular protein dissolved in water, where is the side chain of <b style=\"font-weight:900\">aspartic acid (Asp)</b> most likely found?</p>",
+  "choices": [
+   "On the outer surface, touching water",
+   "Buried inside the protein, away from water"
+  ],
+  "answer": "On the outer surface, touching water",
+  "hint": "Nonpolar side chains avoid water (hydrophobic); polar and charged side chains attract water (hydrophilic).",
+  "explain": "Asp is acidic (negative at pH 7.4), so it is most likely <b style=\"font-weight:700\">on the surface, where it can interact with water</b>.",
+  "origin": "original",
+  "why": [
+   "",
+   "Polar and charged side chains stay on the surface, touching water. Only nonpolar ones are buried."
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 18
+  }
+ },
+ {
+  "id": "aminoacids-3888fdf7",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 402 170\" width=\"402\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Ser side chain next to Asn side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M368 18 C388 50 348 70 368 92 S388 140 368 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M368 18 C388 50 348 70 368 92 S388 140 368 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M368 18 C388 50 348 70 368 92 S388 140 368 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"69.8\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"331.5\" y1=\"92\" x2=\"361\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"156\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH₂–<tspan fill=\"#c0392b\">O</tspan>–H</text><text x=\"190\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\"><tspan fill=\"#c0392b\">O</tspan>═C(<tspan fill=\"#2e6fb5\">N</tspan>H₂)–CH₂</text><line x1=\"159\" y1=\"92\" x2=\"187\" y2=\"92\" stroke=\"#2e86c1\" stroke-width=\"2.6\" stroke-dasharray=\"2.5 4\"></line><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Ser</text><rect x=\"342\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"368\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Asn</text></svg></div>",
   "choices": [
    "Disulfide bond (–S–S–)",
    "Hydrogen bond",
-   "Hydrophobic interaction",
-   "Salt bridge (ionic attraction)"
+   "Salt bridge (ionic attraction)",
+   "Hydrophobic interaction"
   ],
-  "answer": "Hydrophobic interaction",
+  "answer": "Hydrogen bond",
   "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
-  "explain": "Val and Ile form a <b style=\"font-weight:700\">hydrophobic interaction</b>: nonpolar side chains cluster together, away from water, in the interior of the protein.",
+  "explain": "Ser and Asn form a <b style=\"font-weight:700\">hydrogen bond</b>: the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
   "origin": "original",
   "why": [
-   "A disulfide bond forms only between two cysteine –SH groups. Val and Ile form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
-   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Val and Ile form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
+   "A disulfide bond forms only between two cysteine –SH groups. Ser and Asn form a hydrogen bond : the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
    "",
-   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Val and Ile form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein."
+   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Ser and Asn form a hydrogen bond : the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
+   "A hydrophobic interaction is between two nonpolar side chains. Ser and Asn form a hydrogen bond : the H of a polar –OH is attracted to a lone pair on an O of another polar side chain."
   ],
   "from": {
    "game": "aminoacids",
    "list": "sample:interact",
-   "index": 29
+   "index": 19
   }
  },
  {
-  "id": "aminoacids-903813ab",
+  "id": "aminoacids-ac5d3304",
   "skill": "aminoacids.r-group-interactions",
   "courses": [
    "3B"
@@ -6807,27 +6477,27 @@
    "3B-11"
   ],
   "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 372 170\" width=\"372\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Thr side chain next to Ser side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M338 18 C358 50 318 70 338 92 S358 140 338 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M338 18 C358 50 318 70 338 92 S358 140 338 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M338 18 C358 50 318 70 338 92 S358 140 338 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"70.1\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"302.3\" y1=\"92\" x2=\"331\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"204\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH(CH₃)–<tspan fill=\"#c0392b\">O</tspan>–H</text><text x=\"238\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\"><tspan fill=\"#c0392b\">O</tspan>–CH₂</text><line x1=\"244\" y1=\"80\" x2=\"244\" y2=\"64\" stroke=\"#2d3f4b\" stroke-width=\"2\"></line><text x=\"244\" y=\"60\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">H</text><line x1=\"207\" y1=\"92\" x2=\"235\" y2=\"92\" stroke=\"#2e86c1\" stroke-width=\"2.6\" stroke-dasharray=\"2.5 4\"></line><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Thr</text><rect x=\"312\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"338\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Ser</text></svg></div>",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which pair of side chains could form a <b style=\"font-weight:900\">hydrogen bond</b> in a folded protein?</p>",
   "choices": [
-   "Salt bridge (ionic attraction)",
-   "Disulfide bond (–S–S–)",
-   "Hydrophobic interaction",
-   "Hydrogen bond"
+   "Phe and Ala",
+   "Gln and Ser",
+   "Val and Leu",
+   "Gly and Pro"
   ],
-  "answer": "Hydrogen bond",
-  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
-  "explain": "Thr and Ser form a <b style=\"font-weight:700\">hydrogen bond</b>: the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
+  "answer": "Gln and Ser",
+  "hint": "Both side chains need polar groups such as –OH or C=O / –NH₂.",
+  "explain": "Gln and Ser can form a <b style=\"font-weight:700\">hydrogen bond</b>: the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
   "origin": "original",
   "why": [
-   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Thr and Ser form a hydrogen bond : the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
-   "A disulfide bond forms only between two cysteine –SH groups. Thr and Ser form a hydrogen bond : the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
-   "A hydrophobic interaction is between two nonpolar side chains. Thr and Ser form a hydrogen bond : the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
-   ""
+   "Phe is nonpolar and Ala is nonpolar. This interaction needs two polar side chains (–OH, –NH or amide).",
+   "",
+   "Val is nonpolar and Leu is nonpolar. This interaction needs two polar side chains (–OH, –NH or amide).",
+   "Gly is nonpolar and Pro is nonpolar. This interaction needs two polar side chains (–OH, –NH or amide)."
   ],
   "from": {
    "game": "aminoacids",
    "list": "sample:interact",
-   "index": 30
+   "index": 20
   }
  },
  {
@@ -6842,9 +6512,9 @@
   "type": "mc",
   "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which side chain can form <b style=\"font-weight:900\">hydrogen bonds</b> with water and with other polar side chains?</p>",
   "choices": [
-   "valine (Val)",
-   "asparagine (Asn)",
    "methionine (Met)",
+   "alanine (Ala)",
+   "asparagine (Asn)",
    "phenylalanine (Phe)"
   ],
   "answer": "asparagine (Asn)",
@@ -6852,19 +6522,19 @@
   "explain": "Asn has –CH₂–C(=O)–NH₂ (an amide), a polar group that hydrogen bonds. The other choices are nonpolar.",
   "origin": "original",
   "why": [
-   "Valine (Val) is nonpolar. Hydrogen bonding with water needs a polar group.",
-   "",
    "Methionine (Met) is nonpolar. Hydrogen bonding with water needs a polar group.",
+   "Alanine (Ala) is nonpolar. Hydrogen bonding with water needs a polar group.",
+   "",
    "Phenylalanine (Phe) is nonpolar. Hydrogen bonding with water needs a polar group."
   ],
   "from": {
    "game": "aminoacids",
    "list": "sample:interact",
-   "index": 31
+   "index": 21
   }
  },
  {
-  "id": "aminoacids-76c06e22",
+  "id": "aminoacids-c9aab4dc",
   "skill": "aminoacids.r-group-interactions",
   "courses": [
    "3B"
@@ -6873,21 +6543,347 @@
    "3B-11"
   ],
   "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which pair of side chains could form a <b style=\"font-weight:900\">hydrogen bond</b> in a folded protein?</p>",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which side chain carries a <b style=\"font-weight:900\">positive</b> charge at pH 7.4 and could form a salt bridge?</p>",
   "choices": [
-   "Met and Ile",
-   "Gly and Pro",
-   "Phe and Ala",
-   "Thr and Tyr"
+   "tyrosine (Tyr)",
+   "lysine (Lys)",
+   "serine (Ser)",
+   "glutamic acid (Glu)"
   ],
-  "answer": "Thr and Tyr",
-  "hint": "Both side chains need polar groups such as –OH or C=O / –NH₂.",
-  "explain": "Thr and Tyr can form a <b style=\"font-weight:700\">hydrogen bond</b>: the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
+  "answer": "lysine (Lys)",
+  "hint": "Acidic side chains (Asp, Glu) are –COO⁻; basic side chains (Lys, Arg) are positive.",
+  "explain": "<b style=\"font-weight:700\">lysine</b> is basic (positive at pH 7.4). A salt bridge pairs a positive side chain with a negative one.",
   "origin": "original",
   "why": [
-   "Met is nonpolar and Ile is nonpolar. This interaction needs two polar side chains (–OH, –NH or amide).",
-   "Gly is nonpolar and Pro is nonpolar. This interaction needs two polar side chains (–OH, –NH or amide).",
-   "Phe is nonpolar and Ala is nonpolar. This interaction needs two polar side chains (–OH, –NH or amide).",
+   "Tyrosine (Tyr) is polar neutral. A salt bridge needs opposite charges.",
+   "",
+   "Serine (Ser) is polar neutral. A salt bridge needs opposite charges.",
+   "Glutamic acid (Glu) is acidic. A salt bridge needs opposite charges."
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 22
+  }
+ },
+ {
+  "id": "aminoacids-42b35ac5",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 395 170\" width=\"395\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Val side chain next to Leu side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><ellipse cx=\"177\" cy=\"92\" rx=\"153.48559999999998\" ry=\"40\" fill=\"#fff1d6\"></ellipse><text x=\"121\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"258\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"157\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"298\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"84\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M361 18 C381 50 341 70 361 92 S381 140 361 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M361 18 C381 50 341 70 361 92 S381 140 361 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M361 18 C381 50 341 70 361 92 S381 140 361 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"70.2\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"325.2\" y1=\"92\" x2=\"354\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"168\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH(CH₃)₂</text><text x=\"186\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">(CH₃)₂CH–CH₂</text><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Val</text><rect x=\"335\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"361\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Leu</text></svg></div>",
+  "choices": [
+   "Hydrophobic interaction",
+   "Salt bridge (ionic attraction)",
+   "Hydrogen bond",
+   "Disulfide bond (–S–S–)"
+  ],
+  "answer": "Hydrophobic interaction",
+  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
+  "explain": "Val and Leu form a <b style=\"font-weight:700\">hydrophobic interaction</b>: nonpolar side chains cluster together, away from water, in the interior of the protein.",
+  "origin": "original",
+  "why": [
+   "",
+   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Val and Leu form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
+   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Val and Leu form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
+   "A disulfide bond forms only between two cysteine –SH groups. Val and Leu form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein."
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 23
+  }
+ },
+ {
+  "id": "aminoacids-6f4a3a29",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">In a globular protein dissolved in water, where is the side chain of <b style=\"font-weight:900\">alanine (Ala)</b> most likely found?</p>",
+  "choices": [
+   "Buried inside the protein, away from water",
+   "On the outer surface, touching water"
+  ],
+  "answer": "Buried inside the protein, away from water",
+  "hint": "Nonpolar side chains avoid water (hydrophobic); polar and charged side chains attract water (hydrophilic).",
+  "explain": "Ala is nonpolar (hydrophobic), so it is most likely <b style=\"font-weight:700\">buried in the nonpolar interior</b>.",
+  "origin": "original",
+  "why": [
+   "",
+   "Nonpolar side chains avoid water and are buried inside. Only polar and charged ones face water."
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 24
+  }
+ },
+ {
+  "id": "aminoacids-430f05db",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 431 170\" width=\"431\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Lys side chain next to Glu side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M397 18 C417 50 377 70 397 92 S417 140 397 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M397 18 C417 50 377 70 397 92 S417 140 397 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M397 18 C417 50 377 70 397 92 S417 140 397 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"69.8\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"360.5\" y1=\"92\" x2=\"390\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"196\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">(CH₂)₄–<tspan fill=\"#2e6fb5\">N</tspan>H₃<tspan font-size=\"88%\" font-weight=\"900\" dy=\"-0.42em\" fill=\"#2e6fb5\">+</tspan><tspan dy=\"0.37em\">​</tspan></text><text x=\"230\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\"><tspan font-size=\"88%\" font-weight=\"900\" dy=\"-0.42em\" fill=\"#c0392b\">−</tspan><tspan dy=\"0.37em\">​</tspan><tspan fill=\"#c0392b\">OO</tspan>C–(CH₂)₂</text><line x1=\"198\" y1=\"92\" x2=\"228\" y2=\"92\" stroke=\"#8a6db8\" stroke-width=\"2.6\" stroke-dasharray=\"1 5\" stroke-linecap=\"round\"></line><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Lys</text><rect x=\"371\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"397\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Glu</text></svg></div>",
+  "choices": [
+   "Hydrophobic interaction",
+   "Disulfide bond (–S–S–)",
+   "Hydrogen bond",
+   "Salt bridge (ionic attraction)"
+  ],
+  "answer": "Salt bridge (ionic attraction)",
+  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
+  "explain": "Lys and Glu form a <b style=\"font-weight:700\">salt bridge</b>: the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
+  "origin": "original",
+  "why": [
+   "A hydrophobic interaction is between two nonpolar side chains. Lys and Glu form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
+   "A disulfide bond forms only between two cysteine –SH groups. Lys and Glu form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
+   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Lys and Glu form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
+   ""
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 25
+  }
+ },
+ {
+  "id": "aminoacids-f82651ad",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Part of a membrane protein is an α-helix that crosses the nonpolar (lipid) interior of the cell membrane. Which side chain is most likely to face the lipids?</p>",
+  "choices": [
+   "alanine (Ala)",
+   "glutamine (Gln)",
+   "aspartic acid (Asp)",
+   "lysine (Lys)"
+  ],
+  "answer": "alanine (Ala)",
+  "hint": "Like dissolves like: which side chain is nonpolar?",
+  "explain": "<b style=\"font-weight:700\">Ala</b> is nonpolar, so it is stable next to the nonpolar fatty-acid tails. Charged and polar side chains are found where the protein meets water.",
+  "origin": "original",
+  "why": [
+   "",
+   "Glutamine (Gln) is polar neutral. Only nonpolar side chains face the lipids.",
+   "Aspartic acid (Asp) is acidic. Only nonpolar side chains face the lipids.",
+   "Lysine (Lys) is basic. Only nonpolar side chains face the lipids."
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 26
+  }
+ },
+ {
+  "id": "aminoacids-c14954b9",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 360 170\" width=\"360\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Ala side chain next to Phe side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><ellipse cx=\"121\" cy=\"92\" rx=\"101.95759999999999\" ry=\"40\" fill=\"#fff1d6\"></ellipse><text x=\"99\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"173\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"101\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"199\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"84\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M326 18 C346 50 306 70 326 92 S346 140 326 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M326 18 C346 50 306 70 326 92 S346 140 326 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M326 18 C346 50 306 70 326 92 S346 140 326 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"69.5\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"221.5\" y1=\"92\" x2=\"319\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"112\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH₃</text><text x=\"130\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">C₆H₅–CH₂</text><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Ala</text><rect x=\"300\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"326\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Phe</text></svg></div>",
+  "choices": [
+   "Salt bridge (ionic attraction)",
+   "Hydrophobic interaction",
+   "Disulfide bond (–S–S–)",
+   "Hydrogen bond"
+  ],
+  "answer": "Hydrophobic interaction",
+  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
+  "explain": "Ala and Phe form a <b style=\"font-weight:700\">hydrophobic interaction</b>: nonpolar side chains cluster together, away from water, in the interior of the protein.",
+  "origin": "original",
+  "why": [
+   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Ala and Phe form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
+   "",
+   "A disulfide bond forms only between two cysteine –SH groups. Ala and Phe form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
+   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Ala and Phe form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein."
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 27
+  }
+ },
+ {
+  "id": "aminoacids-c556f5a5",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which pair of side chains could form a <b style=\"font-weight:900\">hydrophobic interaction</b> in a folded protein?</p>",
+  "choices": [
+   "Lys and Glu",
+   "Asp and Arg",
+   "Ala and Phe",
+   "Cys and Asn"
+  ],
+  "answer": "Ala and Phe",
+  "hint": "Both side chains should be nonpolar (only C and H, or –S–CH₃).",
+  "explain": "Ala and Phe can form a <b style=\"font-weight:700\">hydrophobic interaction</b>: nonpolar side chains cluster together, away from water, in the interior of the protein.",
+  "origin": "original",
+  "why": [
+   "Lys is basic and Glu is acidic. This interaction needs two nonpolar side chains.",
+   "Asp is acidic and Arg is basic. This interaction needs two nonpolar side chains.",
+   "",
+   "Cys is polar neutral and Asn is polar neutral. This interaction needs two nonpolar side chains."
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 28
+  }
+ },
+ {
+  "id": "aminoacids-e0f35761",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Denaturing agent: <b style=\"font-weight:900\">Whipping or shaking (agitation), as in beating egg whites</b>. Which interactions does it mainly disrupt?</p>",
+  "choices": [
+   "Disulfide bonds and salt bridges",
+   "Hydrogen bonds and salt bridges",
+   "Hydrogen bonds only",
+   "Hydrogen bonds and hydrophobic interactions"
+  ],
+  "answer": "Hydrogen bonds and hydrophobic interactions",
+  "hint": "Heat and shaking break the weak attractions; pH changes alter charges; heavy metals grab –SH and –COO⁻ groups; reducing agents break –S–S–.",
+  "explain": "Whipping or shaking (agitation), as in beating egg whites mainly disrupts <b style=\"font-weight:700\">hydrogen bonds and hydrophobic interactions</b>. Peptide bonds are not broken, so the primary structure stays the same.",
+  "origin": "original",
+  "why": [
+   "Whipping or shaking (agitation), as in beating egg whites mainly disrupts hydrogen bonds and hydrophobic interactions . Peptide bonds are not broken, so the primary structure stays the same.",
+   "Whipping or shaking (agitation), as in beating egg whites mainly disrupts hydrogen bonds and hydrophobic interactions . Peptide bonds are not broken, so the primary structure stays the same.",
+   "Whipping or shaking (agitation), as in beating egg whites mainly disrupts hydrogen bonds and hydrophobic interactions . Peptide bonds are not broken, so the primary structure stays the same.",
+   ""
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 29
+  }
+ },
+ {
+  "id": "aminoacids-4f848a0c",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 364 170\" width=\"364\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Ile side chain next to Ala side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><ellipse cx=\"242\" cy=\"92\" rx=\"137.756\" ry=\"40\" fill=\"#fff1d6\"></ellipse><text x=\"147\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"264\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"222\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"276\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"84\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M330 18 C350 50 310 70 330 92 S350 140 330 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M330 18 C350 50 310 70 330 92 S350 140 330 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M330 18 C350 50 310 70 330 92 S350 140 330 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"69.9\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"293.5\" y1=\"92\" x2=\"323\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"233\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH(CH₃)–CH₂CH₃</text><text x=\"251\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">H₃C</text><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Ile</text><rect x=\"304\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"330\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Ala</text></svg></div>",
+  "choices": [
+   "Hydrophobic interaction",
+   "Hydrogen bond",
+   "Salt bridge (ionic attraction)",
+   "Disulfide bond (–S–S–)"
+  ],
+  "answer": "Hydrophobic interaction",
+  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
+  "explain": "Ile and Ala form a <b style=\"font-weight:700\">hydrophobic interaction</b>: nonpolar side chains cluster together, away from water, in the interior of the protein.",
+  "origin": "original",
+  "why": [
+   "",
+   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Ile and Ala form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
+   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Ile and Ala form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
+   "A disulfide bond forms only between two cysteine –SH groups. Ile and Ala form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein."
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 30
+  }
+ },
+ {
+  "id": "aminoacids-e227b991",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 420 170\" width=\"420\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Thr side chain next to Thr side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M386 18 C406 50 366 70 386 92 S406 140 386 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M386 18 C406 50 366 70 386 92 S406 140 386 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M386 18 C406 50 366 70 386 92 S406 140 386 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"70.1\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"350.1\" y1=\"92\" x2=\"379\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"204\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH(CH₃)–<tspan fill=\"#c0392b\">O</tspan>–H</text><text x=\"238\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\"><tspan fill=\"#c0392b\">O</tspan>–CH(CH₃)</text><line x1=\"244\" y1=\"80\" x2=\"244\" y2=\"64\" stroke=\"#2d3f4b\" stroke-width=\"2\"></line><text x=\"244\" y=\"60\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">H</text><line x1=\"207\" y1=\"92\" x2=\"235\" y2=\"92\" stroke=\"#2e86c1\" stroke-width=\"2.6\" stroke-dasharray=\"2.5 4\"></line><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Thr</text><rect x=\"360\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"386\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Thr</text></svg></div>",
+  "choices": [
+   "Salt bridge (ionic attraction)",
+   "Hydrophobic interaction",
+   "Hydrogen bond",
+   "Disulfide bond (–S–S–)"
+  ],
+  "answer": "Hydrogen bond",
+  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
+  "explain": "Thr and Thr form a <b style=\"font-weight:700\">hydrogen bond</b>: the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
+  "origin": "original",
+  "why": [
+   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Thr and Thr form a hydrogen bond : the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
+   "A hydrophobic interaction is between two nonpolar side chains. Thr and Thr form a hydrogen bond : the H of a polar –OH is attracted to a lone pair on an O of another polar side chain.",
+   "",
+   "A disulfide bond forms only between two cysteine –SH groups. Thr and Thr form a hydrogen bond : the H of a polar –OH is attracted to a lone pair on an O of another polar side chain."
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 31
+  }
+ },
+ {
+  "id": "aminoacids-4d8514d3",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Part of a membrane protein is an α-helix that crosses the nonpolar (lipid) interior of the cell membrane. Which side chain is most likely to face the lipids?</p>",
+  "choices": [
+   "asparagine (Asn)",
+   "glutamine (Gln)",
+   "arginine (Arg)",
+   "methionine (Met)"
+  ],
+  "answer": "methionine (Met)",
+  "hint": "Like dissolves like: which side chain is nonpolar?",
+  "explain": "<b style=\"font-weight:700\">Met</b> is nonpolar, so it is stable next to the nonpolar fatty-acid tails. Charged and polar side chains are found where the protein meets water.",
+  "origin": "original",
+  "why": [
+   "Asparagine (Asn) is polar neutral. Only nonpolar side chains face the lipids.",
+   "Glutamine (Gln) is polar neutral. Only nonpolar side chains face the lipids.",
+   "Arginine (Arg) is basic. Only nonpolar side chains face the lipids.",
    ""
   ],
   "from": {
@@ -6897,7 +6893,40 @@
   }
  },
  {
-  "id": "aminoacids-9c38a5b7",
+  "id": "aminoacids-7c1abeed",
+  "skill": "aminoacids.r-group-interactions",
+  "courses": [
+   "3B"
+  ],
+  "chapters": [
+   "3B-11"
+  ],
+  "type": "mc",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 393 170\" width=\"393\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Met side chain next to Val side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><ellipse cx=\"216\" cy=\"92\" rx=\"152.4912\" ry=\"40\" fill=\"#fff1d6\"></ellipse><text x=\"137\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"272\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"196\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"300\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"84\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M359 18 C379 50 339 70 359 92 S379 140 359 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M359 18 C379 50 339 70 359 92 S379 140 359 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M359 18 C379 50 339 70 359 92 S379 140 359 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"69.8\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"322.8\" y1=\"92\" x2=\"352\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"207\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH₂CH₂–<tspan fill=\"#a8780a\">S</tspan>–CH₃</text><text x=\"225\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">(CH₃)₂CH</text><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Met</text><rect x=\"333\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"359\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Val</text></svg></div>",
+  "choices": [
+   "Hydrogen bond",
+   "Disulfide bond (–S–S–)",
+   "Salt bridge (ionic attraction)",
+   "Hydrophobic interaction"
+  ],
+  "answer": "Hydrophobic interaction",
+  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
+  "explain": "Met and Val form a <b style=\"font-weight:700\">hydrophobic interaction</b>: nonpolar side chains cluster together, away from water, in the interior of the protein.",
+  "origin": "original",
+  "why": [
+   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Met and Val form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
+   "A disulfide bond forms only between two cysteine –SH groups. Met and Val form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
+   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Met and Val form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
+   ""
+  ],
+  "from": {
+   "game": "aminoacids",
+   "list": "sample:interact",
+   "index": 33
+  }
+ },
+ {
+  "id": "aminoacids-f84f2a75",
   "skill": "aminoacids.r-group-interactions",
   "courses": [
    "3B"
@@ -6908,53 +6937,20 @@
   "type": "mc",
   "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which side chain can form <b style=\"font-weight:900\">hydrogen bonds</b> with water and with other polar side chains?</p>",
   "choices": [
-   "tyrosine (Tyr)",
-   "alanine (Ala)",
+   "glutamine (Gln)",
    "phenylalanine (Phe)",
-   "leucine (Leu)"
+   "leucine (Leu)",
+   "valine (Val)"
   ],
-  "answer": "tyrosine (Tyr)",
+  "answer": "glutamine (Gln)",
   "hint": "Hydrogen bonding needs an H on O or N, or a lone pair on O or N. Nonpolar side chains have only C–H bonds.",
-  "explain": "Tyr has –CH₂– attached to a ring with an –OH (a phenol), a polar group that hydrogen bonds. The other choices are nonpolar.",
+  "explain": "Gln has –CH₂–CH₂–C(=O)–NH₂ (an amide, one CH₂ longer than Asn), a polar group that hydrogen bonds. The other choices are nonpolar.",
   "origin": "original",
   "why": [
    "",
-   "Alanine (Ala) is nonpolar. Hydrogen bonding with water needs a polar group.",
    "Phenylalanine (Phe) is nonpolar. Hydrogen bonding with water needs a polar group.",
-   "Leucine (Leu) is nonpolar. Hydrogen bonding with water needs a polar group."
-  ],
-  "from": {
-   "game": "aminoacids",
-   "list": "sample:interact",
-   "index": 33
-  }
- },
- {
-  "id": "aminoacids-05cac448",
-  "skill": "aminoacids.r-group-interactions",
-  "courses": [
-   "3B"
-  ],
-  "chapters": [
-   "3B-11"
-  ],
-  "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 360 170\" width=\"360\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Met side chain next to Ala side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><ellipse cx=\"216\" cy=\"92\" rx=\"124.8288\" ry=\"40\" fill=\"#fff1d6\"></ellipse><text x=\"137\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"238\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"196\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"250\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><text x=\"84\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#7aa7c7\">H₂<tspan fill=\"#c0392b\">O</tspan></text><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M326 18 C346 50 306 70 326 92 S346 140 326 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M326 18 C346 50 306 70 326 92 S346 140 326 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M326 18 C346 50 306 70 326 92 S346 140 326 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"69.8\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"267.5\" y1=\"92\" x2=\"319\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"207\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH₂CH₂–<tspan fill=\"#a8780a\">S</tspan>–CH₃</text><text x=\"225\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">H₃C</text><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Met</text><rect x=\"300\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"326\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Ala</text></svg></div>",
-  "choices": [
-   "Hydrophobic interaction",
-   "Disulfide bond (–S–S–)",
-   "Salt bridge (ionic attraction)",
-   "Hydrogen bond"
-  ],
-  "answer": "Hydrophobic interaction",
-  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
-  "explain": "Met and Ala form a <b style=\"font-weight:700\">hydrophobic interaction</b>: nonpolar side chains cluster together, away from water, in the interior of the protein.",
-  "origin": "original",
-  "why": [
-   "",
-   "A disulfide bond forms only between two cysteine –SH groups. Met and Ala form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
-   "A salt bridge is between a + side chain (Lys, Arg, His) and a − side chain (Asp, Glu). Met and Ala form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein.",
-   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Met and Ala form a hydrophobic interaction : nonpolar side chains cluster together, away from water, in the interior of the protein."
+   "Leucine (Leu) is nonpolar. Hydrogen bonding with water needs a polar group.",
+   "Valine (Val) is nonpolar. Hydrogen bonding with water needs a polar group."
   ],
   "from": {
    "game": "aminoacids",
@@ -6963,7 +6959,7 @@
   }
  },
  {
-  "id": "aminoacids-d0e08b31",
+  "id": "aminoacids-bb92dd8d",
   "skill": "aminoacids.r-group-interactions",
   "courses": [
    "3B"
@@ -6972,18 +6968,22 @@
    "3B-11"
   ],
   "type": "mc",
-  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">In a globular protein dissolved in water, where is the side chain of <b style=\"font-weight:900\">glutamic acid (Glu)</b> most likely found?</p>",
+  "prompt": "<p style=\"font-size:21px;font-weight:800;line-height:28.35px;margin:12px 0px 8px 0px\">Which interaction holds these two side chains together in the folded protein?</p><div style=\"display:flex;background-color:rgb(255, 255, 255);border-top:2px dashed rgb(226, 220, 205);border-right:2px dashed rgb(226, 220, 205);border-bottom:2px dashed rgb(226, 220, 205);border-left:2px dashed rgb(226, 220, 205);border-radius:16px;padding:8px;margin:8px 0px 12px 0px;justify-content:center;align-items:center;overflow-x:auto\"><svg viewBox=\"0 0 510 170\" width=\"510\" height=\"170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter,Helvetica,Arial,sans-serif\" role=\"img\" aria-label=\"Asp side chain next to Arg side chain\" style=\"font-family:Inter, Helvetica, Arial, sans-serif;display:block;max-width:100%;height:auto\"><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#b9a3e6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M34 18 C54 50 14 70 34 92 S54 140 34 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M476 18 C496 50 456 70 476 92 S496 140 476 160\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><path d=\"M476 18 C496 50 456 70 476 92 S496 140 476 160\" fill=\"none\" stroke=\"#8fd8c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M476 18 C496 50 456 70 476 92 S496 140 476 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".55\" style=\"opacity:0.55\"></path><line x1=\"41\" y1=\"92\" x2=\"70.0\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><line x1=\"440.2\" y1=\"92\" x2=\"469\" y2=\"92\" stroke=\"#2d3f4b\" stroke-width=\"2.3\"></line><text x=\"169\" y=\"98\" text-anchor=\"end\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\">CH₂–C<tspan fill=\"#c0392b\">OO</tspan><tspan font-size=\"88%\" font-weight=\"900\" dy=\"-0.42em\" fill=\"#c0392b\">−</tspan><tspan dy=\"0.37em\">​</tspan></text><text x=\"203\" y=\"98\" text-anchor=\"start\" font-size=\"16\" font-weight=\"800\" fill=\"#2d3f4b\"><tspan font-size=\"88%\" font-weight=\"900\" dy=\"-0.42em\" fill=\"#2e6fb5\">+</tspan><tspan dy=\"0.37em\">​</tspan>H₂<tspan fill=\"#2e6fb5\">N</tspan>═C(<tspan fill=\"#2e6fb5\">N</tspan>H₂)–<tspan fill=\"#2e6fb5\">N</tspan>H–(CH₂)₃</text><line x1=\"171\" y1=\"92\" x2=\"201\" y2=\"92\" stroke=\"#8a6db8\" stroke-width=\"2.6\" stroke-dasharray=\"1 5\" stroke-linecap=\"round\"></line><rect x=\"8\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#b9a3e6\"></rect><text x=\"34\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Asp</text><rect x=\"450\" y=\"136\" width=\"52\" height=\"24\" rx=\"12\" fill=\"#fff\" stroke=\"#8fd8c8\"></rect><text x=\"476\" y=\"153\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2d3f4b\">Arg</text></svg></div>",
   "choices": [
-   "Buried inside the protein, away from water",
-   "On the outer surface, touching water"
+   "Hydrophobic interaction",
+   "Hydrogen bond",
+   "Salt bridge (ionic attraction)",
+   "Disulfide bond (–S–S–)"
   ],
-  "answer": "On the outer surface, touching water",
-  "hint": "Nonpolar side chains avoid water (hydrophobic); polar and charged side chains attract water (hydrophilic).",
-  "explain": "Glu is acidic (negative at pH 7.4), so it is most likely <b style=\"font-weight:700\">on the surface, where it can interact with water</b>.",
+  "answer": "Salt bridge (ionic attraction)",
+  "hint": "Charges on both ends (+ and −)? Two S atoms bonded? –OH near an O? Only C and H on both sides?",
+  "explain": "Asp and Arg form a <b style=\"font-weight:700\">salt bridge</b>: the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
   "origin": "original",
   "why": [
-   "Polar and charged side chains stay on the surface, touching water. Only nonpolar ones are buried.",
-   ""
+   "A hydrophobic interaction is between two nonpolar side chains. Asp and Arg form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
+   "A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges. Asp and Arg form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain.",
+   "",
+   "A disulfide bond forms only between two cysteine –SH groups. Asp and Arg form a salt bridge : the positive –NH₃⁺ (or guanidinium) of a basic side chain attracts the negative –COO⁻ of an acidic side chain."
   ],
   "from": {
    "game": "aminoacids",

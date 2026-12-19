@@ -57,9 +57,11 @@ function sugarWhy(it, SUG) {
     if (/ferments glucose/.test(p)) return one(c => /Lactic/.test(c) ? 'Lactic acid is what muscle (and some bacteria) make without O2. Yeast make ethanol.' : /Sorbitol/.test(c) ? 'Sorbitol comes from reducing glucose, not from fermentation.' : /Gluconic/.test(c) ? 'Gluconic acid comes from oxidizing glucose’s –CHO, not from fermentation.' : '');
     if (/What are the products\?/.test(p)) { const d = Object.entries(DISACC); return one(c => { const hit = d.filter(([n, v]) => v[0] === c).map(([n]) => n); return hit.length ? `${c} is what ${hit.join(' or ')} gives. ${ex}` : `No common disaccharide is made of ${c}. ${ex}`; }); }
     if (/disaccharide forms when/.test(p)) return one(c => DISACC[c] ? `${c} is ${DISACC[c][0]}.` : c === 'cellulose' ? 'Cellulose is a polysaccharide of many glucose units, not a disaccharide.' : '');
-    const root = (ans.match(/^(\w+?)(itol|onic|aric|uronic|\b)/) || [])[1];
-    return one(c => { const sf = SUFFIX.find(([re]) => re.test(c)); if (!sf) return; const wr = (c.match(/^(\w+?)(itol|onic|aric|uronic)/) || [])[1];
-      return wr && root && wr !== root && !/sorbitol/.test(c) ? `${c} comes from a different sugar. Keep the same sugar name and change only the ending. ${sf[1]}` : sf[1]; });
+    // sorbitol is glucitol: its sugar root is gluc (so gluconic/glucuronic/glucaric acid are not 'a different sugar')
+    const sugarRoot = r => r === 'sorb' ? 'gluc' : r;
+    const root = sugarRoot((ans.match(/^(\w+?)(itol|onic|aric|uronic|\b)/) || [])[1]);
+    return one(c => { const sf = SUFFIX.find(([re]) => re.test(c)); if (!sf) return; const wr = sugarRoot((c.match(/^(\w+?)(itol|onic|aric|uronic)/) || [])[1]);
+      return wr && root && wr !== root ? `${c} comes from a different sugar. Keep the same sugar name and change only the ending. ${sf[1]}` : sf[1]; });
   }
   if (sk === 'disaccharides') {
     if (/^Atom /.test(ch[0])) return;
