@@ -46,9 +46,9 @@ module.exports = async (page, ctx) => {
             '<p>' + disp(g) + ' = ? ' + (c.unit ? esc(c.unit) : '(no unit)') + '</p>';
           if (seenP.has(prompt)) continue;
           // the game's own grader on its displayed answer text and on the value we store
-          const stored = c.list ? Math.round(c.A) : +c.A.toPrecision(6);
-          const r1 = readNum(c.ansTxt), ok1 = !!r1 && plugVerdict(c, r1).ok;
-          const ok2 = plugVerdict(c, { v: stored, sf: 6 }).ok;
+          const r1 = readNum(c.ansTxt), ruled = !c.list && !c.sfExp && (c.sumSf || c.dpExp != null) && !!r1;   // add/subtract rule: store the rounded answer
+          const stored = c.list ? Math.round(c.A) : ruled ? +r1.v.toPrecision(12) : +c.A.toPrecision(6), ok1 = !!r1 && plugVerdict(c, r1).ok;
+          const ok2 = plugVerdict(c, ruled ? r1 : { v: stored, sf: 6 }).ok;
           // independent check: put every value (target = answer) back into the ORIGINAL equation
           const V = { ...c.W, [g]: c.A };
           const lhs = evalE(a0, V), rhs = evalE(b0, V);
@@ -58,12 +58,13 @@ module.exports = async (page, ctx) => {
           let tol = rel;
           if (c.list) tol = Math.max(.06, .1 / Math.abs(c.A));
           else if (c.dpExp != null && c.A !== 0) tol = Math.max(rel, 1.01 * Math.pow(10, -c.dpExp) / Math.abs(c.A));
+          if (ruled && stored) tol = Math.max(tol, Math.abs(c.A / stored - 1) + 0.003);   // the unrounded value counts too, as in the game
           seenP.add(prompt); made++;
           out.push({
             id: q.id, ch: q.ch, g, prompt, answer: stored, unit: c.unit, tol: +tol.toPrecision(3), sf: c.sfExp && !c.list ? c.sfExp : null,
             hint: 'Get ' + disp(g) + ' alone first: undo what is attached to it, in reverse order. Then substitute.' + (c.anyAlt ? ' One given is in a different unit than the equation needs.' : ''),
             explain: '<p>Rearranged: <b>' + disp(g) + ' = ' + fE(c.expr) + '</b></p>' + (c.convs.length ? '<p>Convert first: ' + c.convs.join('; ') + '</p>' : '') +
-              '<p>TI-36X Pro keystrokes:</p>' + c.keys + '<p>' + disp(g) + ' = <b>' + c.ansTxt + (c.unit ? ' ' + esc(c.unit) : '') + '</b>' + (c.sfExp && !c.list ? ' (' + c.sfExp + ' sig figs)' : '') + '</p>',
+              '<p>TI-36X Pro keystrokes:</p>' + c.keys + '<p>' + disp(g) + ' = <b>' + c.ansTxt + (c.unit ? ' ' + esc(c.unit) : '') + '</b>' + (c.sfExp && !c.list ? ' (' + c.sfExp + ' sig figs)' : '') + '</p>' + (c.sumSf ? '<p>Sig figs: × and ÷ keep the fewest sig figs, + and − keep the fewest decimal places. Round once, at the end.</p>' : ''),
             ok1, ok2, ok3, ansTxt: c.ansTxt, A: c.A,
           });
         }

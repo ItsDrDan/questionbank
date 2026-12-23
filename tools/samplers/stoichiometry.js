@@ -86,7 +86,7 @@ module.exports = async (page, ctx) => {
         if (src.solutionExtra) explain += '<div>' + src.solutionExtra + '</div>';
         if (q.kind === 'identity') explain += '<div>Answer: <b>' + fhtml(q.answer) + '</b></div>';
         else if (!q.challenge) explain += '<div>' + finalText(q) + '</div>';
-        else explain += '<div>Round to 3 significant figures: <b>' + escape(fmt(stage.answer, 3)) + ' ' + unitHTML(stage.unit) + '</b></div>';
+        else explain += '<div>' + (stage.sfWhy || 'Round to ' + stage.sf + ' significant figures.') + ' Answer: <b>' + escape(fmt(stage.answer, stage.sf)) + ' ' + unitHTML(stage.unit) + '</b></div>';
         const hint = (src.hints || []).join(' ');
         let item;
         if (q.kind === 'choice') {
@@ -99,8 +99,10 @@ module.exports = async (page, ctx) => {
         } else if (q.kind === 'integer') {
           item = { type: 'number', answer: q.answer, unit: q.unit, tolerance: 0, check: { raw: String(q.answer) } };
         } else {
-          const sf = src.sf, a = src.answer;
-          item = { type: 'number', answer: Number(a.toPrecision(sf)), unit: src.unit, tolerance: 0.005, sigfigs: sf, check: { raw: fmt(a, sf) } };
+          const sf = src.sf, a = src.answer, shown = Number(a.toPrecision(sf));
+          item = { type: 'number', answer: shown, unit: src.unit,
+            // a 2-sig-fig answer (subtraction rule) can sit far from the unrounded value: keep that value a 'fix your sig figs', not a wrong answer
+            tolerance: Number(Math.max(0.005, sf < 3 ? Math.abs(a / shown - 1) + 0.003 : 0).toPrecision(2)), sigfigs: sf, check: { raw: fmt(a, sf) } };
         }
         return { prompt, hint, explain, ...item };
       }

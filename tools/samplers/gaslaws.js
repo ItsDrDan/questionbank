@@ -67,7 +67,7 @@ module.exports = async (page, ctx) => {
             mode: q.mode, kind: q.kind, prompt: q.prompt, visual, eqn: q.equationHTML || '',
             answer: q.kind === 'choice' ? (q.options.find(o => o.key === q.answer) || {}).html : q.answer,
             choices: q.kind === 'choice' ? q.options.map(o => o.html) : null,
-            unit: q.unit, sf: q.sf, tol: q.tol, hints: q.hints || [], explain: sol, ok, given,
+            unit: q.unit, sf: q.sf, tol: q.tol, shown: q.kind === 'abs' ? parseFloat(String(q.shown).replace(/−/g, '-')) : null, hints: q.hints || [], explain: sol, ok, given,
           });
         }
         return out;
@@ -84,7 +84,9 @@ module.exports = async (page, ctx) => {
           item.answer = Number(Number(r.answer).toPrecision(6));
           if (r.unit && !/^\(no unit\)$/.test(r.unit)) item.unit = r.unit;
           if (r.kind === 'abs') {
-            const rel = r.tol / Math.abs(r.answer);
+            if (!isFinite(r.shown) || Math.abs(r.shown - r.answer) > r.tol) throw new Error(`${m.key}/${course}: shown answer ${r.shown} is not close to ${r.answer}`);
+            item.answer = r.shown;   // rounded by the add/subtract rule (298, not 298.15); the game takes both
+            const rel = r.tol / Math.abs(item.answer);
             if (!(rel <= 0.05)) continue; // absolute-tolerance answer near zero (e.g. °C) can't map to a relative tolerance
             item.tolerance = Number(rel.toPrecision(2));
           } else { item.tolerance = 0.01; if (r.sf) item.sigfigs = r.sf; }

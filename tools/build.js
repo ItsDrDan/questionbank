@@ -114,12 +114,17 @@ function mcFromArray(a, hasTitle) {
   {
     const g = 'quantumchemistry', d = await pull(page, g, ['bank']);
     const chapters = { '3A': '3A-3', '1A': '1A-6' };
+    const ruledSf = await page.evaluate(() => bank.map(q => /subtraction keeps the fewest decimal places/.test(q.why || '') ? SF.get(q) || 0 : 0));   // sig figs left by a subtraction
     const keep = d.bank.map((q, i) => [q, i]).filter(([q]) => !q.src || q.src === 'unit6' || q.src === '3A'); // publisher (tro) and ACS-style items stay out
     add('quantum', keep.map(([q, i]) => {
       const courses = q.c3a ? ['3A', '1A'] : ['1A'];
       const t = q.type === 'number' ? 'number' : q.type === 'choice' ? 'mc' : 'quantum-' + q.type;
       const f = { skill: 'quantum.' + q.mode, courses, chapters: courses.map(c => chapters[c]), origin: 'original', type: t, prompt: q.q, hint: q.hint, explain: q.why };
-      if (t === 'number') Object.assign(f, { answer: q.value, unit: q.unit || undefined });
+      if (t === 'number') {
+        Object.assign(f, { answer: q.value, unit: q.unit || undefined });
+        const n = ruledSf[i];   // store the answer the rule gives; the unrounded value is still accepted, as in the game
+        if (n) { f.answer = Number(q.value.toPrecision(n)); f.tolerance = Number(Math.max(0.01, Math.abs(q.value / f.answer - 1) + 0.003).toPrecision(2)); }
+      }
       else if (t === 'mc') Object.assign(f, { answer: q.answer, choices: q.choices });
       else f.data = q;
       // constants or the ionization-energy table the question refers to; its own field, so ids and prompts stay the same

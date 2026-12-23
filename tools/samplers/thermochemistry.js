@@ -91,14 +91,17 @@ module.exports = async (page, ctx) => {
           // number items: the story states the target; keep the step text only when it is itself the question
           const lead = (f.options || /\?\s*$/.test(sp)) && !p.hessGame ? '<p>' + notationHTML(esc(sp)) + '</p>' : '';
           const ask = lead + (f.options ? '<p><b>' + notationHTML(esc(f.label)) + ':</b></p>'
-            : '<p><b>Enter:</b> ' + notationHTML(esc(f.label)) + (u ? ' (' + esc(u) + ')' : '') + '</p>' + (p.title === 'Heat exchange: two objects' ? '<p>Report 3 significant figures (as a rounding exercise).</p>' : ''));
+            : '<p><b>Enter:</b> ' + notationHTML(esc(f.label)) + (u ? ' (' + esc(u) + ')' : '') + '</p>' + (p.title === 'Heat exchange: two objects' ? '<p>When you add or subtract, keep the fewest decimal places. Then count the sig figs that are left.</p>' : ''));
           const prompt = base + ask;
-          let answer = f.options ? f.answer : Number(Number(f.answer).toPrecision(6));
+          // f.sf: sig figs left by the add/subtract rule. Store that answer; the game also takes the unrounded value
+          const ruled = !f.options && f.sf ? { ...f, sigFigs: f.sf } : null;
+          let answer = f.options ? f.answer : ruled ? answerNumber(ruled) : Number(Number(f.answer).toPrecision(6));
           const ok = f.options ? (f.options.includes(f.answer) && isCorrect(f, f.answer)) : isCorrect(f, String(answer));
           const k = prompt + '|' + answer;
           if (keys.has(k)) continue; keys.add(k);
-          out.push({ title: p.title, prompt, mc: !!f.options, choices: f.options ? f.options.slice() : null, answer, unit: u, ok,
-            hint: [step.hint || '', hints].filter(Boolean).join(' '), explain: solHTML, source: p.source || '' });
+          out.push({ title: p.title, prompt, mc: !!f.options, choices: f.options ? f.options.slice() : null, answer, unit: u, ok, answerText: ruled ? answerText(ruled) : undefined,
+            tol: ruled && answer ? Math.abs(f.answer / answer - 1) + 0.003 : 0,
+            hint: [step.hint || '', hints].filter(Boolean).join(' '), explain: solHTML + (ruled ? '<p>' + (f.note ? f.note.replace(/(^|\s)-(?=\d)/g, '$1−') + '<br>' : '') + 'Final answer: <b>' + answerText(ruled) + (u ? ' ' + esc(u) : '') + '</b></p>' : ''), source: p.source || '' });
         }
       }
       return { out: out.slice(0, want), stats };
@@ -109,7 +112,7 @@ module.exports = async (page, ctx) => {
       if (m.key === 'hess' && !/OpenStax/.test(r.source)) throw new Error('hess item not from OPENSTAX_HESS: ' + r.title);
       const item = { skill: `${GAME}.${m.slug}`, courses: m.courses, chapters: m.chapters, type: r.mc ? 'mc' : 'number', prompt: clean(r.prompt) };
       if (r.mc) { item.choices = r.choices.map(clean); item.answer = clean(r.answer); }
-      else { item.answer = r.answer; if (r.unit) item.unit = r.unit; item.tolerance = 0.005; } // game accepts ±0.5% when sig figs are not graded
+      else { item.answer = r.answer; if (r.answerText) item.answerText = r.answerText; if (r.unit) item.unit = r.unit; item.tolerance = Number(Math.max(0.005, r.tol).toPrecision(2)); } // game accepts ±0.5% when sig figs are not graded
       if (r.hint) item.hint = clean(r.hint);
       item.explain = clean(r.explain);
       if (item.type === 'mc') { const w = thermoWhy(item); if (w && w.some(Boolean)) item.why = w; }

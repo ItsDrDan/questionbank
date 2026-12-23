@@ -101,7 +101,7 @@ module.exports = async (page, ctx) => {
           if (!twoEq && /\d|\?/.test(strip(s.prompt))) html += '<p>' + s.prompt + '</p>';
           const unit = f.options || !f.unit || new RegExp('(^|[^a-z0-9])' + String(f.unit).toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z0-9])').test(f.label.toLowerCase()) ? '' : f.unit; // e.g. "Bond order (bond order)"
           html += '<p><b>Find:</b> ' + inlineChem(f.label) + (unit ? ' (' + inlineChem(unit) + ')' : '') + '</p>';
-          if (!f.options && !f.exact) html += '<p>' + roundRule([f]) + '.</p>'; // the game prints this rule under the box
+          if (!f.options && !f.exact) html += '<p>' + (f.add ? SUM_RULE : roundRule([f])) + '.</p>'; // the game prints this rule under the box
           let answer, value, choices = null, answerText, why;
           if (f.options) { choices = f.options.map(o => optText(f, o)); answer = optText(f, f.answer); value = f.answer;
             if (f.why) { why = f.options.map(o => o === f.answer ? '' : f.why[o] || ''); if (!why.some(Boolean)) why = undefined; } }
@@ -116,7 +116,7 @@ module.exports = async (page, ctx) => {
           const own = p.title === 'Vinegar titration: read the buret' && f.options; // its last question stands alone
           const explain = p.steps.slice(own ? si : 0, si + 1).filter(x => x.explain && x.title !== 'Recognize orbital overlap').map(x => '<p><b>' + x.title + ':</b> ' + x.explain + '</p>').join('');
           out.push({ title: p.title, source: p.source, html, answer, answerText, why, choices, exact: !!f.exact, unit,
-            hint: s.hint || f.hint || '', explain, ok, raw: f.answer, label: f.label });
+            hint: s.hint || f.hint || '', explain, ok, raw: [f.answer, ...(f.alts || [])], label: f.label });
           if (out.length >= PER_TOPIC) break;
         }
       }
@@ -132,7 +132,7 @@ module.exports = async (page, ctx) => {
         item.type = 'number'; item.answer = r.answer; if (r.answerText) item.answerText = r.answerText;
         if (r.unit) item.unit = r.unit.replace(/<[^>]+>/g, '');
         // game: within 0.5%, and it also takes the unrounded value when the rule gives 2 sig figs; exact fields must match
-        item.tolerance = r.exact ? 0.0001 : Number(Math.max(0.005, r.answer ? Math.abs(r.raw / r.answer - 1) + 0.003 : 0).toPrecision(2));
+        item.tolerance = r.exact ? 0.0001 : Number(Math.max(0.005, ...(r.answer ? r.raw.map(x => Math.abs(x / r.answer - 1) + 0.003) : [])).toPrecision(2));
       }
       if (r.hint) item.hint = r.hint;
       if (r.explain) item.explain = r.explain;

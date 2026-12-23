@@ -61,14 +61,14 @@ const IN_PAGE = ({ course, topic, want, skip }) => {
         const ok = state.done && /\bgood\b/.test(document.getElementById('feedback').className);
         out.push({ type: 'mc', topic: q.topic || topic, tile, part: pi, prompt, choices, answer: choices[right], why: whys, hint, explain, ok });
       } else {
-        const f = p.fields[0], shown = String(f.show).replace(/ .*$/, '').replace(/%$/, '').replace(/[−–]/g, '-'), unit = (String(f.label).match(/\(([^)]+)\)\s*$/) || [])[1] || '';
-        // the number as the game displays it: 7.84, 100., 1.20×10^3
+        const f = p.fields[0], shown = String(f.show).replace(/ ?× ?10([⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)/, (m, e) => '×10^' + [...e].map(c => c === '⁻' ? '-' : '⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)).join('')).replace(/ .*$/, '').replace(/%$/, '').replace(/[−–]/g, '-'), unit = (String(f.label).match(/\(([^)]+)\)\s*$/) || [])[1] || '';
+        // the number as the game displays it: 7.84, 100., 1.20×10^3 (rounded by the add/subtract rule)
         const val = Number(shown.replace(/×10\^?/, 'e').replace(/\.$/, ''));
         if (!isFinite(val)) { bump('answer is not a plain number: ' + f.show); return; }
         const inp = document.getElementById('in-' + f.key); if (!inp) { bump('number box not found'); return; }
         inp.value = shown; checkCurrent();
         const ok = state.done && /\bgood\b/.test(document.getElementById('feedback').className) && !/fix your sig figs/.test(document.getElementById('feedback').textContent);
-        out.push({ type: 'number', topic: q.topic || topic, tile, part: pi, prompt: prompt + (f.sf ? `<p><small>Give ${f.sf} significant figures.</small></p>` : ''), answer: val, unit: strip(unit), tol: f.exact ? 0 : f.abs ? f.abs / Math.max(Math.abs(val), 1e-9) : (f.tol || 0.01), hint, explain, ok });
+        out.push({ type: 'number', topic: q.topic || topic, tile, part: pi, prompt: prompt + (f.sf ? `<p><small>Give ${f.sf} significant figures.</small></p>` : ''), answer: val, unit: strip(unit), tol: f.exact ? 0 : f.abs ? f.abs / Math.max(Math.abs(val), 1e-9) : Number(Math.max(f.tol || 0.01, f.sf && val ? Math.abs(f.answer / val - 1) + 0.003 : 0).toPrecision(2)), hint, explain, ok });
       }
     });
   }

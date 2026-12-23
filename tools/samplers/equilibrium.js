@@ -76,7 +76,8 @@ module.exports = async (page, ctx) => {
           const w = q.options.map(o => o === q.answer || !q.whys || !q.whys[o] ? '' : window.__inlineHTML(q.whys[o], fbHost));
           if (w.some(Boolean)) it.why = w;
         } else {
-          it.answer = Number(Number(q.answer).toPrecision(q.loose ? 6 : q.sf));   // stored as shown, not 0.00474154856... it.tolerance = 0.012; it.sigfigs = q.sf;
+          it.answer = Number(Number(q.answer).toPrecision(q.loose ? 6 : q.sf));   // stored as shown, not 0.00474154856...
+          it.tolerance = 0.012; if (!q.loose) it.sigfigs = q.sf;
           if (q.unit) it.unit = q.unit;
           if (!q.loose) it.explain = (it.explain ? it.explain + ' ' : '') + '<p>Answer, to ' + q.sf + ' significant figures: <b>' + nf(q.answer, q.sf) + (q.unit ? ' ' + q.unit : '') + '</b></p>';
         }

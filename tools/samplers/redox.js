@@ -83,7 +83,7 @@ module.exports = async (page, ctx) => {
       const item = { skill: m.skill, courses: [...m.courses], chapters: [...m.chapters], type: null, prompt: r.html };
       if (r.type === 'select') { item.type = 'mc'; item.choices = r.choices; item.answer = String(r.answer); }
       else {
-        item.type = 'number'; item.answer = Number(r.alt ?? r.answer);   // alt: the 2-sig-fig answer when E°cell has 2 sig figs; the game takes both
+        item.type = 'number'; item.answer = Number(r.alt ?? r.answer);   // alt: the answer rounded by the subtraction rule (E°cell and Ecell keep 2 decimal places); the game takes both
         const unit = { cellE: 'V', cellEn: 'V', cellDG: 'kJ' }[r.fid]; if (unit) item.unit = unit;
         item.tolerance = Number(Math.max(r.tol / Math.abs(r.answer), 0.001, r.alt == null ? 0 : Math.abs(r.answer / r.alt - 1) + 0.003).toPrecision(2));
       }

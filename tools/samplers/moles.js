@@ -46,7 +46,8 @@ module.exports = async (page, ctx) => {
         } else if (q.dp != null) {
           type = 'number'; answer = q.answer; tolerance = Number(((q.tolAbs || .015) / Math.abs(q.answer)).toPrecision(2));
         } else {
-          type = 'number'; answer = Number(q.answer.toPrecision(q.sf)); tolerance = 0.006; sigfigs = q.sf;
+          type = 'number'; answer = Number(q.answer.toPrecision(q.sf)); sigfigs = q.sf;
+          tolerance = Number(Math.max(0.006, q.sf < 3 ? Math.abs(q.answer / answer - 1) + 0.003 : 0).toPrecision(2)); // 2-sig-fig answers (subtraction rule): the unrounded value stays 'fix your sig figs'
         }
         // data needed to make the prompt self-contained (Yellow Sheet atomic masses, Avogadro's number)
         const steps = q.steps || [];
