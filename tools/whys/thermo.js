@@ -1,7 +1,7 @@
 // Per-choice feedback ("why") for thermochemistry items: bank/thermochemistry.json (the game's concept list, via
 // tools/build.js) and bank/thermochemistry-practice.json (tools/samplers/thermochemistry.js).
 // Returns an array parallel to item.choices ('' for the right answer), or undefined.
-const plain = x => String(x == null ? '' : x).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+const plain = x => String(x == null ? '' : x).replace(/<\/?[a-z][^>]*>/gi, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 const ENDO = 'Melting, vaporization and sublimation absorb heat (endothermic). Freezing, condensation and deposition release heat (exothermic).';
 const PHASE = { Melting: 'solid → liquid', Freezing: 'liquid → solid', Vaporization: 'liquid → gas', Condensation: 'gas → liquid', Sublimation: 'solid → gas', Deposition: 'gas → solid' };
 const STATE = { Solid: 'A solid’s particles are close together in a regular, fixed pattern.', Liquid: 'A liquid’s particles are close together but jumbled and able to slide past each other.', Gas: 'A gas’s particles are far apart and spread out.' };

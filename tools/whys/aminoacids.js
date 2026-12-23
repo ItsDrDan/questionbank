@@ -6,7 +6,7 @@ const SIDE = { Gly: 'H', Ala: 'CH₃', Val: 'CH(CH₃)₂', Leu: 'CH₂–CH(CH�
   Ser: 'CH₂–OH', Thr: 'CH(OH)–CH₃', Cys: 'CH₂–SH', Asn: 'CH₂–C(=O)–NH₂', Gln: 'CH₂–CH₂–C(=O)–NH₂', Tyr: 'CH₂– on a benzene ring with an –OH', Asp: 'CH₂–COO⁻', Glu: 'CH₂–CH₂–COO⁻', Lys: '(CH₂)₄–NH₃⁺', Arg: '(CH₂)₃–NH–C(=NH₂⁺)–NH₂', His: 'CH₂– on an imidazole ring (a five-membered ring with two N)' };
 const rTxt = k => SIDE[k].startsWith('a ring') ? SIDE[k] : '–' + SIDE[k];
 const CLSN = { np: 'nonpolar', pn: 'polar neutral', ac: 'acidic', ba: 'basic' };
-const CLSDEF = { Nonpolar: 'Nonpolar side chains are only C and H (or the –S–CH₃ of Met).', 'Polar neutral': 'Polar neutral side chains have an –OH, –SH or amide group but no charge.', Acidic: 'Acidic side chains have a second –COOH (–COO⁻ at pH 7.4): Asp and Glu.', Basic: 'Basic side chains have an extra N group that is positive at pH 7.4: Lys, Arg and His.' };
+const CLSDEF = { Nonpolar: 'Nonpolar side chains are mostly C and H (Met also has an S, and Trp has one ring N–H), with no charge.', 'Polar neutral': 'Polar neutral side chains have an –OH, –SH or amide group but no charge.', Acidic: 'Acidic side chains have a second –COOH (–COO⁻ at pH 7.4): Asp and Glu.', Basic: 'Basic side chains have an extra N group that can pick up H⁺: Lys and Arg (positive at pH 7.4) and His (only partly positive at pH 7.4).' };
 const LEVEL = { Primary: 'Primary structure is the amino acid sequence, held by peptide bonds.', Secondary: 'Secondary structure (α-helix, β-pleated sheet) is held by hydrogen bonds between backbone C=O and N–H groups.',
   Tertiary: 'Tertiary structure is the 3-D folding of one chain, held by R-group interactions (salt bridges, H bonds, disulfides, hydrophobic).', Quaternary: 'Quaternary structure is two or more chains packed together.' };
 const INTER = { 'Hydrophobic interaction': 'A hydrophobic interaction is between two nonpolar side chains.', 'Hydrogen bond': 'A side-chain hydrogen bond is between two polar groups (–OH, –NH, amide) with no full charges.',
@@ -31,7 +31,7 @@ function aaWhy(it, AA) {
   if (sk === 'condense-hydrolyze') {
     const n = +((p.match(/(\d+) amino acids/) || [])[1] || { di: 2, tri: 3, tetra: 4, penta: 5, hexa: 6 }[(p.match(/(di|tri|tetra|penta|hexa)peptide/) || [])[1]] || 0);
     if (n && /peptide bonds|H₂O molecules/.test(p)) return one(c => `${n} amino acids in a row are joined by ${n} − 1 = ${n - 1} peptide bonds (one between each neighboring pair)${/H₂O/.test(p) ? `, and each bond means one H₂O (released when it forms, used when it is hydrolyzed)` : ''}.`);
-    if (/small molecule is released/.test(p)) return one(c => `${c} isn’t formed. The –OH from one –COO⁻ and an H from the next –NH₃⁺ leave together as H₂O.`);
+    if (/small molecule is released/.test(p)) return one(c => `${c} isn’t formed. The –OH from one –COOH and an H from the next –NH₂ leave together as H₂O.`);
     if (/peptide bond joins which two atoms/.test(p)) return one(c => /O of the next/.test(c) ? 'C–O bonds link esters. A peptide (amide) bond is C–N: the carbonyl C to the next amino acid’s N.' : /S of/.test(c) ? 'That is a disulfide bond between cysteines, not a peptide bond.' : 'A peptide bond is C–N: the carbonyl C of one amino acid to the N of the next.');
     if (/complete hydrolysis of the (\w+)peptide/.test(p)) return one(c => /released/.test(c) ? 'Hydrolysis uses water to break bonds; it doesn’t release water. Water is released when peptide bonds form.' : /–/.test(c.split(',')[0]) ? 'Complete hydrolysis breaks every peptide bond, so no dipeptide is left.' : 'Count the peptide bonds: one fewer than the number of amino acids, and each uses one H₂O.');
     return;
@@ -47,12 +47,13 @@ function aaWhy(it, AA) {
   if (sk === 'name-peptides') {
     if (/How many different/.test(p)) { const n = (p.match(/from ([^?]*?) if/) || [])[1].split(',').length; const f = [1, 1, 2, 6, 24, 120][n]; return one(c => `Each order is a different peptide: ${[...Array(n)].map((_, i) => n - i).join(' × ')} = ${f}.`); }
     if (/full name of/.test(p)) return one(c => /yl$/.test(c) ? 'The last (C-terminal) amino acid keeps its full name. Only the ones before it change to -yl.' : !/yl/.test(c) ? 'Every amino acid except the last changes its ending to -yl (alanine → alanyl).' : 'Name in order from the N-terminus (the first residue written) to the C-terminus.');
-    if (/N-terminal residue/.test(p)) return one(c => 'The N-terminal residue (free –NH₃⁺) is the one written first, at the left end of the chain.');
+    if (/N-terminal residue/.test(p)) return one(c => 'The N-terminal residue (free amine end) is the one written first, at the left end of the chain.');
     if (/C-terminal residue/.test(p)) return one(c => 'The C-terminal residue (free –COO⁻) is the one written last, at the right end of the chain.');
+    if (/one-letter sequence/.test(p)) { const A = ans.split('–'); return one(c => { const C = c.split('–'), i = C.findIndex((x, k) => x !== A[k]); return i >= 0 && AA[C[i]] && AA[A[i]] ? `Letter ${i + 1} is ${AA[A[i]].one}, but ${C[i]} is ${AA[C[i]].one}.` : ''; }); }
     if (ch.every(c => /^\w{3}(–\w{3})+$/.test(c))) { const A = ans.split('–'); return one(c => { const C = c.split('–');
-      if (C.slice().reverse().join('–') === ans) return 'That reads from the C-terminus. Name a peptide starting at the N-terminus (the free –NH₃⁺ end).';
+      if (C.slice().reverse().join('–') === ans) return 'That reads from the C-terminus. Name a peptide starting at the N-terminus (the free amine end).';
       const i = C.findIndex((x, k) => x !== A[k]); if (i < 0) return '';
-      if (C.slice().sort().join() === A.slice().sort().join()) return 'Right amino acids, wrong order. Start at the free –NH₃⁺ and identify each side chain in turn.';
+      if (C.slice().sort().join() === A.slice().sort().join()) return 'Right amino acids, wrong order. Start at the free amine end and identify each side chain in turn.';
       return AA[C[i]] && AA[A[i]] ? `Residue ${i + 1} is ${A[i]}, not ${C[i]}: ${AA[C[i]].n} has R = ${rTxt(C[i])}, but the side chain here is ${rTxt(A[i])}.` : ''; }); }
     return;
   }
@@ -70,7 +71,7 @@ function aaWhy(it, AA) {
       return one(c => { const [a, b] = c.split(' and '); return `${a} is ${CLSN[AA[a].cls]} and ${b} is ${CLSN[AA[b].cls]}. This interaction needs ${want}.`; });
     }
     if (/outer surface|Buried/.test(ch.join())) return one(c => /Buried/.test(c) ? 'Polar and charged side chains stay on the surface, touching water. Only nonpolar ones are buried.' : 'Nonpolar side chains avoid water and are buried inside. Only polar and charged ones face water.');
-    return one(c => { const k = key3(c); return k ? `${AA[k].n} (${k}) is ${CLSN[AA[k].cls]}. ` + (/lipids/.test(p) ? 'Only nonpolar side chains face the lipids.' : /salt bridge/.test(p) ? 'A salt bridge needs opposite charges.' : /hydrogen bonds with water/.test(p) ? 'Hydrogen bonding with water needs a polar group.' : '') : ''; });
+    return one(c => { const k = key3(c); return k ? `${AA[k].n} (${k}) is ${CLSN[AA[k].cls]}. ` + (/lipids/.test(p) ? 'Only nonpolar side chains face the lipids.' : /salt bridge/.test(p) ? (AA[k].cls === 'ac' || AA[k].cls === 'ba' ? `Its side chain is ${AA[k].cls === 'ac' ? 'negative' : 'positive'} at pH 7.4. It can form a salt bridge, but the question asks for a ${AA[k].cls === 'ac' ? 'positive' : 'negative'} side chain.` : 'It has no charge at pH 7.4, so it cannot form a salt bridge.') : /hydrogen bonds with water/.test(p) ? 'Hydrogen bonding with water needs a polar group.' : '') : ''; });
   }
 }
 module.exports = aaWhy;

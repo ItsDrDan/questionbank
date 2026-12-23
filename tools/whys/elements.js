@@ -12,7 +12,7 @@ function elementWhy(q) {
   if (q.skill === 'elements.tricky') return one(c => LATIN[c] ? `${c.charAt(0).toUpperCase() + c.slice(1)} is the old name behind ${LATIN[c][0]}, the symbol for ${LATIN[c][1]}.` : '');
   if (/family is/.test(p)) return one(c => FAM_GROUP[c] ? `${c} are ${FAM_GROUP[c]}. ${ex}` : '');
   if (/metal, a nonmetal, or a metalloid/.test(p)) return one(c => c === 'Metal' ? `Metals are left of the staircase line${sym === 'H' ? '' : ' (hydrogen is the exception)'}. ${ex}`
-    : c === 'Metalloid' ? `Metalloids touch the staircase line: B, Si, Ge, As, Sb and Te. ${ex}` : c === 'Nonmetal' ? `Nonmetals are right of the staircase line, plus hydrogen. ${ex}` : '');
+    : c === 'Metalloid' ? `The metalloids are B, Si, Ge, As, Sb and Te, along the staircase line. ${ex}` : c === 'Nonmetal' ? `Nonmetals are right of the staircase line, plus hydrogen. ${ex}` : '');
   if (/Where is/.test(p)) {
     const rg = q.answer.match(/Group (\d+), period (\d+)/); if (!rg) return;
     return one(c => { const m = c.match(/Group (\d+), period (\d+)/); if (!m) return '';

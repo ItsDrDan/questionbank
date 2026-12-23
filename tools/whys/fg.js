@@ -57,12 +57,14 @@ function fgWhy(it) {
       const sc = subs(c);
       if (sc.some(x => x.loc.includes(',') && !x.mult)) return 'Two or more of the same branch need di-, tri- or tetra- in front, for example 2,2-dibromo.';
       const ra = rootOf(ans), rc = rootOf(c);
-      if (ra && rc && ra !== rc) return `${rc.charAt(0).toUpperCase() + rc.slice(1)}- means a ${ROOT[rc]}-carbon main chain. The longest chain${ac && !/Alkane|Alkyl halide/.test(ac) ? ' that includes the functional group' : ''} has ${ROOT[ra]} carbon${ROOT[ra] === 1 ? '' : 's'} (${ra}-).`;
+      if (ra && rc && ra !== rc) return `${rc.charAt(0).toUpperCase() + rc.slice(1)}- means ${ROOT[rc] === 8 ? 'an' : 'a'} ${ROOT[rc]}-carbon main chain. The longest chain${ac && !/Alkane|Alkyl halide/.test(ac) ? ' that includes the functional group' : ''} has ${ROOT[ra]} carbon${ROOT[ra] === 1 ? '' : 's'} (${ra}-).`;
       if (subKey(sc) !== subKey(sa)) { const miss = sa.filter(x => !sc.some(y => y.name === x.name)).map(x => x.name), extra = sc.filter(x => !sa.some(y => y.name === x.name)).map(x => x.name);
-        return (extra.length ? `This compound has no ${extra.join(' or ')} group. ` : '') + (miss.length ? (extra.length ? `Look for the ${miss.join(' and ')} instead.` : `The name leaves out the ${miss.join(' and ')} branch${miss.length > 1 ? 'es' : ''}.`) : '') || `Check the branch names against the structure.`; }
+        return (extra.length ? `The main chain has no ${extra.join(' or ')} branch. ` : '') + (miss.length ? (extra.length ? `Look for the ${miss.join(' and ')} instead.` : `The name leaves out the ${miss.join(' and ')} branch${miss.length > 1 ? 'es' : ''}.`) : '') || `Check the branch names against the structure.`; }
+      const pairs = a => a.map(x => x.loc + x.mult + x.name).sort().join(), tie = sc.map(alphaName);
+      if (sc.length > 1 && pairs(sc) === pairs(sa) && locs(c).split(/[ ,]/).sort().join() === locs(ans).split(/[ ,]/).sort().join() && new Set(tie).size < tie.length) return 'The numbers are right, but the branch order is not. When two branches match after you ignore tert- or sec-, the plain one (butyl) goes before tert-butyl.';
       const ord = sc.map(alphaName);
       if (sc.length > 1 && ord.some((b, k) => k && ord[k - 1] > b)) return 'List the branches in alphabetical order (ignore sec-, tert- and di-), not by number.';
-      if (locs(c) !== locs(ans)) return /Carboxylic acid|Aldehyde|Ester|Amide/.test(ac || '') ? 'Check the numbers. The C=O carbon of this group is always C1; count from there.' : 'Check the numbers. Number from the end that gives the functional group (then the branches) the lowest numbers.';
+      if (locs(c) !== locs(ans)) return /Carboxylic acid|Aldehyde|Ester|Amide/.test(ac || '') ? 'Check the numbers. The C=O carbon of this group is always C1; count from there.' : 'Check the numbers. Either a group is on the wrong carbon or the count started at the wrong end. Count along the main chain from the end that gives the functional group (then the branches) the lowest numbers.';
       return `Compare with the correct name: ${ans}.`; });
   }
 }

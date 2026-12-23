@@ -16,13 +16,14 @@ module.exports = (page, ctx) => mirrorFamily(page, ctx, {
   roots: ['#equation', '#art', '#prompt'],
   choiceSel: '#choices [data-choice]', choiceDrop: ['.letter'],
   // runs in the page: other ways to type the same answer (each is kept only if the game's checker accepts it)
-  variants: (a) => {
+  variants: (a, q) => {
     const v = [];
     // base sequences, however the game writes them ("GAAA", "T C T A", "3′–G–G–C–5′"): letters only, spaced, dashed,
     // and with the 5'/3' ends typed with a plain apostrophe
     const ends = a.match(/^\s*([35])\s*[′']/), letters = a.replace(/[35]\s*[′']/g, '').replace(/[\s–—-]/g, '');
     if (/^[ACGTU]+$/.test(letters)) {
-      const e1 = ends ? ends[1] : '5', e2 = e1 === '5' ? '3' : '5';
+      const e1 = ends ? ends[1] : /top \(5′ → 3′\)/.test(q.prompt) ? '3' : '5',   // the copy of the top (5′ → 3′) strand starts at 3′
+        e2 = e1 === '5' ? '3' : '5';
       v.push(letters, letters.split('').join(' '), letters.split('').join('-'), e1 + "'-" + letters + '-' + e2 + "'", e1 + "' " + letters + ' ' + e2 + "'");
     }
     // amino acid sequences ("Asp–Ile–Lys"): plain hyphens, spaces, commas, run together, one-letter codes

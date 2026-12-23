@@ -66,14 +66,14 @@ module.exports = async (page, ctx) => {
           if (seen.has(sig)) continue; seen.add(sig);
           const S = allNames(st.comp.name);
           const answer = S.prim;
-          const alts = [...new Set([...S.show])].filter(x => x !== answer && !/^n-|\bn-(prop|but|pent)/i.test(x));
+          const alts = [...new Set([...S.show])].filter(x => x !== answer && !/^n-|\bn-(prop|but|pent)/.test(x));
           // the game also counts the locant-less form (e.g. propanol for 1-propanol) as correct, with a note
           const partForms = [];
           const mm = answer.match(/^(\d+)-(meth|eth|prop|but|pent|hex|hept|oct)(an)?(ol|one|ene|yne|amine)$/);
           if (mm && mm[1] === '1') partForms.push(`${mm[2]}${mm[3] || ''}${mm[4]}`);
           const accept = [...alts, ...partForms.filter(x => !alts.includes(x))];
           const bad = [answer, ...accept].filter(x => !checkName(x, st.comp).ok);
-          out.push({ type: 'text', prompt: html + `<p>${st.prompt}</p><p><small>IUPAC or common names both count.</small></p>`, answer, accept, hint: st.hint + ' ' + r_hint(q.r), why: (st.why ? st.why + ' ' : '') + `Answer: <b>${esc(answer)}</b>.`, ok: !bad.length, bad, sig });
+          out.push({ type: 'text', prompt: html + `<p>${st.prompt}</p><p><small>IUPAC or common names both count.</small></p>`, answer, accept, hint: st.hint + (st.view.pr === 'hidden' ? ' ' + r_hint(q.r) : ''), why: (st.why ? st.why + ' ' : '') + `Answer: <b>${esc(answer)}</b>.`, ok: !bad.length, bad, sig });
         }
       }
       return out;

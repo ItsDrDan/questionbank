@@ -70,7 +70,11 @@ function mcFromArray(a, hasTitle) {
     const bal = (list, arr, skill, courses, chapters, cond) => arr.map((q, i) => item(g, list, i, { skill, courses, chapters, origin: 'original', type: 'redox-balance', prompt: `Balance this REDOX reaction${cond}: ${q.reactants.join(' + ')} → ${q.products.join(' + ')}`, data: q }));
     add('redox', bal('halfMeta', d.halfMeta, 'redox.half-reactions', ['1A', '1B'], ['1A-4', '1B-17'], ''));
     add('redox', bal('acidMeta', d.acidMeta, 'redox.acidic', ['1A', '1B'], ['1A-4', '1B-17'], ' in acidic solution'));
-    add('redox', bal('baseMeta', d.baseMeta, 'redox.basic', ['1A', '1B'], ['1A-4', '1B-17'], ' in basic solution'));
+    const basic = bal('baseMeta', d.baseMeta, 'redox.basic', ['1A', '1B'], ['1A-4', '1B-17'], ' in basic solution');
+    // the balanced equation with OH⁻, from the game's own balancer; added after item() so ids stay the same
+    const eqs = await page.evaluate(() => baseMeta.map(q => { const c = { ...q }; buildGuided(c, 'base'); return ['L', 'R'].map(s => Object.entries(c.final[s]).map(([f, n]) => (n === 1 ? '' : n + ' ') + f).join(' + ')).join(' → '); }));
+    basic.forEach((it, i) => { it.answer = eqs[i]; });
+    add('redox', basic);
     add('redox', d.CONCEPT_FACTS.map((a, i) => item(g, 'CONCEPT_FACTS', i, { skill: 'redox.concepts', courses: ['3A', '1A'], chapters: ['3A-10', '1A-4'], origin: 'original', type: 'mc', ...mcFromArray(a, false) })));
     fs.mkdirSync(path.join(OUT, 'data'), { recursive: true });
     fs.writeFileSync(path.join(OUT, 'data/activity-series.json'), JSON.stringify({ from: 'redox', metals: d.metalSeries, halogens: d.halogenSeries }, null, 1));
@@ -118,6 +122,8 @@ function mcFromArray(a, hasTitle) {
       if (t === 'number') Object.assign(f, { answer: q.value, unit: q.unit || undefined });
       else if (t === 'mc') Object.assign(f, { answer: q.answer, choices: q.choices });
       else f.data = q;
+      // constants or the ionization-energy table the question refers to; its own field, so ids and prompts stay the same
+      if (q.data && t !== 'quantum-' + q.type) f.given = q.data;
       const it = item(g, 'bank', i, f);
       if (t === 'mc') { const w = quantumWhy(it); if (w && w.some(Boolean)) it.why = w; }
       return it;

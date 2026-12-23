@@ -184,7 +184,7 @@ module.exports = async (page, ctx) => {
             out.push({ slug: 'bond-delta-en', list: 'bond-delta-' + c, courses, chapters, type: 'number', tolerance: 0.03, ok: okm[x.id],
               prompt: given + ' What is the electronegativity difference (ΔEN) for the ' + b.a + '–' + b.b + ' bond?', answer: d,
               hint: 'Subtract the smaller electronegativity from the larger one.',
-              explain: '|' + ea + ' − ' + eb + '| = <b>' + d.toFixed(1) + '</b>; ' + higher(b) + ' is the more electronegative (δ−) end.' });
+              explain: '|' + ea + ' − ' + eb + '| = <b>' + d.toFixed(1) + '</b>; ' + (higher(b) === 'Equal EN' ? 'the electronegativities are equal, so neither atom is δ−.' : higher(b) + ' is the more electronegative (δ−) end.') });
             const ion = c === '3A';   /* game v13.2: CHEM 3A uses nonpolar (≤ 0.4) / polar (≤ 2.0) / ionic (> 2.0); CHEM 1A keeps two */
             out.push({ slug: 'bond-category', list: 'bond-category-' + c, courses: ion ? ['3A'] : courses, chapters: ion ? ['3A-6'] : chapters, type: 'mc', ok: okm[x.id],   /* 1A has no ionic cut-off */
               prompt: given + (ion ? ' Using the class rule (ΔEN of 0.4 or less is nonpolar covalent, up to 2.0 is polar covalent, more than 2.0 is ionic), classify the '

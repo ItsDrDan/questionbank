@@ -90,22 +90,32 @@ module.exports = async (page, ctx) => {
           let story = p.story;
           if (topic === 'mo') story = story.replace(' using atomic orbitals on the left and right and molecular orbitals in the middle', ' with molecular orbital theory')
             .replace('Only valence orbitals are shown;', 'Consider only the valence orbitals;');
+          const bce = p.title === 'BCE table: mix two solutions'; // its earlier prompts are about the table, which the bank does not show
+          if (bce) story = story.replace('complete the BCE table, ', '').replace('Balance the reaction, and', 'Balance the reaction and');
           let html = '<p>' + story + '</p>';
           if (p.equation) html += '<div class="equation">' + p.equation + '</div>';
           if (p.visual && /<svg/.test(p.visual) && !/bridge-map/.test(p.visual)) html += p.visual;
-          for (let k = 0; k < si; k++) { const sp = p.steps[k].prompt; if (/\d/.test(strip(sp))) { const d = dropQuestions(sp); if (d.trim()) html += '<p>' + d + '</p>'; } }
-          if (/\d|\?/.test(strip(s.prompt))) html += '<p>' + s.prompt + '</p>';
-          const unit = f.options || !f.unit || f.label.toLowerCase().includes(String(f.unit).toLowerCase()) ? '' : f.unit; // e.g. "Bond order (bond order)"
+          const twoEq = p.title === 'The unknown is in the exponent'; // both steps ask for "x": the step title says which equation
+          if (twoEq) html += '<p>' + s.title + '. ' + s.prompt + '</p>';
+          for (let k = 0; k < si && !twoEq && !bce; k++) { const sp = p.steps[k].prompt; if (/\d/.test(strip(sp))) { const d = dropQuestions(sp); if (d.trim()) html += '<p>' + d + '</p>'; } }
+          if (!twoEq && /\d|\?/.test(strip(s.prompt))) html += '<p>' + s.prompt + '</p>';
+          const unit = f.options || !f.unit || new RegExp('(^|[^a-z0-9])' + String(f.unit).toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z0-9])').test(f.label.toLowerCase()) ? '' : f.unit; // e.g. "Bond order (bond order)"
           html += '<p><b>Find:</b> ' + inlineChem(f.label) + (unit ? ' (' + inlineChem(unit) + ')' : '') + '</p>';
-          let answer, value, choices = null;
-          if (f.options) { choices = f.options.map(o => optText(f, o)); answer = optText(f, f.answer); value = f.answer; }
-          else { answer = f.exact ? f.answer : Number(f.answer.toPrecision(3)); value = String(answer); }
+          if (!f.options && !f.exact) html += '<p>' + roundRule([f]) + '.</p>'; // the game prints this rule under the box
+          let answer, value, choices = null, answerText, why;
+          if (f.options) { choices = f.options.map(o => optText(f, o)); answer = optText(f, f.answer); value = f.answer;
+            if (f.why) { why = f.options.map(o => o === f.answer ? '' : f.why[o] || ''); if (!why.some(Boolean)) why = undefined; } }
+          else {
+            answer = f.exact ? f.answer : f.dp ? Number(tie(f.answer).toFixed(f.dp)) : Number(tie(f.answer).toPrecision(f.sf || 3)); value = String(answer);
+            if (!f.exact) answerText = f.dp ? tie(f.answer).toFixed(f.dp) : fmt(f.answer, f.sf || 3); // as printed, so last zeros show
+          }
           const key = html + '|' + answer;
           if (seen.has(key)) continue;
           const ok = grade(p, si, fi, value);
           seen.add(key); perTitle[p.title] = (perTitle[p.title] || 0) + 1;
-          const explain = p.steps.slice(0, si + 1).filter(x => x.explain).map(x => '<p><b>' + x.title + ':</b> ' + x.explain + '</p>').join('');
-          out.push({ title: p.title, source: p.source, html, answer, choices, exact: !!f.exact, unit,
+          const own = p.title === 'Vinegar titration: read the buret' && f.options; // its last question stands alone
+          const explain = p.steps.slice(own ? si : 0, si + 1).filter(x => x.explain && x.title !== 'Recognize orbital overlap').map(x => '<p><b>' + x.title + ':</b> ' + x.explain + '</p>').join('');
+          out.push({ title: p.title, source: p.source, html, answer, answerText, why, choices, exact: !!f.exact, unit,
             hint: s.hint || f.hint || '', explain, ok, raw: f.answer, label: f.label });
           if (out.length >= PER_TOPIC) break;
         }
@@ -117,11 +127,12 @@ module.exports = async (page, ctx) => {
     for (const r of raw) {
       if (!r.ok) throw new Error(`${T.key}: game check() rejected ${r.answer} for "${r.label}" in ${r.title}`);
       const item = { skill: `${GAME}.${T.slug}`, courses: ['1A', '1B'], chapters: [...T.ch], type: null, prompt: r.html };
-      if (r.choices) { item.type = 'mc'; item.choices = r.choices; item.answer = r.answer; }
+      if (r.choices) { item.type = 'mc'; item.choices = r.choices; item.answer = r.answer; if (r.why) item.why = r.why; }
       else {
-        item.type = 'number'; item.answer = r.answer;
+        item.type = 'number'; item.answer = r.answer; if (r.answerText) item.answerText = r.answerText;
         if (r.unit) item.unit = r.unit.replace(/<[^>]+>/g, '');
-        item.tolerance = r.exact ? 0.0001 : 0.005; // game: within 0.5% of the 3-sig-fig answer; exact fields must match
+        // game: within 0.5%, and it also takes the unrounded value when the rule gives 2 sig figs; exact fields must match
+        item.tolerance = r.exact ? 0.0001 : Number(Math.max(0.005, r.answer ? Math.abs(r.raw / r.answer - 1) + 0.003 : 0).toPrecision(2));
       }
       if (r.hint) item.hint = r.hint;
       if (r.explain) item.explain = r.explain;

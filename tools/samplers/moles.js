@@ -68,7 +68,7 @@ module.exports = async (page, ctx) => {
         if (q.dp != null) prompt += ' Report the answer to ' + q.dp + ' decimal places.';
         if (data.length) prompt += '<br><small>Use: ' + data.join('; ') + '.</small>';
         const guide = buildGuide(q).filter(s => s.explain);
-        const explain = [...guide.map(s => '<b>' + s.title + ':</b> ' + s.explain), q.finalExplain, q.solutionExtra].filter(Boolean).join('<br>');
+        const explain = [...guide.map(s => '<b>' + s.title + ':</b> ' + s.explain), q.finalExplain || (q.sf ? finalText(q) : ''), q.solutionExtra].filter(Boolean).join('<br>');
         // game's stepTip names the compound instead of the element when the subscript is 1 (e.g. CaCO3 -> Ca): fix the wording
         const hint = (q.hints || []).map(h => q.el && q.c ? h.replace('mol of ' + plainF(q.c.f) + ' atoms', 'mol of ' + q.el + ' atoms') : h).join(' ');
         const key = prompt + '|' + JSON.stringify(answer);

@@ -10,7 +10,7 @@
 // Rosa's Case Files (shown only inside the CHEM 3B textbook, not on the hub), the "more exam-style items modeled on the
 // Exam 4 item banks" (the second EXAMQ block; the first block, written new in the style of his exams, is kept) and the
 // Final Boss questions (already in the bank).
-const path = require('path');
+const path = require('path'), crypto = require('crypto');
 const { mirrorFamily, plainText, reposDirOf } = require('../sampler-kit');
 const { grab } = require('../grab');
 
@@ -38,10 +38,18 @@ module.exports = async (page, ctx) => {
   // Exam-style items: keep only the first EXAMQ block ("written in the style of Dr. Dan's CHEM 3B exams; none are copied").
   const first = grab(path.join(reposDirOf(page), 'metabolism', 'index.html'), 'EXAMQ', { NOTA: 'none of the above' }).map(x => x.q);
   await page.evaluate(qs => { window.__examKeep = new Set(qs.map(x => f(x))); }, first);
-  return mirrorFamily(page, ctx, {
+  const items = await mirrorFamily(page, ctx, {
     game: 'metabolism', seed: 5000, topics: TOPICS,
     skip: q => q.topic === 'exam' && !window.__examKeep.has(q.prompt) ? 'exam item modeled on the Exam 4 item banks' : '',
+    // the location picture is labeled A to D, but the bank drops the choices' own letters
+    prep: q => { if (q.topic === 'where' && q.art && /^Where in the cell/.test(q.prompt)) { q.prompt += ' (The letters in the picture are labels, not answer letters.)'; q.choices.forEach(c => { if (c.why) c.why = c.why.replace(/^([A-D]) is/, 'In the picture, label $1 is'); }); } },
     roots: ['#qBox'], drop: ['.choices', '.fields', '.check-row', '.mrows', '.seq', '.tiles', '.order-tools', '.swipe'],
     choiceSel: '#qBox [data-choice]', choiceDrop: ['.lt'],
   });
+  // the urea cycle picture's arrowheads use fixed marker ids: give each item its own, so several can share a page
+  for (const it of items) if (/id="uh2?"/.test(it.prompt)) {
+    const k = crypto.createHash('sha1').update(it.prompt + it.answer).digest('hex').slice(0, 6);
+    it.prompt = it.prompt.replace(/id="(uh2?)"/g, `id="$1-${k}"`).replace(/url\((&quot;|['"]?)#(uh2?)\1\)/g, `url($1#$2-${k}$1)`);
+  }
+  return items;
 };

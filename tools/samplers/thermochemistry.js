@@ -24,7 +24,7 @@ const MODES = [
 ];
 
 // fractions are drawn with CSS in the game; write them inline so the HTML stands on its own
-const clean = s => String(s).replace(/<span class="fraction"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>/g, '$1/$2');
+const clean = s => String(s).replace(/<span class="fraction"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>/g, '$1/$2').replace(/<(?=\s)/g, '&lt;');
 
 function loadQB() {
   const ctx = { window: {}, fetch: () => Promise.reject(new Error('offline')), console };
@@ -65,8 +65,8 @@ module.exports = async (page, ctx) => {
         if (p.hessGame) {
           const a = p.advancedAudit;
           story = 'Use Hess’s law and the reactions below to find ΔH for the target reaction.';
-          visual = '<div><b>Target:</b> ' + eqHTML(a.target) + '</div><ol>' + a.parts.map(x => '<li>' + eqHTML(x.shown) + '; ΔH = ' + fmt(x.dh, 7) + ' kJ</li>').join('') + '</ol>';
-          solHTML = '<ol>' + a.parts.map((x, i) => '<li>Reaction ' + (i + 1) + ' × ' + (x.factor < 0 ? '(−1) × ' : '') + coefficientText(Math.abs(x.factor)) + ': ' + eqHTML(x.adjusted) + '; ΔH = ' + fmt(x.factor * x.dh, 7) + ' kJ</li>').join('') + '</ol>' + p.steps[p.steps.length - 1].explain;
+          visual = '<div><b>Target:</b> ' + eqHTML(a.target) + '</div><ol>' + a.parts.map(x => '<li>' + eqHTML(x.shown) + '; ΔH = ' + dE(x.dh) + ' kJ</li>').join('') + '</ol>';
+          solHTML = '<ol>' + a.parts.map((x, i) => '<li>Reaction ' + (i + 1) + ' × ' + (x.factor < 0 ? '(−1) × ' : '') + coefficientText(Math.abs(x.factor)) + ': ' + eqHTML(x.adjusted) + '; ΔH = ' + dE(x.factor * x.dh) + ' kJ</li>').join('') + '</ol>' + p.steps[p.steps.length - 1].explain;
         }
         if (p.title === 'Identify a mystery material') visual += heatChart;
         const base = '<p>' + notationHTML(esc(story)) + '</p>' + (p.predictionNote ? '<p>' + notationHTML(esc(p.title === 'Challenge: limiting reactant and heat' ? p.predictionNote.replace(' in excess oxygen', '') : p.predictionNote)) + '</p>' : '') + visual + rowsHTML(p.dataRows);
@@ -74,7 +74,9 @@ module.exports = async (page, ctx) => {
         const last = p.steps[p.steps.length - 1];
         const nums = last.fields.filter(f => !f.options && !f.chemical && !f.exact);
         const picks = [];
-        if (nums.length) {
+        // the last step here only asks for the sign; step 1 asks for the signed heat
+        if (p.title === 'Heat from a partial amount of reaction') picks.push({ f: p.steps[0].fields[0], step: p.steps[0] });
+        else if (nums.length) {
           let f = nums[nums.length - 1];
           // limiting-reactant problems end with a tiny leftover (ill-conditioned); use the reaction-heat field instead
           if (p.title === 'Challenge: limiting reactant and heat') { const st = p.steps.find(s => s.fields.some(x => x.id === 'q')); f = st.fields.find(x => x.id === 'q'); picks.push({ f, step: st }); }
@@ -89,7 +91,7 @@ module.exports = async (page, ctx) => {
           // number items: the story states the target; keep the step text only when it is itself the question
           const lead = (f.options || /\?\s*$/.test(sp)) && !p.hessGame ? '<p>' + notationHTML(esc(sp)) + '</p>' : '';
           const ask = lead + (f.options ? '<p><b>' + notationHTML(esc(f.label)) + ':</b></p>'
-            : '<p><b>Enter:</b> ' + notationHTML(esc(f.label)) + (u ? ' (' + esc(u) + ')' : '') + '</p>');
+            : '<p><b>Enter:</b> ' + notationHTML(esc(f.label)) + (u ? ' (' + esc(u) + ')' : '') + '</p>' + (p.title === 'Heat exchange: two objects' ? '<p>Report 3 significant figures (as a rounding exercise).</p>' : ''));
           const prompt = base + ask;
           let answer = f.options ? f.answer : Number(Number(f.answer).toPrecision(6));
           const ok = f.options ? (f.options.includes(f.answer) && isCorrect(f, f.answer)) : isCorrect(f, String(answer));

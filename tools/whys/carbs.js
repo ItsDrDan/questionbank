@@ -53,7 +53,7 @@ function sugarWhy(it, SUG) {
   }
   if (sk === 'sugar-reactions') {
     if (/which reaction\?/.test(p)) return one(c => RXN[rxnKey(c)] ? `${RXN[rxnKey(c)]} Compare the top and bottom of the product with the starting sugar.` : '');
-    if (/What do you observe\?/.test(p)) return one(c => /^Positive/.test(c) ? 'A positive test needs a free –CHO (a reducing sugar) to reduce blue Cu2+ to orange-red Cu2O. ' + ex : 'The solution stays blue only if there is no free –CHO to reduce the Cu2+. ' + ex);
+    if (/What do you observe\?/.test(p)) return one(c => /^Positive/.test(c) ? 'A positive test needs a reducing sugar to reduce blue Cu2+ to orange-red Cu2O. ' + ex : 'The solution stays blue only when the sugar is not a reducing sugar. ' + ex);
     if (/ferments glucose/.test(p)) return one(c => /Lactic/.test(c) ? 'Lactic acid is what muscle (and some bacteria) make without O2. Yeast make ethanol.' : /Sorbitol/.test(c) ? 'Sorbitol comes from reducing glucose, not from fermentation.' : /Gluconic/.test(c) ? 'Gluconic acid comes from oxidizing glucose’s –CHO, not from fermentation.' : '');
     if (/What are the products\?/.test(p)) { const d = Object.entries(DISACC); return one(c => { const hit = d.filter(([n, v]) => v[0] === c).map(([n]) => n); return hit.length ? `${c} is what ${hit.join(' or ')} gives. ${ex}` : `No common disaccharide is made of ${c}. ${ex}`; }); }
     if (/disaccharide forms when/.test(p)) return one(c => DISACC[c] ? `${c} is ${DISACC[c][0]}.` : c === 'cellulose' ? 'Cellulose is a polysaccharide of many glucose units, not a disaccharide.' : '');

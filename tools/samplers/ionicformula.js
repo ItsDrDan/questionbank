@@ -56,6 +56,7 @@ module.exports = async (page, ctx) => {
           if (/(^| )(di)?hydrogen /.test(answer)) accept.push(answer.replace(/(^| )((di)?hydrogen) /, '$1$2'));
           if (/\(/.test(answer)) accept.push(answer.replace(/\(/g, ' ('));
         }
+        if (dir === 'formula' && /^acid/.test(q.topic) && !/O/.test(q.formula)) accept.push(q.formula + '(aq)');   // class writes hydrosulfuric acid as H2S(aq)
         accept = [...new Set(accept)].filter(a => a !== answer);
         const fails = [answer, ...accept].filter(r => !q.check(r).ok);
         out.push({ dir, topic: q.topic, prompt: q.prompt, eqHTML: q.eq, name: q.name, formula: q.formula, answer, accept, hint: q.hint.replace(/<[^>]+>/g, ''),

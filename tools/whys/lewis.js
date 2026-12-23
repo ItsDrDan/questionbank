@@ -18,7 +18,7 @@ function whyFor(it) {
       const need = SHAPES[c]; if (!need) return '';
       const sameG = need.find(([G]) => G === g);
       const desc = need.map(([G, L]) => `${G} electron groups with ${lpWord(L)}`).join(', or ');
-      if (BASIC[c] === g && c !== ans && l > 0) return `${c} is the basic (electron-group) geometry here, not the molecular shape. The shape names only where the atoms are, so the ${lpWord(l)} change it. ${here}`;
+      if (BASIC[c] === g && c !== ans && l > 0) return `${c} is the basic (electron-group) geometry here, not the molecular shape. The shape names only where the atoms are, so the ${lpWord(l)} change${l === 1 ? 's' : ''} it. ${here}`;
       if (sameG) return `${c} needs ${desc}. The electron-group count matches, but the lone pairs don’t. ${here}`;
       return `${c} needs ${desc}. ${here}`;
     }));
@@ -36,7 +36,7 @@ function whyFor(it) {
   }
   if (skill === 'bond-category') {
     const d = (ex.match(/ΔEN = ([\d.]+)/) || [])[1]; if (!d) return;
-    return it.choices.map(c => one(c, c => /^Nonpolar/i.test(c) ? `Nonpolar covalent needs ΔEN of 0.4 or less. Here ΔEN = ${d}, so electrons are shared unevenly.`
+    return it.choices.map(c => one(c, c => /^Nonpolar/i.test(c) ? `Nonpolar covalent needs ΔEN of 0.4 or less. Here ΔEN = ${d}, ` + (+d > 2 ? 'which is far above 0.4.' : 'so electrons are shared unevenly.')
       : /^Polar/i.test(c) ? (+d > 2 ? `Polar covalent covers ΔEN above 0.4 up to 2.0. Here ΔEN = ${d} is above 2.0, so the bond counts as ionic.` : `Polar covalent needs ΔEN greater than 0.4. Here ΔEN = ${d}, so the electrons are shared about equally.`)
       : /^Ionic/i.test(c) ? `Ionic needs ΔEN greater than 2.0. Here ΔEN = ${d}, so the electrons are shared, not transferred.` : ''));
   }

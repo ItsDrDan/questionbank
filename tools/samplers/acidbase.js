@@ -71,7 +71,10 @@ module.exports = async (page, ctx) => {
         if ((sameText[text] = (sameText[text] || 0) + 1) > 2) { note('same text'); continue; }
         if (q.item && (sameType[q.item] = (sameType[q.item] || 0) + 1) > 6) { note('same question type'); continue; }
         // lecture-slide pointers ("Lecture 27 slide 14.") mean nothing outside Dr. Dan's class
-        const hint = String(q.hint || '').replace(/^(Lecture \d+ )?[Ss]lide \d+[.:]\s*/, '').replace(/^(?!p(H|OH|K)\b)[a-z]/, c => c.toUpperCase());   // keep pH, pOH, pKa lowercase
+        let hint = String(q.hint || '').replace(/^(Lecture \d+ )?[Ss]lide \d+[.:]\s*/, '').replace(/^(?!p(H|OH|K)\b|g )[a-z]/, c => c.toUpperCase());   // keep pH, pOH, pKa and a leading gram unit lowercase
+        // these two hints point at the pH Lab, which the bank item does not show
+        if (q.item === 'ph.ratioLab') hint = hint.replace('in the [H⁺] corner', 'of [H⁺] at the two pH values');
+        if (q.item === 'ph.pinkLab') hint = 'Phenolphthalein is colorless in acid and in neutral water. It turns pink only in base.';
         const explain = String(q.why || '').replace(/\s*\(Lecture \d+[^)]*\)/g, '');
         const item = { prompt, hint: keep(hint), explain: keep(explain), tag: q.item || '' };
         if (q.type === 'mc') {

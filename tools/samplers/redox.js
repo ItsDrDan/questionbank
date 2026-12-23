@@ -64,7 +64,7 @@ module.exports = async (page, ctx) => {
           if (seen.has(sig)) return;
           seen.add(sig); count[key] = (count[key] || 0) + 1;
           out.push({
-            kind: q.kind, fid: f.id, html, type: f.type, answer: f.answer, tol: f.tol,
+            kind: q.kind, fid: f.id, html, type: f.type, answer: f.answer, alt: f.alt, tol: f.tol,
             choices: f.type === 'select' ? f.opts.map(o => typeof o === 'string' ? o : o.value) : null,
             hint: q.hint, why: q.why, ok: graded[i],
           });
@@ -83,9 +83,9 @@ module.exports = async (page, ctx) => {
       const item = { skill: m.skill, courses: [...m.courses], chapters: [...m.chapters], type: null, prompt: r.html };
       if (r.type === 'select') { item.type = 'mc'; item.choices = r.choices; item.answer = String(r.answer); }
       else {
-        item.type = 'number'; item.answer = Number(r.answer);
+        item.type = 'number'; item.answer = Number(r.alt ?? r.answer);   // alt: the 2-sig-fig answer when E°cell has 2 sig figs; the game takes both
         const unit = { cellE: 'V', cellEn: 'V', cellDG: 'kJ' }[r.fid]; if (unit) item.unit = unit;
-        item.tolerance = Number(Math.max(r.tol / Math.abs(r.answer), 0.001).toPrecision(2));
+        item.tolerance = Number(Math.max(r.tol / Math.abs(r.answer), 0.001, r.alt == null ? 0 : Math.abs(r.answer / r.alt - 1) + 0.003).toPrecision(2));
       }
       item.hint = r.hint; item.explain = r.why; item.origin = 'original';
       item.from = { game: GAME, list: 'sample:' + m.mode, index: index++ };
@@ -97,7 +97,7 @@ module.exports = async (page, ctx) => {
 
 // Independent recomputation from the numbers shown in the prompt (throws on mismatch).
 function verify(r) {
-  const t = strip(r.html), num = re => { const m = t.match(re); if (!m) throw new Error('verify: no match ' + re + ' in ' + t); return m.slice(1).map(Number); };
+  const t = strip(r.html).replace(/−/g, '-'), num = re => { const m = t.match(re); if (!m) throw new Error('verify: no match ' + re + ' in ' + t); return m.slice(1).map(Number); };
   const close = (a, b, rel) => Math.abs(a - b) <= Math.abs(b) * rel + 1e-9;
   let expect = null;
   if (r.fid === 'cellE') { const v = [...t.matchAll(/→ [A-Z][a-z]?\(s\)(-?\d+\.\d\d)/g)].map(m => +m[1]); expect = Math.max(...v) - Math.min(...v); }
