@@ -16,7 +16,7 @@ const GROUP = [
   [/aldehyde|ketone|hemiacetal|\bacetal\b/, '5'],
   [/\balcohol\b|\bphenol\b|\bether\b|\bthiol\b|sulfide|thioether/, '4'],
   [/aromatic|benzene|phenyl/, '3'],
-  [/alkane|alkene|alkyne|alkyl halide|haloalkane|hydrocarbon/, '2'],
+  [/alkane|alkene|alkyne|halide|haloalkane|hydrocarbon/, '2'],
 ];
 function groupUnit(text) { text = String(text || '').toLowerCase(); for (const [re, u] of GROUP) if (re.test(text)) return u; return null; }
 

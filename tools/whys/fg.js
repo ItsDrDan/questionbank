@@ -1,7 +1,7 @@
 // Per-choice feedback rules for the functionalgroups game (used by tools/samplers/functionalgroups.js and, via whys.js, by the game itself).
 // ---------- Per-choice feedback ("why"), from functional-group definitions and IUPAC naming rules ----------
 const plainT = x => String(x == null ? '' : x).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
-const GDEF = { 'Alkane': 'only C–C single bonds (and C–H bonds)', 'Alkene': 'a C=C double bond', 'Alkyne': 'a C≡C triple bond', 'Alkyl halide': 'a halogen (F, Cl, Br or I) on a carbon',
+const GDEF = { 'Alkane': 'only C–C single bonds (and C–H bonds)', 'Alkene': 'a C=C double bond', 'Alkyne': 'a C≡C triple bond', 'Alkyl halide': 'a halogen (F, Cl, Br or I) on a carbon', 'Halide': 'a halogen (F, Cl, Br or I) on a carbon',
   'Aromatic ring': 'a benzene ring: six carbons with alternating double bonds', 'Alcohol': 'an –OH on a carbon with only single bonds', 'Phenol': 'an –OH directly on a benzene ring carbon',
   'Ether': 'an O between two carbons (C–O–C) and no C=O', 'Aldehyde': 'a C=O at the end of a chain with an H on the carbonyl carbon (–CHO)', 'Ketone': 'a C=O with a carbon on each side',
   'Carboxylic acid': 'a –COOH: C=O and –OH on the same carbon', 'Ester': 'a C=O attached to –O–C (–COO–)', 'Amine': 'an N bonded only by single bonds to C and H (no C=O on it)', 'Amide': 'a C=O attached directly to N (–CON)' };
@@ -27,7 +27,7 @@ function fgWhy(it) {
   const p = plainT(it.prompt), ans = plainT(it.answer), ex = plainT(it.explain), ch = it.choices.map(plainT), sk = it.skill.split('.')[1];
   const cap = t => t && /^[a-z]/.test(t) ? t.charAt(0).toUpperCase() + t.slice(1) : (t || ''), one = f => ch.map(c => c === ans ? '' : cap(f(c) || ''));
   if (/^Label /.test(ch[0])) return;
-  if (ch.every(c => GDEF[c])) return one(c => `${c} needs ${GDEF[c]}. ${sk === 'med-molecules' ? 'The highlighted part' : 'This compound'} is ${/^[AEIOU]/.test(ans) ? 'an' : 'a'} ${ans.toLowerCase()}: it has ${GDEF[ans]}.`);
+  if (ch.every(c => GDEF[c])) return one(c => `${c} needs ${GDEF[c]}. ` + (ans === 'Halide' ? 'Look at the highlighted atoms again.' : `${sk === 'med-molecules' ? 'The highlighted part' : 'This compound'} is ${/^[AEIOU]/.test(ans) ? 'an' : 'a'} ${ans.toLowerCase()}: it has ${GDEF[ans]}.`));
   if (sk === 'classify-degree') {
     const kind = (p.match(/Classify this (\w+)/) || [])[1], nm = ex.match(/(\d) other carbons?|: (\d)\./), n = nm ? +(nm[1] ?? nm[2]) : null;
     const rule = kind === 'alcohol' ? 'count the carbons bonded to the carbon that carries the –OH' : kind === 'amide' ? 'count the carbon groups on the N, not counting the carbonyl carbon' : 'count the carbon groups bonded to the N';

@@ -188,7 +188,7 @@ module.exports = async (page, ctx) => {
             const ion = c === '3A';   /* game v13.2: CHEM 3A uses nonpolar (≤ 0.4) / polar (≤ 2.0) / ionic (> 2.0); CHEM 1A keeps two */
             out.push({ slug: 'bond-category', list: 'bond-category-' + c, courses: ion ? ['3A'] : courses, chapters: ion ? ['3A-6'] : chapters, type: 'mc', ok: okm[x.id],   /* 1A has no ionic cut-off */
               prompt: given + (ion ? ' Using the class rule (ΔEN of 0.4 or less is nonpolar covalent, up to 2.0 is polar covalent, more than 2.0 is ionic), classify the '
-                : ' Using the rule that a bond with ΔEN of 0.4 or less is nonpolar covalent, classify the ') + b.a + '–' + b.b + ' bond.',
+                : ' Using the rule that a bond with ΔEN of 0.4 or less is nonpolar, is the ') + b.a + '–' + b.b + (ion ? ' bond.' : ' bond polar or nonpolar?'),
               choices: ion ? ['Nonpolar covalent', 'Polar covalent', 'Ionic'] : ['Nonpolar covalent', 'Polar covalent'], answer: bondCategory(d),
               hint: ion ? 'Find ΔEN = larger EN − smaller EN, then compare it with 0.4 and 2.0.' : 'Find ΔEN = larger EN − smaller EN, then compare it with 0.4.',
               explain: 'ΔEN = ' + d.toFixed(1) + (d <= 0.4 ? ' ≤ 0.4, so the bond is <b>nonpolar covalent</b>.' : ion && d > 2 ? ' > 2.0, so the bond is <b>ionic</b>: ' + higher(b) + ' becomes the negative ion.' : ' > 0.4' + (ion ? ' and ≤ 2.0' : '') + ', so the bond is <b>polar covalent</b>; ' + higher(b) + ' is δ−.') });

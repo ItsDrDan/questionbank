@@ -444,7 +444,7 @@ module.exports = function quantumWhy(item) {
   if (/period-3 element has successive ionization energies|mystery element from the (second|third) row/.test(p)) return one(c => { const s = (c.match(/\((\w+)\)/) || [, c])[1], v = VAL[s]; return v ? `${c} has ${v} valence electron${v > 1 ? 's' : ''}, so its big jump would come between IE ${v} and IE ${v + 1}. Find where this table’s jump is.` : ''; });
   // ---- light
   if ((m = p.match(/wavelength ([\d.]+ \S+)\. Which electromagnetic region/))) return one(c => REGION[c] ? `${c} is ${REGION[c]}. This photon is ${m[1]}.` : '');
-  if ((m = p.match(/wavelength (\d+) nm\. Which color/))) return one(c => COLOR[c] ? `The activity’s reference for ${c.toLowerCase()} is ${COLOR[c]} nm; this emission is ${m[1]} nm.` : '');
+  if ((m = p.match(/wavelength (\d+\.?)\s+nm\. Which color/))) return one(c => COLOR[c] ? `The activity’s reference for ${c.toLowerCase()} is ${COLOR[c]}${COLOR[c] % 10 ? '' : '.'} nm; this emission is ${m[1]} nm.` : '');
   if (/Four light waves are drawn/.test(p)) return one(c => /highest energy/.test(p) ? 'Highest energy means the shortest wavelength: the most cycles in the same distance. Count the cycles.' : /lowest frequency/.test(p) ? 'Lowest frequency means the longest wavelength: the fewest cycles in the same distance.' : 'Longest wavelength means the fewest cycles in the same distance. Count the cycles.');
   if (/standing-wave pattern/.test(p)) return one(c => 'A string with N loops has N − 1 internal nodes (the points that never move between loops). Count the loops.');
   if (/What type of interference occurs/.test(p)) return one(c => /different frequencies/.test(c) ? 'The two waves are drawn with the same wavelength, so they have the same frequency.' : /No superposition/.test(c) ? 'Overlapping waves always add (superpose).' : /Destructive/.test(c) ? 'Destructive interference needs crests lined up with troughs (opposite phase).' : 'Constructive interference needs crests lined up with crests (same phase).');
@@ -726,7 +726,7 @@ M["fg"] = (function () { const module = { exports: {} }; const exports = module.
 // Per-choice feedback rules for the functionalgroups game (used by tools/samplers/functionalgroups.js and, via whys.js, by the game itself).
 // ---------- Per-choice feedback ("why"), from functional-group definitions and IUPAC naming rules ----------
 const plainT = x => String(x == null ? '' : x).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
-const GDEF = { 'Alkane': 'only C–C single bonds (and C–H bonds)', 'Alkene': 'a C=C double bond', 'Alkyne': 'a C≡C triple bond', 'Alkyl halide': 'a halogen (F, Cl, Br or I) on a carbon',
+const GDEF = { 'Alkane': 'only C–C single bonds (and C–H bonds)', 'Alkene': 'a C=C double bond', 'Alkyne': 'a C≡C triple bond', 'Alkyl halide': 'a halogen (F, Cl, Br or I) on a carbon', 'Halide': 'a halogen (F, Cl, Br or I) on a carbon',
   'Aromatic ring': 'a benzene ring: six carbons with alternating double bonds', 'Alcohol': 'an –OH on a carbon with only single bonds', 'Phenol': 'an –OH directly on a benzene ring carbon',
   'Ether': 'an O between two carbons (C–O–C) and no C=O', 'Aldehyde': 'a C=O at the end of a chain with an H on the carbonyl carbon (–CHO)', 'Ketone': 'a C=O with a carbon on each side',
   'Carboxylic acid': 'a –COOH: C=O and –OH on the same carbon', 'Ester': 'a C=O attached to –O–C (–COO–)', 'Amine': 'an N bonded only by single bonds to C and H (no C=O on it)', 'Amide': 'a C=O attached directly to N (–CON)' };
@@ -752,7 +752,7 @@ function fgWhy(it) {
   const p = plainT(it.prompt), ans = plainT(it.answer), ex = plainT(it.explain), ch = it.choices.map(plainT), sk = it.skill.split('.')[1];
   const cap = t => t && /^[a-z]/.test(t) ? t.charAt(0).toUpperCase() + t.slice(1) : (t || ''), one = f => ch.map(c => c === ans ? '' : cap(f(c) || ''));
   if (/^Label /.test(ch[0])) return;
-  if (ch.every(c => GDEF[c])) return one(c => `${c} needs ${GDEF[c]}. ${sk === 'med-molecules' ? 'The highlighted part' : 'This compound'} is ${/^[AEIOU]/.test(ans) ? 'an' : 'a'} ${ans.toLowerCase()}: it has ${GDEF[ans]}.`);
+  if (ch.every(c => GDEF[c])) return one(c => `${c} needs ${GDEF[c]}. ` + (ans === 'Halide' ? 'Look at the highlighted atoms again.' : `${sk === 'med-molecules' ? 'The highlighted part' : 'This compound'} is ${/^[AEIOU]/.test(ans) ? 'an' : 'a'} ${ans.toLowerCase()}: it has ${GDEF[ans]}.`));
   if (sk === 'classify-degree') {
     const kind = (p.match(/Classify this (\w+)/) || [])[1], nm = ex.match(/(\d) other carbons?|: (\d)\./), n = nm ? +(nm[1] ?? nm[2]) : null;
     const rule = kind === 'alcohol' ? 'count the carbons bonded to the carbon that carries the –OH' : kind === 'amide' ? 'count the carbon groups on the N, not counting the carbonyl carbon' : 'count the carbon groups bonded to the N';
@@ -864,6 +864,8 @@ function aaWhy(it, AA) {
   }
   if (sk === 'r-group-interactions') {
     if (ch.every(c => INTER[c])) return one(c => `${INTER[c]} ${ex}`);
+    if (/alcohol/i.test(p) && /Which interactions does it mainly disrupt/.test(p)) return one(c => /^Disulfide/.test(c) ? 'Disulfide bonds are covalent (S–S). A reducing agent breaks them, and alcohol isn’t one.'
+      : /salt bridges/.test(c) ? 'Salt bridges join + and − side chains. Alcohol has no charge and doesn’t change the pH, so they aren’t its main target.' : '');
     if (/Which interactions does it mainly disrupt/.test(p)) return one(c => ex);
     if (ch.every(c => / and /.test(c) && pairCls(c).every(x => x !== '?'))) {
       const want = /disulfide/.test(p) ? 'two Cys' : /salt bridge/.test(p) ? 'one + (Lys, Arg, His) and one − (Asp, Glu) side chain' : /hydrophobic/.test(p) ? 'two nonpolar side chains' : 'two polar side chains (–OH, –NH or amide)';

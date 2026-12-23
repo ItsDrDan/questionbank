@@ -65,6 +65,8 @@ function aaWhy(it, AA) {
   }
   if (sk === 'r-group-interactions') {
     if (ch.every(c => INTER[c])) return one(c => `${INTER[c]} ${ex}`);
+    if (/alcohol/i.test(p) && /Which interactions does it mainly disrupt/.test(p)) return one(c => /^Disulfide/.test(c) ? 'Disulfide bonds are covalent (S–S). A reducing agent breaks them, and alcohol isn’t one.'
+      : /salt bridges/.test(c) ? 'Salt bridges join + and − side chains. Alcohol has no charge and doesn’t change the pH, so they aren’t its main target.' : '');
     if (/Which interactions does it mainly disrupt/.test(p)) return one(c => ex);
     if (ch.every(c => / and /.test(c) && pairCls(c).every(x => x !== '?'))) {
       const want = /disulfide/.test(p) ? 'two Cys' : /salt bridge/.test(p) ? 'one + (Lys, Arg, His) and one − (Asp, Glu) side chain' : /hydrophobic/.test(p) ? 'two nonpolar side chains' : 'two polar side chains (–OH, –NH or amide)';
