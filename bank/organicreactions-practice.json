@@ -51,7 +51,7 @@
   ],
   "answer": "Reduction",
   "hint": "Look at what was added to the reactant, what left, and what happened to any double bonds or the C=O. The reagent above the arrow is a big clue.",
-  "explain": "<b>Reduction</b> (reduction): a C=O gains H atoms ([H]) to become an alcohol.",
+  "explain": "<b>Reduction</b>: a C=O gains H atoms ([H]) to become an alcohol.",
   "origin": "original",
   "from": {
    "game": "organicreactions",
@@ -84,7 +84,7 @@
   ],
   "answer": "Hydrolysis",
   "hint": "Look at what was added to the reactant, what left, and what happened to any double bonds or the C=O. The reagent above the arrow is a big clue.",
-  "explain": "<b>Hydrolysis</b> (hydrolysis): water splits an ester or amide into two parts.",
+  "explain": "<b>Hydrolysis</b>: water splits an ester or amide into two parts.",
   "origin": "original",
   "from": {
    "game": "organicreactions",
@@ -480,7 +480,7 @@
   ],
   "answer": "Oxidation",
   "hint": "Look at what was added to the reactant, what left, and what happened to any double bonds or the C=O. The reagent above the arrow is a big clue.",
-  "explain": "<b>Oxidation</b> (oxidation): an alcohol or aldehyde gains O / loses H.",
+  "explain": "<b>Oxidation</b>: an alcohol or aldehyde gains O / loses H.",
   "origin": "original",
   "from": {
    "game": "organicreactions",
@@ -579,7 +579,7 @@
   ],
   "answer": "Hydrolysis",
   "hint": "Look at what was added to the reactant, what left, and what happened to any double bonds or the C=O. The reagent above the arrow is a big clue.",
-  "explain": "<b>Hydrolysis</b> (hydrolysis): water splits an ester or amide into two parts.",
+  "explain": "<b>Hydrolysis</b>: water splits an ester or amide into two parts.",
   "origin": "original",
   "from": {
    "game": "organicreactions",
@@ -1107,7 +1107,7 @@
   ],
   "answer": "Oxidation",
   "hint": "Look at what was added to the reactant, what left, and what happened to any double bonds or the C=O. The reagent above the arrow is a big clue.",
-  "explain": "<b>Oxidation</b> (oxidation): an alcohol or aldehyde gains O / loses H.",
+  "explain": "<b>Oxidation</b>: an alcohol or aldehyde gains O / loses H.",
   "origin": "original",
   "from": {
    "game": "organicreactions",
@@ -1206,7 +1206,7 @@
   ],
   "answer": "Hydrolysis",
   "hint": "Look at what was added to the reactant, what left, and what happened to any double bonds or the C=O. The reagent above the arrow is a big clue.",
-  "explain": "<b>Hydrolysis</b> (hydrolysis): water splits an ester or amide into two parts.",
+  "explain": "<b>Hydrolysis</b>: water splits an ester or amide into two parts.",
   "origin": "original",
   "from": {
    "game": "organicreactions",
@@ -1239,7 +1239,7 @@
   ],
   "answer": "Hydrolysis",
   "hint": "Look at what was added to the reactant, what left, and what happened to any double bonds or the C=O. The reagent above the arrow is a big clue.",
-  "explain": "<b>Hydrolysis</b> (hydrolysis): water splits an ester or amide into two parts.",
+  "explain": "<b>Hydrolysis</b>: water splits an ester or amide into two parts.",
   "origin": "original",
   "from": {
    "game": "organicreactions",
@@ -1272,7 +1272,7 @@
   ],
   "answer": "Oxidation",
   "hint": "Look at what was added to the reactant, what left, and what happened to any double bonds or the C=O. The reagent above the arrow is a big clue.",
-  "explain": "<b>Oxidation</b> (oxidation): an alcohol or aldehyde gains O / loses H.",
+  "explain": "<b>Oxidation</b>: an alcohol or aldehyde gains O / loses H.",
   "origin": "original",
   "from": {
    "game": "organicreactions",
@@ -1335,7 +1335,7 @@
    "propylammonium",
    "propylammonium chloride"
   ],
-  "hint": "This compound is an ammonium ion, so the name ends in “-ammonium”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 3.) Reaction clue: Add an H⁺ to the nitrogen: it now has four bonds and a + charge (use ± Charge on N).",
+  "hint": "This compound is an ammonium ion, so the name ends in “-ammonium”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 3.) Reaction clue: Add an H⁺ to the nitrogen: it now has four bonds and a + charge.",
   "explain": "Amines are weak bases. The lone pair on N picks up H⁺ from HCl, making an ammonium ion (N⁺ with one more H) and Cl⁻. The salt is propylammonium chloride. Answer: <b>propylammonium ion</b>.",
   "origin": "original",
   "from": {
@@ -1356,6 +1356,9 @@
   "type": "text",
   "prompt": "<div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><span style=\"font-size:1.15em;font-weight:bold\">CH<sub>2</sub>=CHCH<sub>2</sub>CH<sub>3</sub></span></span></span><span style=\"margin:0 4px;font-weight:bold\">+</span><span style=\"font-weight:bold\">HCl</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>&nbsp;</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span></div><p>Name the organic product of this reaction.</p><p><small>IUPAC or common names both count.</small></p>",
   "answer": "2-chlorobutane",
+  "accept": [
+   "sec-butyl chloride"
+  ],
   "hint": "This compound is an alkyl halide, so the name ends in “-ane” with a chloro- or bromo- prefix. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 4.) Reaction clue: HCl adds H to one C=C carbon and Cl to the other. Put the Cl on the carbon with fewer H atoms.",
   "explain": "Hydrohalogenation is an addition: H and Cl add across the C=C. Markovnikov’s rule: the H adds to the C=C carbon that already has more H atoms, so the new group ends up on the more substituted carbon. Answer: <b>2-chlorobutane</b>.",
   "origin": "original",
@@ -1402,7 +1405,10 @@
   "type": "text",
   "prompt": "<p style=\"font-weight:bold\">Reaction type: Neutralization (acid–base)</p><div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span><span style=\"margin:0 4px;font-weight:bold\">+</span><span style=\"font-weight:bold\">HCl</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>&nbsp;</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><span style=\"font-size:1.15em;font-weight:bold\">CH<sub>3</sub>NH<sub>2</sub><sup>+</sup>CH<sub>3</sub></span></span></span><span style=\"margin:0 4px;font-weight:bold\">+</span><span style=\"font-weight:bold\">Cl⁻</span></div><p>Name the starting material (the “?”) that formed the product shown.</p><p><small>IUPAC or common names both count.</small></p>",
   "answer": "dimethylamine",
-  "hint": "This compound is an amine, so the name ends in “-amine”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 2.) Reaction clue: Add an H⁺ to the nitrogen: it now has four bonds and a + charge (use ± Charge on N).",
+  "accept": [
+   "N-methylmethanamine"
+  ],
+  "hint": "This compound is an amine, so the name ends in “-amine”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 2.)",
   "explain": "Amines are weak bases. The lone pair on N picks up H⁺ from HCl, making an ammonium ion (N⁺ with one more H) and Cl⁻. The salt is dimethylammonium chloride. Answer: <b>dimethylamine</b>.",
   "origin": "original",
   "from": {
@@ -1493,6 +1499,9 @@
   "type": "text",
   "prompt": "<div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><span style=\"font-size:1.15em;font-weight:bold\">CH<sub>3</sub>COOH</span></span></span><span style=\"margin:0 4px;font-weight:bold\">+</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><span style=\"font-size:1.15em;font-weight:bold\">CH<sub>3</sub>NH<sub>2</sub></span></span></span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>heat</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span></div><p>Name the organic product of this reaction.</p><p><small>IUPAC or common names both count.</small></p>",
   "answer": "N-methylethanamide",
+  "accept": [
+   "N-methylacetamide"
+  ],
   "hint": "This compound is an amide, so the name ends in “-amide”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 3.) Reaction clue: Replace the –OH of the acid with the N of the amine (keeping its other groups). Water is the other product.",
   "explain": "Amidation is a condensation: the acid loses –OH and the amine loses an H from N, together making H₂O. The new C–N bond makes an amide; the group on N is named with N- (N-methylethanamide). Answer: <b>N-methylethanamide</b>.",
   "origin": "original",
@@ -1552,7 +1561,7 @@
   }
  },
  {
-  "id": "organicreactions-d0266f7a",
+  "id": "organicreactions-8f8c0dbb",
   "skill": "organicreactions.name-product",
   "courses": [
    "3B"
@@ -1561,14 +1570,14 @@
    "3B-4"
   ],
   "type": "text",
-  "prompt": "<p style=\"font-weight:bold\">Reaction type: Oxidation</p><div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>excess [O] (K₂Cr₂O₇)</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><svg class=\"mol\" viewBox=\"-36 -50 225 101\" width=\"191\" height=\"86\" role=\"img\" aria-label=\"Structure with condensed formula CH3CH2CH2CH2COOH\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"0.0\" y1=\"-7.6\" x2=\"29.4\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"29.4\" y1=\"-28.4\" x2=\"58.8\" y2=\"-7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"58.8\" y1=\"-7.6\" x2=\"88.2\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"88.2\" y1=\"-28.4\" x2=\"117.6\" y2=\"-7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"120.6\" y1=\"-7.6\" x2=\"120.6\" y2=\"17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"114.6\" y1=\"-7.6\" x2=\"114.6\" y2=\"17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"117.6\" y1=\"-7.6\" x2=\"138.0\" y2=\"-22.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"117.6\" y=\"34.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text><text x=\"147.0\" y=\"-21.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text><text x=\"155.0\" y=\"-21.9\" text-anchor=\"start\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >H</text></svg></span></span></div><p>Name the starting material (the “?”) that formed the product shown.</p><p><small>IUPAC or common names both count.</small></p>",
+  "prompt": "<p style=\"font-weight:bold\">Reaction type: Oxidation</p><div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>excess [O] (K₂Cr₂O₇)</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><svg class=\"mol\" viewBox=\"-36 -50 225 101\" width=\"191\" height=\"86\" role=\"img\" aria-label=\"Structure with condensed formula CH3CH2CH2CH2COOH\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"0.0\" y1=\"-7.6\" x2=\"29.4\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"29.4\" y1=\"-28.4\" x2=\"58.8\" y2=\"-7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"58.8\" y1=\"-7.6\" x2=\"88.2\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"88.2\" y1=\"-28.4\" x2=\"117.6\" y2=\"-7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"120.6\" y1=\"-7.6\" x2=\"120.6\" y2=\"17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"114.6\" y1=\"-7.6\" x2=\"114.6\" y2=\"17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"117.6\" y1=\"-7.6\" x2=\"138.0\" y2=\"-22.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"117.6\" y=\"34.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text><text x=\"147.0\" y=\"-21.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text><text x=\"155.0\" y=\"-21.9\" text-anchor=\"start\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >H</text></svg></span></span></div><p>Name the starting alcohol (the “?”) that formed the product shown.</p><p><small>IUPAC or common names both count.</small></p>",
   "answer": "1-pentanol",
   "accept": [
    "pentan-1-ol",
    "pentyl alcohol",
    "pentanol"
   ],
-  "hint": "This compound is an alcohol, so the name ends in “-ol”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 5.) Reaction clue: Excess [O] keeps going past the aldehyde. The –CH₂OH carbon ends up as –COOH.",
+  "hint": "This compound is an alcohol, so the name ends in “-ol”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 5.)",
   "explain": "With excess oxidizing agent a primary (1°) alcohol is oxidized twice: alcohol → aldehyde → carboxylic acid. The end carbon becomes –COOH. Answer: <b>1-pentanol</b>.",
   "origin": "original",
   "caseSensitive": true,
@@ -1593,7 +1602,7 @@
   "accept": [
    "butyl butyrate"
   ],
-  "hint": "This compound is an ester, so the name ends in “alkyl …-oate”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 8.) Reaction clue: Break the single C–O bond next to the C=O. Add OH to the carbonyl carbon and H to the other O.",
+  "hint": "This compound is an ester, so the name ends in “alkyl …-oate”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 8.)",
   "explain": "Acid hydrolysis of an ester is the reverse of esterification: water splits the C–O bond next to the C=O. The carbonyl side becomes a carboxylic acid and the O–alkyl side becomes an alcohol. Answer: <b>butyl butanoate</b>.",
   "origin": "original",
   "from": {
@@ -1721,7 +1730,7 @@
    "propionate",
    "sodium propionate"
   ],
-  "hint": "This compound is a carboxylate ion, so the name ends in “-oate”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 3.) Reaction clue: Only the H on the –COOH oxygen is removed. That O gets a − charge (use ± Charge).",
+  "hint": "This compound is a carboxylate ion, so the name ends in “-oate”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 3.) Reaction clue: Only the H on the –COOH oxygen is removed. That O gets a − charge.",
   "explain": "Neutralization: the base (OH⁻) removes the acidic H from –COOH, giving a carboxylate ion (–COO⁻) and water. With Na⁺ the salt is sodium propanoate. Answer: <b>propanoate ion</b>.",
   "origin": "original",
   "from": {
@@ -1774,7 +1783,7 @@
    "sodium ethanoate",
    "sodium acetate"
   ],
-  "hint": "This compound is a carboxylate ion, so the name ends in “-oate”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 2.) Reaction clue: Same split as ester hydrolysis, but in base the acid part ends up as –COO⁻ (with Na⁺). Use ± Charge to put a − on the O.",
+  "hint": "This compound is a carboxylate ion, so the name ends in “-oate”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 2.) Reaction clue: Same split as ester hydrolysis, but in base the acid part ends up as –COO⁻ (with Na⁺) and the O–alkyl part becomes an alcohol (no charge).",
   "explain": "Saponification is the hydrolysis of an ester in base (NaOH). The C–O bond next to the C=O breaks: the acid part comes out as its carboxylate salt (sodium ethanoate (sodium acetate)) and the O–alkyl part becomes an alcohol. This is how soap is made from fats. Answer: <b>ethanoate ion</b>.",
   "origin": "original",
   "from": {
@@ -1848,8 +1857,8 @@
   "accept": [
    "cyclohexyl chloride"
   ],
-  "hint": "This compound is an alkyl halide, so the name ends in “-ane” with a chloro- or bromo- prefix. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 6.) Reaction clue: HCl adds H to one C=C carbon and Cl to the other. Put the Cl on the carbon with fewer H atoms.",
-  "explain": "Hydrohalogenation is an addition: H and Cl add across the C=C. Markovnikov’s rule: the H adds to the C=C carbon that already has more H atoms, so the new group ends up on the more substituted carbon. Answer: <b>chlorocyclohexane</b>.",
+  "hint": "This compound is an alkyl halide, so the name ends in “-ane” with a chloro- or bromo- prefix. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 6.) Reaction clue: HCl adds H to one C=C carbon and Cl to the other. Both C=C carbons have the same number of H atoms, so either one can take the Cl.",
+  "explain": "Hydrohalogenation is an addition: H and Cl add across the C=C. Both C=C carbons have the same number of H atoms, so Markovnikov’s rule is not needed: either way gives the same product. Answer: <b>chlorocyclohexane</b>.",
   "origin": "original",
   "from": {
    "game": "organicreactions",
@@ -1876,7 +1885,7 @@
    "butyrate",
    "sodium butyrate"
   ],
-  "hint": "This compound is a carboxylate ion, so the name ends in “-oate”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 4.) Reaction clue: Same split as ester hydrolysis, but in base the acid part ends up as –COO⁻ (with Na⁺). Use ± Charge to put a − on the O.",
+  "hint": "This compound is a carboxylate ion, so the name ends in “-oate”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 4.) Reaction clue: Same split as ester hydrolysis, but in base the acid part ends up as –COO⁻ (with Na⁺) and the O–alkyl part becomes an alcohol (no charge).",
   "explain": "Saponification is the hydrolysis of an ester in base (NaOH). The C–O bond next to the C=O breaks: the acid part comes out as its carboxylate salt (sodium butanoate) and the O–alkyl part becomes an alcohol. This is how soap is made from fats. Answer: <b>butanoate ion</b>.",
   "origin": "original",
   "from": {
@@ -1897,6 +1906,9 @@
   "type": "text",
   "prompt": "<div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><span style=\"font-size:1.15em;font-weight:bold\">CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH</span></span></span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>[O] (mild)</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span></div><p>Name the organic product of this reaction.</p><p><small>IUPAC or common names both count.</small></p>",
   "answer": "pentanal",
+  "accept": [
+   "valeraldehyde"
+  ],
   "hint": "This compound is an aldehyde, so the name ends in “-al”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 5.) Reaction clue: A 1° alcohol (–CH₂OH) becomes an aldehyde (–CHO). Keep the same number of carbons.",
   "explain": "Oxidation of a primary (1°) alcohol: the carbon bearing –OH loses two H atoms (one from O, one from C) and forms C=O. A mild oxidizing agent stops at the aldehyde. Answer: <b>pentanal</b>.",
   "origin": "original",
@@ -1919,7 +1931,8 @@
   "prompt": "<div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><svg class=\"mol\" viewBox=\"-36 -50 137 101\" width=\"116\" height=\"86\" role=\"img\" aria-label=\"Structure with condensed formula CH3COCH3\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"0.0\" y1=\"28.4\" x2=\"29.4\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"26.4\" y1=\"7.6\" x2=\"26.4\" y2=\"-17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"32.4\" y1=\"7.6\" x2=\"32.4\" y2=\"-17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"29.4\" y1=\"7.6\" x2=\"58.8\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"29.4\" y=\"-21.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text></svg></span></span><span style=\"margin:0 4px;font-weight:bold\">+</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><b>2</b> <svg class=\"mol\" viewBox=\"-36 -22 114 44\" width=\"97\" height=\"37\" role=\"img\" aria-label=\"Structure with condensed formula CH3OH\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"11.0\" y1=\"0.0\" x2=\"25.0\" y2=\"0.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"0.0\" y=\"6.5\" text-anchor=\"middle\" fill=\"#2d3f4b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >C</text><text x=\"-7.0\" y=\"6.5\" text-anchor=\"end\" fill=\"#2d3f4b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >H<tspan dy=\"5\" font-size=\"13\">3</tspan></text><text x=\"36.0\" y=\"6.5\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text><text x=\"44.0\" y=\"6.5\" text-anchor=\"start\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >H</text></svg></span></span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>H⁺</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span></div><p>Name the organic product of this reaction.</p><p><small>IUPAC or common names both count.</small></p>",
   "answer": "2,2-dimethoxypropane",
   "accept": [
-   "acetone dimethyl acetal"
+   "acetone dimethyl acetal",
+   "acetone dimethyl ketal"
   ],
   "hint": "This compound is an acetal, so the name ends in “dialkoxy…-ane”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 5.) Reaction clue: Remove the C=O oxygen (it leaves in water) and put two –O–R groups from the alcohol on that carbon.",
   "explain": "Acetal formation: TWO alcohol molecules react with the C=O. The first makes a hemiacetal; the second replaces its –OH, releasing H₂O. The carbon ends up with two –OR groups and no –OH. Answer: <b>2,2-dimethoxypropane</b>.",
@@ -1967,6 +1980,10 @@
   "type": "text",
   "prompt": "<div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><svg class=\"mol\" viewBox=\"-36 -50 137 101\" width=\"116\" height=\"86\" role=\"img\" aria-label=\"Structure with condensed formula CH3COCH3\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"0.0\" y1=\"28.4\" x2=\"29.4\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"26.4\" y1=\"7.6\" x2=\"26.4\" y2=\"-17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"32.4\" y1=\"7.6\" x2=\"32.4\" y2=\"-17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"29.4\" y1=\"7.6\" x2=\"58.8\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"29.4\" y=\"-21.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text></svg></span></span><span style=\"margin:0 4px;font-weight:bold\">+</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><b>2</b> <svg class=\"mol\" viewBox=\"-36 -32 137 65\" width=\"116\" height=\"55\" role=\"img\" aria-label=\"Structure with condensed formula CH3CH2OH\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"29.4\" y1=\"-10.4\" x2=\"49.8\" y2=\"4.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"29.4\" y1=\"-10.4\" x2=\"0.0\" y2=\"10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"58.8\" y=\"16.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text><text x=\"66.8\" y=\"16.9\" text-anchor=\"start\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >H</text></svg></span></span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>H⁺</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span></div><p>Name the organic product of this reaction.</p><p><small>IUPAC or common names both count.</small></p>",
   "answer": "2,2-diethoxypropane",
+  "accept": [
+   "acetone diethyl acetal",
+   "acetone diethyl ketal"
+  ],
   "hint": "This compound is an acetal, so the name ends in “dialkoxy…-ane”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 7.) Reaction clue: Remove the C=O oxygen (it leaves in water) and put two –O–R groups from the alcohol on that carbon.",
   "explain": "Acetal formation: TWO alcohol molecules react with the C=O. The first makes a hemiacetal; the second replaces its –OH, releasing H₂O. The carbon ends up with two –OR groups and no –OH. Answer: <b>2,2-diethoxypropane</b>.",
   "origin": "original",
@@ -1978,7 +1995,7 @@
   }
  },
  {
-  "id": "organicreactions-b453e274",
+  "id": "organicreactions-86334de5",
   "skill": "organicreactions.name-product",
   "courses": [
    "3B"
@@ -1987,12 +2004,12 @@
    "3B-5"
   ],
   "type": "text",
-  "prompt": "<p style=\"font-weight:bold\">Reaction type: Oxidation</p><div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>[O]</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><span style=\"font-size:1.15em;font-weight:bold\">CH<sub>3</sub>CH<sub>2</sub>COOH</span></span></span></div><p>Name the starting material (the “?”) that formed the product shown.</p><p><small>IUPAC or common names both count.</small></p>",
+  "prompt": "<p style=\"font-weight:bold\">Reaction type: Oxidation</p><div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>[O]</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><span style=\"font-size:1.15em;font-weight:bold\">CH<sub>3</sub>CH<sub>2</sub>COOH</span></span></span></div><p>Name the starting aldehyde (the “?”) that formed the product shown.</p><p><small>IUPAC or common names both count.</small></p>",
   "answer": "propanal",
   "accept": [
    "propionaldehyde"
   ],
-  "hint": "This compound is an aldehyde, so the name ends in “-al”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 3.) Reaction clue: Aldehydes oxidize easily: add an O to the –CHO carbon to make –COOH.",
+  "hint": "This compound is an aldehyde, so the name ends in “-al”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 3.)",
   "explain": "Oxidation of an aldehyde: the H on the carbonyl carbon is replaced by OH, so –CHO becomes –COOH (a carboxylic acid). Ketones have no H there and resist oxidation. Answer: <b>propanal</b>.",
   "origin": "original",
   "from": {
@@ -2100,7 +2117,7 @@
   }
  },
  {
-  "id": "organicreactions-bc5041bf",
+  "id": "organicreactions-a38e2e89",
   "skill": "organicreactions.name-product",
   "courses": [
    "3B"
@@ -2109,14 +2126,14 @@
    "3B-4"
   ],
   "type": "text",
-  "prompt": "<p style=\"font-weight:bold\">Reaction type: Oxidation</p><div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>excess [O] (K₂Cr₂O₇)</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><svg class=\"mol\" viewBox=\"-36 -50 254 101\" width=\"216\" height=\"86\" role=\"img\" aria-label=\"Structure with condensed formula CH3CH2CH2CH2CH2COOH\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"0.0\" y1=\"28.4\" x2=\"29.4\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"29.4\" y1=\"7.6\" x2=\"58.8\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"58.8\" y1=\"28.4\" x2=\"88.2\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"88.2\" y1=\"7.6\" x2=\"117.6\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"117.6\" y1=\"28.4\" x2=\"147.0\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"144.0\" y1=\"7.6\" x2=\"144.0\" y2=\"-17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"7.6\" x2=\"150.0\" y2=\"-17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"147.0\" y1=\"7.6\" x2=\"167.4\" y2=\"22.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"147.0\" y=\"-21.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text><text x=\"176.4\" y=\"34.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text><text x=\"184.4\" y=\"34.9\" text-anchor=\"start\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >H</text></svg></span></span></div><p>Name the starting material (the “?”) that formed the product shown.</p><p><small>IUPAC or common names both count.</small></p>",
+  "prompt": "<p style=\"font-weight:bold\">Reaction type: Oxidation</p><div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>excess [O] (K₂Cr₂O₇)</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><svg class=\"mol\" viewBox=\"-36 -50 254 101\" width=\"216\" height=\"86\" role=\"img\" aria-label=\"Structure with condensed formula CH3CH2CH2CH2CH2COOH\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"0.0\" y1=\"28.4\" x2=\"29.4\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"29.4\" y1=\"7.6\" x2=\"58.8\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"58.8\" y1=\"28.4\" x2=\"88.2\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"88.2\" y1=\"7.6\" x2=\"117.6\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"117.6\" y1=\"28.4\" x2=\"147.0\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"144.0\" y1=\"7.6\" x2=\"144.0\" y2=\"-17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"7.6\" x2=\"150.0\" y2=\"-17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"147.0\" y1=\"7.6\" x2=\"167.4\" y2=\"22.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"147.0\" y=\"-21.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text><text x=\"176.4\" y=\"34.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text><text x=\"184.4\" y=\"34.9\" text-anchor=\"start\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >H</text></svg></span></span></div><p>Name the starting alcohol (the “?”) that formed the product shown.</p><p><small>IUPAC or common names both count.</small></p>",
   "answer": "1-hexanol",
   "accept": [
    "hexan-1-ol",
    "hexyl alcohol",
    "hexanol"
   ],
-  "hint": "This compound is an alcohol, so the name ends in “-ol”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 6.) Reaction clue: Excess [O] keeps going past the aldehyde. The –CH₂OH carbon ends up as –COOH.",
+  "hint": "This compound is an alcohol, so the name ends in “-ol”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 6.)",
   "explain": "With excess oxidizing agent a primary (1°) alcohol is oxidized twice: alcohol → aldehyde → carboxylic acid. The end carbon becomes –COOH. Answer: <b>1-hexanol</b>.",
   "origin": "original",
   "caseSensitive": true,
@@ -2169,7 +2186,7 @@
   "accept": [
    "formic acid"
   ],
-  "hint": "This compound is a carboxylic acid, so the name ends in “-oic acid”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 1.) Reaction clue: Replace the –OH of the acid with the N of the amine (keeping its other groups). Water is the other product.",
+  "hint": "This compound is a carboxylic acid, so the name ends in “-oic acid”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 1.)",
   "explain": "Amidation is a condensation: the acid loses –OH and the ammonia loses an H from N, together making H₂O. The new C–N bond makes an amide. Answer: <b>methanoic acid</b>.",
   "origin": "original",
   "from": {
@@ -2215,7 +2232,10 @@
   "type": "text",
   "prompt": "<p style=\"font-weight:bold\">Reaction type: Hydrolysis</p><div style=\"display:flex;align-items:center;flex-wrap:wrap;margin:8px 0\"><span style=\"display:inline-block;border:2px dashed #888;border-radius:6px;padding:4px 12px;font-weight:bold\">?</span><span style=\"margin:0 4px;font-weight:bold\">+</span><span style=\"font-weight:bold\">NaOH</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px;margin:0 8px\"><small>heat</small><span style=\"font-size:1.6em;line-height:1\">⟶</span><small>&nbsp;</small></span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><svg class=\"mol\" viewBox=\"-36 -50 137 101\" width=\"116\" height=\"86\" role=\"img\" aria-label=\"Structure with condensed formula CH3COO⁻\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"0.0\" y1=\"28.4\" x2=\"29.4\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"26.4\" y1=\"7.6\" x2=\"26.4\" y2=\"-17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"32.4\" y1=\"7.6\" x2=\"32.4\" y2=\"-17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"29.4\" y1=\"7.6\" x2=\"49.8\" y2=\"22.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"29.4\" y=\"-21.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text><text x=\"58.8\" y=\"34.9\" text-anchor=\"middle\" fill=\"#c0392b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >O</text><text x=\"66.8\" y=\"23.4\" fill=\"#c0392b\" font-size=\"15\" font-weight=\"900\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">−</text></svg></span></span><span style=\"margin:0 4px;font-weight:bold\">+</span><span style=\"font-weight:bold\">Na⁺</span><span style=\"margin:0 4px;font-weight:bold\">+</span><span style=\"display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px\"><span><svg class=\"mol\" viewBox=\"-36 -22 114 44\" width=\"97\" height=\"37\" role=\"img\" aria-label=\"Structure with condensed formula CH3NH2\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"11.0\" y1=\"0.0\" x2=\"25.0\" y2=\"0.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"0.0\" y=\"6.5\" text-anchor=\"middle\" fill=\"#2d3f4b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >C</text><text x=\"-7.0\" y=\"6.5\" text-anchor=\"end\" fill=\"#2d3f4b\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >H<tspan dy=\"5\" font-size=\"13\">3</tspan></text><text x=\"36.0\" y=\"6.5\" text-anchor=\"middle\" fill=\"#2f5fc4\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >N</text><text x=\"44.0\" y=\"6.5\" text-anchor=\"start\" fill=\"#2f5fc4\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" paint-order=\"stroke\" >H<tspan dy=\"5\" font-size=\"13\">2</tspan></text></svg></span></span></div><p>Name the starting material (the “?”) that formed the products shown.</p><p><small>IUPAC or common names both count.</small></p>",
   "answer": "N-methylethanamide",
-  "hint": "This compound is an amide, so the name ends in “-amide”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 3.) Reaction clue: Break the C–N bond next to the C=O. In base the acid part becomes –COO⁻ (use ± Charge) and the N part becomes a neutral amine.",
+  "accept": [
+   "N-methylacetamide"
+  ],
+  "hint": "This compound is an amide, so the name ends in “-amide”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 3.)",
   "explain": "Base hydrolysis of an amide: OH⁻ breaks the C–N bond. The carbonyl side comes out as a carboxylate salt (sodium ethanoate (sodium acetate)) and the nitrogen side comes out as an amine (methylamine). (In acid you get the carboxylic acid and an ammonium salt instead.) Answer: <b>N-methylethanamide</b>.",
   "origin": "original",
   "from": {
@@ -2239,8 +2259,8 @@
   "accept": [
    "cyclohexyl bromide"
   ],
-  "hint": "This compound is an alkyl halide, so the name ends in “-ane” with a chloro- or bromo- prefix. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 6.) Reaction clue: HBr adds H to one C=C carbon and Br to the other. Put the Br on the carbon with fewer H atoms.",
-  "explain": "Hydrohalogenation is an addition: H and Br add across the C=C. Markovnikov’s rule: the H adds to the C=C carbon that already has more H atoms, so the new group ends up on the more substituted carbon. Answer: <b>bromocyclohexane</b>.",
+  "hint": "This compound is an alkyl halide, so the name ends in “-ane” with a chloro- or bromo- prefix. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 6.) Reaction clue: HBr adds H to one C=C carbon and Br to the other. Both C=C carbons have the same number of H atoms, so either one can take the Br.",
+  "explain": "Hydrohalogenation is an addition: H and Br add across the C=C. Both C=C carbons have the same number of H atoms, so Markovnikov’s rule is not needed: either way gives the same product. Answer: <b>bromocyclohexane</b>.",
   "origin": "original",
   "from": {
    "game": "organicreactions",
@@ -2265,7 +2285,7 @@
    "butyl alcohol",
    "butanol"
   ],
-  "hint": "This compound is an alcohol, so the name ends in “-ol”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 4.) Reaction clue: Same split as ester hydrolysis, but in base the acid part ends up as –COO⁻ (with Na⁺). Use ± Charge to put a − on the O.",
+  "hint": "This compound is an alcohol, so the name ends in “-ol”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 4.) Reaction clue: Same split as ester hydrolysis, but in base the acid part ends up as –COO⁻ (with Na⁺) and the O–alkyl part becomes an alcohol (no charge).",
   "explain": "Saponification is the hydrolysis of an ester in base (NaOH). The C–O bond next to the C=O breaks: the acid part comes out as its carboxylate salt (sodium butanoate) and the O–alkyl part becomes an alcohol. This is how soap is made from fats. Answer: <b>1-butanol</b>.",
   "origin": "original",
   "caseSensitive": true,
@@ -2292,7 +2312,7 @@
    "pentyl alcohol",
    "pentanol"
   ],
-  "hint": "This compound is an alcohol, so the name ends in “-ol”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 5.) Reaction clue: A 1° alcohol (–CH₂OH) becomes an aldehyde (–CHO). Keep the same number of carbons.",
+  "hint": "This compound is an alcohol, so the name ends in “-ol”. Find the longest chain that holds the group, count its carbons, and number from the end closest to the group. (Total carbons: 5.)",
   "explain": "Oxidation of a primary (1°) alcohol: the carbon bearing –OH loses two H atoms (one from O, one from C) and forms C=O. A mild oxidizing agent stops at the aldehyde. Answer: <b>1-pentanol</b>.",
   "origin": "original",
   "caseSensitive": true,

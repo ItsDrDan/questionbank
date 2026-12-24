@@ -86,7 +86,7 @@
   "type": "text",
   "prompt": "Write the formula for this ionic compound.<br><strong>mercury(I) chloride</strong><br>Type the formula with plain numbers for subscripts, e.g. Ca(NO3)2.",
   "answer": "Hg2Cl2",
-  "hint": "Professor Tip: Write each ion with its charge, metal first, swap-drop (criss-cross) the charge numbers as subscripts, reduce, then check that the charges add to zero.",
+  "hint": "Professor Tip: Mercury(I) is a pair of atoms, Hg₂²⁺. Keep the Hg₂ together as one ion (never reduce its 2), then add enough anions to cancel its 2+ charge.",
   "explain": "<strong>mercury(I) chloride</strong> = Hg<sub>2</sub>Cl<sub>2</sub>",
   "origin": "original",
   "caseSensitive": true,
@@ -2120,6 +2120,9 @@
   "type": "text",
   "prompt": "Write the formula for this acid.<br><strong>hydrosulfuric acid</strong><br>Type the formula with plain numbers for subscripts, e.g. H2SO4.",
   "answer": "H2S",
+  "accept": [
+   "H2S(aq)"
+  ],
   "hint": "Professor Tip: hydro-…-ic acid means no oxygen (“My ride has hydrolics”). Add one H⁺ for each negative charge on the anion, and write (aq) after it.",
   "explain": "<strong>hydrosulfuric acid</strong> = H<sub>2</sub>S",
   "origin": "original",
@@ -2168,6 +2171,9 @@
   "type": "text",
   "prompt": "Write the formula for this acid.<br><strong>hydrocyanic acid</strong><br>Type the formula with plain numbers for subscripts, e.g. H2SO4.",
   "answer": "HCN",
+  "accept": [
+   "HCN(aq)"
+  ],
   "hint": "Professor Tip: hydro-…-ic acid means no oxygen (“My ride has hydrolics”). Add one H⁺ for each negative charge on the anion, and write (aq) after it.",
   "explain": "<strong>hydrocyanic acid</strong> = HCN",
   "origin": "original",
@@ -2358,6 +2364,9 @@
   "type": "text",
   "prompt": "Write the formula for this acid.<br><strong>hydroiodic acid</strong><br>Type the formula with plain numbers for subscripts, e.g. H2SO4.",
   "answer": "HI",
+  "accept": [
+   "HI(aq)"
+  ],
   "hint": "Professor Tip: hydro-…-ic acid means no oxygen (“My ride has hydrolics”). Add one H⁺ for each negative charge on the anion, and write (aq) after it.",
   "explain": "<strong>hydroiodic acid</strong> = HI",
   "origin": "original",
@@ -2405,6 +2414,9 @@
   "type": "text",
   "prompt": "Write the formula for this acid.<br><strong>hydrochloric acid</strong><br>Type the formula with plain numbers for subscripts, e.g. H2SO4.",
   "answer": "HCl",
+  "accept": [
+   "HCl(aq)"
+  ],
   "hint": "Professor Tip: hydro-…-ic acid means no oxygen (“My ride has hydrolics”). Add one H⁺ for each negative charge on the anion, and write (aq) after it.",
   "explain": "<strong>hydrochloric acid</strong> = HCl",
   "origin": "original",
@@ -2500,6 +2512,9 @@
   "type": "text",
   "prompt": "Write the formula for this acid.<br><strong>hydrofluoric acid</strong><br>Type the formula with plain numbers for subscripts, e.g. H2SO4.",
   "answer": "HF",
+  "accept": [
+   "HF(aq)"
+  ],
   "hint": "Professor Tip: hydro-…-ic acid means no oxygen (“My ride has hydrolics”). Add one H⁺ for each negative charge on the anion, and write (aq) after it.",
   "explain": "<strong>hydrofluoric acid</strong> = HF",
   "origin": "original",
@@ -2595,6 +2610,9 @@
   "type": "text",
   "prompt": "Write the formula for this acid.<br><strong>hydrobromic acid</strong><br>Type the formula with plain numbers for subscripts, e.g. H2SO4.",
   "answer": "HBr",
+  "accept": [
+   "HBr(aq)"
+  ],
   "hint": "Professor Tip: hydro-…-ic acid means no oxygen (“My ride has hydrolics”). Add one H⁺ for each negative charge on the anion, and write (aq) after it.",
   "explain": "<strong>hydrobromic acid</strong> = HBr",
   "origin": "original",
@@ -2922,6 +2940,9 @@
   "type": "text",
   "prompt": "Write the formula for this acid.<br><strong>silicic acid</strong><br>Type the formula with plain numbers for subscripts, e.g. H2SO4.",
   "answer": "H2SiO3",
+  "accept": [
+   "H4SiO4"
+  ],
   "hint": "Professor Tip: -ic acid comes from the -ate ion, -ous acid from the -ite ion. Add one H⁺ for each negative charge.",
   "explain": "<strong>silicic acid</strong> = H<sub>2</sub>SiO<sub>3</sub>",
   "origin": "original",

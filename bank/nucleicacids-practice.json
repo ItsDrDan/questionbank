@@ -6728,8 +6728,8 @@
   "accept": [
    "TCTAGCTA",
    "T-C-T-A-G-C-T-A",
-   "5'-TCTAGCTA-3'",
-   "5' TCTAGCTA 3'"
+   "3'-TCTAGCTA-5'",
+   "3' TCTAGCTA 5'"
   ],
   "from": {
    "game": "nucleicacids",
@@ -6888,8 +6888,8 @@
   "accept": [
    "CTCGAGAC",
    "C-T-C-G-A-G-A-C",
-   "5'-CTCGAGAC-3'",
-   "5' CTCGAGAC 3'"
+   "3'-CTCGAGAC-5'",
+   "3' CTCGAGAC 5'"
   ],
   "from": {
    "game": "nucleicacids",
@@ -7042,8 +7042,8 @@
   "accept": [
    "AGCATTTA",
    "A-G-C-A-T-T-T-A",
-   "5'-AGCATTTA-3'",
-   "5' AGCATTTA 3'"
+   "3'-AGCATTTA-5'",
+   "3' AGCATTTA 5'"
   ],
   "from": {
    "game": "nucleicacids",
@@ -7098,8 +7098,8 @@
   "accept": [
    "TTCCACCC",
    "T-T-C-C-A-C-C-C",
-   "5'-TTCCACCC-3'",
-   "5' TTCCACCC 3'"
+   "3'-TTCCACCC-5'",
+   "3' TTCCACCC 5'"
   ],
   "from": {
    "game": "nucleicacids",
@@ -7126,8 +7126,8 @@
   "accept": [
    "CTCCAACG",
    "C-T-C-C-A-A-C-G",
-   "5'-CTCCAACG-3'",
-   "5' CTCCAACG 3'"
+   "3'-CTCCAACG-5'",
+   "3' CTCCAACG 5'"
   ],
   "from": {
    "game": "nucleicacids",
@@ -7322,8 +7322,8 @@
   "accept": [
    "AGTAGCTC",
    "A-G-T-A-G-C-T-C",
-   "5'-AGTAGCTC-3'",
-   "5' AGTAGCTC 3'"
+   "3'-AGTAGCTC-5'",
+   "3' AGTAGCTC 5'"
   ],
   "from": {
    "game": "nucleicacids",
@@ -7462,8 +7462,8 @@
   "accept": [
    "GATTGGGT",
    "G-A-T-T-G-G-G-T",
-   "5'-GATTGGGT-3'",
-   "5' GATTGGGT 3'"
+   "3'-GATTGGGT-5'",
+   "3' GATTGGGT 5'"
   ],
   "from": {
    "game": "nucleicacids",
@@ -7490,8 +7490,8 @@
   "accept": [
    "GAATCTCG",
    "G-A-A-T-C-T-C-G",
-   "5'-GAATCTCG-3'",
-   "5' GAATCTCG 3'"
+   "3'-GAATCTCG-5'",
+   "3' GAATCTCG 5'"
   ],
   "from": {
    "game": "nucleicacids",
@@ -7574,8 +7574,8 @@
   "accept": [
    "CAGCTTTG",
    "C-A-G-C-T-T-T-G",
-   "5'-CAGCTTTG-3'",
-   "5' CAGCTTTG 3'"
+   "3'-CAGCTTTG-5'",
+   "3' CAGCTTTG 5'"
   ],
   "from": {
    "game": "nucleicacids",
@@ -12097,14 +12097,14 @@
   ],
   "answer": "Elongation",
   "why": [
-   "Translocation: the ribosome shifts along the mrna by one codon.",
+   "Translocation: the ribosome shifts along the mRNA by one codon.",
    "Termination: a stop codon is reached and the finished peptide is released.",
-   "Initiation: a trna carrying methionine binds the aug start codon on the ribosome.",
-   "Activation: a trna attaches to its specific amino acid (using atp).",
+   "Initiation: a tRNA carrying methionine binds the AUG start codon on the ribosome.",
+   "Activation: a tRNA attaches to its specific amino acid (using ATP).",
    ""
   ],
   "hint": "Order: activation → initiation → elongation (with translocation) → termination.",
-  "explain": "<b style=\"font-weight:700\">Elongation</b>: peptide bonds form as trnas bring amino acids one by one.",
+  "explain": "<b style=\"font-weight:700\">Elongation</b>: peptide bonds form as tRNAs bring amino acids one by one.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -12227,14 +12227,14 @@
   ],
   "answer": "Translocation",
   "why": [
-   "Initiation: a trna carrying methionine binds the aug start codon on the ribosome.",
+   "Initiation: a tRNA carrying methionine binds the AUG start codon on the ribosome.",
    "Termination: a stop codon is reached and the finished peptide is released.",
-   "Elongation: peptide bonds form as trnas bring amino acids one by one.",
-   "Activation: a trna attaches to its specific amino acid (using atp).",
+   "Elongation: peptide bonds form as tRNAs bring amino acids one by one.",
+   "Activation: a tRNA attaches to its specific amino acid (using ATP).",
    ""
   ],
   "hint": "Order: activation → initiation → elongation (with translocation) → termination.",
-  "explain": "<b style=\"font-weight:700\">Translocation</b>: the ribosome shifts along the mrna by one codon.",
+  "explain": "<b style=\"font-weight:700\">Translocation</b>: the ribosome shifts along the mRNA by one codon.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -12243,7 +12243,7 @@
   }
  },
  {
-  "id": "nucleicacids-a128955b",
+  "id": "nucleicacids-1a9c0ab7",
   "skill": "nucleicacids.translation",
   "courses": [
    "3B"
@@ -12252,7 +12252,7 @@
    "3B-13"
   ],
   "type": "mc",
-  "prompt": "<div>Tetracycline (which can stain a child’s developing teeth) kills bacteria by blocking tRNA binding on bacterial ribosomes. Which step does it stop?</div>",
+  "prompt": "<div>Tetracycline (which can stain a child’s developing teeth) stops bacteria from growing by blocking tRNA binding on bacterial ribosomes. Which step does it stop?</div>",
   "choices": [
    "Transcription (making mRNA from DNA)",
    "DNA replication (copying DNA)",
@@ -12493,14 +12493,14 @@
   ],
   "answer": "Activation",
   "why": [
-   "Initiation: a trna carrying methionine binds the aug start codon on the ribosome.",
-   "Translocation: the ribosome shifts along the mrna by one codon.",
+   "Initiation: a tRNA carrying methionine binds the AUG start codon on the ribosome.",
+   "Translocation: the ribosome shifts along the mRNA by one codon.",
    "",
-   "Elongation: peptide bonds form as trnas bring amino acids one by one.",
+   "Elongation: peptide bonds form as tRNAs bring amino acids one by one.",
    "Termination: a stop codon is reached and the finished peptide is released."
   ],
   "hint": "Order: activation → initiation → elongation (with translocation) → termination.",
-  "explain": "<b style=\"font-weight:700\">Activation</b>: a trna attaches to its specific amino acid (using atp).",
+  "explain": "<b style=\"font-weight:700\">Activation</b>: a tRNA attaches to its specific amino acid (using ATP).",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -12528,14 +12528,14 @@
   ],
   "answer": "Initiation",
   "why": [
-   "Elongation: peptide bonds form as trnas bring amino acids one by one.",
+   "Elongation: peptide bonds form as tRNAs bring amino acids one by one.",
    "Termination: a stop codon is reached and the finished peptide is released.",
    "",
-   "Translocation: the ribosome shifts along the mrna by one codon.",
-   "Activation: a trna attaches to its specific amino acid (using atp)."
+   "Translocation: the ribosome shifts along the mRNA by one codon.",
+   "Activation: a tRNA attaches to its specific amino acid (using ATP)."
   ],
   "hint": "Order: activation → initiation → elongation (with translocation) → termination.",
-  "explain": "<b style=\"font-weight:700\">Initiation</b>: a trna carrying methionine binds the aug start codon on the ribosome.",
+  "explain": "<b style=\"font-weight:700\">Initiation</b>: a tRNA carrying methionine binds the AUG start codon on the ribosome.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -12594,11 +12594,11 @@
   ],
   "answer": "Termination",
   "why": [
-   "Elongation: peptide bonds form as trnas bring amino acids one by one.",
+   "Elongation: peptide bonds form as tRNAs bring amino acids one by one.",
    "",
-   "Initiation: a trna carrying methionine binds the aug start codon on the ribosome.",
-   "Translocation: the ribosome shifts along the mrna by one codon.",
-   "Activation: a trna attaches to its specific amino acid (using atp)."
+   "Initiation: a tRNA carrying methionine binds the AUG start codon on the ribosome.",
+   "Translocation: the ribosome shifts along the mRNA by one codon.",
+   "Activation: a tRNA attaches to its specific amino acid (using ATP)."
   ],
   "hint": "Order: activation → initiation → elongation (with translocation) → termination.",
   "explain": "<b style=\"font-weight:700\">Termination</b>: a stop codon is reached and the finished peptide is released.",
@@ -12731,7 +12731,7 @@
    "Frameshifts are rarely silent."
   ],
   "hint": "The reading frame is triplets.",
-  "explain": "The ribosome reads in triplets. Adding or removing one base <b style=\"font-weight:700\">shifts the reading frame</b>, so every codon after the change is different.",
+  "explain": "The ribosome reads in triplets. Adding or removing one base <b style=\"font-weight:700\">shifts the reading frame</b>, so the bases after the change are read in new groups of three.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -12867,7 +12867,7 @@
    "A deletion removes a base: the mutated mRNA is one base shorter and every codon after it shifts."
   ],
   "hint": "First count the bases: same number = point mutation, one more = insertion, one fewer = deletion. For a point mutation, translate the changed codon.",
-  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so every codon after the change is different: Mutated: Met – Leu – Gln – Ser – Pro.",
+  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so the reading frame shifts after the change. Mutated: Met – Leu – Gln – Ser – Pro.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -12933,7 +12933,7 @@
    ""
   ],
   "hint": "First count the bases: same number = point mutation, one more = insertion, one fewer = deletion. For a point mutation, translate the changed codon.",
-  "explain": "<b style=\"font-weight:700\">Deletion (frameshift)</b>. The mutated mRNA has 14 bases instead of 15, so every codon after the change is different: Mutated: Met – Leu – Asn – Val.",
+  "explain": "<b style=\"font-weight:700\">Deletion (frameshift)</b>. The mutated mRNA has 14 bases instead of 15, so the reading frame shifts after the change. Mutated: Met – Leu – Asn – Val.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -12968,7 +12968,7 @@
    "A deletion removes a base: the mutated mRNA is one base shorter and every codon after it shifts."
   ],
   "hint": "First count the bases: same number = point mutation, one more = insertion, one fewer = deletion. For a point mutation, translate the changed codon.",
-  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so every codon after the change is different: Mutated: Met – Cys – Pro – Arg – Asp.",
+  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so the reading frame shifts after the change. Mutated: Met – Cys – Pro – Arg – Asp.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -13069,7 +13069,7 @@
    ""
   ],
   "hint": "First count the bases: same number = point mutation, one more = insertion, one fewer = deletion. For a point mutation, translate the changed codon.",
-  "explain": "<b style=\"font-weight:700\">Deletion (frameshift)</b>. The mutated mRNA has 14 bases instead of 15, so every codon after the change is different: Mutated: Met – Glu – Ile – Ser.",
+  "explain": "<b style=\"font-weight:700\">Deletion (frameshift)</b>. The mutated mRNA has 14 bases instead of 15, so the reading frame shifts after the change. Mutated: Met – Glu – Ile – Ser.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -13104,7 +13104,7 @@
    "A deletion removes a base: the mutated mRNA is one base shorter and every codon after it shifts."
   ],
   "hint": "First count the bases: same number = point mutation, one more = insertion, one fewer = deletion. For a point mutation, translate the changed codon.",
-  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so every codon after the change is different: Mutated: Met – Pro – Ala – Val – Thr.",
+  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so the reading frame shifts after the change. Mutated: Met – Pro – Ala – Val – Thr.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -13170,7 +13170,7 @@
    "A deletion removes a base: the mutated mRNA is one base shorter and every codon after it shifts."
   ],
   "hint": "First count the bases: same number = point mutation, one more = insertion, one fewer = deletion. For a point mutation, translate the changed codon.",
-  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so every codon after the change is different: Mutated: Met – Thr – Tyr – Ala – Leu.",
+  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so the reading frame shifts after the change. Mutated: Met – Thr – Tyr – Ala – Leu.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -13205,7 +13205,7 @@
    "A deletion removes a base: the mutated mRNA is one base shorter and every codon after it shifts."
   ],
   "hint": "First count the bases: same number = point mutation, one more = insertion, one fewer = deletion. For a point mutation, translate the changed codon.",
-  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so every codon after the change is different: Mutated: Met – Ala – Asn – Ala – Gln.",
+  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so the reading frame shifts after the change. Mutated: Met – Ala – Asn – Ala – Gln.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -13504,7 +13504,7 @@
    "A deletion removes a base: the mutated mRNA is one base shorter and every codon after it shifts."
   ],
   "hint": "First count the bases: same number = point mutation, one more = insertion, one fewer = deletion. For a point mutation, translate the changed codon.",
-  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so every codon after the change is different: Mutated: Met – Lys – Val – Phe – Ser.",
+  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so the reading frame shifts after the change. Mutated: Met – Lys – Val – Phe – Ser.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -13574,7 +13574,7 @@
    "A deletion removes a base: the mutated mRNA is one base shorter and every codon after it shifts."
   ],
   "hint": "First count the bases: same number = point mutation, one more = insertion, one fewer = deletion. For a point mutation, translate the changed codon.",
-  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so every codon after the change is different: Mutated: Met – Gly – Gly – Cys – Tyr.",
+  "explain": "<b style=\"font-weight:700\">Insertion (frameshift)</b>. The mutated mRNA has 16 bases instead of 15, so the reading frame shifts after the change. Mutated: Met – Gly – Gly – Cys – Tyr.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",
@@ -13774,7 +13774,7 @@
    ""
   ],
   "hint": "First count the bases: same number = point mutation, one more = insertion, one fewer = deletion. For a point mutation, translate the changed codon.",
-  "explain": "<b style=\"font-weight:700\">Deletion (frameshift)</b>. The mutated mRNA has 14 bases instead of 15, so every codon after the change is different: Mutated: Met – Thr – His – Cys.",
+  "explain": "<b style=\"font-weight:700\">Deletion (frameshift)</b>. The mutated mRNA has 14 bases instead of 15, so the reading frame shifts after the change. Mutated: Met – Thr – His – Cys.",
   "origin": "original",
   "from": {
    "game": "nucleicacids",

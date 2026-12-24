@@ -5624,7 +5624,7 @@
   }
  },
  {
-  "id": "finalexam-48e11f5c",
+  "id": "finalexam-1881bb85",
   "skill": "finalexam.3b.lipids",
   "courses": [
    "3B"
@@ -5640,12 +5640,12 @@
   "calc": false,
   "prompt": "Linolenic acid is an omega-3 fatty acid. “Omega-3” means that",
   "choices": [
-   "the first double bond is 3 carbons from the CH₃ end",
+   "the first double bond is at carbon 3 from the CH₃ end",
    "it has three C=C double bonds somewhere along its chain",
    "the first double bond is at carbon 3 from the –COOH end",
    "it has 3 carbons fewer than stearic acid, which has 18"
   ],
-  "answer": "the first double bond is 3 carbons from the CH₃ end",
+  "answer": "the first double bond is at carbon 3 from the CH₃ end",
   "hint": "Omega (ω) is the last letter of the Greek alphabet, so count from the opposite end of the chain.",
   "explain": "Omega numbering counts from the CH₃ (omega) end: the first C=C starts at carbon 3 from that end. Linolenic acid happens to have three double bonds too, but that is not what ω-3 means.",
   "why": [
@@ -5657,7 +5657,7 @@
   "html": {
    "prompt": "Linolenic acid is an omega-3 fatty acid. “Omega-3” means that",
    "choices": [
-    "the first double bond is 3 carbons from the CH<sub>3</sub> end",
+    "the first double bond is at carbon 3 from the CH<sub>3</sub> end",
     "it has three C=C double bonds somewhere along its chain",
     "the first double bond is at carbon 3 from the –COOH end",
     "it has 3 carbons fewer than stearic acid, which has 18"
@@ -8185,7 +8185,7 @@
   ],
   "answer": "an oxidizing agent that accepts hydrogen and is reduced to NADH",
   "hint": "In catabolism, fuels are oxidized. What must happen to the coenzyme that removes their hydrogen?",
-  "explain": "NAD⁺ accepts H (a hydride and electrons) from the oxidized substrate, so it is reduced to NADH, which makes it the oxidizing agent. Coenzyme A, not NAD⁺, carries acetyl groups.",
+  "explain": "NAD⁺ accepts a hydride ion (H⁻, a hydrogen with two electrons) from the oxidized substrate, so it is reduced to NADH, which makes it the oxidizing agent. Coenzyme A, not NAD⁺, carries acetyl groups.",
   "why": [
    "",
    "A reducing agent donates hydrogen. In catabolism the fuel is being oxidized, so the coenzyme has to take hydrogen away from it, not give hydrogen to it.",
@@ -8201,7 +8201,7 @@
     "a carrier that transfers acetyl groups into the citric acid cycle"
    ],
    "hint": "In catabolism, fuels are oxidized. What must happen to the coenzyme that removes their hydrogen?",
-   "explain": "NAD<sup>+</sup> accepts H (a hydride and electrons) from the oxidized substrate, so it is <b>reduced to NADH</b>, which makes it the oxidizing agent. Coenzyme A, not NAD<sup>+</sup>, carries acetyl groups.",
+   "explain": "NAD<sup>+</sup> accepts a hydride ion (H<sup>−</sup>, a hydrogen with two electrons) from the oxidized substrate, so it is <b>reduced to NADH</b>, which makes it the oxidizing agent. Coenzyme A, not NAD<sup>+</sup>, carries acetyl groups.",
    "why": [
     "",
     "A reducing agent donates hydrogen. In catabolism the fuel is being oxidized, so the coenzyme has to take hydrogen away from it, not give hydrogen to it.",
@@ -8406,7 +8406,7 @@
    "",
    "Lactate would require a reduction, and glutamine forms from glutamate plus NH₄⁺, not by transamination. Here the amino group simply swaps places with the C=O.",
    "In transamination the amino group is handed to the keto acid rather than released as free ammonium. Ask which compound receives alanine's –NH₂.",
-   "Oxaloacetate and aspartate form when the amino acid partner is aspartate. The reactants here are alanine and α-ketoglutarate, so look at what each one becomes."
+   "Oxaloacetate is what aspartate becomes when it gives away its amino group, and neither one is involved here. The reactants here are alanine and α-ketoglutarate, so look at what each one becomes."
   ],
   "html": {
    "prompt": "In transamination, the amino group of an amino acid trades places with the C=O of an α-keto acid. Alanine, CH<sub>3</sub>–CH(NH<sub>2</sub>)–COOH, reacts with α-ketoglutarate, HOOC–CH<sub>2</sub>CH<sub>2</sub>–CO–COOH. What are the products?",
@@ -8422,7 +8422,7 @@
     "",
     "Lactate would require a reduction, and glutamine forms from glutamate plus NH<sub>4</sub><sup>+</sup>, not by transamination. Here the amino group simply swaps places with the C=O.",
     "In transamination the amino group is handed to the keto acid rather than released as free ammonium. Ask which compound receives alanine's –NH<sub>2</sub>.",
-    "Oxaloacetate and aspartate form when the amino acid partner is aspartate. The reactants here are alanine and α-ketoglutarate, so look at what each one becomes."
+    "Oxaloacetate is what aspartate becomes when it gives away its amino group, and neither one is involved here. The reactants here are alanine and α-ketoglutarate, so look at what each one becomes."
    ]
   },
   "from": {
@@ -8808,7 +8808,7 @@
   ],
   "answer": "acetyl CoA from fatty acids",
   "hint": "Gluconeogenesis can start only from pyruvate or a glycolysis intermediate. Trace each choice: which one cannot get back to either?",
-  "explain": "Lactate and alanine (→ pyruvate) and glycerol (→ dihydroxyacetone phosphate) can all become glucose. Pyruvate → acetyl CoA is irreversible, and the 2 carbons of acetyl CoA leave as 2 CO₂ in the citric acid cycle, so acetyl CoA from fatty acids gives no net glucose.",
+  "explain": "Lactate and alanine (→ pyruvate) and glycerol (→ dihydroxyacetone phosphate) can all become glucose. Pyruvate → acetyl CoA is irreversible, and for every 2 carbons that enter the citric acid cycle as acetyl CoA, 2 carbons leave as CO₂, so acetyl CoA from fatty acids gives no net glucose.",
   "why": [
    "",
    "Lactate is oxidized back to pyruvate, which gluconeogenesis can turn into glucose (the Cori cycle). Look for a molecule formed after pyruvate's irreversible step.",
@@ -8824,7 +8824,7 @@
     "alanine from muscle protein"
    ],
    "hint": "Gluconeogenesis can start only from pyruvate or a glycolysis intermediate. Trace each choice: which one cannot get back to either?",
-   "explain": "Lactate and alanine (→ pyruvate) and glycerol (→ dihydroxyacetone phosphate) can all become glucose. Pyruvate → acetyl CoA is irreversible, and the 2 carbons of acetyl CoA leave as 2 CO<sub>2</sub> in the citric acid cycle, so <b>acetyl CoA from fatty acids</b> gives no net glucose.",
+   "explain": "Lactate and alanine (→ pyruvate) and glycerol (→ dihydroxyacetone phosphate) can all become glucose. Pyruvate → acetyl CoA is irreversible, and for every 2 carbons that enter the citric acid cycle as acetyl CoA, 2 carbons leave as CO<sub>2</sub>, so <b>acetyl CoA from fatty acids</b> gives no net glucose.",
    "why": [
     "",
     "Lactate is oxidized back to pyruvate, which gluconeogenesis can turn into glucose (the Cori cycle). Look for a molecule formed after pyruvate's irreversible step.",
@@ -13463,7 +13463,7 @@
   ],
   "answer": "propanal, CH₃CH₂CHO",
   "hint": "Which compound sits between a 1° alcohol and a carboxylic acid on the oxidation line?",
-  "explain": "An aldehyde sits in the middle of the oxidation line: 1° alcohol ⇌ aldehyde → carboxylic acid. Propanal is oxidized to propanoic acid and reduced to 1-propanol, with the C=O staying on the end carbon.",
+  "explain": "An aldehyde sits in the middle of the oxidation line: 1° alcohol ⇌ aldehyde → carboxylic acid. Propanal is oxidized to propanoic acid and reduced to 1-propanol, with the oxygen staying on the end carbon.",
   "why": [
    "",
    "Propanone is a ketone. It is not oxidized by mild oxidizing agents, and its reduction gives 2-propanol, not 1-propanol.",
@@ -13479,7 +13479,7 @@
     "propane, CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub>"
    ],
    "hint": "Which compound sits between a 1° alcohol and a carboxylic acid on the oxidation line?",
-   "explain": "An aldehyde sits in the middle of the oxidation line: 1° alcohol ⇌ aldehyde → carboxylic acid. <b>Propanal</b> is oxidized to propanoic acid and reduced to 1-propanol, with the C=O staying on the end carbon.",
+   "explain": "An aldehyde sits in the middle of the oxidation line: 1° alcohol ⇌ aldehyde → carboxylic acid. <b>Propanal</b> is oxidized to propanoic acid and reduced to 1-propanol, with the oxygen staying on the end carbon.",
    "why": [
     null,
     "Propanone is a ketone. It is not oxidized by mild oxidizing agents, and its reduction gives 2-propanol, not 1-propanol.",
@@ -14597,7 +14597,7 @@
   ],
   "answer": "an omega-9 fatty acid",
   "hint": "The omega number counts from the CH₃ end (the ω carbon is ω1) to the first carbon of the double bond.",
-  "explain": "The ω carbon is C18 (ω1), so C10 is 18 − 10 + 1 = ω9. The double bond starts 9 carbons from the methyl end: omega-9 (this is oleic acid in olive oil). Omega-10 comes from counting to C9 instead.",
+  "explain": "The ω carbon is C18 (ω1), so C10 is 18 − 10 + 1 = ω9. The double bond starts at carbon 9 from the methyl end: omega-9 (this is oleic acid in olive oil). Omega-10 comes from counting to C9 instead.",
   "why": [
    "",
    "Omega-10 comes from counting to C9 instead of C10. Count from the CH₃ end (ω1 = C18) to the nearer carbon of the double bond.",
@@ -14613,7 +14613,7 @@
     "an omega-6 fatty acid"
    ],
    "hint": "The omega number counts from the CH<sub>3</sub> end (the ω carbon is ω1) to the first carbon of the double bond.",
-   "explain": "The ω carbon is C18 (ω1), so C10 is 18 − 10 + 1 = ω9. The double bond starts 9 carbons from the methyl end: <b>omega-9</b> (this is oleic acid in olive oil). Omega-10 comes from counting to C9 instead.",
+   "explain": "The ω carbon is C18 (ω1), so C10 is 18 − 10 + 1 = ω9. The double bond starts at carbon 9 from the methyl end: <b>omega-9</b> (this is oleic acid in olive oil). Omega-10 comes from counting to C9 instead.",
    "why": [
     "",
     "Omega-10 comes from counting to C9 instead of C10. Count from the CH<sub>3</sub> end (ω1 = C18) to the nearer carbon of the double bond.",
@@ -16997,7 +16997,7 @@
    "",
    "5-Methyl numbers from the wrong end. The triple bond gets C3 either way, so the tie goes to the numbering that gives the branch the lower number.",
    "-Ene means a C=C double bond. This molecule has a C≡C triple bond, which uses the -yne ending.",
-   "4-Hexyne gives the triple bond a higher number than needed. Number from the end that gives the C≡C the lowest number."
+   "The C≡C joins C3 and C4 no matter which end you number from. Its position is the lower of those two numbers, not 4."
   ],
   "html": {
    "prompt": "An alkyne has the condensed formula CH<sub>3</sub>CH<sub>2</sub>C≡CCH(CH<sub>3</sub>)<sub>2</sub>. Which name is correct?",
@@ -17013,7 +17013,7 @@
     "",
     "5-Methyl numbers from the wrong end. The triple bond gets C3 either way, so the tie goes to the numbering that gives the branch the lower number.",
     "-Ene means a C=C double bond. This molecule has a C≡C triple bond, which uses the -yne ending.",
-    "4-Hexyne gives the triple bond a higher number than needed. Number from the end that gives the C≡C the lowest number."
+    "The C≡C joins C3 and C4 no matter which end you number from. Its position is the lower of those two numbers, not 4."
    ]
   },
   "from": {
@@ -18447,7 +18447,7 @@
   "explain": "CH₃CO– is the acetate (acetic acid) part. The O–alkyl group –CH₂CH₂CH(CH₃)₂ came from HOCH₂CH₂CH(CH₃)₂, 3-methyl-1-butanol: acetic acid and 3-methyl-1-butanol.",
   "why": [
    "",
-   "This swaps the two sides. The C=O side, CH₃CO–, has only two carbons, so it came from a two-carbon acid.",
+   "The C=O side, CH₃CO–, has only two carbons, so it came from a two-carbon acid. The branched group is on the single-bonded O, so the alcohol was not methanol.",
    "In 2-methyl-1-butanol the branch is on C2, right next to the CH₂OH carbon. In this ester two CH₂ groups sit between the O and the branch.",
    "The C=O side has only two carbons, so it is not a five-carbon acid. The branched group is on the single-bonded O."
   ],
@@ -18463,7 +18463,7 @@
    "explain": "CH<sub>3</sub>CO– is the acetate (acetic acid) part. The O–alkyl group –CH<sub>2</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub> came from HOCH<sub>2</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub>, 3-methyl-1-butanol: <b>acetic acid and 3-methyl-1-butanol</b>.",
    "why": [
     "",
-    "This swaps the two sides. The C=O side, CH<sub>3</sub>CO–, has only two carbons, so it came from a two-carbon acid.",
+    "The C=O side, CH<sub>3</sub>CO–, has only two carbons, so it came from a two-carbon acid. The branched group is on the single-bonded O, so the alcohol was not methanol.",
     "In 2-methyl-1-butanol the branch is on C2, right next to the CH<sub>2</sub>OH carbon. In this ester two CH<sub>2</sub> groups sit between the O and the branch.",
     "The C=O side has only two carbons, so it is not a five-carbon acid. The branched group is on the single-bonded O."
    ]
@@ -24315,12 +24315,12 @@
    "NADH; a C–C single bond is oxidized to a C=C double bond"
   ],
   "answer": "FADH₂; a C–C single bond is oxidized to a C=C double bond",
-  "hint": "Compare the structures: succinate is a saturated chain; fumarate has a C=C. Which coenzyme handles alkane → alkene oxidations?",
+  "hint": "Succinate, ⁻OOC–CH₂–CH₂–COO⁻, is a saturated chain; fumarate, ⁻OOC–CH=CH–COO⁻, has a C=C. Which coenzyme handles alkane → alkene oxidations?",
   "explain": "Succinate → fumarate removes 2 H from neighboring carbons and makes a C=C, the type of oxidation done by FAD, so X = FADH₂. NAD⁺ is used when C–OH is oxidized to C=O, as in malate → oxaloacetate.",
   "why": [
    "",
-   "Succinate has no C–OH group, and NAD⁺ is not the coenzyme here. Compare the two structures: what new bond forms?",
-   "Succinate has no C–OH group. Compare the structures to see what new bond forms.",
+   "Succinate, ⁻OOC–CH₂–CH₂–COO⁻, has no C–OH group, and NAD⁺ is not the coenzyme here. Fumarate is ⁻OOC–CH=CH–COO⁻: what new bond formed?",
+   "Succinate, ⁻OOC–CH₂–CH₂–COO⁻, has no C–OH group. Fumarate is ⁻OOC–CH=CH–COO⁻: what new bond formed?",
    "NAD⁺ is used when a C–OH group becomes a C=O, as in malate → oxaloacetate. Check whether that is the kind of change from succinate to fumarate."
   ],
   "html": {
@@ -24331,12 +24331,12 @@
     "FADH<sub>2</sub>; a C–OH group is oxidized to a C=O group",
     "NADH; a C–C single bond is oxidized to a C=C double bond"
    ],
-   "hint": "Compare the structures: succinate is a saturated chain; fumarate has a C=C. Which coenzyme handles alkane → alkene oxidations?",
+   "hint": "Succinate, <sup>−</sup>OOC–CH<sub>2</sub>–CH<sub>2</sub>–COO<sup>−</sup>, is a saturated chain; fumarate, <sup>−</sup>OOC–CH=CH–COO<sup>−</sup>, has a C=C. Which coenzyme handles alkane → alkene oxidations?",
    "explain": "Succinate → fumarate removes 2 H from neighboring carbons and makes a <b>C=C</b>, the type of oxidation done by FAD, so X = <b>FADH<sub>2</sub></b>. NAD<sup>+</sup> is used when C–OH is oxidized to C=O, as in malate → oxaloacetate.",
    "why": [
     "",
-    "Succinate has no C–OH group, and NAD<sup>+</sup> is not the coenzyme here. Compare the two structures: what new bond forms?",
-    "Succinate has no C–OH group. Compare the structures to see what new bond forms.",
+    "Succinate, <sup>−</sup>OOC–CH<sub>2</sub>–CH<sub>2</sub>–COO<sup>−</sup>, has no C–OH group, and NAD<sup>+</sup> is not the coenzyme here. Fumarate is <sup>−</sup>OOC–CH=CH–COO<sup>−</sup>: what new bond formed?",
+    "Succinate, <sup>−</sup>OOC–CH<sub>2</sub>–CH<sub>2</sub>–COO<sup>−</sup>, has no C–OH group. Fumarate is <sup>−</sup>OOC–CH=CH–COO<sup>−</sup>: what new bond formed?",
     "NAD⁺ is used when a C–OH group becomes a C=O, as in malate → oxaloacetate. Check whether that is the kind of change from succinate to fumarate."
    ]
   },
@@ -24427,11 +24427,11 @@
   ],
   "answer": "12 NADH and 8 CO₂",
   "hint": "Read the NADH and CO₂ released in one trip around the wheel; each acetyl CoA makes one trip.",
-  "explain": "One turn: 3 NADH and 2 CO₂. Four turns: 4 × 3 = 12 NADH and 4 × 2 = 8 CO₂, so 12 NADH and 8 CO₂. Each turn releases both carbons of the acetyl group as CO₂; 16 NADH wrongly adds a pyruvate dehydrogenase NADH, which fatty acid acetyl CoA never passes through.",
+  "explain": "One turn: 3 NADH and 2 CO₂. Four turns: 4 × 3 = 12 NADH and 4 × 2 = 8 CO₂, so 12 NADH and 8 CO₂. Each turn releases 2 CO₂, which balances the 2 carbons that enter as the acetyl group; 16 NADH wrongly adds a pyruvate dehydrogenase NADH, which fatty acid acetyl CoA never passes through.",
   "why": [
    "",
    "Each turn makes 3 NADH, not 1. Count the NADH released in one trip around the wheel.",
-   "Each turn releases 2 CO₂, both carbons of the acetyl group, not just 1.",
+   "Each turn releases 2 CO₂, not just 1. Two carbons enter as the acetyl group and two leave as CO₂.",
    "16 NADH adds a pyruvate → acetyl CoA NADH for each acetyl CoA. Acetyl CoA from a fatty acid never goes through that step."
   ],
   "html": {
@@ -24443,11 +24443,11 @@
     "16 NADH and 8 CO<sub>2</sub>"
    ],
    "hint": "Read the NADH and CO<sub>2</sub> released in one trip around the wheel; each acetyl CoA makes one trip.",
-   "explain": "One turn: 3 NADH and 2 CO<sub>2</sub>. Four turns: 4 × 3 = 12 NADH and 4 × 2 = 8 CO<sub>2</sub>, so <b>12 NADH and 8 CO<sub>2</sub></b>. Each turn releases both carbons of the acetyl group as CO<sub>2</sub>; 16 NADH wrongly adds a pyruvate dehydrogenase NADH, which fatty acid acetyl CoA never passes through.",
+   "explain": "One turn: 3 NADH and 2 CO<sub>2</sub>. Four turns: 4 × 3 = 12 NADH and 4 × 2 = 8 CO<sub>2</sub>, so <b>12 NADH and 8 CO<sub>2</sub></b>. Each turn releases 2 CO<sub>2</sub>, which balances the 2 carbons that enter as the acetyl group; 16 NADH wrongly adds a pyruvate dehydrogenase NADH, which fatty acid acetyl CoA never passes through.",
    "why": [
     "",
     "Each turn makes 3 NADH, not 1. Count the NADH released in one trip around the wheel.",
-    "Each turn releases 2 CO<sub>2</sub>, both carbons of the acetyl group, not just 1.",
+    "Each turn releases 2 CO<sub>2</sub>, not just 1. Two carbons enter as the acetyl group and two leave as CO<sub>2</sub>.",
     "16 NADH adds a pyruvate → acetyl CoA NADH for each acetyl CoA. Acetyl CoA from a fatty acid never goes through that step."
    ]
   },
@@ -35239,7 +35239,7 @@
   ],
   "answer": "§A",
   "hint": "The C=O side of the ester comes from the acid; the alcohol supplies the –O–R part. Water is lost.",
-  "explain": "The –OH from the acid and the H from the alcohol leave as H₂O, joining CH₃C(=O)– to –O–CH₂CH₂CH(CH₃)₂: isoamyl acetate. The first wrong ester puts the C=O on the alcohol side (ethyl 3-methylbutanoate); the ether has lost the C=O; the last one attaches the O to the wrong carbon of the alcohol.",
+  "explain": "The –OH from the acid and the H from the alcohol leave as H₂O, joining CH₃C(=O)– to –O–CH₂CH₂CH(CH₃)₂: isoamyl acetate. Ethyl 3-methylbutanoate has the C=O on the alcohol side; the ether has lost the C=O; the ester with its O on a branched carbon uses the wrong carbon of the alcohol.",
   "why": [
    "",
    "This ester has the C=O on the branched side and an ethyl on the O (ethyl 3-methylbutanoate). Acetic acid's two carbons should stay with the C=O.",
@@ -35255,7 +35255,7 @@
     "§D"
    ],
    "hint": "The C=O side of the ester comes from the acid; the alcohol supplies the –O–R part. Water is lost.",
-   "explain": "The –OH from the acid and the H from the alcohol leave as H<sub>2</sub>O, joining CH<sub>3</sub>C(=O)– to –O–CH<sub>2</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub>: <b>isoamyl acetate</b>. The first wrong ester puts the C=O on the alcohol side (ethyl 3-methylbutanoate); the ether has lost the C=O; the last one attaches the O to the wrong carbon of the alcohol.",
+   "explain": "The –OH from the acid and the H from the alcohol leave as H<sub>2</sub>O, joining CH<sub>3</sub>C(=O)– to –O–CH<sub>2</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub>: <b>isoamyl acetate</b>. Ethyl 3-methylbutanoate has the C=O on the alcohol side; the ether has lost the C=O; the ester with its O on a branched carbon uses the wrong carbon of the alcohol.",
    "why": [
     "",
     "This ester has the C=O on the branched side and an ethyl on the O (ethyl 3-methylbutanoate). Acetic acid's two carbons should stay with the C=O.",
@@ -50783,7 +50783,7 @@
   "explain": "Each benzene-ring carbon has three groups (two ring carbons and one H, with one double bond), so the ring is flat and every angle is 120°, a perfect hexagon. 109.5° would need four single bonds on the carbon.",
   "why": [
    "",
-   "109.5° would need four single bonds. Ring carbon a has two ring carbons, one hidden H and one double bond: three groups.",
+   "109.5° would need four single bonds. Ring carbon a is bonded to two ring carbons (one by a double bond, which counts once) and one hidden H: three groups.",
    "180° goes with two electron groups. A benzene ring carbon has more groups than that.",
    "90° would make a square, but a benzene ring is a flat hexagon. Count the three groups around carbon a."
   ],
@@ -50799,7 +50799,7 @@
    "explain": "Each benzene-ring carbon has three groups (two ring carbons and one H, with one double bond), so the ring is flat and every angle is <b>120°</b>, a perfect hexagon. 109.5° would need four single bonds on the carbon.",
    "why": [
     "",
-    "109.5° would need four single bonds. Ring carbon <b>a</b> has two ring carbons, one hidden H and one double bond: three groups.",
+    "109.5° would need four single bonds. Ring carbon <b>a</b> is bonded to two ring carbons (one by a double bond, which counts once) and one hidden H: three groups.",
     "180° goes with two electron groups. A benzene ring carbon has more groups than that.",
     "90° would make a square, but a benzene ring is a flat hexagon. Count the three groups around carbon <b>a</b>."
    ]
@@ -108520,7 +108520,7 @@
   }
  },
  {
-  "id": "finalexam-232eef45",
+  "id": "finalexam-9aec15e5",
   "skill": "finalexam.3b.amines",
   "courses": [
    "3B"
@@ -108534,7 +108534,7 @@
   "type": "finalboss-mc",
   "difficulty": 1,
   "calc": false,
-  "prompt": "Amphetamine, a prescription stimulant, is sold as a salt made by the reaction shown. What is the product?",
+  "prompt": "Amphetamine, a prescription stimulant, forms a salt in the reaction shown. What is the product?",
   "choices": [
    "§A",
    "§B",
@@ -108551,7 +108551,7 @@
    "This drawing has an N–Cl bond. The nitrogen lone pair picks up H⁺, and chloride stays a separate ion."
   ],
   "html": {
-   "prompt": "Amphetamine, a prescription stimulant, is sold as a salt made by the reaction shown. What is the product?",
+   "prompt": "Amphetamine, a prescription stimulant, forms a salt in the reaction shown. What is the product?",
    "choices": [
     "§A",
     "§B",
@@ -117134,7 +117134,7 @@
   "explain": "The side chain is –CH₂OH. The –OH can hydrogen bond with water but carries no charge, so serine is polar neutral.",
   "why": [
    "",
-   "Nonpolar side chains contain only C and H. This side chain, –CH₂OH, has an O–H group.",
+   "Most nonpolar side chains contain only C and H. This side chain, –CH₂OH, has an O–H group.",
    "An acidic side chain has a –COO⁻ group. This side chain has an –OH, which does not lose H⁺ at pH 7.4.",
    "A basic side chain has an extra amine nitrogen that carries a + charge. This side chain contains no nitrogen."
   ],
@@ -117150,7 +117150,7 @@
    "explain": "The side chain is –CH<sub>2</sub>OH. The –OH can hydrogen bond with water but carries no charge, so serine is <b>polar neutral</b>.",
    "why": [
     "",
-    "Nonpolar side chains contain only C and H. This side chain, –CH<sub>2</sub>OH, has an O–H group.",
+    "Most nonpolar side chains contain only C and H. This side chain, –CH<sub>2</sub>OH, has an O–H group.",
     "An acidic side chain has a –COO<sup>−</sup> group. This side chain has an –OH, which does not lose H<sup>+</sup> at pH 7.4.",
     "A basic side chain has an extra amine nitrogen that carries a + charge. This side chain contains no nitrogen."
    ]
@@ -117278,7 +117278,7 @@
   "explain": "The side chain ends in a carboxylate (–COO⁻), which is negatively charged at pH 7.4, so aspartate is acidic. The backbone COO⁻ does not count; every amino acid has one.",
   "why": [
    "",
-   "A nonpolar side chain has only C and H. This side chain ends in a charged –COO⁻ group.",
+   "Most nonpolar side chains have only C and H, and none carries a charge. This side chain ends in a charged –COO⁻ group.",
    "Polar neutral side chains carry no charge. This side chain's –COO⁻ is negatively charged at pH 7.4.",
    "Basic side chains carry a + charge on nitrogen. This side chain ends in a negatively charged carboxylate."
   ],
@@ -117294,7 +117294,7 @@
    "explain": "The side chain ends in a carboxylate (–COO<sup>−</sup>), which is negatively charged at pH 7.4, so aspartate is <b>acidic</b>. The backbone COO<sup>−</sup> does not count; every amino acid has one.",
    "why": [
     "",
-    "A nonpolar side chain has only C and H. This side chain ends in a charged –COO<sup>−</sup> group.",
+    "Most nonpolar side chains have only C and H, and none carries a charge. This side chain ends in a charged –COO<sup>−</sup> group.",
     "Polar neutral side chains carry no charge. This side chain's –COO<sup>−</sup> is negatively charged at pH 7.4.",
     "Basic side chains carry a + charge on nitrogen. This side chain ends in a negatively charged carboxylate."
    ]
@@ -117446,7 +117446,7 @@
   "explain": "The side chain ends in an –NH⁺₃ group, positively charged at pH 7.4, so lysine is basic. The backbone H₃N⁺ is on every amino acid.",
   "why": [
    "",
-   "A nonpolar side chain has only C and H. This side chain ends in a charged –NH₃⁺ group.",
+   "Most nonpolar side chains have only C and H, and none carries a charge. This side chain ends in a charged –NH₃⁺ group.",
    "Polar neutral side chains carry no charge. This side chain's –NH₃⁺ is positively charged at pH 7.4.",
    "Acidic side chains end in –COO⁻. This side chain ends in a positively charged nitrogen group; the backbone –COO⁻ does not count."
   ],
@@ -117462,7 +117462,7 @@
    "explain": "The side chain ends in an –<span class=\"nw\">NH<span class=\"ss\"><sup>+</sup><sub>3</sub></span></span> group, positively charged at pH 7.4, so lysine is <b>basic</b>. The backbone H<sub>3</sub>N<sup>+</sup> is on every amino acid.",
    "why": [
     "",
-    "A nonpolar side chain has only C and H. This side chain ends in a charged –NH<sub>3</sub><sup>+</sup> group.",
+    "Most nonpolar side chains have only C and H, and none carries a charge. This side chain ends in a charged –NH<sub>3</sub><sup>+</sup> group.",
     "Polar neutral side chains carry no charge. This side chain's –NH<sub>3</sub><sup>+</sup> is positively charged at pH 7.4.",
     "Acidic side chains end in –COO<sup>−</sup>. This side chain ends in a positively charged nitrogen group; the backbone –COO<sup>−</sup> does not count."
    ]
@@ -117835,7 +117835,7 @@
   "explain": "The side chain ends in an amide (–CONH₂). Amides are polar but neither acidic nor basic at pH 7.4, so glutamine is polar neutral. Students often confuse it with glutamate, whose –COO⁻ side chain is acidic.",
   "why": [
    "",
-   "Nonpolar side chains contain only C and H. This side chain ends in a –CONH₂ group with polar C=O and N–H bonds.",
+   "Most nonpolar side chains contain only C and H. This side chain ends in a –CONH₂ group with polar C=O and N–H bonds.",
    "This is not a –COO⁻ group: the C=O carbon carries –NH₂, making an amide. Amides do not lose H⁺ at pH 7.4.",
    "The nitrogen here is part of an amide (bonded to C=O), and amide nitrogens are not basic. It does not pick up H⁺."
   ],
@@ -117851,7 +117851,7 @@
    "explain": "The side chain ends in an amide (–CONH<sub>2</sub>). Amides are polar but neither acidic nor basic at pH 7.4, so glutamine is <b>polar neutral</b>. Students often confuse it with glutamate, whose –COO<sup>−</sup> side chain is acidic.",
    "why": [
     "",
-    "Nonpolar side chains contain only C and H. This side chain ends in a –CONH<sub>2</sub> group with polar C=O and N–H bonds.",
+    "Most nonpolar side chains contain only C and H. This side chain ends in a –CONH<sub>2</sub> group with polar C=O and N–H bonds.",
     "This is not a –COO<sup>−</sup> group: the C=O carbon carries –NH<sub>2</sub>, making an amide. Amides do not lose H<sup>+</sup> at pH 7.4.",
     "The nitrogen here is part of an amide (bonded to C=O), and amide nitrogens are not basic. It does not pick up H<sup>+</sup>."
    ]
@@ -118011,7 +118011,7 @@
    "§D"
   ],
   "answer": "§A",
-  "hint": "A nonpolar side chain contains only carbon and hydrogen.",
+  "hint": "Most nonpolar side chains contain only carbon and hydrogen.",
   "explain": "The correct structure is valine: its side chain is an isopropyl group, –CH(CH₃)₂, only C and H, so it is nonpolar. Serine (–CH₂OH) is polar neutral, aspartate (–COO⁻) acidic and lysine (–NH⁺₃) basic.",
   "why": [
    "",
@@ -118027,7 +118027,7 @@
     "§C",
     "§D"
    ],
-   "hint": "A nonpolar side chain contains only carbon and hydrogen.",
+   "hint": "Most nonpolar side chains contain only carbon and hydrogen.",
    "explain": "The correct structure is valine: its side chain is an isopropyl group, –CH(CH<sub>3</sub>)<sub>2</sub>, only C and H, so it is <b>nonpolar</b>. Serine (–CH<sub>2</sub>OH) is polar neutral, aspartate (–COO<sup>−</sup>) acidic and lysine (–<span class=\"nw\">NH<span class=\"ss\"><sup>+</sup><sub>3</sub></span>)</span> basic.",
    "why": [
     "",
@@ -120801,7 +120801,7 @@
   ],
   "answer": "Monounsaturated, omega-9",
   "hint": "Count the C=C double bonds. For the omega number, count carbons from the CH₃ end (not the COOH end) to the first double-bond carbon.",
-  "explain": "There is one C=C, so it is monounsaturated. Counting from the methyl end, the double bond starts at carbon 9: omega-9. (For oleic acid the count from the COOH carbon, Δ9, happens to be 9 as well.) Omega-7 is a miscount, omega-6 needs two or more C=C, and a saturated acid has no C=C.",
+  "explain": "There is one C=C, so it is monounsaturated. Counting from the methyl end, the double bond starts at carbon 9: omega-9. (For oleic acid the count from the COOH carbon, Δ9, happens to be 9 as well.) Omega-7 is a miscount, polyunsaturated needs two or more C=C, and a saturated acid has no C=C.",
   "why": [
    "",
    "Omega-7 is a miscount. Starting at the CH₃ carbon as 1, count to the first carbon of the C=C.",
@@ -120817,7 +120817,7 @@
     "Saturated, omega-9"
    ],
    "hint": "Count the C=C double bonds. For the omega number, count carbons from the CH<sub>3</sub> end (not the COOH end) to the first double-bond carbon.",
-   "explain": "There is one C=C, so it is <b>monounsaturated</b>. Counting from the methyl end, the double bond starts at carbon 9: <b>omega-9</b>. (For oleic acid the count from the COOH carbon, Δ9, happens to be 9 as well.) Omega-7 is a miscount, omega-6 needs two or more C=C, and a saturated acid has no C=C.",
+   "explain": "There is one C=C, so it is <b>monounsaturated</b>. Counting from the methyl end, the double bond starts at carbon 9: <b>omega-9</b>. (For oleic acid the count from the COOH carbon, Δ9, happens to be 9 as well.) Omega-7 is a miscount, polyunsaturated needs two or more C=C, and a saturated acid has no C=C.",
    "why": [
     "",
     "Omega-7 is a miscount. Starting at the CH<sub>3</sub> carbon as 1, count to the first carbon of the C=C.",
@@ -121697,7 +121697,7 @@
    "Trans; its nearly straight chain packs like a saturated fat",
    "Cis; the C=C puts a sharp kink in the chain, so it packs poorly",
    "Saturated; it has no C=C double bond, so it packs closely",
-   "Omega-3; the first C=C is three carbons from the CH₃ end"
+   "Omega-3; the first C=C is at carbon 3 from the CH₃ end"
   ],
   "answer": "Trans; its nearly straight chain packs like a saturated fat",
   "hint": "At the C=C, are the two chain parts on the same side or on opposite sides? Count the omega number from the CH₃ end.",
@@ -121714,7 +121714,7 @@
     "Trans; its nearly straight chain packs like a saturated fat",
     "Cis; the C=C puts a sharp kink in the chain, so it packs poorly",
     "Saturated; it has no C=C double bond, so it packs closely",
-    "Omega-3; the first C=C is three carbons from the CH<sub>3</sub> end"
+    "Omega-3; the first C=C is at carbon 3 from the CH<sub>3</sub> end"
    ],
    "hint": "At the C=C, are the two chain parts on the same side or on opposite sides? Count the omega number from the CH<sub>3</sub> end.",
    "explain": "The two chain parts leave the C=C on <b>opposite sides</b> (and so do the two H atoms), so this is a <b>trans</b> fatty acid (elaidic acid). Trans chains are nearly straight, pack closely like saturated chains, and raise LDL cholesterol. CH<sub>3</sub>(CH<sub>2</sub>)<sub>7</sub>CH= puts the C=C at carbon 9 from the methyl end: omega-9, not omega-3.",
@@ -126703,7 +126703,7 @@
    "",
    "The groups only look like they are on opposite sides. Turning a drawing in the plane of the page keeps wedges as wedges, so check whether II is just I rotated.",
    "Diastereomers differ at some chiral carbons. Rotate II on the page: does any wedge turn into a dash compared with I?",
-   "Constitutional isomers have atoms connected in a different order. I and II have the same atoms bonded the same way; only wedges and dashes differ."
+   "Constitutional isomers have atoms connected in a different order. I and II have the same atoms bonded the same way, so compare which groups point toward you."
   ],
   "html": {
    "prompt": "How are structures I and II related?",
@@ -126719,7 +126719,7 @@
     "",
     "The groups only look like they are on opposite sides. Turning a drawing in the plane of the page keeps wedges as wedges, so check whether II is just I rotated.",
     "Diastereomers differ at some chiral carbons. Rotate II on the page: does any wedge turn into a dash compared with I?",
-    "Constitutional isomers have atoms connected in a different order. I and II have the same atoms bonded the same way; only wedges and dashes differ."
+    "Constitutional isomers have atoms connected in a different order. I and II have the same atoms bonded the same way, so compare which groups point toward you."
    ]
   },
   "data": {
@@ -126756,7 +126756,7 @@
        0
       ],
       [
-       "Br",
+       "Cl",
        -1.5,
        -1.299,
        0,
@@ -126831,7 +126831,7 @@
        0
       ],
       [
-       "Br",
+       "Cl",
        1.5,
        1.299,
        0,
@@ -152435,7 +152435,7 @@
   }
  },
  {
-  "id": "finalexam-95f19463",
+  "id": "finalexam-275d900a",
   "skill": "finalexam.3b.enzymes",
   "courses": [
    "3B"
@@ -152449,7 +152449,7 @@
   "type": "finalboss-mc",
   "difficulty": 2,
   "calc": false,
-  "prompt": "Each panel is a snapshot of the same enzyme with a yellow molecule nearby. Which panel best illustrates the induced-fit model of enzyme action?",
+  "prompt": "Each panel is a snapshot of the same enzyme alone or with a yellow molecule. Which panel best illustrates the induced-fit model of enzyme action?",
   "choices": [
    "IV",
    "II",
@@ -152466,7 +152466,7 @@
    "Panel III shows a substrate that does not bind at all. Look for a site that has closed around its substrate."
   ],
   "html": {
-   "prompt": "Each panel is a snapshot of the same enzyme with a yellow molecule nearby. Which panel best illustrates the <b>induced-fit</b> model of enzyme action?",
+   "prompt": "Each panel is a snapshot of the same enzyme alone or with a yellow molecule. Which panel best illustrates the <b>induced-fit</b> model of enzyme action?",
    "choices": [
     "IV",
     "II",
@@ -152827,7 +152827,7 @@
   }
  },
  {
-  "id": "finalexam-a81bf4ff",
+  "id": "finalexam-7df0936e",
   "skill": "finalexam.3b.enzymes",
   "courses": [
    "3B"
@@ -152841,7 +152841,7 @@
   "type": "finalboss-mc",
   "difficulty": 1,
   "calc": false,
-  "prompt": "Each enzyme catalyzes only one reaction or one type of reaction. Which panel illustrates the reason for this specificity?",
+  "prompt": "Each enzyme catalyzes only one reaction or one type of reaction. Which panel shows a molecule that cannot react because of this specificity?",
   "choices": [
    "I",
    "II",
@@ -152858,7 +152858,7 @@
    "Panel IV shows products being released after the reaction. Look for a molecule that cannot fit the active site."
   ],
   "html": {
-   "prompt": "Each enzyme catalyzes only one reaction or one type of reaction. Which panel illustrates the reason for this <b>specificity</b>?",
+   "prompt": "Each enzyme catalyzes only one reaction or one type of reaction. Which panel shows a molecule that cannot react because of this <b>specificity</b>?",
    "choices": [
     "I",
     "II",
@@ -170637,7 +170637,7 @@
   ],
   "answer": "d",
   "hint": "Omega is the last letter of the Greek alphabet. Which carbon is farthest from the carboxyl group?",
-  "explain": "The omega carbon is the methyl carbon at the end of the chain farthest from –COOH, letter d. Counting from the carboxyl carbon, b is the α carbon (C2), c is the β carbon (C3) and a is the γ carbon (C4). In an omega-3 acid the first C=C begins three carbons in from carbon d.",
+  "explain": "The omega carbon is the methyl carbon at the end of the chain farthest from –COOH, letter d. Counting from the carboxyl carbon, b is the α carbon (C2), c is the β carbon (C3) and a is the γ carbon (C4). In an omega-3 acid the first C=C begins at the third carbon, counting carbon d as carbon 1.",
   "why": [
    "",
    "Carbon a is near the carboxyl end (the γ carbon). Omega is the last Greek letter, so look at the far end.",
@@ -170653,7 +170653,7 @@
     "c"
    ],
    "hint": "Omega is the last letter of the Greek alphabet. Which carbon is farthest from the carboxyl group?",
-   "explain": "The omega carbon is the methyl carbon at the end of the chain farthest from –COOH, letter <b>d</b>. Counting from the carboxyl carbon, b is the α carbon (C2), c is the β carbon (C3) and a is the γ carbon (C4). In an omega-3 acid the first C=C begins three carbons in from carbon d.",
+   "explain": "The omega carbon is the methyl carbon at the end of the chain farthest from –COOH, letter <b>d</b>. Counting from the carboxyl carbon, b is the α carbon (C2), c is the β carbon (C3) and a is the γ carbon (C4). In an omega-3 acid the first C=C begins at the third carbon, counting carbon d as carbon 1.",
    "why": [
     "",
     "Carbon a is near the carboxyl end (the γ carbon). Omega is the last Greek letter, so look at the far end.",
@@ -176937,7 +176937,7 @@
   ],
   "answer": "carbon monoxide, CO",
   "hint": "Complete combustion gives CO₂ and H₂O. What forms when there is not enough O₂ to finish the job?",
-  "explain": "With too little O₂, some carbon is only partly oxidized and leaves as carbon monoxide, CO. CO binds the iron in hemoglobin far more tightly than O₂ does, which is why fuel-burning devices must never be run indoors.",
+  "explain": "With too little O₂, some carbon is only partly oxidized and leaves as carbon monoxide, CO. CO binds the iron in hemoglobin far more tightly than O₂ does, which is why generators and grills must never be run indoors, and gas heaters need good venting and a CO alarm.",
   "why": [
    "",
    "CO₂ is the product of complete combustion.",
@@ -176953,7 +176953,7 @@
     "oxygen, O<sub>2</sub>"
    ],
    "hint": "Complete combustion gives CO<sub>2</sub> and H<sub>2</sub>O. What forms when there is not enough O<sub>2</sub> to finish the job?",
-   "explain": "With too little O<sub>2</sub>, some carbon is only partly oxidized and leaves as <b>carbon monoxide, CO</b>. CO binds the iron in hemoglobin far more tightly than O<sub>2</sub> does, which is why fuel-burning devices must never be run indoors.",
+   "explain": "With too little O<sub>2</sub>, some carbon is only partly oxidized and leaves as <b>carbon monoxide, CO</b>. CO binds the iron in hemoglobin far more tightly than O<sub>2</sub> does, which is why generators and grills must never be run indoors, and gas heaters need good venting and a CO alarm.",
    "why": [
     null,
     "CO<sub>2</sub> is the product of complete combustion.",
@@ -182508,7 +182508,7 @@
   "why": [
    "",
    "Urea is very soluble in water, which is exactly why it can travel in the blood and leave in urine. It is not stored.",
-   "The urea cycle uses energy: the equivalent of 3 ATP is spent for each urea. The body pays this to get rid of a poison.",
+   "The urea cycle uses energy: 3 ATP molecules are used for each urea. The body pays this to get rid of a poison.",
    "Ammonia dissolves readily in water as NH₄⁺. The problem is its toxicity, not its solubility."
   ],
   "html": {
@@ -182524,7 +182524,7 @@
    "why": [
     null,
     "Urea is very soluble in water, which is exactly why it can travel in the blood and leave in urine. It is not stored.",
-    "The urea cycle uses energy: the equivalent of 3 ATP is spent for each urea. The body pays this to get rid of a poison.",
+    "The urea cycle uses energy: 3 ATP molecules are used for each urea. The body pays this to get rid of a poison.",
     "Ammonia dissolves readily in water as NH<sub>4</sub><sup>+</sup>. The problem is its toxicity, not its solubility."
    ]
   },
@@ -182643,7 +182643,7 @@
   }
  },
  {
-  "id": "finalexam-73c3366e",
+  "id": "finalexam-86ac2190",
   "skill": "finalexam.3b.metabolism",
   "courses": [
    "3B"
@@ -182657,7 +182657,7 @@
   "type": "mc",
   "difficulty": 2,
   "calc": false,
-  "prompt": "Making one urea costs the equivalent of 3 ATP. Where is that ATP spent?",
+  "prompt": "Making one urea uses 3 ATP molecules. In which steps are they used?",
   "choices": [
    "2 ATP to make carbamoyl phosphate and 1 ATP when citrulline joins aspartate",
    "1 ATP in each of the last three steps of the urea cycle",
@@ -182674,7 +182674,7 @@
    "The numbers are placed on the wrong steps. Carbamoyl phosphate takes 2 ATP, and splitting argininosuccinate into arginine and fumarate takes none."
   ],
   "html": {
-   "prompt": "Making one urea costs the equivalent of 3 ATP. Where is that ATP spent?",
+   "prompt": "Making one urea uses 3 ATP molecules. In which steps are they used?",
    "choices": [
     "2 ATP to make carbamoyl phosphate and 1 ATP when citrulline joins aspartate",
     "1 ATP in each of the last three steps of the urea cycle",
@@ -184603,16 +184603,621 @@
   "data": {
    "cs": [
     {
-     "smi": "C1=CC=C2C=C3C=CC=CC3=CC2=C1"
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       -1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       0,
+       1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -1.299,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       -1.299,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       5.196,
+       -1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       6.495,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       6.495,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       5.196,
+       1.5,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       2
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       2
+      ],
+      [
+       5,
+       0,
+       1
+      ],
+      [
+       6,
+       7,
+       2
+      ],
+      [
+       7,
+       8,
+       1
+      ],
+      [
+       8,
+       9,
+       2
+      ],
+      [
+       9,
+       2,
+       1
+      ],
+      [
+       1,
+       6,
+       1
+      ],
+      [
+       10,
+       11,
+       2
+      ],
+      [
+       11,
+       12,
+       1
+      ],
+      [
+       12,
+       13,
+       2
+      ],
+      [
+       13,
+       8,
+       1
+      ],
+      [
+       7,
+       10,
+       1
+      ]
+     ]
     },
     {
-     "smi": "C1=CC=C(C2=CC=CC=C2)C=C1"
+     "skel": true,
+     "a": [
+      [
+       "C",
+       1.5,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.75,
+       1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       -0.75,
+       1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       -1.5,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       -0.75,
+       -1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.75,
+       -1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       6,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       5.25,
+       1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.75,
+       1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       3,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.75,
+       -1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       5.25,
+       -1.299,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       2
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       2
+      ],
+      [
+       5,
+       0,
+       1
+      ],
+      [
+       6,
+       7,
+       2
+      ],
+      [
+       7,
+       8,
+       1
+      ],
+      [
+       8,
+       9,
+       2
+      ],
+      [
+       9,
+       10,
+       1
+      ],
+      [
+       10,
+       11,
+       2
+      ],
+      [
+       11,
+       6,
+       1
+      ],
+      [
+       0,
+       9,
+       1
+      ]
+     ]
     },
     {
-     "smi": "C1CCC2CCCCC2C1"
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       -1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       0,
+       1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -1.299,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       -1.299,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       1.5,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       1
+      ],
+      [
+       5,
+       0,
+       1
+      ],
+      [
+       6,
+       7,
+       1
+      ],
+      [
+       7,
+       8,
+       1
+      ],
+      [
+       8,
+       9,
+       1
+      ],
+      [
+       9,
+       2,
+       1
+      ],
+      [
+       1,
+       6,
+       1
+      ]
+     ]
     },
     {
-     "smi": "OC1=CC=CC2=CC=CC=C12"
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       -1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       0,
+       1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -1.299,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       -1.299,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       1.5,
+       0,
+       0
+      ],
+      [
+       "OH",
+       0,
+       -3,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       2
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       2
+      ],
+      [
+       5,
+       0,
+       1
+      ],
+      [
+       6,
+       7,
+       2
+      ],
+      [
+       7,
+       8,
+       1
+      ],
+      [
+       8,
+       9,
+       2
+      ],
+      [
+       9,
+       2,
+       1
+      ],
+      [
+       1,
+       6,
+       1
+      ],
+      [
+       0,
+       10,
+       1
+      ]
+     ]
     }
    ]
   },
@@ -184916,7 +185521,7 @@
   ],
   "answer": "§A",
   "hint": "Recall which group each of the three reactions attaches, and check whether the ring is still aromatic afterward.",
-  "explain": "Sulfonation (SO₃, H₂SO₄) replaces one ring H with –SO₃H in one step, so benzenesulfonic acid can be made directly. None of the other groups is put on the ring by halogenation, nitration or sulfonation.",
+  "explain": "Sulfonation (SO₃, H₂SO₄) replaces one ring H with –SO₃H in one step, so benzenesulfonic acid can be made directly. None of the three reactions puts –NH₂ or –OH on the ring. Halogenation can add –Cl, but it gives chlorobenzene, which is still aromatic, not the saturated ring shown.",
   "why": [
    "",
    "This ring carries –NH₂ (aniline). Nitration adds –NO₂; turning that into –NH₂ would take a second reaction.",
@@ -184932,7 +185537,7 @@
     "§D"
    ],
    "hint": "Recall which group each of the three reactions attaches, and check whether the ring is still aromatic afterward.",
-   "explain": "Sulfonation (SO<sub>3</sub>, H<sub>2</sub>SO<sub>4</sub>) replaces one ring H with –SO<sub>3</sub>H in one step, so <b>benzenesulfonic acid</b> can be made directly. None of the other groups is put on the ring by halogenation, nitration or sulfonation.",
+   "explain": "Sulfonation (SO<sub>3</sub>, H<sub>2</sub>SO<sub>4</sub>) replaces one ring H with –SO<sub>3</sub>H in one step, so <b>benzenesulfonic acid</b> can be made directly. None of the three reactions puts –NH<sub>2</sub> or –OH on the ring. Halogenation can add –Cl, but it gives chlorobenzene, which is still aromatic, not the saturated ring shown.",
    "why": [
     "",
     "This ring carries –NH<sub>2</sub> (aniline). Nitration adds –NO<sub>2</sub>; turning that into –NH<sub>2</sub> would take a second reaction.",
@@ -185525,7 +186130,189 @@
   "data": {
    "s": [
     {
-     "smi": "C1=CC=C2C=C3C=CC=CC3=CC2=C1"
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       -1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       0,
+       1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       -1.299,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       -1.299,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       5.196,
+       -1.5,
+       0,
+       0
+      ],
+      [
+       "C",
+       6.495,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       6.495,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       5.196,
+       1.5,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       2
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       2
+      ],
+      [
+       5,
+       0,
+       1
+      ],
+      [
+       6,
+       7,
+       2
+      ],
+      [
+       7,
+       8,
+       1
+      ],
+      [
+       8,
+       9,
+       2
+      ],
+      [
+       9,
+       2,
+       1
+      ],
+      [
+       1,
+       6,
+       1
+      ],
+      [
+       10,
+       11,
+       2
+      ],
+      [
+       11,
+       12,
+       1
+      ],
+      [
+       12,
+       13,
+       2
+      ],
+      [
+       13,
+       8,
+       1
+      ],
+      [
+       7,
+       10,
+       1
+      ]
+     ]
     }
    ]
   },
@@ -186936,7 +187723,7 @@
   "choices": [
    "Benzenesulfonic acid, C₆H₅SO₃H",
    "Phenol, C₆H₅OH",
-   "Sulfobenzene, C₆H₆SO₃",
+   "Thiophenol, C₆H₅SH",
    "Cyclohexane, C₆H₁₂"
   ],
   "answer": "Benzenesulfonic acid, C₆H₅SO₃H",
@@ -186945,7 +187732,7 @@
   "why": [
    "",
    "Phenol has an –OH on the ring. Sulfonation puts a sulfur group on the ring.",
-   "Benzene does not simply add SO₃: one ring H is replaced, so the product has only five ring H.",
+   "Thiophenol has an –SH group on the ring. Compare the atoms in –SH with the atoms in SO₃.",
    "Cyclohexane would need H₂ added to the ring. No hydrogen is added here."
   ],
   "html": {
@@ -186953,7 +187740,7 @@
    "choices": [
     "Benzenesulfonic acid, C<sub>6</sub>H<sub>5</sub>SO<sub>3</sub>H",
     "Phenol, C<sub>6</sub>H<sub>5</sub>OH",
-    "Sulfobenzene, C<sub>6</sub>H<sub>6</sub>SO<sub>3</sub>",
+    "Thiophenol, C<sub>6</sub>H<sub>5</sub>SH",
     "Cyclohexane, C<sub>6</sub>H<sub>12</sub>"
    ],
    "hint": "This is sulfonation: an H on the ring is replaced by a group from SO<sub>3</sub>.",
@@ -186961,7 +187748,7 @@
    "why": [
     "",
     "Phenol has an –OH on the ring. Sulfonation puts a sulfur group on the ring.",
-    "Benzene does not simply add SO<sub>3</sub>: one ring H is replaced, so the product has only five ring H.",
+    "Thiophenol has an –SH group on the ring. Compare the atoms in –SH with the atoms in SO<sub>3</sub>.",
     "Cyclohexane would need H<sub>2</sub> added to the ring. No hydrogen is added here."
    ]
   },

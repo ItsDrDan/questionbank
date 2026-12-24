@@ -524,13 +524,13 @@
   "type": "number",
   "prompt": "What is the oxidation number of N in N₂O?",
   "answer": "1",
-  "hint": "O is −2 and the molecule is neutral. Both N atoms are equivalent here.",
+  "hint": "O is −2 and the molecule is neutral. Solve for the average N.",
   "explain": "2(N) + (−2) = 0, so N = +1.",
   "data": {
    "f": "N₂O",
    "target": "N",
    "ans": "1",
-   "hint": "O is −2 and the molecule is neutral. Both N atoms are equivalent here.",
+   "hint": "O is −2 and the molecule is neutral. Solve for the average N.",
    "why": "2(N) + (−2) = 0, so N = +1."
   },
   "from": {
@@ -2170,7 +2170,7 @@
   },
   "why": [
    "",
-   "A metal higher in the activity series does displace the ions of a lower one. Cl₂ is above Br₂ in the halogen activity series and is more easily reduced."
+   "A halogen higher in the halogen activity series does displace the halide ions of a lower one. Cl₂ is above Br₂ in the halogen activity series and is more easily reduced."
   ]
  },
  {
@@ -2240,7 +2240,7 @@
   },
   "why": [
    "",
-   "A metal higher in the activity series does displace the ions of a lower one. F₂ is the strongest oxidizer in the listed halogen series."
+   "A halogen higher in the halogen activity series does displace the halide ions of a lower one. F₂ is the strongest oxidizer in the listed halogen series."
   ]
  },
  {
@@ -2275,7 +2275,7 @@
   },
   "why": [
    "",
-   "A metal higher in the activity series does displace the ions of a lower one. Br₂ is above I₂ and can oxidize I⁻."
+   "A halogen higher in the halogen activity series does displace the halide ions of a lower one. Br₂ is above I₂ and can oxidize I⁻."
   ]
  },
  {
@@ -2310,7 +2310,7 @@
   },
   "why": [
    "",
-   "A metal higher in the activity series does displace the ions of a lower one. Cl₂ is above I₂ in the halogen series, so Cl₂ oxidizes I⁻."
+   "A halogen higher in the halogen activity series does displace the halide ions of a lower one. Cl₂ is above I₂ in the halogen series, so Cl₂ oxidizes I⁻."
   ]
  },
  {
@@ -2415,7 +2415,7 @@
   },
   "why": [
    "",
-   "A metal higher in the activity series does displace the ions of a lower one. F₂ is the top halogen, so it oxidizes Cl⁻."
+   "A halogen higher in the halogen activity series does displace the halide ions of a lower one. F₂ is the top halogen, so it oxidizes Cl⁻."
   ]
  },
  {
@@ -7446,7 +7446,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 0
-  }
+  },
+  "answer": "2 MnO4^- + 6 I^- + 4 H2O → 2 MnO2 + 3 I2 + 8 OH^-"
  },
  {
   "id": "redox-13d2e0ee",
@@ -7490,7 +7491,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 1
-  }
+  },
+  "answer": "2 MnO4^- + 3 SO3^2- + H2O → 2 MnO2 + 3 SO4^2- + 2 OH^-"
  },
  {
   "id": "redox-77eecc44",
@@ -7534,7 +7536,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 2
-  }
+  },
+  "answer": "3 ClO^- + 2 Cr(OH)3 + 4 OH^- → 3 Cl^- + 2 CrO4^2- + 5 H2O"
  },
  {
   "id": "redox-3d9970f0",
@@ -7578,7 +7581,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 3
-  }
+  },
+  "answer": "3 CN^- + 2 MnO4^- + H2O → 3 CNO^- + 2 MnO2 + 2 OH^-"
  },
  {
   "id": "redox-bed8125b",
@@ -7622,7 +7626,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 4
-  }
+  },
+  "answer": "SO3^2- + 2 Cu(OH)2 → SO4^2- + 2 CuOH + H2O"
  },
  {
   "id": "redox-3f284657",
@@ -7665,7 +7670,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 5
-  }
+  },
+  "answer": "O2 + 2 Mn(OH)2 → 2 MnO2 + 2 H2O"
  },
  {
   "id": "redox-bb2cbc46",
@@ -7708,7 +7714,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 6
-  }
+  },
+  "answer": "2 NO3^- + 3 H2 → 2 NO + 2 H2O + 2 OH^-"
  },
  {
   "id": "redox-121058a0",
@@ -7752,7 +7759,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 7
-  }
+  },
+  "answer": "Al + CrO4^2- + 4 H2O → Al(OH)3 + Cr(OH)4^- + OH^-"
  },
  {
   "id": "redox-288d0e09",
@@ -7796,7 +7804,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 8
-  }
+  },
+  "answer": "ClO3^- + 2 MnO2 + 2 OH^- → Cl^- + 2 MnO4^- + H2O"
  },
  {
   "id": "redox-57f13fac",
@@ -7839,7 +7848,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 9
-  }
+  },
+  "answer": "4 Fe(OH)2 + O2 + 2 H2O → 4 Fe(OH)3"
  },
  {
   "id": "redox-9d16bb46",
@@ -7883,7 +7893,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 10
-  }
+  },
+  "answer": "CrO4^2- + 3 Fe(OH)2 + 4 H2O → Cr(OH)3 + 3 Fe(OH)3 + 2 OH^-"
  },
  {
   "id": "redox-483be51c",
@@ -7927,7 +7938,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 11
-  }
+  },
+  "answer": "2 MnO4^- + 3 NO2^- + H2O → 2 MnO2 + 3 NO3^- + 2 OH^-"
  },
  {
   "id": "redox-52b0950d",
@@ -7971,7 +7983,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 12
-  }
+  },
+  "answer": "H2O2 + 2 ClO2 + 2 OH^- → 2 ClO2^- + O2 + 2 H2O"
  },
  {
   "id": "redox-8963088d",
@@ -8015,7 +8028,8 @@
    "game": "redox",
    "list": "baseMeta",
    "index": 13
-  }
+  },
+  "answer": "3 SO3^2- + 2 CrO4^2- + 5 H2O → 3 SO4^2- + 2 Cr(OH)3 + 4 OH^-"
  },
  {
   "id": "redox-0e9230fd",

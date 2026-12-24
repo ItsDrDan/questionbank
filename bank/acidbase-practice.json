@@ -235,7 +235,7 @@
   }
  },
  {
-  "id": "acidbase-f76b6843",
+  "id": "acidbase-a84498c0",
   "skill": "acidbase.id",
   "courses": [
    "3A"
@@ -244,7 +244,7 @@
    "3A-12"
   ],
   "type": "mc",
-  "prompt": "<p><b style=\"font-weight:900\">Ibuprofen</b> has a –COOH group on its ring. In water it acts as…</p>",
+  "prompt": "<p><b style=\"font-weight:900\">Ibuprofen</b> has a –COOH group. In water it acts as…</p>",
   "choices": [
    "Neither",
    "A weak base",
@@ -1442,7 +1442,7 @@
   "answer": 1.201,
   "tolerance": 0.0008326402997502081,
   "sigfigs": 4,
-  "hint": "G HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
+  "hint": "g HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
   "explain": "1.72 ÷ 36.46 ÷ 0.750 = 0.062900 M (keep extra digits). pH = −log(0.062900) = <b>1.201</b>.",
   "origin": "original",
   "from": {
@@ -1541,7 +1541,7 @@
    "At pH 7 (neutral) phenolphthalein is still colorless.",
    "It is already pink well before pH 12."
   ],
-  "hint": "Watch the beaker as you pass pH 8.",
+  "hint": "Phenolphthalein is colorless in acid and in neutral water. It turns pink only in base.",
   "explain": "Phenolphthalein is colorless below pH 8.2 and turns pink above it. That is why it works for titration endpoints.",
   "origin": "original",
   "from": {
@@ -1697,7 +1697,7 @@
   "answer": 1.165,
   "tolerance": 0.000858369957081545,
   "sigfigs": 4,
-  "hint": "G HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
+  "hint": "g HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
   "explain": "1.87 ÷ 36.46 ÷ 0.750 = 0.068385 M (keep extra digits). pH = −log(0.068385) = <b>1.165</b>.",
   "origin": "original",
   "from": {
@@ -2013,10 +2013,10 @@
   "why": [
    "That would be 2 pH units apart. These are 1 apart.",
    "Different pH values always mean different [H⁺].",
-   "pH is a log scale: each 1 pH step is 10×, not 1× more.",
+   "pH is a log scale: pH numbers are exponents of 10, so one step is not 2×.",
    ""
   ],
-  "hint": "Compare the exponents in the [H⁺] corner. Each pH unit is a power of 10.",
+  "hint": "Compare the exponents of [H⁺] at the two pH values. Each pH unit is a power of 10.",
   "explain": "Each pH unit is a 10× change in [H⁺]. 1 unit apart → 10 = 10× more H⁺ at the lower pH.",
   "origin": "original",
   "from": {
@@ -2124,7 +2124,7 @@
   "answer": 0.849,
   "tolerance": 0.0011778574793875147,
   "sigfigs": 3,
-  "hint": "G HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
+  "hint": "g HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
   "explain": "2.58 ÷ 36.46 ÷ 0.500 = 0.14152 M (keep extra digits). pH = −log(0.14152) = <b>0.849</b>.",
   "origin": "original",
   "from": {
@@ -2147,7 +2147,7 @@
   "answer": 1.208,
   "tolerance": 0.0008278153973509933,
   "sigfigs": 4,
-  "hint": "G HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
+  "hint": "g HCl → mol (36.46 g/mol) → M. HCl is a strong acid, so [H₃O⁺] = M. Then pH = −log[H₃O⁺]. 3 sig figs → 3 decimal places.",
   "explain": "1.13 ÷ 36.46 ÷ 0.500 = 0.061986 M (keep extra digits). pH = −log(0.061986) = <b>1.208</b>.",
   "origin": "original",
   "from": {
@@ -4289,14 +4289,14 @@
   "prompt": "<p>Why does a titration with phenolphthalein start <b style=\"font-weight:900\">colorless</b>?</p>",
   "choices": [
    "Phenolphthalein is colorless at every pH",
-   "The base has not been added to the flask yet",
+   "The base in the buret has bleached the indicator",
    "The flask holds a base, which is colorless",
    "The flask holds acid, and it is colorless in acid"
   ],
   "answer": "The flask holds acid, and it is colorless in acid",
   "why": [
    "It turns pink in base (above pH 8.2).",
-   "The base is already in the buret.",
+   "The base is still in the buret at the start. Base turns phenolphthalein pink; it does not bleach it.",
    "In this setup the flask holds the acid.",
    ""
   ],
@@ -4536,7 +4536,7 @@
   "tolerance": 0.012,
   "sigfigs": 3,
   "hint": "Mole map: 20.0 mL H₂SO₄ × <span style=\"text-align:center;line-height:20px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">0.141 mol H₂SO₄</span><span style=\"display:block;padding:1px 4px 0px\">1000 mL H₂SO₄</span></span> × <span style=\"text-align:center;line-height:20px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">2 mol KOH</span><span style=\"display:block;padding:1px 4px 0px\">1 mol H₂SO₄</span></span> × <span style=\"text-align:center;line-height:20px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">1000 mL KOH</span><span style=\"display:block;padding:1px 4px 0px\">0.200 mol KOH</span></span> = mL KOH. Each molarity is written as mol per 1000 mL, so mL in and mL out: no trip through liters.",
-  "explain": "Mole map: start with the given that has no denominator, the 20.0 mL of H₂SO₄. Write each molarity as mol per 1000 mL (mL in, mL out, so there is no need to go to liters and back), and use the mole ratio from the balanced equation, so the units cancel:<div style=\"text-align:center;margin:8px 0px 8px 0px;max-width:100%\"><span style=\"font-weight:600;line-height:32px;display:block;background-color:rgba(255, 255, 255, 0.816);border-top:1px solid rgb(214, 230, 220);border-right:1px solid rgb(214, 230, 220);border-bottom:1px solid rgb(214, 230, 220);border-left:1px solid rgb(214, 230, 220);border-radius:12px;padding:1.6px 9.6px;max-width:100%\"><span style=\"display:inline-block;max-width:100%\">20.0 mL H₂SO₄</span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">0.141 mol H₂SO₄</span><span style=\"display:block;padding:1px 4px 0px\">1000 mL H₂SO₄</span></span></span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">2 mol KOH</span><span style=\"display:block;padding:1px 4px 0px\">1 mol H₂SO₄</span></span></span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">1000 mL KOH</span><span style=\"display:block;padding:1px 4px 0px\">0.200 mol KOH</span></span></span> <span style=\"display:inline-block;max-width:100%\">= <b style=\"font-weight:900\">28.2 mL KOH</b></span></span></div>(Going through liters gives the same answer: 0.00564 mol KOH needs 0.0282 L = 28.2 mL.)",
+  "explain": "Mole map: start with the given that has no denominator, the 20.0 mL of H₂SO₄. Write each molarity as mol per 1000 mL (mL in, mL out, so there is no need to go to liters and back), and use the mole ratio from the balanced equation, so the units cancel:<div style=\"text-align:center;margin:8px 0px 8px 0px;max-width:100%\"><span style=\"font-weight:600;line-height:32px;display:block;background-color:rgba(255, 255, 255, 0.816);border-top:1px solid rgb(214, 230, 220);border-right:1px solid rgb(214, 230, 220);border-bottom:1px solid rgb(214, 230, 220);border-left:1px solid rgb(214, 230, 220);border-radius:12px;padding:1.6px 9.6px;max-width:100%\"><span style=\"display:inline-block;max-width:100%\">20.0 mL H₂SO₄</span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">0.141 mol H₂SO₄</span><span style=\"display:block;padding:1px 4px 0px\">1000 mL H₂SO₄</span></span></span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">2 mol KOH</span><span style=\"display:block;padding:1px 4px 0px\">1 mol H₂SO₄</span></span></span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">1000 mL KOH</span><span style=\"display:block;padding:1px 4px 0px\">0.200 mol KOH</span></span></span> <span style=\"display:inline-block;max-width:100%\">= <b style=\"font-weight:900\">28.2 mL KOH</b></span></span></div>(Going through liters gives the same answer: 0.005640 mol KOH needs 0.02820 L = 28.2 mL.)",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -4665,7 +4665,7 @@
   "tolerance": 0.012,
   "sigfigs": 3,
   "hint": "Mole map: 25.0 mL HNO₃ × <span style=\"text-align:center;line-height:20px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">0.155 mol HNO₃</span><span style=\"display:block;padding:1px 4px 0px\">1000 mL HNO₃</span></span> × <span style=\"text-align:center;line-height:20px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">1 mol NaOH</span><span style=\"display:block;padding:1px 4px 0px\">1 mol HNO₃</span></span> × <span style=\"text-align:center;line-height:20px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">1000 mL NaOH</span><span style=\"display:block;padding:1px 4px 0px\">0.100 mol NaOH</span></span> = mL NaOH. Each molarity is written as mol per 1000 mL, so mL in and mL out: no trip through liters.",
-  "explain": "Mole map: start with the given that has no denominator, the 25.0 mL of HNO₃. Write each molarity as mol per 1000 mL (mL in, mL out, so there is no need to go to liters and back), and use the mole ratio from the balanced equation, so the units cancel:<div style=\"text-align:center;margin:8px 0px 8px 0px;max-width:100%\"><span style=\"font-weight:600;line-height:32px;display:block;background-color:rgba(255, 255, 255, 0.816);border-top:1px solid rgb(214, 230, 220);border-right:1px solid rgb(214, 230, 220);border-bottom:1px solid rgb(214, 230, 220);border-left:1px solid rgb(214, 230, 220);border-radius:12px;padding:1.6px 9.6px;max-width:100%\"><span style=\"display:inline-block;max-width:100%\">25.0 mL HNO₃</span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">0.155 mol HNO₃</span><span style=\"display:block;padding:1px 4px 0px\">1000 mL HNO₃</span></span></span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">1 mol NaOH</span><span style=\"display:block;padding:1px 4px 0px\">1 mol HNO₃</span></span></span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">1000 mL NaOH</span><span style=\"display:block;padding:1px 4px 0px\">0.100 mol NaOH</span></span></span> <span style=\"display:inline-block;max-width:100%\">= <b style=\"font-weight:900\">38.8 mL NaOH</b></span></span></div>(Going through liters gives the same answer: 0.00387 mol NaOH needs 0.0387 L = 38.8 mL.)",
+  "explain": "Mole map: start with the given that has no denominator, the 25.0 mL of HNO₃. Write each molarity as mol per 1000 mL (mL in, mL out, so there is no need to go to liters and back), and use the mole ratio from the balanced equation, so the units cancel:<div style=\"text-align:center;margin:8px 0px 8px 0px;max-width:100%\"><span style=\"font-weight:600;line-height:32px;display:block;background-color:rgba(255, 255, 255, 0.816);border-top:1px solid rgb(214, 230, 220);border-right:1px solid rgb(214, 230, 220);border-bottom:1px solid rgb(214, 230, 220);border-left:1px solid rgb(214, 230, 220);border-radius:12px;padding:1.6px 9.6px;max-width:100%\"><span style=\"display:inline-block;max-width:100%\">25.0 mL HNO₃</span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">0.155 mol HNO₃</span><span style=\"display:block;padding:1px 4px 0px\">1000 mL HNO₃</span></span></span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">1 mol NaOH</span><span style=\"display:block;padding:1px 4px 0px\">1 mol HNO₃</span></span></span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">1000 mL NaOH</span><span style=\"display:block;padding:1px 4px 0px\">0.100 mol NaOH</span></span></span> <span style=\"display:inline-block;max-width:100%\">= <b style=\"font-weight:900\">38.8 mL NaOH</b></span></span></div>(Going through liters gives the same answer: 0.003875 mol NaOH needs 0.03875 L = 38.8 mL.)",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -4713,7 +4713,7 @@
   "tolerance": 0.012,
   "sigfigs": 3,
   "hint": "Mole map: 10.0 mL H₂SO₄ × <span style=\"text-align:center;line-height:20px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">0.217 mol H₂SO₄</span><span style=\"display:block;padding:1px 4px 0px\">1000 mL H₂SO₄</span></span> × <span style=\"text-align:center;line-height:20px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">2 mol NaOH</span><span style=\"display:block;padding:1px 4px 0px\">1 mol H₂SO₄</span></span> × <span style=\"text-align:center;line-height:20px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">1000 mL NaOH</span><span style=\"display:block;padding:1px 4px 0px\">0.150 mol NaOH</span></span> = mL NaOH. Each molarity is written as mol per 1000 mL, so mL in and mL out: no trip through liters.",
-  "explain": "Mole map: start with the given that has no denominator, the 10.0 mL of H₂SO₄. Write each molarity as mol per 1000 mL (mL in, mL out, so there is no need to go to liters and back), and use the mole ratio from the balanced equation, so the units cancel:<div style=\"text-align:center;margin:8px 0px 8px 0px;max-width:100%\"><span style=\"font-weight:600;line-height:32px;display:block;background-color:rgba(255, 255, 255, 0.816);border-top:1px solid rgb(214, 230, 220);border-right:1px solid rgb(214, 230, 220);border-bottom:1px solid rgb(214, 230, 220);border-left:1px solid rgb(214, 230, 220);border-radius:12px;padding:1.6px 9.6px;max-width:100%\"><span style=\"display:inline-block;max-width:100%\">10.0 mL H₂SO₄</span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">0.217 mol H₂SO₄</span><span style=\"display:block;padding:1px 4px 0px\">1000 mL H₂SO₄</span></span></span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">2 mol NaOH</span><span style=\"display:block;padding:1px 4px 0px\">1 mol H₂SO₄</span></span></span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">1000 mL NaOH</span><span style=\"display:block;padding:1px 4px 0px\">0.150 mol NaOH</span></span></span> <span style=\"display:inline-block;max-width:100%\">= <b style=\"font-weight:900\">28.9 mL NaOH</b></span></span></div>(Going through liters gives the same answer: 0.00434 mol NaOH needs 0.0289 L = 28.9 mL.)",
+  "explain": "Mole map: start with the given that has no denominator, the 10.0 mL of H₂SO₄. Write each molarity as mol per 1000 mL (mL in, mL out, so there is no need to go to liters and back), and use the mole ratio from the balanced equation, so the units cancel:<div style=\"text-align:center;margin:8px 0px 8px 0px;max-width:100%\"><span style=\"font-weight:600;line-height:32px;display:block;background-color:rgba(255, 255, 255, 0.816);border-top:1px solid rgb(214, 230, 220);border-right:1px solid rgb(214, 230, 220);border-bottom:1px solid rgb(214, 230, 220);border-left:1px solid rgb(214, 230, 220);border-radius:12px;padding:1.6px 9.6px;max-width:100%\"><span style=\"display:inline-block;max-width:100%\">10.0 mL H₂SO₄</span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">0.217 mol H₂SO₄</span><span style=\"display:block;padding:1px 4px 0px\">1000 mL H₂SO₄</span></span></span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">2 mol NaOH</span><span style=\"display:block;padding:1px 4px 0px\">1 mol H₂SO₄</span></span></span> <span style=\"display:inline-block;max-width:100%\">× <span style=\"font-size:14.72px;line-height:18.4px;display:inline-flex;margin:0px 3px 0px 3px;flex-direction:column;align-items:center;vertical-align:middle\"><span style=\"display:block;border-bottom:1px solid rgb(31, 42, 68);padding:0px 4px 1px\">1000 mL NaOH</span><span style=\"display:block;padding:1px 4px 0px\">0.150 mol NaOH</span></span></span> <span style=\"display:inline-block;max-width:100%\">= <b style=\"font-weight:900\">28.9 mL NaOH</b></span></span></div>(Going through liters gives the same answer: 0.004340 mol NaOH needs 0.02893 L = 28.9 mL.)",
   "origin": "original",
   "from": {
    "game": "acidbase",
@@ -5807,7 +5807,7 @@
    "",
    "Aspirin has a –COOH group: it is an acid.",
    "NaOH is a strong, caustic base; it would damage tissue. Bicarbonate is the gentle, buffering base used.",
-   "Aspirin is an acid, so it lowers pH. Strong acids are never given by IV."
+   "Aspirin is an acid, so it lowers pH. Giving more acid would make the acidosis worse."
   ],
   "hint": "Extra acid lowers pH. What base is used in hospitals?",
   "explain": "The salicylic acid adds H⁺, lowering pH (acidosis). Bicarbonate is a base: HCO₃⁻ + H⁺ → H₂CO₃ → CO₂ + H₂O.",

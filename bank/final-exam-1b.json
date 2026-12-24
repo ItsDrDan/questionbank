@@ -468,7 +468,7 @@
   }
  },
  {
-  "id": "finalexam-11ad41fc",
+  "id": "finalexam-239e89b7",
   "skill": "finalexam.1b.kinetics",
   "courses": [
    "1B"
@@ -482,16 +482,16 @@
   "type": "finalboss-mc",
   "difficulty": 3,
   "calc": true,
-  "prompt": "The decomposition shown is second order in NO₂ at a certain temperature. k 0.54 M⁻¹ s⁻¹ Starting concentration 0.050 M Final concentration 0.010 M How long does it take [NO₂] to drop from the starting to the final concentration?",
+  "prompt": "The decomposition shown is second order in NO₂ at a certain temperature. k 0.54 M⁻¹ s⁻¹ Starting concentration 0.0500 M Final concentration 0.0100 M How long does it take [NO₂] to drop from the starting to the final concentration?",
   "choices": [
-   "148 s",
-   "2.98 s",
-   "37.0 s",
-   "185 s"
+   "150 s",
+   "3.0 s",
+   "37 s",
+   "190 s"
   ],
-  "answer": "148 s",
+  "answer": "150 s",
   "hint": "The units of k tell you the order. Use the second-order integrated law: 1/[A] = 1/[A]₀ + kt.",
-  "explain": "t = (1/0.010 − 1/0.050) M⁻¹ ÷ 0.54 M⁻¹ s⁻¹ = (100 − 20)/0.54 = 148 s. 2.98 s comes from using the first-order equation.",
+  "explain": "t = (1/0.0100 − 1/0.0500) M⁻¹ ÷ 0.54 M⁻¹ s⁻¹ = (100. − 20.0)/0.54 = 80./0.54 = 150 s (2 sig figs). 3.0 s comes from using the first-order equation.",
   "why": [
    "",
    "This uses the first-order equation.",
@@ -499,15 +499,15 @@
    "This uses only 1/[A]. Subtract 1/[A]₀."
   ],
   "html": {
-   "prompt": "The decomposition shown is second order in NO<sub>2</sub> at a certain temperature. <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">k</span> <span class=\"qv\">0.54 M<sup>−1</sup> s<sup>−1</sup></span></span> <span class=\"qd\"><span class=\"qk\">Starting concentration</span> <span class=\"qv\">0.050 M</span></span> <span class=\"qd\"><span class=\"qk\">Final concentration</span> <span class=\"qv\">0.010 M</span></span></span> How long does it take [NO<sub>2</sub>] to drop from the starting to the final concentration?",
+   "prompt": "The decomposition shown is second order in NO<sub>2</sub> at a certain temperature. <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">k</span> <span class=\"qv\">0.54 M<sup>−1</sup> s<sup>−1</sup></span></span> <span class=\"qd\"><span class=\"qk\">Starting concentration</span> <span class=\"qv\">0.0500 M</span></span> <span class=\"qd\"><span class=\"qk\">Final concentration</span> <span class=\"qv\">0.0100 M</span></span></span> How long does it take [NO<sub>2</sub>] to drop from the starting to the final concentration?",
    "choices": [
-    "148 s",
-    "2.98 s",
-    "37.0 s",
-    "185 s"
+    "150 s",
+    "3.0 s",
+    "37 s",
+    "190 s"
    ],
    "hint": "The units of k tell you the order. Use the second-order integrated law: <span class=\"qeq\"><span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">[A]</span></span> = <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">[A]<sub>0</sub></span></span> + kt.</span>",
-   "explain": "t = (1/0.010 − 1/0.050) M<sup>−1</sup> ÷ 0.54 M<sup>−1</sup> s<sup>−1</sup> = (100 − 20)/0.54 = <b>148 s</b>. 2.98 s comes from using the first-order equation.",
+   "explain": "t = (1/0.0100 − 1/0.0500) M<sup>−1</sup> ÷ 0.54 M<sup>−1</sup> s<sup>−1</sup> = (100. − 20.0)/0.54 = 80./0.54 = <b>150 s</b> (2 sig figs). 3.0 s comes from using the first-order equation.",
    "why": [
     "",
     "This uses the first-order equation.",
@@ -692,7 +692,7 @@
   }
  },
  {
-  "id": "finalexam-8b851a65",
+  "id": "finalexam-c6f01de6",
   "skill": "finalexam.1b.kinetics",
   "courses": [
    "1B"
@@ -708,14 +708,14 @@
   "calc": true,
   "prompt": "The rate constant of a reaction doubles when the temperature is raised. Starting temperature 25 °C Final temperature 35 °C R 8.314 J mol⁻¹·K⁻¹ What is the activation energy?",
   "choices": [
-   "52.9 kJ mol⁻¹",
-   "0.504 kJ mol⁻¹",
-   "23.0 kJ mol⁻¹",
-   "26.5 kJ mol⁻¹"
+   "53 kJ mol⁻¹",
+   "0.50 kJ mol⁻¹",
+   "23 kJ mol⁻¹",
+   "26 kJ mol⁻¹"
   ],
-  "answer": "52.9 kJ mol⁻¹",
+  "answer": "53 kJ mol⁻¹",
   "hint": "Use the two-point Arrhenius equation, ln(k₂/k₁) = E_a/R(1/T₁ − 1/T₂), with temperatures in kelvin.",
-  "explain": "ln 2 = (E_a/8.314)(1/298.15 − 1/308.15) → E_a = 52946 J mol⁻¹ = 52.9 kJ mol⁻¹. Using °C instead of K gives the tiny 0.504 kJ mol⁻¹; using log instead of ln gives 23.0 kJ mol⁻¹.",
+  "explain": "ln 2 = (E_a/8.314)(1/298.15 − 1/308.15) → E_a = 52946 J mol⁻¹ = 53 kJ mol⁻¹ (the 10. °C temperature difference has 2 sig figs). Using °C instead of K gives the tiny 0.50 kJ mol⁻¹; using log instead of ln gives 23 kJ mol⁻¹.",
   "why": [
    "",
    "This uses °C. The Arrhenius equation needs kelvins.",
@@ -725,13 +725,13 @@
   "html": {
    "prompt": "The rate constant of a reaction doubles when the temperature is raised. <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">Starting temperature</span> <span class=\"qv\">25 °C</span></span> <span class=\"qd\"><span class=\"qk\">Final temperature</span> <span class=\"qv\">35 °C</span></span> <span class=\"qd\"><span class=\"qk\">R</span> <span class=\"qv\">8.314 J mol⁻¹·K⁻¹</span></span></span> What is the activation energy?",
    "choices": [
-    "52.9 kJ mol⁻¹",
-    "0.504 kJ mol⁻¹",
-    "23.0 kJ mol⁻¹",
-    "26.5 kJ mol⁻¹"
+    "53 kJ mol⁻¹",
+    "0.50 kJ mol⁻¹",
+    "23 kJ mol⁻¹",
+    "26 kJ mol⁻¹"
    ],
    "hint": "Use the two-point Arrhenius equation, <span class=\"qeq\">ln(<span class=\"frac\"><span class=\"nu\">k<sub>2</sub></span><span class=\"fs\">/</span><span class=\"de\">k<sub>1</sub></span></span>) = <span class=\"frac\"><span class=\"nu\">E<sub>a</sub></span><span class=\"fs\">/</span><span class=\"de\">R</span></span>(<span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">T<sub>1</sub></span></span> − <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">T<sub>2</sub></span></span>),</span> with temperatures in kelvin.",
-   "explain": "ln 2 = (E<sub>a</sub>/8.314)(1/298.15 − 1/308.15) → E<sub>a</sub> = 52946 J mol⁻¹ = <b>52.9 kJ mol⁻¹</b>. Using °C instead of K gives the tiny 0.504 kJ mol⁻¹; using log instead of ln gives 23.0 kJ mol⁻¹.",
+   "explain": "ln 2 = (E<sub>a</sub>/8.314)(1/298.15 − 1/308.15) → E<sub>a</sub> = 52946 J mol⁻¹ = <b>53 kJ mol⁻¹</b> (the 10. °C temperature difference has 2 sig figs). Using °C instead of K gives the tiny 0.50 kJ mol⁻¹; using log instead of ln gives 23 kJ mol⁻¹.",
    "why": [
     "",
     "This uses °C. The Arrhenius equation needs kelvins.",
@@ -1056,7 +1056,7 @@
   }
  },
  {
-  "id": "finalexam-294ecb2f",
+  "id": "finalexam-2af9c622",
   "skill": "finalexam.1b.kinetics",
   "courses": [
    "1B"
@@ -1072,14 +1072,14 @@
   "calc": true,
   "prompt": "A plot of ln k versus 1/T for a reaction is a straight line with slope −6.0×10³ K. What is the activation energy? (R = 8.314 J mol⁻¹·K⁻¹)",
   "choices": [
-   "50 kJ mol⁻¹",
+   "50. kJ mol⁻¹",
    "0.72 kJ mol⁻¹",
    "115 kJ mol⁻¹",
    "0.49 kJ mol⁻¹"
   ],
-  "answer": "50 kJ mol⁻¹",
+  "answer": "50. kJ mol⁻¹",
   "hint": "Write ln k = −E_a/R1/T + ln A and match it to y = mx + b.",
-  "explain": "Slope = −E_a/R, so E_a = (6.0×10³ K)(8.314 J mol⁻¹·K⁻¹) = 49884 J mol⁻¹ = 50 kJ mol⁻¹. Dividing by R instead of multiplying gives 0.72 kJ mol⁻¹.",
+  "explain": "Slope = −E_a/R, so E_a = (6.0×10³ K)(8.314 J mol⁻¹·K⁻¹) = 49884 J mol⁻¹ = 50. kJ mol⁻¹. Dividing by R instead of multiplying gives 0.72 kJ mol⁻¹.",
   "why": [
    "",
    "This divides by R. Multiply the slope by R.",
@@ -1089,13 +1089,13 @@
   "html": {
    "prompt": "A plot of ln <i>k</i> versus <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\"><i>T</i></span></span> for a reaction is a straight line with slope −6.0×10<sup>3</sup> K. What is the activation energy? (R = 8.314 J mol⁻¹·K⁻¹)",
    "choices": [
-    "50 kJ mol⁻¹",
+    "50. kJ mol⁻¹",
     "0.72 kJ mol⁻¹",
     "115 kJ mol⁻¹",
     "0.49 kJ mol⁻¹"
    ],
    "hint": "Write <span class=\"qeq\">ln k = −<span class=\"frac\"><span class=\"nu\">E<sub>a</sub></span><span class=\"fs\">/</span><span class=\"de\">R</span></span><span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">T</span></span> + ln A</span> and match it to y = mx + b.",
-   "explain": "Slope = −<span class=\"frac\"><span class=\"nu\">E<sub>a</sub></span><span class=\"fs\">/</span><span class=\"de\">R</span></span>, so E<sub>a</sub> = (6.0×10<sup>3</sup> K)(8.314 J mol⁻¹·K⁻¹) = 49884 J mol⁻¹ = <b>50 kJ mol⁻¹</b>. Dividing by R instead of multiplying gives 0.72 kJ mol⁻¹.",
+   "explain": "Slope = −<span class=\"frac\"><span class=\"nu\">E<sub>a</sub></span><span class=\"fs\">/</span><span class=\"de\">R</span></span>, so E<sub>a</sub> = (6.0×10<sup>3</sup> K)(8.314 J mol⁻¹·K⁻¹) = 49884 J mol⁻¹ = <b>50. kJ mol⁻¹</b>. Dividing by R instead of multiplying gives 0.72 kJ mol⁻¹.",
    "why": [
     "",
     "This divides by R. Multiply the slope by R.",
@@ -1110,7 +1110,7 @@
   }
  },
  {
-  "id": "finalexam-f5595935",
+  "id": "finalexam-bd55a4be",
   "skill": "finalexam.1b.kinetics",
   "courses": [
    "1B"
@@ -1124,7 +1124,7 @@
   "type": "mc",
   "difficulty": 2,
   "calc": true,
-  "prompt": "A drug is eliminated from the bloodstream by a first-order process with k = 3.6×10⁻⁴ s⁻¹. What fraction of the drug remains after 1.00 h?",
+  "prompt": "A drug is eliminated from the bloodstream by a first-order process with k = 3.60×10⁻⁴ s⁻¹. What fraction of the drug remains after 1.00 h?",
   "choices": [
    "0.274",
    "0.726",
@@ -1133,7 +1133,7 @@
   ],
   "answer": "0.274",
   "hint": "Use ln([A]/[A]₀) = −kt, and make the time units match the units of k.",
-  "explain": "t = 3600 s, so kt = (3.6×10⁻⁴ s⁻¹)(3600 s) = 1.30 and [A]/[A]₀ = e^−1.296 = 0.274. 0.726 is the fraction eliminated; 0.979 comes from using 60 instead of 3600 s.",
+  "explain": "t = 3600 s, so kt = (3.60×10⁻⁴ s⁻¹)(3600 s) = 1.30 and [A]/[A]₀ = e^−1.296 = 0.274. 0.726 is the fraction eliminated; 0.979 comes from using 60 instead of 3600 s.",
   "why": [
    "",
    "0.726 is the fraction eliminated, not what remains.",
@@ -1141,7 +1141,7 @@
    "This raises 10 to the −kt power. The first-order law uses the natural log, so undo it with e."
   ],
   "html": {
-   "prompt": "A drug is eliminated from the bloodstream by a first-order process with k = 3.6×10<sup>−4</sup> s<sup>−1</sup>. What fraction of the drug remains after 1.00 h?",
+   "prompt": "A drug is eliminated from the bloodstream by a first-order process with k = 3.60×10<sup>−4</sup> s<sup>−1</sup>. What fraction of the drug remains after 1.00 h?",
    "choices": [
     "0.274",
     "0.726",
@@ -1149,7 +1149,7 @@
     "0.0506"
    ],
    "hint": "Use <span class=\"qeq\">ln(<span class=\"frac\"><span class=\"nu\">[A]</span><span class=\"fs\">/</span><span class=\"de\">[A]<sub>0</sub></span></span>) = −kt,</span> and make the time units match the units of k.",
-   "explain": "t = 3600 s, so kt = (3.6×10<sup>−4</sup> s<sup>−1</sup>)(3600 s) = 1.30 and <span class=\"frac\"><span class=\"nu\">[A]</span><span class=\"fs\">/</span><span class=\"de\">[A]<sub>0</sub></span></span> = e<sup>−1.296</sup> = <b>0.274</b>. 0.726 is the fraction eliminated; 0.979 comes from using 60 instead of 3600 s.",
+   "explain": "t = 3600 s, so kt = (3.60×10<sup>−4</sup> s<sup>−1</sup>)(3600 s) = 1.30 and <span class=\"frac\"><span class=\"nu\">[A]</span><span class=\"fs\">/</span><span class=\"de\">[A]<sub>0</sub></span></span> = e<sup>−1.296</sup> = <b>0.274</b>. 0.726 is the fraction eliminated; 0.979 comes from using 60 instead of 3600 s.",
    "why": [
     "",
     "0.726 is the fraction eliminated, not what remains.",
@@ -1241,7 +1241,7 @@
   ],
   "answer": "50. s",
   "hint": "For zero order, [A] = [A]₀ − kt: concentration falls at a constant rate.",
-  "explain": "0 = 0.150 M − (0.0030 M s⁻¹)t → t = 50 s. 25 s is only the half-life; 0.693/k applies only to first-order reactions.",
+  "explain": "0 = 0.150 M − (0.0030 M s⁻¹)t → t = 50. s. 25 s is only the half-life; 0.693/k applies only to first-order reactions.",
   "why": [
    "",
    "25 s is only the half-life.",
@@ -1257,7 +1257,7 @@
     "2.2×10<sup>3</sup> s"
    ],
    "hint": "For zero order, [A] = [A]<sub>0</sub> − kt: concentration falls at a constant rate.",
-   "explain": "0 = 0.150 M − (0.0030 M s⁻¹)t → t = <b>50 s</b>. 25 s is only the half-life; <span class=\"frac\"><span class=\"nu\">0.693</span><span class=\"fs\">/</span><span class=\"de\">k</span></span> applies only to first-order reactions.",
+   "explain": "0 = 0.150 M − (0.0030 M s⁻¹)t → t = <b>50. s</b>. 25 s is only the half-life; <span class=\"frac\"><span class=\"nu\">0.693</span><span class=\"fs\">/</span><span class=\"de\">k</span></span> applies only to first-order reactions.",
    "why": [
     "",
     "25 s is only the half-life.",
@@ -1563,7 +1563,7 @@
    "f": [
     {
      "type": "eq",
-     "text": "A(g) ⇌ 2 B(g)"
+     "text": "A(g) ⇌ 2 B(g)  K = 4.0×10<sup>3</sup>"
     }
    ]
   },
@@ -1625,7 +1625,7 @@
    "f": [
     {
      "type": "eq",
-     "text": "2 NOCl(g) ⇌ 2 NO(g) + Cl<sub>2</sub>(g)"
+     "text": "2 NOCl(g) ⇌ 2 NO(g) + Cl<sub>2</sub>(g)  K = 1.6×10<sup>−5</sup>"
     }
    ]
   },
@@ -1752,7 +1752,7 @@
   }
  },
  {
-  "id": "finalexam-e6b32fab",
+  "id": "finalexam-14868e08",
   "skill": "finalexam.1b.equilibrium",
   "courses": [
    "1B"
@@ -1768,14 +1768,14 @@
   "calc": true,
   "prompt": "For the reaction shown, K_c = 50.5 at 448 °C. A mixture has the concentrations in the table. Which is correct?",
   "choices": [
-   "Q = 12.5; the reaction shifts to the right.",
-   "Q = 12.5; the reaction shifts to the left.",
+   "Q = 13; the reaction shifts to the right.",
+   "Q = 13; the reaction shifts to the left.",
    "Q = 25; the reaction shifts to the right.",
    "Q = 0.080; the reaction shifts to the left."
   ],
-  "answer": "Q = 12.5; the reaction shifts to the right.",
+  "answer": "Q = 13; the reaction shifts to the right.",
   "hint": "Compute Q with the same form as K (square [HI]) and compare with K.",
-  "explain": "Q = (0.50)²/[(0.10)(0.20)] = 12.5 < 50.5, so the net reaction goes to the right to make more HI. Forgetting to square [HI] gives 25.",
+  "explain": "Q = (0.50)²/[(0.10)(0.20)] = 12.5, which rounds to 13 (2 sig figs). 13 < 50.5, so the net reaction goes to the right to make more HI. Forgetting to square [HI] gives 25.",
   "why": [
    "",
    "Q is less than K, so the reaction shifts right, not left.",
@@ -1785,13 +1785,13 @@
   "html": {
    "prompt": "For the reaction shown, K<sub>c</sub> = 50.5 at 448 °C. A mixture has the concentrations in the table. Which is correct?",
    "choices": [
-    "Q = 12.5; the reaction shifts to the right.",
-    "Q = 12.5; the reaction shifts to the left.",
+    "Q = 13; the reaction shifts to the right.",
+    "Q = 13; the reaction shifts to the left.",
     "Q = 25; the reaction shifts to the right.",
     "Q = 0.080; the reaction shifts to the left."
    ],
    "hint": "Compute Q with the same form as K (square [HI]) and compare with K.",
-   "explain": "Q = (0.50)<sup>2</sup>/[(0.10)(0.20)] = <b>12.5</b> &lt; 50.5, so the net reaction goes <b>to the right</b> to make more HI. Forgetting to square [HI] gives 25.",
+   "explain": "Q = (0.50)<sup>2</sup>/[(0.10)(0.20)] = 12.5, which rounds to <b>13</b> (2 sig figs). 13 &lt; 50.5, so the net reaction goes <b>to the right</b> to make more HI. Forgetting to square [HI] gives 25.",
    "why": [
     "",
     "Q is less than K, so the reaction shifts right, not left.",
@@ -1897,7 +1897,7 @@
   }
  },
  {
-  "id": "finalexam-ccee1eb7",
+  "id": "finalexam-3f4ee3b5",
   "skill": "finalexam.1b.equilibrium",
   "courses": [
    "1B"
@@ -1913,34 +1913,34 @@
   "calc": true,
   "prompt": "The reactants are sealed in a flask and heated. H₂ 1.00 mol I₂ 1.00 mol Flask volume 1.00 L [HI] at equilibrium 1.56 M What is K_c for the reaction shown?",
   "choices": [
-   "50.3",
-   "2.43",
-   "7.09",
-   "32.2"
+   "50.",
+   "2.4",
+   "7.1",
+   "32"
   ],
-  "answer": "50.3",
+  "answer": "50.",
   "hint": "Use the 2:1 stoichiometry: forming 1.56 M HI uses up half that amount of each reactant.",
-  "explain": "x = 1.56/2 = 0.78 M reacted, so [H₂] = [I₂] = 0.22 M. K_c = (1.56)²/(0.22)² = 50.3. Using the initial 1.00 M values gives 2.43.",
+  "explain": "x = 1.56/2 = 0.780 M reacted, so [H₂] = [I₂] = 1.00 − 0.780 = 0.22 M (2 sig figs). K_c = (1.56)²/(0.22)² = 50. Using the initial 1.00 M values gives 2.4.",
   "why": [
    "",
    "This uses the starting amounts. Use equilibrium amounts.",
-   "7.09 is 1.56 ÷ 0.22, which ignores the coefficient of 2 on HI and treats [H₂][I₂] as a single 0.22. Square [HI] and multiply 0.22 by 0.22.",
+   "7.1 is 1.56 ÷ 0.22, which ignores the coefficient of 2 on HI and treats [H₂][I₂] as a single 0.22. Square [HI] and multiply 0.22 by 0.22.",
    "HI has a coefficient of 2, so square [HI] in the numerator as well as using 0.22 M for each reactant."
   ],
   "html": {
    "prompt": "The reactants are sealed in a flask and heated. <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">H<sub>2</sub></span> <span class=\"qv\">1.00 mol</span></span> <span class=\"qd\"><span class=\"qk\">I<sub>2</sub></span> <span class=\"qv\">1.00 mol</span></span> <span class=\"qd\"><span class=\"qk\">Flask volume</span> <span class=\"qv\">1.00 L</span></span> <span class=\"qd\"><span class=\"qk\">[HI] at equilibrium</span> <span class=\"qv\">1.56 M</span></span></span> What is K<sub>c</sub> for the reaction shown?",
    "choices": [
-    "50.3",
-    "2.43",
-    "7.09",
-    "32.2"
+    "50.",
+    "2.4",
+    "7.1",
+    "32"
    ],
    "hint": "Use the 2:1 stoichiometry: forming 1.56 M HI uses up half that amount of each reactant.",
-   "explain": "x = 1.56/2 = 0.78 M reacted, so [H<sub>2</sub>] = [I<sub>2</sub>] = 0.22 M. K<sub>c</sub> = (1.56)<sup>2</sup>/(0.22)<sup>2</sup> = <b>50.3</b>. Using the initial 1.00 M values gives 2.43.",
+   "explain": "x = 1.56/2 = 0.780 M reacted, so [H<sub>2</sub>] = [I<sub>2</sub>] = 1.00 − 0.780 = 0.22 M (2 sig figs). K<sub>c</sub> = (1.56)<sup>2</sup>/(0.22)<sup>2</sup> = <b>50.</b> Using the initial 1.00 M values gives 2.4.",
    "why": [
     "",
     "This uses the starting amounts. Use equilibrium amounts.",
-    "7.09 is 1.56 ÷ 0.22, which ignores the coefficient of 2 on HI and treats [H₂][I₂] as a single 0.22. Square [HI] and multiply 0.22 by 0.22.",
+    "7.1 is 1.56 ÷ 0.22, which ignores the coefficient of 2 on HI and treats [H₂][I₂] as a single 0.22. Square [HI] and multiply 0.22 by 0.22.",
     "HI has a coefficient of 2, so square [HI] in the numerator as well as using 0.22 M for each reactant."
    ]
   },
@@ -2369,7 +2369,7 @@
   }
  },
  {
-  "id": "finalexam-49acd1b5",
+  "id": "finalexam-1809cf43",
   "skill": "finalexam.1b.equilibrium",
   "courses": [
    "1B"
@@ -2385,14 +2385,14 @@
   "calc": true,
   "prompt": "Pure PCl₅(g) at an initial pressure of 1.00 atm decomposes in a rigid flask according to the reaction below. At equilibrium the total pressure is 1.40 atm. What is K_p?",
   "choices": [
-   "0.267",
-   "0.160",
+   "0.27",
+   "0.16",
    "0.050",
-   "0.114"
+   "0.11"
   ],
-  "answer": "0.267",
+  "answer": "0.27",
   "hint": "Let x = pressure of PCl₅ that decomposes. Write the total pressure in terms of x.",
-  "explain": "P_total = (1.00 − x) + x + x = 1.00 + x = 1.40, so x = 0.40 atm. K_p = (0.40)(0.40)/(0.60) = 0.267. Forgetting to subtract x from PCl₅ gives 0.160; writing P_total = 1.00 + 2x (x = 0.20) gives 0.050.",
+  "explain": "P_total = (1.00 − x) + x + x = 1.00 + x = 1.40, so x = 0.40 atm (2 sig figs). K_p = (0.40)(0.40)/(0.60) = 0.27. Forgetting to subtract x from PCl₅ gives 0.16; writing P_total = 1.00 + 2x (x = 0.20) gives 0.050.",
   "why": [
    "",
    "This forgets to subtract x from PCl₅.",
@@ -2402,13 +2402,13 @@
   "html": {
    "prompt": "Pure PCl<sub>5</sub>(g) at an initial pressure of 1.00 atm decomposes in a rigid flask according to the reaction below. At equilibrium the total pressure is 1.40 atm. What is K<sub>p</sub>?",
    "choices": [
-    "0.267",
-    "0.160",
+    "0.27",
+    "0.16",
     "0.050",
-    "0.114"
+    "0.11"
    ],
    "hint": "Let x = pressure of PCl<sub>5</sub> that decomposes. Write the total pressure in terms of x.",
-   "explain": "P<sub>total</sub> = (1.00 − x) + x + x = 1.00 + x = 1.40, so x = 0.40 atm. K<sub>p</sub> = (0.40)(0.40)/(0.60) = <b>0.267</b>. Forgetting to subtract x from PCl<sub>5</sub> gives 0.160; writing P<sub>total</sub> = 1.00 + 2x (x = 0.20) gives 0.050.",
+   "explain": "P<sub>total</sub> = (1.00 − x) + x + x = 1.00 + x = 1.40, so x = 0.40 atm (2 sig figs). K<sub>p</sub> = (0.40)(0.40)/(0.60) = <b>0.27</b>. Forgetting to subtract x from PCl<sub>5</sub> gives 0.16; writing P<sub>total</sub> = 1.00 + 2x (x = 0.20) gives 0.050.",
    "why": [
     "",
     "This forgets to subtract x from PCl₅.",
@@ -3242,7 +3242,7 @@
   ],
   "answer": "2.0×10⁻⁵",
   "hint": "For a conjugate pair, K_a × K_b = K_w.",
-  "explain": "K_b = (1.0×10⁻¹⁴)/(4.9×10⁻¹⁰) = 2.0×10⁻⁵. A weak acid has a relatively strong conjugate base.",
+  "explain": "K_b = (1.0×10⁻¹⁴)/(4.9×10⁻¹⁰) = 2.0×10⁻⁵. The weaker the acid, the stronger its conjugate base.",
   "why": [
    "",
    "This multiplies. Kb = Kw ÷ Ka.",
@@ -3258,7 +3258,7 @@
     "4.9×10<sup>−10</sup>"
    ],
    "hint": "For a conjugate pair, K<sub>a</sub> × K<sub>b</sub> = K<sub>w</sub>.",
-   "explain": "K<sub>b</sub> = (1.0×10<sup>−14</sup>)/(4.9×10<sup>−10</sup>) = <b>2.0×10<sup>−5</sup></b>. A weak acid has a relatively strong conjugate base.",
+   "explain": "K<sub>b</sub> = (1.0×10<sup>−14</sup>)/(4.9×10<sup>−10</sup>) = <b>2.0×10<sup>−5</sup></b>. The weaker the acid, the stronger its conjugate base.",
    "why": [
     "",
     "This multiplies. Kb = Kw ÷ Ka.",
@@ -3543,7 +3543,7 @@
   }
  },
  {
-  "id": "finalexam-1d1d6c9b",
+  "id": "finalexam-b51c86f2",
   "skill": "finalexam.1b.acidbase",
   "courses": [
    "1B"
@@ -3557,7 +3557,7 @@
   "type": "mc",
   "difficulty": 1,
   "calc": false,
-  "prompt": "Which is the strongest acid in water?",
+  "prompt": "Which is the strongest acid?",
   "choices": [
    "HI",
    "HF",
@@ -3574,7 +3574,7 @@
    "HBr is strong, but HI is stronger."
   ],
   "html": {
-   "prompt": "Which is the strongest acid in water?",
+   "prompt": "Which is the strongest acid?",
    "choices": [
     "HI",
     "HF",
@@ -4976,7 +4976,7 @@
   }
  },
  {
-  "id": "finalexam-573e57ab",
+  "id": "finalexam-306db8e0",
   "skill": "finalexam.1b.solubility",
   "courses": [
    "1B"
@@ -4990,7 +4990,7 @@
   "type": "mc",
   "difficulty": 1,
   "calc": false,
-  "prompt": "What is the K_sp expression for calcium phosphate, Ca₃(PO₄)₂, the main mineral in bones and teeth?",
+  "prompt": "What is the K_sp expression for calcium phosphate, Ca₃(PO₄)₂, a compound closely related to the main mineral in bones and teeth?",
   "choices": [
    "[Ca²⁺]³[PO³⁻₄]²",
    "[Ca²⁺]²[PO³⁻₄]³",
@@ -5007,7 +5007,7 @@
    "Solids never appear in K."
   ],
   "html": {
-   "prompt": "What is the K<sub>sp</sub> expression for calcium phosphate, Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>, the main mineral in bones and teeth?",
+   "prompt": "What is the K<sub>sp</sub> expression for calcium phosphate, Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>, a compound closely related to the main mineral in bones and teeth?",
    "choices": [
     "[Ca<sup>2+</sup>]<sup>3</sup><span class=\"nw\">[PO<span class=\"ss\"><sup>3−</sup><sub>4</sub></span>]</span><sup>2</sup>",
     "[Ca<sup>2+</sup>]<sup>2</sup><span class=\"nw\">[PO<span class=\"ss\"><sup>3−</sup><sub>4</sub></span>]</span><sup>3</sup>",
@@ -6152,7 +6152,7 @@
   }
  },
  {
-  "id": "finalexam-bb2c398a",
+  "id": "finalexam-dff6d6ba",
   "skill": "finalexam.1b.thermo",
   "courses": [
    "1B"
@@ -6168,14 +6168,14 @@
   "calc": true,
   "prompt": "For the reaction shown, ΔH° = +191.6 kJ and ΔS° = +141.9 J K⁻¹. Above what temperature does the reaction become spontaneous? (Assume ΔH° and ΔS° are constant.)",
   "choices": [
-   "1.35×10³ K",
-   "1.35 K",
-   "1.08×10³ K",
-   "0.741 K"
+   "1.350×10³ K",
+   "1.350 K",
+   "1.077×10³ K",
+   "0.7406 K"
   ],
-  "answer": "1.35×10³ K",
+  "answer": "1.350×10³ K",
   "hint": "Set ΔG = 0 and solve T = ΔH/ΔS. Make the energy units match.",
-  "explain": "T = ΔH/ΔS = 191,600 J ÷ 141.9 J K⁻¹ = 1.35×10³ K. Leaving ΔH in kJ gives an impossibly low 1.35 K; 1.08×10³ K subtracts 273 from a value that is already in kelvin; 0.741 K divides ΔS by ΔH (upside down) and leaves ΔH in kJ.",
+  "explain": "T = ΔH/ΔS = 191,600 J ÷ 141.9 J K⁻¹ = 1.350×10³ K. Leaving ΔH in kJ gives an impossibly low 1.350 K; 1.077×10³ K subtracts 273 from a value that is already in kelvin; 0.7406 K divides ΔS by ΔH (upside down) and leaves ΔH in kJ.",
   "why": [
    "",
    "This leaves ΔH in kJ. Convert to J.",
@@ -6185,13 +6185,13 @@
   "html": {
    "prompt": "For the reaction shown, ΔH° = +191.6 kJ and ΔS° = +141.9 J K⁻¹. Above what temperature does the reaction become spontaneous? (Assume ΔH° and ΔS° are constant.)",
    "choices": [
-    "1.35×10<sup>3</sup> K",
-    "1.35 K",
-    "1.08×10<sup>3</sup> K",
-    "0.741 K"
+    "1.350×10<sup>3</sup> K",
+    "1.350 K",
+    "1.077×10<sup>3</sup> K",
+    "0.7406 K"
    ],
    "hint": "Set ΔG = 0 and solve T = <span class=\"frac\"><span class=\"nu\">ΔH</span><span class=\"fs\">/</span><span class=\"de\">ΔS</span></span>. Make the energy units match.",
-   "explain": "T = <span class=\"frac\"><span class=\"nu\">ΔH</span><span class=\"fs\">/</span><span class=\"de\">ΔS</span></span> = 191,600 J ÷ 141.9 J K⁻¹ = <b>1.35×10<sup>3</sup> K</b>. Leaving ΔH in kJ gives an impossibly low 1.35 K; 1.08×10<sup>3</sup> K subtracts 273 from a value that is already in kelvin; 0.741 K divides ΔS by ΔH (upside down) and leaves ΔH in kJ.",
+   "explain": "T = <span class=\"frac\"><span class=\"nu\">ΔH</span><span class=\"fs\">/</span><span class=\"de\">ΔS</span></span> = 191,600 J ÷ 141.9 J K⁻¹ = <b>1.350×10<sup>3</sup> K</b>. Leaving ΔH in kJ gives an impossibly low 1.350 K; 1.077×10<sup>3</sup> K subtracts 273 from a value that is already in kelvin; 0.7406 K divides ΔS by ΔH (upside down) and leaves ΔH in kJ.",
    "why": [
     "",
     "This leaves ΔH in kJ. Convert to J.",
@@ -6868,11 +6868,11 @@
   ],
   "answer": "NH₄NO₃(s) → N₂O(g) + 2 H₂O(g)",
   "hint": "Count moles of gas on each side; a solid making gas is a big entropy increase.",
-  "explain": "A solid producing 3 mol of gas has a large entropy increase: NH₄NO₃ decomposition. The others reduce gas moles, freeze, or form a precipitate.",
+  "explain": "A solid producing 3 mol of gas has a large entropy increase: NH₄NO₃ decomposition. The others reduce gas moles, turn a gas into a solid, or form a precipitate.",
   "why": [
    "",
    "This reduces the moles of gas, so entropy decreases.",
-   "Freezing turns a gas into an ordered solid, which sharply lowers entropy, so ΔS° < 0. Look for a reaction that makes more moles of gas.",
+   "Deposition turns a gas directly into an ordered solid, which sharply lowers entropy, so ΔS° < 0. Look for a reaction that makes more moles of gas.",
    "Forming a precipitate lowers entropy."
   ],
   "html": {
@@ -6884,11 +6884,11 @@
     "Ag<sup>+</sup>(aq) + Cl<sup>−</sup>(aq) → AgCl(s)"
    ],
    "hint": "Count moles of gas on each side; a solid making gas is a big entropy increase.",
-   "explain": "A solid producing 3 mol of gas has a large entropy increase: <b>NH<sub>4</sub>NO<sub>3</sub> decomposition</b>. The others reduce gas moles, freeze, or form a precipitate.",
+   "explain": "A solid producing 3 mol of gas has a large entropy increase: <b>NH<sub>4</sub>NO<sub>3</sub> decomposition</b>. The others reduce gas moles, turn a gas into a solid, or form a precipitate.",
    "why": [
     "",
     "This reduces the moles of gas, so entropy decreases.",
-    "Freezing turns a gas into an ordered solid, which sharply lowers entropy, so ΔS° < 0. Look for a reaction that makes more moles of gas.",
+    "Deposition turns a gas directly into an ordered solid, which sharply lowers entropy, so ΔS° < 0. Look for a reaction that makes more moles of gas.",
     "Forming a precipitate lowers entropy."
    ]
   },
@@ -7647,7 +7647,7 @@
   "why": [
    "",
    "This is the reverse (nonspontaneous) cell.",
-   "Each side should go electrode → ion: Zn | Zn²⁺.",
+   "Both half-cells are written backward. The anode side goes electrode → ion, and the cathode side goes ion → electrode.",
    "This pairs each metal with the wrong ion."
   ],
   "html": {
@@ -7663,7 +7663,7 @@
    "why": [
     "",
     "This is the reverse (nonspontaneous) cell.",
-    "Each side should go electrode → ion: Zn | Zn²⁺.",
+    "Both half-cells are written backward. The anode side goes electrode → ion, and the cathode side goes ion → electrode.",
     "This pairs each metal with the wrong ion."
    ]
   },
@@ -9275,7 +9275,7 @@
   }
  },
  {
-  "id": "finalexam-4c71f9ac",
+  "id": "finalexam-73517ecd",
   "skill": "finalexam.1b.nuclear",
   "courses": [
    "1B"
@@ -9291,14 +9291,14 @@
   "calc": true,
   "prompt": "Calculate the binding energy per MOLE of helium-4 nuclei, using the masses in the table. (1 u = 1 g mol⁻¹; c = 2.998×10⁸ m s⁻¹)",
   "choices": [
-   "2.73×10¹² J mol⁻¹",
-   "2.73×10¹⁵ J mol⁻¹",
-   "9.10×10³ J mol⁻¹",
-   "6.82×10¹¹ J mol⁻¹"
+   "2.730×10¹² J mol⁻¹",
+   "2.730×10¹⁵ J mol⁻¹",
+   "9.105×10³ J mol⁻¹",
+   "6.824×10¹¹ J mol⁻¹"
   ],
-  "answer": "2.73×10¹² J mol⁻¹",
+  "answer": "2.730×10¹² J mol⁻¹",
   "hint": "Find the mass defect in g mol⁻¹, convert it to kg mol⁻¹, then use E = Δmc².",
-  "explain": "Δm = 2(1.00728) + 2(1.00866) − 4.00151 = 0.03037 g mol⁻¹ = 3.037×10⁻⁵ kg mol⁻¹. E = (3.037×10⁻⁵ kg)(2.998×10⁸ m s⁻¹)² = 2.73×10¹² J mol⁻¹. Leaving the mass in grams gives an answer 1000× too large.",
+  "explain": "Δm = 2(1.00728) + 2(1.00866) − 4.00151 = 0.03037 g mol⁻¹ = 3.037×10⁻⁵ kg mol⁻¹. E = (3.037×10⁻⁵ kg)(2.998×10⁸ m s⁻¹)² = 2.730×10¹² J mol⁻¹. Leaving the mass in grams gives an answer 1000× too large.",
   "why": [
    "",
    "This leaves the mass in grams. Convert to kg.",
@@ -9308,13 +9308,13 @@
   "html": {
    "prompt": "Calculate the binding energy per MOLE of helium-4 nuclei, using the masses in the table. (1 u = 1 g mol⁻¹; c = 2.998×10<sup>8</sup> m s⁻¹)",
    "choices": [
-    "2.73×10<sup>12</sup> J mol⁻¹",
-    "2.73×10<sup>15</sup> J mol⁻¹",
-    "9.10×10<sup>3</sup> J mol⁻¹",
-    "6.82×10<sup>11</sup> J mol⁻¹"
+    "2.730×10<sup>12</sup> J mol⁻¹",
+    "2.730×10<sup>15</sup> J mol⁻¹",
+    "9.105×10<sup>3</sup> J mol⁻¹",
+    "6.824×10<sup>11</sup> J mol⁻¹"
    ],
    "hint": "Find the mass defect in g mol⁻¹, convert it to kg mol⁻¹, then use E = Δmc<sup>2</sup>.",
-   "explain": "Δm = 2(1.00728) + 2(1.00866) − 4.00151 = 0.03037 g mol⁻¹ = 3.037×10<sup>−5</sup> kg mol⁻¹. E = (3.037×10<sup>−5</sup> kg)(2.998×10<sup>8</sup> m s⁻¹)<sup>2</sup> = <b>2.73×10<sup>12</sup> J mol⁻¹</b>. Leaving the mass in grams gives an answer 1000× too large.",
+   "explain": "Δm = 2(1.00728) + 2(1.00866) − 4.00151 = 0.03037 g mol⁻¹ = 3.037×10<sup>−5</sup> kg mol⁻¹. E = (3.037×10<sup>−5</sup> kg)(2.998×10<sup>8</sup> m s⁻¹)<sup>2</sup> = <b>2.730×10<sup>12</sup> J mol⁻¹</b>. Leaving the mass in grams gives an answer 1000× too large.",
    "why": [
     "",
     "This leaves the mass in grams. Convert to kg.",
@@ -11844,7 +11844,7 @@
   }
  },
  {
-  "id": "finalexam-079f01f9",
+  "id": "finalexam-758cfe51",
   "skill": "finalexam.1b.nuclear",
   "courses": [
    "1B"
@@ -11860,35 +11860,35 @@
   "calc": true,
   "prompt": "What is the nuclear binding energy per nucleon of lithium-7? Use the masses in the table and 1 u = 931.5 MeV.",
   "choices": [
-   "5.60 MeV",
-   "39.2 MeV",
-   "13.1 MeV",
-   "0.0421 MeV"
+   "5.605 MeV",
+   "39.23 MeV",
+   "13.08 MeV",
+   "0.04212 MeV"
   ],
-  "answer": "5.60 MeV",
+  "answer": "5.605 MeV",
   "hint": "Mass defect = (3 protons + 4 neutrons) − nucleus. Convert to MeV, then divide by the number of nucleons.",
-  "explain": "Δm = 3(1.00728) + 4(1.00866) − 7.01436 = 0.04212 u → 0.04212 × 931.5 = 39.2 MeV total; ÷ 7 nucleons = 5.60 MeV. 39.2 MeV is the total, and 13.1 MeV divides by the 3 protons only.",
+  "explain": "Δm = 3(1.00728) + 4(1.00866) − 7.01436 = 0.04212 u → 0.04212 × 931.5 = 39.23 MeV total; ÷ 7 nucleons = 5.605 MeV. 39.23 MeV is the total, and 13.08 MeV divides by the 3 protons only.",
   "why": [
    "",
-   "39.2 MeV is the total. Divide by 7 nucleons.",
+   "39.23 MeV is the total. Divide by 7 nucleons.",
    "This divides by the 3 protons only.",
-   "0.0421 is the mass defect in u. Convert to MeV."
+   "0.04212 is the mass defect in u. Convert to MeV."
   ],
   "html": {
    "prompt": "What is the nuclear binding energy per nucleon of lithium-7? Use the masses in the table and 1 u = 931.5 MeV.",
    "choices": [
-    "5.60 MeV",
-    "39.2 MeV",
-    "13.1 MeV",
-    "0.0421 MeV"
+    "5.605 MeV",
+    "39.23 MeV",
+    "13.08 MeV",
+    "0.04212 MeV"
    ],
    "hint": "Mass defect = (3 protons + 4 neutrons) − nucleus. Convert to MeV, then divide by the number of nucleons.",
-   "explain": "Δm = 3(1.00728) + 4(1.00866) − 7.01436 = 0.04212 u → 0.04212 × 931.5 = 39.2 MeV total; ÷ 7 nucleons = <b>5.60 MeV</b>. 39.2 MeV is the total, and 13.1 MeV divides by the 3 protons only.",
+   "explain": "Δm = 3(1.00728) + 4(1.00866) − 7.01436 = 0.04212 u → 0.04212 × 931.5 = 39.23 MeV total; ÷ 7 nucleons = <b>5.605 MeV</b>. 39.23 MeV is the total, and 13.08 MeV divides by the 3 protons only.",
    "why": [
     "",
-    "39.2 MeV is the total. Divide by 7 nucleons.",
+    "39.23 MeV is the total. Divide by 7 nucleons.",
     "This divides by the 3 protons only.",
-    "0.0421 is the mass defect in u. Convert to MeV."
+    "0.04212 is the mass defect in u. Convert to MeV."
    ]
   },
   "data": {
@@ -12338,7 +12338,7 @@
   }
  },
  {
-  "id": "finalexam-710409a1",
+  "id": "finalexam-81a5547f",
   "skill": "finalexam.1b.kinetics",
   "courses": [
    "1B"
@@ -12354,14 +12354,14 @@
   "calc": true,
   "prompt": "Rate constants measured for a decomposition at two temperatures are given in the table. Estimate the activation energy.",
   "choices": [
-   "43.8 kJ mol⁻¹",
-   "19.0 kJ mol⁻¹",
-   "0.432 kJ mol⁻¹",
+   "44 kJ mol⁻¹",
+   "19 kJ mol⁻¹",
+   "0.43 kJ mol⁻¹",
    "5.3 kJ mol⁻¹"
   ],
-  "answer": "43.8 kJ mol⁻¹",
+  "answer": "44 kJ mol⁻¹",
   "hint": "Use the two-point Arrhenius equation: ln(k₂/k₁) = E_a/R(1/T₁ − 1/T₂).",
-  "explain": "ln(2.10×10⁻²/3.20×10⁻³) = 1.881; 1/350 − 1/400 = 3.571×10⁻⁴ K⁻¹. E_a = (8.314)(1.881)/(3.571×10⁻⁴) = 4.38×10⁴ J mol⁻¹ = 43.8 kJ mol⁻¹. 19.0 kJ mol⁻¹ comes from using log instead of ln; 0.432 from using R = 0.08206.",
+  "explain": "ln(2.10×10⁻²/3.20×10⁻³) = 1.881; 1/350. − 1/400. = 3.571×10⁻⁴ K⁻¹ (good to only 2 sig figs after subtracting; extra digits carried). E_a = (8.314)(1.881)/(3.571×10⁻⁴) = 4.4×10⁴ J mol⁻¹ = 44 kJ mol⁻¹. 19 kJ mol⁻¹ comes from using log instead of ln; 0.43 from using R = 0.08206.",
   "why": [
    "",
    "This uses log instead of ln.",
@@ -12371,13 +12371,13 @@
   "html": {
    "prompt": "Rate constants measured for a decomposition at two temperatures are given in the table. Estimate the activation energy.",
    "choices": [
-    "43.8 kJ mol⁻¹",
-    "19.0 kJ mol⁻¹",
-    "0.432 kJ mol⁻¹",
+    "44 kJ mol⁻¹",
+    "19 kJ mol⁻¹",
+    "0.43 kJ mol⁻¹",
     "5.3 kJ mol⁻¹"
    ],
    "hint": "Use the two-point Arrhenius equation: <span class=\"qeq\">ln(<span class=\"frac\"><span class=\"nu\">k<sub>2</sub></span><span class=\"fs\">/</span><span class=\"de\">k<sub>1</sub></span></span>) = <span class=\"frac\"><span class=\"nu\">E<sub>a</sub></span><span class=\"fs\">/</span><span class=\"de\">R</span></span>(<span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">T<sub>1</sub></span></span> − <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">T<sub>2</sub></span></span>).</span>",
-   "explain": "ln(2.10×10<sup>−2</sup>/3.20×10<sup>−3</sup>) = 1.881; 1/350 − 1/400 = 3.571×10<sup>−4</sup> K<sup>−1</sup>. E<sub>a</sub> = (8.314)(1.881)/(3.571×10<sup>−4</sup>) = 4.38×10<sup>4</sup> J mol⁻¹ = <b>43.8 kJ mol⁻¹</b>. 19.0 kJ mol⁻¹ comes from using log instead of ln; 0.432 from using R = 0.08206.",
+   "explain": "ln(2.10×10<sup>−2</sup>/3.20×10<sup>−3</sup>) = 1.881; 1/350. − 1/400. = 3.571×10<sup>−4</sup> K<sup>−1</sup> (good to only 2 sig figs after subtracting; extra digits carried). E<sub>a</sub> = (8.314)(1.881)/(3.571×10<sup>−4</sup>) = 4.4×10<sup>4</sup> J mol⁻¹ = <b>44 kJ mol⁻¹</b>. 19 kJ mol⁻¹ comes from using log instead of ln; 0.43 from using R = 0.08206.",
    "why": [
     "",
     "This uses log instead of ln.",
@@ -12395,11 +12395,11 @@
      ],
      "rows": [
       [
-       "350",
+       "350.",
        "3.20×10<sup>−3</sup>"
       ],
       [
-       "400",
+       "400.",
        "2.10×10<sup>−2</sup>"
       ]
      ]
@@ -12707,7 +12707,7 @@
   }
  },
  {
-  "id": "finalexam-5250ee4a",
+  "id": "finalexam-24d76ecb",
   "skill": "finalexam.1b.equilibrium",
   "courses": [
    "1B"
@@ -12721,7 +12721,7 @@
   "type": "finalboss-mc",
   "difficulty": 2,
   "calc": true,
-  "prompt": "Ethane is cracked to ethylene by the reaction shown, with K_c = 2.5×10⁻³ at 900 K. What is K_p at 900 K (pressures in atm)?",
+  "prompt": "Ethane is cracked to ethylene by the reaction shown, with K_c = 2.5×10⁻³ at 900. K. What is K_p at 900. K (pressures in atm)?",
   "choices": [
    "0.18",
    "19",
@@ -12730,7 +12730,7 @@
   ],
   "answer": "0.18",
   "hint": "K_p = K_c(RT)^Δn with R = 0.08206 L atm mol⁻¹ K⁻¹ and Δn = moles gas products − reactants.",
-  "explain": "Δn = 2 − 1 = 1; K_p = K_c(RT) = (2.5×10⁻³)(0.08206 × 900) = 0.18. Using R = 8.314 gives 19; dividing by RT gives 3.4×10⁻⁵; K_p = K_c only when Δn = 0.",
+  "explain": "Δn = 2 − 1 = 1; K_p = K_c(RT) = (2.5×10⁻³)(0.08206 × 900.) = 0.18. Using R = 8.314 gives 19; dividing by RT gives 3.4×10⁻⁵; K_p = K_c only when Δn = 0.",
   "why": [
    "",
    "This uses R = 8.314. Use 0.08206 for atm.",
@@ -12738,7 +12738,7 @@
    "Kp = Kc only when Δn = 0."
   ],
   "html": {
-   "prompt": "Ethane is cracked to ethylene by the reaction shown, with K<sub>c</sub> = 2.5×10<sup>−3</sup> at 900 K. What is K<sub>p</sub> at 900 K (pressures in atm)?",
+   "prompt": "Ethane is cracked to ethylene by the reaction shown, with K<sub>c</sub> = 2.5×10<sup>−3</sup> at 900. K. What is K<sub>p</sub> at 900. K (pressures in atm)?",
    "choices": [
     "0.18",
     "19",
@@ -12746,7 +12746,7 @@
     "2.5×10<sup>−3</sup>"
    ],
    "hint": "K<sub>p</sub> = K<sub>c</sub>(RT)<sup>Δn</sup> with R = 0.08206 L atm mol⁻¹ K⁻¹ and Δn = moles gas products − reactants.",
-   "explain": "Δn = 2 − 1 = 1; K<sub>p</sub> = K<sub>c</sub>(RT) = (2.5×10<sup>−3</sup>)(0.08206 × 900) = <b>0.18</b>. Using R = 8.314 gives 19; dividing by RT gives 3.4×10<sup>−5</sup>; K<sub>p</sub> = K<sub>c</sub> only when Δn = 0.",
+   "explain": "Δn = 2 − 1 = 1; K<sub>p</sub> = K<sub>c</sub>(RT) = (2.5×10<sup>−3</sup>)(0.08206 × 900.) = <b>0.18</b>. Using R = 8.314 gives 19; dividing by RT gives 3.4×10<sup>−5</sup>; K<sub>p</sub> = K<sub>c</sub> only when Δn = 0.",
    "why": [
     "",
     "This uses R = 8.314. Use 0.08206 for atm.",
@@ -12973,12 +12973,12 @@
   "choices": [
    "Q = 125, so the reaction proceeds to the right.",
    "Q = 125, so the reaction proceeds to the left.",
-   "Q = 25, so the reaction proceeds to the left.",
+   "Q = 25.0, so the reaction proceeds to the left.",
    "Q = K, so the mixture is at equilibrium."
   ],
   "answer": "Q = 125, so the reaction proceeds to the right.",
   "hint": "Compute Q like K with the current concentrations, then compare with K.",
-  "explain": "Q = (0.50)²/[(0.10)²(0.20)] = 125. Since Q < K, the reaction proceeds to the right, forming more NOBr. Q = 25 comes from forgetting the squares.",
+  "explain": "Q = (0.500)²/[(0.100)²(0.200)] = 125. Since Q < K, the reaction proceeds to the right, forming more NOBr. Q = 25.0 comes from forgetting the squares.",
   "why": [
    "",
    "Q is less than K, so it runs to the right.",
@@ -12990,11 +12990,11 @@
    "choices": [
     "Q = 125, so the reaction proceeds to the right.",
     "Q = 125, so the reaction proceeds to the left.",
-    "Q = 25, so the reaction proceeds to the left.",
+    "Q = 25.0, so the reaction proceeds to the left.",
     "Q = K, so the mixture is at equilibrium."
    ],
    "hint": "Compute Q like K with the current concentrations, then compare with K.",
-   "explain": "Q = (0.50)<sup>2</sup>/[(0.10)<sup>2</sup>(0.20)] = 125. Since <b>Q &lt; K, the reaction proceeds to the right</b>, forming more NOBr. Q = 25 comes from forgetting the squares.",
+   "explain": "Q = (0.500)<sup>2</sup>/[(0.100)<sup>2</sup>(0.200)] = 125. Since <b>Q &lt; K, the reaction proceeds to the right</b>, forming more NOBr. Q = 25.0 comes from forgetting the squares.",
    "why": [
     "",
     "Q is less than K, so it runs to the right.",
@@ -13017,15 +13017,15 @@
      "rows": [
       [
        "NO",
-       "0.10"
+       "0.100"
       ],
       [
        "Br<sub>2</sub>",
-       "0.20"
+       "0.200"
       ],
       [
        "NOBr",
-       "0.50"
+       "0.500"
       ]
      ]
     }
@@ -15323,7 +15323,7 @@
   ],
   "answer": "277 kJ",
   "hint": "Convert grams to moles, then scale the reaction enthalpy (it is per mole of CH₄ as written).",
-  "explain": "5.00 g ÷ 16.04 g mol⁻¹ = 0.312 mol; 0.312 mol × 890 kJ mol⁻¹ = 277 kJ released. 178 kJ divides 890 by the grams instead of using moles.",
+  "explain": "5.00 g ÷ 16.04 g mol⁻¹ = 0.312 mol; 0.312 mol × 890. kJ mol⁻¹ = 277 kJ released. 178 kJ divides 890. by the grams instead of using moles.",
   "why": [
    "",
    "This divides by grams instead of using moles.",
@@ -15339,7 +15339,7 @@
     "2.86×10<sup>3</sup> kJ"
    ],
    "hint": "Convert grams to moles, then scale the reaction enthalpy (it is per mole of CH<sub>4</sub> as written).",
-   "explain": "5.00 g ÷ 16.04 g mol⁻¹ = 0.312 mol; 0.312 mol × 890 kJ mol⁻¹ = <b>277 kJ</b> released. 178 kJ divides 890 by the grams instead of using moles.",
+   "explain": "5.00 g ÷ 16.04 g mol⁻¹ = 0.312 mol; 0.312 mol × 890. kJ mol⁻¹ = <b>277 kJ</b> released. 178 kJ divides 890. by the grams instead of using moles.",
    "why": [
     "",
     "This divides by grams instead of using moles.",
@@ -15351,7 +15351,7 @@
    "f": [
     {
      "type": "eq",
-     "text": "CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l)  ΔH° = −890 kJ"
+     "text": "CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l)  ΔH° = −890. kJ"
     }
    ]
   },
@@ -16327,12 +16327,12 @@
   "choices": [
    "second order; k = 0.050 M⁻¹ s⁻¹",
    "first order; k = 0.050 s⁻¹",
-   "second order; k = 20 M⁻¹ s⁻¹",
+   "second order; k = 20. M⁻¹ s⁻¹",
    "zero order; k = 0.050 M s⁻¹"
   ],
   "answer": "second order; k = 0.050 M⁻¹ s⁻¹",
   "hint": "Which integrated rate law makes 1/[A] linear in time? The slope of that line is k.",
-  "explain": "A straight 1/[A]-vs-t plot means second order, and k = slope = (12.0 − 2.0) M⁻¹/200 s = 0.050 M⁻¹ s⁻¹. 20 is the inverse of the slope; first order would need ln[A] to be linear.",
+  "explain": "A straight 1/[A]-vs-t plot means second order, and k = slope = (12.0 − 2.0) M⁻¹/200. s = 0.050 M⁻¹ s⁻¹. The value 20. is the inverse of the slope; first order would need ln[A] to be linear.",
   "why": [
    "",
    "First order would need ln[A] to be linear.",
@@ -16344,11 +16344,11 @@
    "choices": [
     "second order; k = 0.050 M<sup>−1</sup> s<sup>−1</sup>",
     "first order; k = 0.050 s<sup>−1</sup>",
-    "second order; k = 20 M<sup>−1</sup> s<sup>−1</sup>",
+    "second order; k = 20. M<sup>−1</sup> s<sup>−1</sup>",
     "zero order; k = 0.050 M s<sup>−1</sup>"
    ],
    "hint": "Which integrated rate law makes <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">[A]</span></span> linear in time? The slope of that line is k.",
-   "explain": "A straight <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">[A]</span></span>-vs-t plot means <b>second order</b>, and k = slope = (12.0 − 2.0) M<sup>−1</sup>/200 s = <b>0.050 M<sup>−1</sup> s<sup>−1</sup></b>. 20 is the inverse of the slope; first order would need ln[A] to be linear.",
+   "explain": "A straight <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">[A]</span></span>-vs-t plot means <b>second order</b>, and k = slope = (12.0 − 2.0) M<sup>−1</sup>/200. s = <b>0.050 M<sup>−1</sup> s<sup>−1</sup></b>. The value 20. is the inverse of the slope; first order would need ln[A] to be linear.",
    "why": [
     "",
     "First order would need ln[A] to be linear.",
@@ -30246,7 +30246,7 @@
   }
  },
  {
-  "id": "finalexam-e01fc73c",
+  "id": "finalexam-deb96acc",
   "skill": "finalexam.1b.coordination",
   "courses": [
    "1B"
@@ -30262,14 +30262,14 @@
   "calc": true,
   "prompt": "The octahedral ion [Ti(H₂O)₆]³⁺ absorbs light most strongly at 498 nm, which promotes its single d electron from t_2g to e_g. What is Δ_o in kJ mol⁻¹?",
   "choices": [
-   "240 kJ mol⁻¹",
+   "240. kJ mol⁻¹",
    "2.40×10⁵ kJ mol⁻¹",
    "3.99×10⁻¹⁹ kJ mol⁻¹",
    "2.40×10⁻⁷ kJ mol⁻¹"
   ],
-  "answer": "240 kJ mol⁻¹",
+  "answer": "240. kJ mol⁻¹",
   "hint": "E = hc/λ gives the energy per ion (λ in meters). Multiply by Avogadro's number and convert J to kJ.",
-  "explain": "E = (6.626×10⁻³⁴ J·s)(2.998×10⁸ m s⁻¹) ÷ (498×10⁻⁹ m) = 3.99×10⁻¹⁹ J per ion; × 6.022×10²³ mol⁻¹ = 2.40×10⁵ J mol⁻¹ = 240 kJ mol⁻¹. 2.40×10⁵ is the value in J, not kJ; 3.99×10⁻¹⁹ skips Avogadro's number; 2.40×10⁻⁷ leaves λ in nm.",
+  "explain": "E = (6.626×10⁻³⁴ J·s)(2.998×10⁸ m s⁻¹) ÷ (498×10⁻⁹ m) = 3.99×10⁻¹⁹ J per ion; × 6.022×10²³ mol⁻¹ = 2.40×10⁵ J mol⁻¹ = 240. kJ mol⁻¹. 2.40×10⁵ is the value in J, not kJ; 3.99×10⁻¹⁹ skips Avogadro's number; 2.40×10⁻⁷ leaves λ in nm.",
   "why": [
    "",
    "This is the value in J, not kJ.",
@@ -30279,13 +30279,13 @@
   "html": {
    "prompt": "The octahedral ion [Ti(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> absorbs light most strongly at 498 nm, which promotes its single d electron from t<sub>2g</sub> to e<sub>g</sub>. What is Δ<sub>o</sub> in kJ mol⁻¹?",
    "choices": [
-    "240 kJ mol⁻¹",
+    "240. kJ mol⁻¹",
     "2.40×10<sup>5</sup> kJ mol⁻¹",
     "3.99×10<sup>−19</sup> kJ mol⁻¹",
     "2.40×10<sup>−7</sup> kJ mol⁻¹"
    ],
    "hint": "E = <span class=\"frac\"><span class=\"nu\">hc</span><span class=\"fs\">/</span><span class=\"de\">λ</span></span> gives the energy per ion (λ in meters). Multiply by Avogadro's number and convert J to kJ.",
-   "explain": "E = (6.626×10<sup>−34</sup> J·s)(2.998×10<sup>8</sup> m s⁻¹) ÷ (498×10<sup>−9</sup> m) = 3.99×10<sup>−19</sup> J per ion; × 6.022×10<sup>23</sup> mol<sup>−1</sup> = 2.40×10<sup>5</sup> J mol⁻¹ = <b>240 kJ mol⁻¹</b>. 2.40×10<sup>5</sup> is the value in J, not kJ; 3.99×10<sup>−19</sup> skips Avogadro's number; 2.40×10<sup>−7</sup> leaves λ in nm.",
+   "explain": "E = (6.626×10<sup>−34</sup> J·s)(2.998×10<sup>8</sup> m s⁻¹) ÷ (498×10<sup>−9</sup> m) = 3.99×10<sup>−19</sup> J per ion; × 6.022×10<sup>23</sup> mol<sup>−1</sup> = 2.40×10<sup>5</sup> J mol⁻¹ = <b>240. kJ mol⁻¹</b>. 2.40×10<sup>5</sup> is the value in J, not kJ; 3.99×10<sup>−19</sup> skips Avogadro's number; 2.40×10<sup>−7</sup> leaves λ in nm.",
    "why": [
     "",
     "This is the value in J, not kJ.",
@@ -31163,7 +31163,7 @@
   }
  },
  {
-  "id": "finalexam-5fb05b79",
+  "id": "finalexam-630a9771",
   "skill": "finalexam.1b.nuclear",
   "courses": [
    "1B"
@@ -31179,14 +31179,14 @@
   "calc": true,
   "prompt": "Using the masses in the table, what is the nuclear binding energy per nucleon of iron-56 (26 protons, 30 neutrons)?",
   "choices": [
-   "1.41×10⁻¹² J",
-   "7.89×10⁻¹¹ J",
-   "1.41×10⁻⁹ J",
-   "4.70×10⁻²¹ J"
+   "1.408×10⁻¹² J",
+   "7.887×10⁻¹¹ J",
+   "1.408×10⁻⁹ J",
+   "4.698×10⁻²¹ J"
   ],
-  "answer": "1.41×10⁻¹² J",
+  "answer": "1.408×10⁻¹² J",
   "hint": "Mass defect = (mass of separate protons + neutrons) − (mass of nucleus). Convert u to kg, use E = Δmc², then divide by the nucleons.",
-  "explain": "Δm = 26(1.007276) + 30(1.008665) − 55.92068 = 0.52845 u × 1.66054×10⁻²⁷ kg/u = 8.775×10⁻²⁸ kg. E = (8.775×10⁻²⁸ kg)(2.998×10⁸ m s⁻¹)² = 7.89×10⁻¹¹ J; ÷ 56 = 1.41×10⁻¹² J per nucleon. 7.89×10⁻¹¹ J is the total for the nucleus; 1.41×10⁻⁹ J uses the mass in grams instead of kg; 4.70×10⁻²¹ J forgets to square c.",
+  "explain": "Δm = 26(1.007276) + 30(1.008665) − 55.92068 = 0.52845 u × 1.66054×10⁻²⁷ kg/u = 8.775×10⁻²⁸ kg. E = (8.775×10⁻²⁸ kg)(2.998×10⁸ m s⁻¹)² = 7.887×10⁻¹¹ J; ÷ 56 = 1.408×10⁻¹² J per nucleon. 7.887×10⁻¹¹ J is the total for the nucleus; 1.408×10⁻⁹ J uses the mass in grams instead of kg; 4.698×10⁻²¹ J forgets to square c.",
   "why": [
    "",
    "This is the total for the nucleus.",
@@ -31196,13 +31196,13 @@
   "html": {
    "prompt": "Using the masses in the table, what is the nuclear binding energy per nucleon of iron-56 (26 protons, 30 neutrons)?",
    "choices": [
-    "1.41×10<sup>−12</sup> J",
-    "7.89×10<sup>−11</sup> J",
-    "1.41×10<sup>−9</sup> J",
-    "4.70×10<sup>−21</sup> J"
+    "1.408×10<sup>−12</sup> J",
+    "7.887×10<sup>−11</sup> J",
+    "1.408×10<sup>−9</sup> J",
+    "4.698×10<sup>−21</sup> J"
    ],
    "hint": "Mass defect = (mass of separate protons + neutrons) − (mass of nucleus). Convert u to kg, use E = Δmc<sup>2</sup>, then divide by the nucleons.",
-   "explain": "Δm = 26(1.007276) + 30(1.008665) − 55.92068 = 0.52845 u × 1.66054×10<sup>−27</sup> kg/u = 8.775×10<sup>−28</sup> kg. E = (8.775×10<sup>−28</sup> kg)(2.998×10<sup>8</sup> m s⁻¹)<sup>2</sup> = 7.89×10<sup>−11</sup> J; ÷ 56 = <b>1.41×10<sup>−12</sup> J</b> per nucleon. 7.89×10<sup>−11</sup> J is the total for the nucleus; 1.41×10<sup>−9</sup> J uses the mass in grams instead of kg; 4.70×10<sup>−21</sup> J forgets to square c.",
+   "explain": "Δm = 26(1.007276) + 30(1.008665) − 55.92068 = 0.52845 u × 1.66054×10<sup>−27</sup> kg/u = 8.775×10<sup>−28</sup> kg. E = (8.775×10<sup>−28</sup> kg)(2.998×10<sup>8</sup> m s⁻¹)<sup>2</sup> = 7.887×10<sup>−11</sup> J; ÷ 56 = <b>1.408×10<sup>−12</sup> J</b> per nucleon. 7.887×10<sup>−11</sup> J is the total for the nucleus; 1.408×10<sup>−9</sup> J uses the mass in grams instead of kg; 4.698×10<sup>−21</sup> J forgets to square c.",
    "why": [
     "",
     "This is the total for the nucleus.",
@@ -34551,7 +34551,7 @@
   ],
   "answer": "Q",
   "hint": "A buffer needs comparable amounts of the weak acid and its conjugate base. Where on the curve is that true?",
-  "explain": "At Q (12.5 mL, half the 25.0 mL equivalence volume) half the acetic acid has been converted to acetate, so [CH₃COOH] ≈ [CH₃COO⁻] and pH ≈ pK_a; this is the flattest part of the curve. R is the equivalence point, where almost no acid remains and the pH shoots up with each drop; P has no conjugate base yet, and S is just excess NaOH.",
+  "explain": "At Q (12.5 mL, half the 25.0 mL equivalence volume) half the acetic acid has been converted to acetate, so [CH₃COOH] ≈ [CH₃COO⁻] and pH ≈ pK_a; this is the flattest part of the curve before the equivalence point. R is the equivalence point, where almost no acid remains and the pH shoots up with each drop; P has no conjugate base yet, and S is just excess NaOH.",
   "why": [
    "",
    "R is the equivalence point, where the pH shoots up.",
@@ -34567,7 +34567,7 @@
     "S"
    ],
    "hint": "A buffer needs comparable amounts of the weak acid and its conjugate base. Where on the curve is that true?",
-   "explain": "At <b>Q</b> (12.5 mL, half the 25.0 mL equivalence volume) half the acetic acid has been converted to acetate, so [CH<sub>3</sub>COOH] ≈ [CH<sub>3</sub>COO<sup>−</sup>] and pH ≈ pK<sub>a</sub>; this is the flattest part of the curve. R is the equivalence point, where almost no acid remains and the pH shoots up with each drop; P has no conjugate base yet, and S is just excess NaOH.",
+   "explain": "At <b>Q</b> (12.5 mL, half the 25.0 mL equivalence volume) half the acetic acid has been converted to acetate, so [CH<sub>3</sub>COOH] ≈ [CH<sub>3</sub>COO<sup>−</sup>] and pH ≈ pK<sub>a</sub>; this is the flattest part of the curve before the equivalence point. R is the equivalence point, where almost no acid remains and the pH shoots up with each drop; P has no conjugate base yet, and S is just excess NaOH.",
    "why": [
     "",
     "R is the equivalence point, where the pH shoots up.",
@@ -38075,10 +38075,10 @@
   ],
   "answer": "0.33",
   "hint": "Read the equivalence volume from the steep rise. At the marked point, how much of the original HA has been converted to A⁻?",
-  "explain": "Equivalence is at 40.0 mL, so the acid is equivalent to 40.0 mL of base. At 10.0 mL, one quarter of HA has become A⁻ and three quarters remain: [A⁻]/[HA] = 10.0/30.0 = 0.33 (and pH = pK_a − 0.48, matching the graph). 3.0 inverts the ratio; 0.25 divides by the original amount (10/40) instead of by the HA that is left.",
+  "explain": "Equivalence is at 40. mL, so the acid is equivalent to 40. mL of base. At 10. mL, one quarter of HA has become A⁻ and three quarters remain: [A⁻]/[HA] = 10./30. = 0.33 (and pH = pK_a − 0.48, matching the graph). 3.0 inverts the ratio; 0.25 divides by the original amount (10/40) instead of by the HA that is left.",
   "why": [
    "",
-   "3.0 is 30.0/10.0, which is [HA]/[A⁻]. The question asks for [A⁻]/[HA], so the A⁻ formed by the base goes on top.",
+   "3.0 is 30./10., which is [HA]/[A⁻]. The question asks for [A⁻]/[HA], so the A⁻ formed by the base goes on top.",
    "This divides by the original amount, not the HA left.",
    "A ratio of 1 happens only at half-equivalence."
   ],
@@ -38091,10 +38091,10 @@
     "1.0"
    ],
    "hint": "Read the equivalence volume from the steep rise. At the marked point, how much of the original HA has been converted to A<sup>−</sup>?",
-   "explain": "Equivalence is at 40.0 mL, so the acid is equivalent to 40.0 mL of base. At 10.0 mL, one quarter of HA has become A<sup>−</sup> and three quarters remain: <span class=\"frac\"><span class=\"nu\">[A<sup>−</sup>]</span><span class=\"fs\">/</span><span class=\"de\">[HA]</span></span> = 10.0/30.0 = <b>0.33</b> (and pH = pK<sub>a</sub> − 0.48, matching the graph). 3.0 inverts the ratio; 0.25 divides by the original amount (10/40) instead of by the HA that is left.",
+   "explain": "Equivalence is at 40. mL, so the acid is equivalent to 40. mL of base. At 10. mL, one quarter of HA has become A<sup>−</sup> and three quarters remain: <span class=\"frac\"><span class=\"nu\">[A<sup>−</sup>]</span><span class=\"fs\">/</span><span class=\"de\">[HA]</span></span> = 10./30. = <b>0.33</b> (and pH = pK<sub>a</sub> − 0.48, matching the graph). 3.0 inverts the ratio; 0.25 divides by the original amount (10/40) instead of by the HA that is left.",
    "why": [
     "",
-    "3.0 is 30.0/10.0, which is <span class=\"frac\"><span class=\"nu\">[HA]</span><span class=\"fs\">/</span><span class=\"de\">[A⁻]</span></span>. The question asks for <span class=\"frac\"><span class=\"nu\">[A⁻]</span><span class=\"fs\">/</span><span class=\"de\">[HA]</span></span>, so the A⁻ formed by the base goes on top.",
+    "3.0 is 30./10., which is <span class=\"frac\"><span class=\"nu\">[HA]</span><span class=\"fs\">/</span><span class=\"de\">[A⁻]</span></span>. The question asks for <span class=\"frac\"><span class=\"nu\">[A⁻]</span><span class=\"fs\">/</span><span class=\"de\">[HA]</span></span>, so the A⁻ formed by the base goes on top.",
     "This divides by the original amount, not the HA left.",
     "A ratio of 1 happens only at half-equivalence."
    ]
@@ -40927,7 +40927,7 @@
   }
  },
  {
-  "id": "finalexam-5e9d87d1",
+  "id": "finalexam-f6854f28",
   "skill": "finalexam.1b.kinetics",
   "courses": [
    "1B"
@@ -40943,14 +40943,14 @@
   "calc": true,
   "prompt": "An experiment gave the straight line shown when ln k was graphed against the reciprocal of the absolute temperature; two points are labeled. Find E_a.",
   "choices": [
-   "99.8 kJ mol⁻¹",
-   "12.0 kJ mol⁻¹",
-   "1.44 kJ mol⁻¹",
-   "−99.8 kJ mol⁻¹"
+   "1.0×10² kJ mol⁻¹",
+   "12 kJ mol⁻¹",
+   "1.4 kJ mol⁻¹",
+   "−1.0×10² kJ mol⁻¹"
   ],
-  "answer": "99.8 kJ mol⁻¹",
+  "answer": "1.0×10² kJ mol⁻¹",
   "hint": "Arrhenius: ln k = −E_a/R1/T + ln A. The slope equals −E_a/R.",
-  "explain": "Slope = (−8.0 − (−2.0))/(0.00350 − 0.00300) K⁻¹ = −1.20×10⁴ K. E_a = −slope × R = (1.20×10⁴ K)(8.314 J mol⁻¹ K⁻¹) = 9.98×10⁴ J mol⁻¹ = 99.8 kJ mol⁻¹. 12.0 forgets to multiply by R; 1.44 divides by R instead. Activation energies are positive.",
+  "explain": "Slope = (−8.0 − (−2.0))/(0.00350 − 0.00300) K⁻¹ = −6.0/0.00050 = −1.2×10⁴ K (2 sig figs). E_a = −slope × R = (1.2×10⁴ K)(8.314 J mol⁻¹ K⁻¹) = 1.0×10⁵ J mol⁻¹ = 1.0×10² kJ mol⁻¹. 12 forgets to multiply by R; 1.4 divides by R instead. Activation energies are positive.",
   "why": [
    "",
    "This forgets to multiply by R.",
@@ -40960,13 +40960,13 @@
   "html": {
    "prompt": "An experiment gave the straight line shown when ln k was graphed against the reciprocal of the absolute temperature; two points are labeled. Find E<sub>a</sub>.",
    "choices": [
-    "99.8 kJ mol<sup>−1</sup>",
-    "12.0 kJ mol<sup>−1</sup>",
-    "1.44 kJ mol<sup>−1</sup>",
-    "−99.8 kJ mol<sup>−1</sup>"
+    "1.0×10<sup>2</sup> kJ mol<sup>−1</sup>",
+    "12 kJ mol<sup>−1</sup>",
+    "1.4 kJ mol<sup>−1</sup>",
+    "−1.0×10<sup>2</sup> kJ mol<sup>−1</sup>"
    ],
    "hint": "Arrhenius: <span class=\"qeq\">ln k = −<span class=\"frac\"><span class=\"nu\">E<sub>a</sub></span><span class=\"fs\">/</span><span class=\"de\">R</span></span><span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">T</span></span> + ln A.</span> The slope equals −<span class=\"frac\"><span class=\"nu\">E<sub>a</sub></span><span class=\"fs\">/</span><span class=\"de\">R</span></span>.",
-   "explain": "Slope = (−8.0 − (−2.0))/(0.00350 − 0.00300) K<sup>−1</sup> = −1.20×10<sup>4</sup> K. E<sub>a</sub> = −slope × R = (1.20×10<sup>4</sup> K)(8.314 J mol<sup>−1</sup> K<sup>−1</sup>) = 9.98×10<sup>4</sup> J mol<sup>−1</sup> = <b>99.8 kJ mol<sup>−1</sup></b>. 12.0 forgets to multiply by R; 1.44 divides by R instead. Activation energies are positive.",
+   "explain": "Slope = (−8.0 − (−2.0))/(0.00350 − 0.00300) K<sup>−1</sup> = −6.0/0.00050 = −1.2×10<sup>4</sup> K (2 sig figs). E<sub>a</sub> = −slope × R = (1.2×10<sup>4</sup> K)(8.314 J mol<sup>−1</sup> K<sup>−1</sup>) = 1.0×10<sup>5</sup> J mol<sup>−1</sup> = <b>1.0×10<sup>2</sup> kJ mol<sup>−1</sup></b>. 12 forgets to multiply by R; 1.4 divides by R instead. Activation energies are positive.",
    "why": [
     "",
     "This forgets to multiply by R.",
@@ -44086,7 +44086,7 @@
   }
  },
  {
-  "id": "finalexam-2cba40d4",
+  "id": "finalexam-c51dd19a",
   "skill": "finalexam.1b.nuclear",
   "courses": [
    "1B"
@@ -44102,14 +44102,14 @@
   "calc": true,
   "prompt": "The table lists nucleon masses and the mass of an oxygen-16 nucleus (8 protons, 8 neutrons). By how much is the nucleus lighter than its separated nucleons, i.e. what is its mass defect?",
   "choices": [
-   "0.1370 u",
+   "0.13700 u",
    "0.00856 u",
-   "0.1260 u",
-   "0.1480 u"
+   "0.12596 u",
+   "0.14804 u"
   ],
-  "answer": "0.1370 u",
+  "answer": "0.13700 u",
   "hint": "Mass defect = (mass of the separate nucleons) − (mass of the nucleus). Use the proton and neutron masses separately.",
-  "explain": "Separate nucleons: 8(1.00728) + 8(1.00866) = 16.12752 u. Mass defect = 16.12752 − 15.99052 = 0.1370 u (this mass became binding energy, about 128 MeV). 0.1260 u uses the proton mass for all 16 nucleons; 0.00856 u is the defect per nucleon.",
+  "explain": "Separate nucleons: 8(1.00728) + 8(1.00866) = 16.12752 u. Mass defect = 16.12752 − 15.99052 = 0.13700 u (this mass became binding energy, about 128 MeV). 0.12596 u uses the proton mass for all 16 nucleons; 0.00856 u is the defect per nucleon.",
   "why": [
    "",
    "This is the defect per nucleon.",
@@ -44119,13 +44119,13 @@
   "html": {
    "prompt": "The table lists nucleon masses and the mass of an oxygen-16 nucleus (8 protons, 8 neutrons). By how much is the nucleus lighter than its separated nucleons, i.e. what is its mass defect?",
    "choices": [
-    "0.1370 u",
+    "0.13700 u",
     "0.00856 u",
-    "0.1260 u",
-    "0.1480 u"
+    "0.12596 u",
+    "0.14804 u"
    ],
    "hint": "Mass defect = (mass of the separate nucleons) − (mass of the nucleus). Use the proton and neutron masses separately.",
-   "explain": "Separate nucleons: 8(1.00728) + 8(1.00866) = 16.12752 u. Mass defect = 16.12752 − 15.99052 = <b>0.1370 u</b> (this mass became binding energy, about 128 MeV). 0.1260 u uses the proton mass for all 16 nucleons; 0.00856 u is the defect per nucleon.",
+   "explain": "Separate nucleons: 8(1.00728) + 8(1.00866) = 16.12752 u. Mass defect = 16.12752 − 15.99052 = <b>0.13700 u</b> (this mass became binding energy, about 128 MeV). 0.12596 u uses the proton mass for all 16 nucleons; 0.00856 u is the defect per nucleon.",
    "why": [
     "",
     "This is the defect per nucleon.",
@@ -46259,7 +46259,7 @@
   ],
   "answer": "Reaction II, because its activation energy is larger",
   "hint": "In the Arrhenius equation, E_a multiplies the (1/T₁ − 1/T₂) term. A bigger E_a means a bigger change in k for the same ΔT.",
-  "explain": "ln(k₂/k₁) = E_a/R(1/T₁ − 1/T₂), so the factor grows with E_a: reaction I speeds up by about 1.9× while reaction II speeds up by about 15×. A small E_a makes a reaction fast, not temperature-sensitive, and the number of moles of gas affects equilibrium, not how k responds to T.",
+  "explain": "ln(k₂/k₁) = E_a/R(1/T₁ − 1/T₂), so the factor grows with E_a: reaction I speeds up by about 4.4× while reaction II speeds up by about 15×. A small E_a makes a reaction fast, not temperature-sensitive, and the number of moles of gas affects equilibrium, not how k responds to T.",
   "why": [
    "",
    "A small Ea makes a reaction fast, not temperature-sensitive.",
@@ -46275,7 +46275,7 @@
     "Reaction II, because its moles of gas do not change"
    ],
    "hint": "In the Arrhenius equation, E<sub>a</sub> multiplies the (<span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">T<sub>1</sub></span></span> − <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">T<sub>2</sub></span></span>) term. A bigger E<sub>a</sub> means a bigger change in k for the same ΔT.",
-   "explain": "ln(<span class=\"frac\"><span class=\"nu\">k<sub>2</sub></span><span class=\"fs\">/</span><span class=\"de\">k<sub>1</sub></span></span>) = <span class=\"frac\"><span class=\"nu\">E<sub>a</sub></span><span class=\"fs\">/</span><span class=\"de\">R</span></span>(<span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">T<sub>1</sub></span></span> − <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">T<sub>2</sub></span></span>), so the factor grows with E<sub>a</sub>: reaction I speeds up by about 1.9× while <b>reaction II speeds up by about 15×</b>. A small E<sub>a</sub> makes a reaction fast, not temperature-sensitive, and the number of moles of gas affects equilibrium, not how k responds to T.",
+   "explain": "ln(<span class=\"frac\"><span class=\"nu\">k<sub>2</sub></span><span class=\"fs\">/</span><span class=\"de\">k<sub>1</sub></span></span>) = <span class=\"frac\"><span class=\"nu\">E<sub>a</sub></span><span class=\"fs\">/</span><span class=\"de\">R</span></span>(<span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">T<sub>1</sub></span></span> − <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">T<sub>2</sub></span></span>), so the factor grows with E<sub>a</sub>: reaction I speeds up by about 4.4× while <b>reaction II speeds up by about 15×</b>. A small E<sub>a</sub> makes a reaction fast, not temperature-sensitive, and the number of moles of gas affects equilibrium, not how k responds to T.",
    "why": [
     "",
     "A small Ea makes a reaction fast, not temperature-sensitive.",
@@ -46294,7 +46294,7 @@
      "rows": [
       [
        "I: 2 NO<sub>2</sub>(g) → 2 NO(g) + O<sub>2</sub>(g)",
-       "48"
+       "114"
       ],
       [
        "II: H<sub>2</sub>(g) + I<sub>2</sub>(g) → 2 HI(g)",
@@ -46617,7 +46617,7 @@
   }
  },
  {
-  "id": "finalexam-ae10e513",
+  "id": "finalexam-aa1fd360",
   "skill": "finalexam.1b.kinetics",
   "courses": [
    "1B"
@@ -46631,7 +46631,7 @@
   "type": "mc",
   "difficulty": 1,
   "calc": false,
-  "prompt": "The Arrhenius equation is k = A e^−E_a/RT. Which statement follows from it?",
+  "prompt": "The Arrhenius equation is k = A e^−E_a/RT. For reactions with the same value of A, which statement follows from it?",
   "choices": [
    "At the same temperature, a reaction with a smaller E_a has a larger rate constant",
    "At the same temperature, a reaction with a larger E_a has a larger rate constant",
@@ -46648,7 +46648,7 @@
    "T sits in the exponent, −E_a/RT, so changing T changes how negative the exponent is and therefore changes k. Only a zero E_a would make k temperature-independent."
   ],
   "html": {
-   "prompt": "The Arrhenius equation is k = A e<sup>−E<sub>a</sub>/RT</sup>. Which statement follows from it?",
+   "prompt": "The Arrhenius equation is k = A e<sup>−E<sub>a</sub>/RT</sup>. For reactions with the same value of A, which statement follows from it?",
    "choices": [
     "At the same temperature, a reaction with a smaller E<sub>a</sub> has a larger rate constant",
     "At the same temperature, a reaction with a larger E<sub>a</sub> has a larger rate constant",
@@ -46981,7 +46981,7 @@
   }
  },
  {
-  "id": "finalexam-72657c9b",
+  "id": "finalexam-6ee12da3",
   "skill": "finalexam.1b.equilibrium",
   "courses": [
    "1B"
@@ -46997,14 +46997,14 @@
   "calc": true,
   "prompt": "Hydrogen iodide decomposes as shown with K_p = 0.0400 at 700 K. A vessel at this temperature starts with these pressures: P_HI 0.600 atm P_H2 and P_I2 (each) 0.500 atm What is P_HI at equilibrium?",
   "choices": [
-   "1.14 atm",
+   "1.143 atm",
    "0.229 atm",
    "0.871 atm",
-   "1.48 atm"
+   "1.481 atm"
   ],
-  "answer": "1.14 atm",
+  "answer": "1.143 atm",
   "hint": "Compare Q with K to get the direction. In the ICE table the K expression is a perfect square, so take the square root instead of using the quadratic formula.",
-  "explain": "Q = (0.500)(0.500)/(0.600)² = 0.69 > K, so the reaction runs left: P_HI = 0.600 + 2x, P_H2 = P_I2 = 0.500 − x. √K = 0.200 = (0.500 − x)/(0.600 + 2x) gives x = 0.271 atm and P_HI = 1.14 atm. 0.229 atm is the pressure of each product; 0.871 atm adds only x (not 2x) to HI; 1.48 atm sets the ratio equal to K instead of √K.",
+  "explain": "Q = (0.500)(0.500)/(0.600)² = 0.69 > K, so the reaction runs left: P_HI = 0.600 + 2x, P_H2 = P_I2 = 0.500 − x. √K = 0.200 = (0.500 − x)/(0.600 + 2x) gives x = 0.271 atm and P_HI = 1.143 atm (3 decimal places, like 0.600 atm). 0.229 atm is the pressure of each product; 0.871 atm adds only x (not 2x) to HI; 1.481 atm sets the ratio equal to K instead of √K.",
   "why": [
    "",
    "0.229 atm is the pressure of each product.",
@@ -47014,13 +47014,13 @@
   "html": {
    "prompt": "Hydrogen iodide decomposes as shown with K<sub>p</sub> = 0.0400 at 700 K. A vessel at this temperature starts with these pressures: <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">P<sub>HI</sub></span> <span class=\"qv\">0.600 atm</span></span> <span class=\"qd\"><span class=\"qk\">P<sub>H2</sub> and P<sub>I2</sub> (each)</span> <span class=\"qv\">0.500 atm</span></span></span> What is P<sub>HI</sub> at equilibrium?",
    "choices": [
-    "1.14 atm",
+    "1.143 atm",
     "0.229 atm",
     "0.871 atm",
-    "1.48 atm"
+    "1.481 atm"
    ],
    "hint": "Compare Q with K to get the direction. In the ICE table the K expression is a perfect square, so take the square root instead of using the quadratic formula.",
-   "explain": "Q = (0.500)(0.500)/(0.600)<sup>2</sup> = 0.69 &gt; K, so the reaction runs left: P<sub>HI</sub> = 0.600 + 2x, P<sub>H2</sub> = P<sub>I2</sub> = 0.500 − x. √K = 0.200 = (0.500 − x)/(0.600 + 2x) gives x = 0.271 atm and <b>P<sub>HI</sub> = 1.14 atm</b>. 0.229 atm is the pressure of each product; 0.871 atm adds only x (not 2x) to HI; 1.48 atm sets the ratio equal to K instead of √K.",
+   "explain": "Q = (0.500)(0.500)/(0.600)<sup>2</sup> = 0.69 &gt; K, so the reaction runs left: P<sub>HI</sub> = 0.600 + 2x, P<sub>H2</sub> = P<sub>I2</sub> = 0.500 − x. √K = 0.200 = (0.500 − x)/(0.600 + 2x) gives x = 0.271 atm and <b>P<sub>HI</sub> = 1.143 atm</b> (3 decimal places, like 0.600 atm). 0.229 atm is the pressure of each product; 0.871 atm adds only x (not 2x) to HI; 1.481 atm sets the ratio equal to K instead of √K.",
    "why": [
     "",
     "0.229 atm is the pressure of each product.",
@@ -48887,7 +48887,7 @@
   }
  },
  {
-  "id": "finalexam-251f0ef7",
+  "id": "finalexam-0356b6e9",
   "skill": "finalexam.1b.thermo",
   "courses": [
    "1B"
@@ -48903,14 +48903,14 @@
   "calc": true,
   "prompt": "Magnesium carbonate decomposes as shown. ΔH° +100.7 kJ ΔG° at 298 K +48.3 kJ Treating ΔH° and ΔS° as constant, estimate ΔG° at 800 K.",
   "choices": [
-   "−40.0 kJ",
-   "+40.0 kJ",
-   "+130 kJ",
+   "−40. kJ",
+   "+40. kJ",
+   "+130. kJ",
    "+52.4 kJ"
   ],
-  "answer": "−40.0 kJ",
+  "answer": "−40. kJ",
   "hint": "First extract ΔS° from the 298 K data using ΔG° = ΔH° − TΔS°. Then reuse ΔH° and ΔS° at 800 K.",
-  "explain": "ΔS° = ΔH° − ΔG°/T = (100.7 − 48.3) kJ/298 K = 0.1758 kJ K⁻¹ (175.8 J K⁻¹). At 800 K: ΔG° = 100.7 kJ − (800 K)(0.1758 kJ K⁻¹) = 100.7 − 140.7 = −40.0 kJ, so the decomposition becomes spontaneous. +40.0 kJ is a sign slip; +130 kJ scales ΔG° in proportion to T, which is not how ΔG° depends on T; +52.4 kJ is just TΔS° at 298 K.",
+  "explain": "ΔS° = ΔH° − ΔG°/T = (100.7 − 48.3) kJ/298 K = 0.1758 kJ K⁻¹ (175.8 J K⁻¹). At 800 K: ΔG° = 100.7 kJ − (800 K)(0.1758 kJ K⁻¹) = 100.7 − 141 = −40. kJ, so the decomposition becomes spontaneous. +40. kJ is a sign slip; +130. kJ scales ΔG° in proportion to T, which is not how ΔG° depends on T; +52.4 kJ is just TΔS° at 298 K.",
   "why": [
    "",
    "Recheck the sign: at 800 K the TΔS° term is larger than ΔH°.",
@@ -48920,13 +48920,13 @@
   "html": {
    "prompt": "Magnesium carbonate decomposes as shown. <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">ΔH°</span> <span class=\"qv\">+100.7 kJ</span></span> <span class=\"qd\"><span class=\"qk\">ΔG° at 298 K</span> <span class=\"qv\">+48.3 kJ</span></span></span> Treating ΔH° and ΔS° as constant, estimate ΔG° at 800 K.",
    "choices": [
-    "−40.0 kJ",
-    "+40.0 kJ",
-    "+130 kJ",
+    "−40. kJ",
+    "+40. kJ",
+    "+130. kJ",
     "+52.4 kJ"
    ],
    "hint": "First extract ΔS° from the 298 K data using ΔG° = ΔH° − TΔS°. Then reuse ΔH° and ΔS° at 800 K.",
-   "explain": "ΔS° = <span class=\"frac\"><span class=\"nu\">ΔH° − ΔG°</span><span class=\"fs\">/</span><span class=\"de\">T</span></span> = (100.7 − 48.3) kJ/298 K = 0.1758 kJ K⁻¹ (175.8 J K⁻¹). At 800 K: ΔG° = 100.7 kJ − (800 K)(0.1758 kJ K⁻¹) = 100.7 − 140.7 = <b>−40.0 kJ</b>, so the decomposition becomes spontaneous. +40.0 kJ is a sign slip; +130 kJ scales ΔG° in proportion to T, which is not how ΔG° depends on T; +52.4 kJ is just TΔS° at 298 K.",
+   "explain": "ΔS° = <span class=\"frac\"><span class=\"nu\">ΔH° − ΔG°</span><span class=\"fs\">/</span><span class=\"de\">T</span></span> = (100.7 − 48.3) kJ/298 K = 0.1758 kJ K⁻¹ (175.8 J K⁻¹). At 800 K: ΔG° = 100.7 kJ − (800 K)(0.1758 kJ K⁻¹) = 100.7 − 141 = <b>−40. kJ</b>, so the decomposition becomes spontaneous. +40. kJ is a sign slip; +130. kJ scales ΔG° in proportion to T, which is not how ΔG° depends on T; +52.4 kJ is just TΔS° at 298 K.",
    "why": [
     "",
     "Recheck the sign: at 800 K the TΔS° term is larger than ΔH°.",
@@ -49238,7 +49238,7 @@
   ],
   "answer": "ΔH° < 0 and ΔS° > 0",
   "hint": "K > 1 means ΔG° < 0. Which sign combination makes ΔH° − TΔS° negative no matter how large or small T is?",
-  "explain": "ΔG° = −RT ln K is negative whenever K > 1. For ΔG° = ΔH° − TΔS° to be negative at ALL temperatures, the enthalpy term must be favorable (ΔH° < 0) and the entropy term must also be favorable (ΔS° > 0) so that −TΔS° is negative too. Any other combination makes ΔG° change sign at some temperature.",
+  "explain": "ΔG° = −RT ln K is negative whenever K > 1. For ΔG° = ΔH° − TΔS° to be negative at ALL temperatures, the enthalpy term must be favorable (ΔH° < 0) and the entropy term must also be favorable (ΔS° > 0) so that −TΔS° is negative too. Any other combination makes ΔG° positive at some or all temperatures.",
   "why": [
    "",
    "Negative ΔS° makes ΔG° positive at high T.",
@@ -49254,7 +49254,7 @@
     "ΔH° &gt; 0 and ΔS° &lt; 0"
    ],
    "hint": "K &gt; 1 means ΔG° &lt; 0. Which sign combination makes ΔH° − TΔS° negative no matter how large or small T is?",
-   "explain": "ΔG° = −RT ln K is negative whenever K &gt; 1. For ΔG° = ΔH° − TΔS° to be negative at ALL temperatures, the enthalpy term must be favorable (<b>ΔH° &lt; 0</b>) and the entropy term must also be favorable (<b>ΔS° &gt; 0</b>) so that −TΔS° is negative too. Any other combination makes ΔG° change sign at some temperature.",
+   "explain": "ΔG° = −RT ln K is negative whenever K &gt; 1. For ΔG° = ΔH° − TΔS° to be negative at ALL temperatures, the enthalpy term must be favorable (<b>ΔH° &lt; 0</b>) and the entropy term must also be favorable (<b>ΔS° &gt; 0</b>) so that −TΔS° is negative too. Any other combination makes ΔG° positive at some or all temperatures.",
    "why": [
     "",
     "Negative ΔS° makes ΔG° positive at high T.",
@@ -49676,7 +49676,7 @@
   }
  },
  {
-  "id": "finalexam-3c33cfb7",
+  "id": "finalexam-27efb155",
   "skill": "finalexam.1b.electro",
   "courses": [
    "1B"
@@ -49690,7 +49690,7 @@
   "type": "finalboss-mc",
   "difficulty": 2,
   "calc": false,
-  "prompt": "The reaction shown has E° = +0.76 V. A cell runs this reaction with [Zn²⁺] = 1.0 M and P_H2 = 1.0 atm. If sodium hydroxide is added to the acid compartment, what happens to the cell potential?",
+  "prompt": "The reaction shown has E° = +0.76 V. A cell runs this reaction with [Zn²⁺] = 1.0 M, [H⁺] = 1.0 M and P_H2 = 1.0 atm. If sodium hydroxide is added to the acid compartment, what happens to the cell potential?",
   "choices": [
    "It falls below 0.76 V, because lowering [H⁺] increases Q",
    "It rises above 0.76 V, because the solution becomes more basic",
@@ -49707,7 +49707,7 @@
    "H⁺ is a reactant in solution, so it appears in Q, squared: Q = [Zn²⁺]P_H₂/[H⁺]². Adding NaOH changes [H⁺], so it changes Q and the cell potential."
   ],
   "html": {
-   "prompt": "The reaction shown has E° = +0.76 V. A cell runs this reaction with [Zn<sup>2+</sup>] = 1.0 M and P<sub>H2</sub> = 1.0 atm. If sodium hydroxide is added to the acid compartment, what happens to the cell potential?",
+   "prompt": "The reaction shown has E° = +0.76 V. A cell runs this reaction with [Zn<sup>2+</sup>] = 1.0 M, [H<sup>+</sup>] = 1.0 M and P<sub>H2</sub> = 1.0 atm. If sodium hydroxide is added to the acid compartment, what happens to the cell potential?",
    "choices": [
     "It falls below 0.76 V, because lowering [H<sup>+</sup>] increases Q",
     "It rises above 0.76 V, because the solution becomes more basic",
@@ -53443,7 +53443,7 @@
   }
  },
  {
-  "id": "finalexam-08dae9a7",
+  "id": "finalexam-66c907af",
   "skill": "finalexam.1b.imf",
   "courses": [
    "1B"
@@ -53459,35 +53459,35 @@
   "calc": false,
   "prompt": "The heating curve of an 18.0 g sample of water (heated from ice at −40 °C to steam at 150 °C) is shown with segments A–E. In which segment is the added heat used to pull water molecules completely apart from one another, overcoming their hydrogen bonds, while the temperature stays constant?",
   "choices": [
-   "D",
-   "B",
-   "C",
-   "E"
+   "Segment D",
+   "Segment B",
+   "Segment C",
+   "Segment E"
   ],
-  "answer": "D",
+  "answer": "Segment D",
   "hint": "Flat segments are phase changes. Which phase change separates the molecules into a gas? Compare the lengths of the two plateaus.",
-  "explain": "Segment D is the long plateau at 100 °C: liquid → gas. All the heat goes into breaking the hydrogen bonds between molecules, so the temperature does not rise until every molecule has escaped; that is why D (40.7 kJ for one mole) is nearly 7 times longer than B. Segment B (melting, 6.01 kJ) is also flat, but only a fraction of the hydrogen bonds break and the molecules stay in contact. C and E are sloped: the heat raises the temperature of a single phase.",
+  "explain": "Segment D is the long plateau at 100 °C: liquid → gas. All the heat goes into breaking the hydrogen bonds between molecules, so the temperature does not rise until every molecule has escaped; that is why D (40.7 kJ for one mole) is nearly 7 times longer than B. Segment B (melting, 6.02 kJ) is also flat, but only a fraction of the hydrogen bonds break and the molecules stay in contact. C and E are sloped: the heat raises the temperature of a single phase.",
   "why": [
    "",
-   "B is melting. Molecules stay in contact.",
-   "C is sloped. The temperature is rising.",
-   "E is sloped. The temperature is rising."
+   "Segment B is melting. Molecules stay in contact.",
+   "Segment C is sloped. The temperature is rising.",
+   "Segment E is sloped. The temperature is rising."
   ],
   "html": {
    "prompt": "The heating curve of an 18.0 g sample of water (heated from ice at −40 °C to steam at 150 °C) is shown with segments A–E. In which segment is the added heat used to pull water molecules completely apart from one another, overcoming their hydrogen bonds, while the temperature stays constant?",
    "choices": [
-    "D",
-    "B",
-    "C",
-    "E"
+    "Segment D",
+    "Segment B",
+    "Segment C",
+    "Segment E"
    ],
    "hint": "Flat segments are phase changes. Which phase change separates the molecules into a gas? Compare the lengths of the two plateaus.",
-   "explain": "Segment <b>D</b> is the long plateau at 100 °C: liquid → gas. All the heat goes into breaking the hydrogen bonds between molecules, so the temperature does not rise until every molecule has escaped; that is why D (40.7 kJ for one mole) is nearly 7 times longer than B. Segment B (melting, 6.01 kJ) is also flat, but only a fraction of the hydrogen bonds break and the molecules stay in contact. C and E are sloped: the heat raises the temperature of a single phase.",
+   "explain": "Segment <b>D</b> is the long plateau at 100 °C: liquid → gas. All the heat goes into breaking the hydrogen bonds between molecules, so the temperature does not rise until every molecule has escaped; that is why D (40.7 kJ for one mole) is nearly 7 times longer than B. Segment B (melting, 6.02 kJ) is also flat, but only a fraction of the hydrogen bonds break and the molecules stay in contact. C and E are sloped: the heat raises the temperature of a single phase.",
    "why": [
     "",
-    "B is melting. Molecules stay in contact.",
-    "C is sloped. The temperature is rising.",
-    "E is sloped. The temperature is rising."
+    "Segment B is melting. Molecules stay in contact.",
+    "Segment C is sloped. The temperature is rising.",
+    "Segment E is sloped. The temperature is rising."
    ]
   },
   "data": {
@@ -53533,19 +53533,19 @@
          0
         ],
         [
-         7.52,
+         7.53,
          0
         ],
         [
-         15.06,
+         15.07,
          100
         ],
         [
-         55.76,
+         55.77,
          100
         ],
         [
-         57.55,
+         57.56,
          150
         ]
        ]
@@ -56559,7 +56559,7 @@
   ],
   "answer": "I, II and III",
   "hint": "On a flat segment the heat goes into separating molecules. On a sloped segment, a smaller specific heat means the temperature climbs faster.",
-  "explain": "On a plateau the temperature, and so the average kinetic energy, is constant (I true). Boiling needs ΔH_vap = 40.7 kJ mol⁻¹ versus ΔH_fus = 6.01 kJ mol⁻¹ for melting, because vaporizing separates the molecules completely, so the 100 °C plateau is longer (II true). Heat goes in at a constant rate, and steam's specific heat is about half that of liquid water, so the steam warms about twice as many degrees per minute (III true). All three: I, II and III.",
+  "explain": "On a plateau the temperature, and so the average kinetic energy, is constant (I true). Boiling needs ΔH_vap = 40.7 kJ mol⁻¹ versus ΔH_fus = 6.02 kJ mol⁻¹ for melting, because vaporizing separates the molecules completely, so the 100 °C plateau is longer (II true). Heat goes in at a constant rate, and steam's specific heat is about half that of liquid water, so the steam warms about twice as many degrees per minute (III true). All three: I, II and III.",
   "why": [
    "",
    "Statement III is also true. Steam has a smaller specific heat than liquid water, so the same heat per minute raises its temperature more.",
@@ -56575,7 +56575,7 @@
     "II and III only"
    ],
    "hint": "On a flat segment the heat goes into separating molecules. On a sloped segment, a smaller specific heat means the temperature climbs faster.",
-   "explain": "On a plateau the temperature, and so the average kinetic energy, is constant (I true). Boiling needs ΔH<sub>vap</sub> = 40.7 kJ mol<sup>−1</sup> versus ΔH<sub>fus</sub> = 6.01 kJ mol<sup>−1</sup> for melting, because vaporizing separates the molecules completely, so the 100 °C plateau is longer (II true). Heat goes in at a constant rate, and steam's specific heat is about half that of liquid water, so the steam warms about twice as many degrees per minute (III true). All three: <b>I, II and III</b>.",
+   "explain": "On a plateau the temperature, and so the average kinetic energy, is constant (I true). Boiling needs ΔH<sub>vap</sub> = 40.7 kJ mol<sup>−1</sup> versus ΔH<sub>fus</sub> = 6.02 kJ mol<sup>−1</sup> for melting, because vaporizing separates the molecules completely, so the 100 °C plateau is longer (II true). Heat goes in at a constant rate, and steam's specific heat is about half that of liquid water, so the steam warms about twice as many degrees per minute (III true). All three: <b>I, II and III</b>.",
    "why": [
     "",
     "Statement III is also true. Steam has a smaller specific heat than liquid water, so the same heat per minute raises its temperature more.",
@@ -57950,7 +57950,7 @@
   }
  },
  {
-  "id": "finalexam-25b29d0a",
+  "id": "finalexam-7178339d",
   "skill": "finalexam.1b.colligative",
   "courses": [
    "1B"
@@ -57964,14 +57964,14 @@
   "calc": true,
   "prompt": "An antifreeze solution is ethylene glycol (C₂H₆O₂, a nonelectrolyte) in water. Concentration 4.50 M Molar mass of ethylene glycol 62.07 g mol⁻¹ Density of solution 1.05 g mL⁻¹ K_f for water 1.86 °C kg mol⁻¹ What is its freezing point?",
   "choices": [
-   "−10.9 °C",
-   "−8.37 °C",
-   "−7.97 °C",
-   "−11.6 °C"
+   "−11 °C",
+   "−8.4 °C",
+   "−8.0 °C",
+   "−12 °C"
   ],
-  "answer": "−10.9 °C",
+  "answer": "−11 °C",
   "hint": "ΔT_f uses molality, not molarity. Use 1.000 L of solution, its density and the solute mass to find the kilograms of water.",
-  "explain": "1.000 L of solution has mass 1050 g and holds 4.50 mol × 62.07 = 279 g glycol, so the water is 1050 − 279 = 771 g. Molality = 4.50/0.771 = 5.84 m and ΔT_f = 1.86 × 5.84 = 10.9 °C, so the freezing point is −10.9 °C. −8.37 °C uses the molarity as if it were molality, −7.97 °C divides by the mass of the whole solution, and −11.6 °C subtracts the glycol from 1000 g instead of 1050 g.",
+  "explain": "1.000 L of solution has mass 1050 g and holds 4.50 mol × 62.07 = 279 g glycol, so the water is 1050 − 279 = 771 g, good only to the tens place (2 sig figs) because 1050 g is. Molality = 4.50/0.771 = 5.84 m and ΔT_f = 1.86 × 5.84 = 11 °C, so the freezing point is −11 °C. −8.4 °C uses the molarity as if it were molality, −8.0 °C divides by the mass of the whole solution, and −12 °C subtracts the glycol from 1000 g instead of 1050 g.",
   "why": [
    "",
    "This treats 4.50 M as 4.50 m. Molality needs kilograms of water, which is not the same as liters of solution.",
@@ -57981,13 +57981,13 @@
   "html": {
    "prompt": "An antifreeze solution is ethylene glycol (C<sub>2</sub>H<sub>6</sub>O<sub>2</sub>, a nonelectrolyte) in water. <span class=\"qdata\"><span class=\"qd\"><span class=\"qk\">Concentration</span> <span class=\"qv\">4.50 M</span></span> <span class=\"qd\"><span class=\"qk\">Molar mass of ethylene glycol</span> <span class=\"qv\">62.07 g mol<sup>−1</sup></span></span> <span class=\"qd\"><span class=\"qk\">Density of solution</span> <span class=\"qv\">1.05 g mL<sup>−1</sup></span></span> <span class=\"qd\"><span class=\"qk\">K<sub>f</sub> for water</span> <span class=\"qv\">1.86 °C kg mol<sup>−1</sup></span></span></span> What is its freezing point?",
    "choices": [
-    "−10.9 °C",
-    "−8.37 °C",
-    "−7.97 °C",
-    "−11.6 °C"
+    "−11 °C",
+    "−8.4 °C",
+    "−8.0 °C",
+    "−12 °C"
    ],
    "hint": "ΔT<sub>f</sub> uses molality, not molarity. Use 1.000 L of solution, its density and the solute mass to find the kilograms of water.",
-   "explain": "1.000 L of solution has mass 1050 g and holds 4.50 mol × 62.07 = 279 g glycol, so the water is 1050 − 279 = 771 g. Molality = 4.50/0.771 = 5.84 m and ΔT<sub>f</sub> = 1.86 × 5.84 = 10.9 °C, so the freezing point is <b>−10.9 °C</b>. −8.37 °C uses the molarity as if it were molality, −7.97 °C divides by the mass of the whole solution, and −11.6 °C subtracts the glycol from 1000 g instead of 1050 g.",
+   "explain": "1.000 L of solution has mass 1050 g and holds 4.50 mol × 62.07 = 279 g glycol, so the water is 1050 − 279 = 771 g, good only to the tens place (2 sig figs) because 1050 g is. Molality = 4.50/0.771 = 5.84 m and ΔT<sub>f</sub> = 1.86 × 5.84 = 11 °C, so the freezing point is <b>−11 °C</b>. −8.4 °C uses the molarity as if it were molality, −8.0 °C divides by the mass of the whole solution, and −12 °C subtracts the glycol from 1000 g instead of 1050 g.",
    "why": [
     "",
     "This treats 4.50 M as 4.50 m. Molality needs kilograms of water, which is not the same as liters of solution.",
@@ -64440,7 +64440,7 @@
   }
  },
  {
-  "id": "finalexam-c312094f",
+  "id": "finalexam-05361470",
   "skill": "finalexam.1b.kinetics",
   "courses": [
    "1B"
@@ -64456,33 +64456,33 @@
   "calc": true,
   "prompt": "Ammonia decomposes on a hot tungsten wire: 2 NH₃(g) → N₂(g) + 3 H₂(g)For data collected at one temperature, the three graphs show [NH₃] (in mM), ln[NH₃] and 1/[NH₃] (with [NH₃] in M) versus time. Starting from [NH₃]₀ = 8.0 mM, what is the half-life?",
   "choices": [
-   "40 s",
-   "80 s",
+   "40. s",
+   "80. s",
    "6.9 s",
    "28 s"
   ],
-  "answer": "40 s",
+  "answer": "40. s",
   "hint": "First decide which graph is a straight line; that gives the order. Then use the half-life rule for that order, not the first-order one.",
-  "explain": "Only [NH₃] versus time is a straight line, so the reaction is zero order with k = −slope = (8.0 − 2.0) mM/60 s = 0.10 mM s⁻¹. For zero order t_½ = [A]₀/2k = 8.0/(2 × 0.10) = 40 s, which is also where the line crosses 4.0 mM. 80 s is the time to use up all the NH₃, and 6.9 s applies the first-order formula ln 2/k.",
+  "explain": "Only [NH₃] versus time is a straight line, so the reaction is zero order with k = −slope = (8.0 − 2.0) mM/60 s = 0.10 mM s⁻¹. For zero order t_½ = [A]₀/2k = 8.0/(2 × 0.10) = 40. s, which is also where the line crosses 4.0 mM. 80. s is the time to use up all the NH₃, and 6.9 s applies the first-order formula ln 2/k.",
   "why": [
    "",
-   "80 s is when all of the NH₃ would be gone. Half-life is the time for the concentration to fall to half.",
+   "80. s is when all of the NH₃ would be gone. Half-life is the time for the concentration to fall to half.",
    "ln 2/k is the first-order half-life. Check which graph is linear before choosing a formula.",
    "This multiplies the zero-order half-life by ln 2, mixing in the first-order formula."
   ],
   "html": {
    "prompt": "Ammonia decomposes on a hot tungsten wire: <span class=\"qeq\">2 NH<sub>3</sub>(g) → N<sub>2</sub>(g) + 3 H<sub>2</sub>(g)</span>For data collected at one temperature, the three graphs show [NH<sub>3</sub>] (in mM), ln[NH<sub>3</sub>] and <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">[NH<sub>3</sub>]</span></span> (with [NH<sub>3</sub>] in M) versus time. Starting from [NH<sub>3</sub>]<sub>0</sub> = 8.0 mM, what is the half-life?",
    "choices": [
-    "40 s",
-    "80 s",
+    "40. s",
+    "80. s",
     "6.9 s",
     "28 s"
    ],
    "hint": "First decide which graph is a straight line; that gives the order. Then use the half-life rule for that order, not the first-order one.",
-   "explain": "Only [NH<sub>3</sub>] versus time is a straight line, so the reaction is zero order with k = −slope = (8.0 − 2.0) mM/60 s = 0.10 mM s<sup>−1</sup>. For zero order t<sub>½</sub> = <span class=\"frac\"><span class=\"nu\">[A]<sub>0</sub></span><span class=\"fs\">/</span><span class=\"de\">2k</span></span> = 8.0/(2 × 0.10) = <b>40 s</b>, which is also where the line crosses 4.0 mM. 80 s is the time to use up all the NH<sub>3</sub>, and 6.9 s applies the first-order formula <span class=\"frac\"><span class=\"nu\">ln 2</span><span class=\"fs\">/</span><span class=\"de\">k</span></span>.",
+   "explain": "Only [NH<sub>3</sub>] versus time is a straight line, so the reaction is zero order with k = −slope = (8.0 − 2.0) mM/60 s = 0.10 mM s<sup>−1</sup>. For zero order t<sub>½</sub> = <span class=\"frac\"><span class=\"nu\">[A]<sub>0</sub></span><span class=\"fs\">/</span><span class=\"de\">2k</span></span> = 8.0/(2 × 0.10) = <b>40. s</b>, which is also where the line crosses 4.0 mM. 80. s is the time to use up all the NH<sub>3</sub>, and 6.9 s applies the first-order formula <span class=\"frac\"><span class=\"nu\">ln 2</span><span class=\"fs\">/</span><span class=\"de\">k</span></span>.",
    "why": [
     "",
-    "80 s is when all of the NH₃ would be gone. Half-life is the time for the concentration to fall to half.",
+    "80. s is when all of the NH₃ would be gone. Half-life is the time for the concentration to fall to half.",
     "<span class=\"frac\"><span class=\"nu\">ln 2</span><span class=\"fs\">/</span><span class=\"de\">k</span></span> is the first-order half-life. Check which graph is linear before choosing a formula.",
     "This multiplies the zero-order half-life by ln 2, mixing in the first-order formula."
    ]
@@ -65900,13 +65900,13 @@
    "adding more of the same gas"
   ],
   "answer": "raising the temperature",
-  "hint": "Equal areas mean the same number of molecules. What shifts the whole distribution toward higher energies?",
-  "explain": "Shifting the peak to higher energy and spreading the curve out means the molecules' average kinetic energy has increased, which happens when you raise the temperature. A catalyst lowers the activation energy but does not change the energy distribution, and adding more gas would make the curve taller, not move its peak.",
+  "hint": "The graph shows the fraction of molecules at each energy. What shifts the whole distribution toward higher energies?",
+  "explain": "Shifting the peak to higher energy and spreading the curve out means the molecules' average kinetic energy has increased, which happens when you raise the temperature. A catalyst lowers the activation energy but does not change the energy distribution, and adding more gas at the same temperature does not change the fraction of molecules at each energy.",
   "why": [
    "",
    "Lowering the temperature would make the curve taller and narrower with its peak at a lower energy.",
    "A catalyst lowers the activation energy, but the energies the molecules have stay the same.",
-   "More molecules would increase the area under the curve. Here the areas are equal."
+   "The graph shows the fraction of molecules at each energy. More gas at the same temperature has the same fractions, so the curve would not change."
   ],
   "html": {
    "prompt": "Curves 1 and 2 show the distribution of molecular kinetic energies for the same sample of gas under two conditions. Curve 2 is lower and broader, and its peak is at a higher energy; the areas under the two curves are equal. Which change turns distribution 1 into distribution 2?",
@@ -65916,13 +65916,13 @@
     "adding a catalyst",
     "adding more of the same gas"
    ],
-   "hint": "Equal areas mean the same number of molecules. What shifts the whole distribution toward higher energies?",
-   "explain": "Shifting the peak to higher energy and spreading the curve out means the molecules' average kinetic energy has increased, which happens when you <b>raise the temperature</b>. A catalyst lowers the activation energy but does not change the energy distribution, and adding more gas would make the curve taller, not move its peak.",
+   "hint": "The graph shows the fraction of molecules at each energy. What shifts the whole distribution toward higher energies?",
+   "explain": "Shifting the peak to higher energy and spreading the curve out means the molecules' average kinetic energy has increased, which happens when you <b>raise the temperature</b>. A catalyst lowers the activation energy but does not change the energy distribution, and adding more gas at the same temperature does not change the fraction of molecules at each energy.",
    "why": [
     "",
     "Lowering the temperature would make the curve taller and narrower with its peak at a lower energy.",
     "A catalyst lowers the activation energy, but the energies the molecules have stay the same.",
-    "More molecules would increase the area under the curve. Here the areas are equal."
+    "The graph shows the fraction of molecules at each energy. More gas at the same temperature has the same fractions, so the curve would not change."
    ]
   },
   "data": {
@@ -69091,7 +69091,7 @@
   }
  },
  {
-  "id": "finalexam-b5cab4d7",
+  "id": "finalexam-287c12d7",
   "skill": "finalexam.1b.equilibrium",
   "courses": [
    "1B"
@@ -69107,14 +69107,14 @@
   "calc": true,
   "prompt": "The box shows an equilibrium mixture for the reaction X(g) + Y₂(g) ⇌ XY₂(g) in a 1.0 L flask. Each particle represents 0.10 mol. What is K_c?",
   "choices": [
-   "10",
+   "10.",
    "1.0",
    "0.10",
    "1.2"
   ],
-  "answer": "10",
+  "answer": "10.",
   "hint": "Turn each particle count into a molarity first, then put the molarities into K_c = [XY₂]/[X][Y₂].",
-  "explain": "The box holds 2 X atoms, 3 Y₂ molecules and 6 XY₂ molecules, so [X] = 0.20 M, [Y₂] = 0.30 M and [XY₂] = 0.60 M. K_c = 0.60/(0.20 × 0.30) = 10. Plugging in raw counts gives 1.0, which is wrong because the units of concentration do not cancel for this reaction.",
+  "explain": "The box holds 2 X atoms, 3 Y₂ molecules and 6 XY₂ molecules, so [X] = 0.20 M, [Y₂] = 0.30 M and [XY₂] = 0.60 M. K_c = 0.60/(0.20 × 0.30) = 10. (two sig figs). Plugging in raw counts gives 1.0, which is wrong because the units of concentration do not cancel for this reaction.",
   "why": [
    "",
    "This uses the particle counts as if they were molarities. Convert each count to mol per liter first.",
@@ -69124,13 +69124,13 @@
   "html": {
    "prompt": "The box shows an equilibrium mixture for the reaction X(g) + Y<sub>2</sub>(g) ⇌ XY<sub>2</sub>(g) in a 1.0 L flask. Each particle represents 0.10 mol. What is K<sub>c</sub>?",
    "choices": [
-    "10",
+    "10.",
     "1.0",
     "0.10",
     "1.2"
    ],
    "hint": "Turn each particle count into a molarity first, then put the molarities into K<sub>c</sub> = <span class=\"frac\"><span class=\"nu\">[XY<sub>2</sub>]</span><span class=\"fs\">/</span><span class=\"de\">[X][Y<sub>2</sub>]</span></span>.",
-   "explain": "The box holds 2 X atoms, 3 Y<sub>2</sub> molecules and 6 XY<sub>2</sub> molecules, so [X] = 0.20 M, [Y<sub>2</sub>] = 0.30 M and [XY<sub>2</sub>] = 0.60 M. K<sub>c</sub> = 0.60/(0.20 × 0.30) = <b>10</b>. Plugging in raw counts gives 1.0, which is wrong because the units of concentration do not cancel for this reaction.",
+   "explain": "The box holds 2 X atoms, 3 Y<sub>2</sub> molecules and 6 XY<sub>2</sub> molecules, so [X] = 0.20 M, [Y<sub>2</sub>] = 0.30 M and [XY<sub>2</sub>] = 0.60 M. K<sub>c</sub> = 0.60/(0.20 × 0.30) = <b>10.</b> (two sig figs). Plugging in raw counts gives 1.0, which is wrong because the units of concentration do not cancel for this reaction.",
    "why": [
     "",
     "This uses the particle counts as if they were molarities. Convert each count to mol per liter first.",
@@ -70464,7 +70464,7 @@
   }
  },
  {
-  "id": "finalexam-f5d71fd5",
+  "id": "finalexam-b7119b36",
   "skill": "finalexam.1b.equilibrium",
   "courses": [
    "1B"
@@ -70480,14 +70480,14 @@
   "calc": true,
   "prompt": "Carbon disulfide reacts with hydrogen as shown. A flask starts with 0.200 M CS₂ and 0.800 M H₂ and no products. At equilibrium, [CH₄] = 0.0500 M, as in the table. What is K_c?",
   "choices": [
-   "2.6×10⁻²",
-   "5.6×10⁻²",
-   "39",
-   "6.1×10⁻³"
+   "2.57×10⁻²",
+   "5.56×10⁻²",
+   "38.9",
+   "6.10×10⁻³"
   ],
-  "answer": "2.6×10⁻²",
+  "answer": "2.57×10⁻²",
   "hint": "Use the coefficients to fill in the change row: if 0.0500 M CH₄ forms, how much H₂ is used and how much H₂S forms?",
-  "explain": "Forming 0.0500 M CH₄ uses 0.0500 M CS₂ and 4(0.0500) = 0.200 M H₂ and forms 0.100 M H₂S. At equilibrium [CS₂] = 0.150 M and [H₂] = 0.600 M. K_c = (0.0500)(0.100)²/[(0.150)(0.600)⁴] = 2.6×10⁻².",
+  "explain": "Forming 0.0500 M CH₄ uses 0.0500 M CS₂ and 4(0.0500) = 0.200 M H₂ and forms 0.100 M H₂S. At equilibrium [CS₂] = 0.150 M and [H₂] = 0.600 M. K_c = (0.0500)(0.100)²/[(0.150)(0.600)⁴] = 2.57×10⁻².",
   "why": [
    "",
    "This leaves out the exponents. [H₂] must be raised to the 4th power and [H₂S] squared.",
@@ -70497,13 +70497,13 @@
   "html": {
    "prompt": "Carbon disulfide reacts with hydrogen as shown. A flask starts with 0.200 M CS<sub>2</sub> and 0.800 M H<sub>2</sub> and no products. At equilibrium, [CH<sub>4</sub>] = 0.0500 M, as in the table. What is K<sub>c</sub>?",
    "choices": [
-    "2.6×10<sup>−2</sup>",
-    "5.6×10<sup>−2</sup>",
-    "39",
-    "6.1×10<sup>−3</sup>"
+    "2.57×10<sup>−2</sup>",
+    "5.56×10<sup>−2</sup>",
+    "38.9",
+    "6.10×10<sup>−3</sup>"
    ],
    "hint": "Use the coefficients to fill in the change row: if 0.0500 M CH<sub>4</sub> forms, how much H<sub>2</sub> is used and how much H<sub>2</sub>S forms?",
-   "explain": "Forming 0.0500 M CH<sub>4</sub> uses 0.0500 M CS<sub>2</sub> and 4(0.0500) = 0.200 M H<sub>2</sub> and forms 0.100 M H<sub>2</sub>S. At equilibrium [CS<sub>2</sub>] = 0.150 M and [H<sub>2</sub>] = 0.600 M. K<sub>c</sub> = (0.0500)(0.100)<sup>2</sup>/[(0.150)(0.600)<sup>4</sup>] = <b>2.6×10<sup>−2</sup></b>.",
+   "explain": "Forming 0.0500 M CH<sub>4</sub> uses 0.0500 M CS<sub>2</sub> and 4(0.0500) = 0.200 M H<sub>2</sub> and forms 0.100 M H<sub>2</sub>S. At equilibrium [CS<sub>2</sub>] = 0.150 M and [H<sub>2</sub>] = 0.600 M. K<sub>c</sub> = (0.0500)(0.100)<sup>2</sup>/[(0.150)(0.600)<sup>4</sup>] = <b>2.57×10<sup>−2</sup></b>.",
    "why": [
     "",
     "This leaves out the exponents. [H₂] must be raised to the 4th power and [H₂S] squared.",
@@ -72573,7 +72573,7 @@
   "why": [
    "",
    "Nitrite's conjugate acid HNO₂ is a weak acid, so nitrite still accepts protons to some extent.",
-   "HOCl is a very weak acid, so hypochlorite is a fairly strong base.",
+   "HOCl is a weak acid, so hypochlorite still accepts protons from water.",
    "HCN is an extremely weak acid, so cyanide is one of the stronger bases here."
   ],
   "html": {
@@ -72589,7 +72589,7 @@
    "why": [
     "",
     "Nitrite's conjugate acid HNO₂ is a weak acid, so nitrite still accepts protons to some extent.",
-    "HOCl is a very weak acid, so hypochlorite is a fairly strong base.",
+    "HOCl is a weak acid, so hypochlorite still accepts protons from water.",
     "HCN is an extremely weak acid, so cyanide is one of the stronger bases here."
    ]
   },
@@ -77396,7 +77396,7 @@
      "cap": "Before (valve closed)",
      "boxes": [
       {
-       "cap": "Flask 1",
+       "cap": "Flask 1, before",
        "mols": [
         [
          "A"
@@ -77419,7 +77419,7 @@
        ]
       },
       {
-       "cap": "Flask 2",
+       "cap": "Flask 2, before",
        "mols": [
         [
          "B"
@@ -77459,7 +77459,7 @@
      "cap": "After (valve open)",
      "boxes": [
       {
-       "cap": "Flask 1",
+       "cap": "Flask 1, after",
        "mols": [
         [
          "A"
@@ -77482,7 +77482,7 @@
        ]
       },
       {
-       "cap": "Flask 2",
+       "cap": "Flask 2, after",
        "mols": [
         [
          "A"
@@ -77585,7 +77585,7 @@
      "cap": "I",
      "boxes": [
       {
-       "cap": "Before",
+       "cap": "I, before",
        "mols": [
         [
          "X",
@@ -77606,7 +77606,7 @@
        ]
       },
       {
-       "cap": "After",
+       "cap": "I, after",
        "mols": [
         [
          "X",
@@ -77653,7 +77653,7 @@
      "cap": "II",
      "boxes": [
       {
-       "cap": "Before",
+       "cap": "II, before",
        "mols": [
         [
          "A"
@@ -77682,7 +77682,7 @@
        ]
       },
       {
-       "cap": "After",
+       "cap": "II, after",
        "mols": [
         [
          "A",
@@ -77725,7 +77725,7 @@
      "cap": "III",
      "boxes": [
       {
-       "cap": "Before",
+       "cap": "III, before",
        "mols": [
         [
          "A",
@@ -77754,7 +77754,7 @@
        ]
       },
       {
-       "cap": "After",
+       "cap": "III, after",
        "mols": [
         [
          "A",
@@ -77872,7 +77872,7 @@
   }
  },
  {
-  "id": "finalexam-94390768",
+  "id": "finalexam-ef2d949b",
   "skill": "finalexam.1b.thermo",
   "courses": [
    "1B"
@@ -77888,33 +77888,33 @@
   "calc": true,
   "prompt": "Baking soda decomposes when heated, as shown. Using the data in the table, and assuming ΔH° and ΔS° do not change with temperature, above what temperature is the reaction spontaneous under standard conditions?",
   "choices": [
-   "406 K",
-   "133 K",
-   "0.406 K",
+   "405.7 K",
+   "132.6 K",
+   "0.4057 K",
    "It is spontaneous at all temperatures."
   ],
-  "answer": "406 K",
+  "answer": "405.7 K",
   "hint": "Find ΔH° from the ΔH°f values and ΔS° from the S° values. The reaction becomes spontaneous where ΔG° = 0, so T = ΔH°/ΔS°.",
-  "explain": "ΔH° = [−1130.7 + (−241.8) + (−393.5)] − 2(−950.8) = +135.6 kJ. ΔS° = [135.0 + 188.8 + 213.8] − 2(101.7) = +334.2 J K⁻¹. Both are positive, so the reaction is spontaneous above T = 135 600 J / 334.2 J K⁻¹ = 406 K (about 133 °C).",
+  "explain": "ΔH° = [−1130.7 + (−241.8) + (−393.5)] − 2(−950.8) = +135.6 kJ. ΔS° = [135.0 + 188.8 + 213.8] − 2(101.7) = +334.2 J K⁻¹. Both are positive, so the reaction is spontaneous above T = 135 600 J / 334.2 J K⁻¹ = 405.7 K (about 132.6 °C).",
   "why": [
    "",
-   "133 is the crossover temperature in degrees Celsius. The question asks for kelvins.",
+   "132.6 is the crossover temperature in degrees Celsius. The question asks for kelvins.",
    "This mixes kJ with J. Convert ΔH° to joules before dividing by ΔS°.",
    "ΔH° is positive here, so at low temperature ΔG° is positive and the reaction is not spontaneous."
   ],
   "html": {
    "prompt": "Baking soda decomposes when heated, as shown. Using the data in the table, and assuming ΔH° and ΔS° do not change with temperature, above what temperature is the reaction spontaneous under standard conditions?",
    "choices": [
-    "406 K",
-    "133 K",
-    "0.406 K",
+    "405.7 K",
+    "132.6 K",
+    "0.4057 K",
     "It is spontaneous at all temperatures."
    ],
    "hint": "Find ΔH° from the ΔH°f values and ΔS° from the S° values. The reaction becomes spontaneous where ΔG° = 0, so T = <span class=\"frac\"><span class=\"nu\">ΔH°</span><span class=\"fs\">/</span><span class=\"de\">ΔS°</span></span>.",
-   "explain": "ΔH° = [−1130.7 + (−241.8) + (−393.5)] − 2(−950.8) = +135.6 kJ. ΔS° = [135.0 + 188.8 + 213.8] − 2(101.7) = +334.2 J K<sup>−1</sup>. Both are positive, so the reaction is spontaneous above T = 135 600 J / 334.2 J K<sup>−1</sup> = <b>406 K</b> (about 133 °C).",
+   "explain": "ΔH° = [−1130.7 + (−241.8) + (−393.5)] − 2(−950.8) = +135.6 kJ. ΔS° = [135.0 + 188.8 + 213.8] − 2(101.7) = +334.2 J K<sup>−1</sup>. Both are positive, so the reaction is spontaneous above T = 135 600 J / 334.2 J K<sup>−1</sup> = <b>405.7 K</b> (about 132.6 °C).",
    "why": [
     "",
-    "133 is the crossover temperature in degrees Celsius. The question asks for kelvins.",
+    "132.6 is the crossover temperature in degrees Celsius. The question asks for kelvins.",
     "This mixes kJ with J. Convert ΔH° to joules before dividing by ΔS°.",
     "ΔH° is positive here, so at low temperature ΔG° is positive and the reaction is not spontaneous."
    ]
@@ -78368,7 +78368,7 @@
     },
     {
      "type": "eq",
-     "text": "II. Ba<sup>2+</sup>(aq) + SO<sub>4</sub><sup>2−</sup>(aq) → BaSO<sub>4</sub>(s)"
+     "text": "II. Ag<sup>+</sup>(aq) + Cl<sup>−</sup>(aq) → AgCl(s)"
     },
     {
      "type": "eq",
@@ -78976,7 +78976,7 @@
   }
  },
  {
-  "id": "finalexam-4ed49f2a",
+  "id": "finalexam-70d91b5e",
   "skill": "finalexam.1b.thermo",
   "courses": [
    "1B"
@@ -78990,7 +78990,7 @@
   "type": "finalboss-mc",
   "difficulty": 2,
   "calc": true,
-  "prompt": "For the reaction shown, ΔH° = −45.6 kJ and ΔS° = −125.7 J K⁻¹. Assuming both are independent of temperature, what is ΔG° at 400 K?",
+  "prompt": "For the reaction shown, ΔH° = −45.6 kJ and ΔS° = −125.7 J K⁻¹. Assuming both are independent of temperature, what is ΔG° at 400. K?",
   "choices": [
    "+4.7 kJ",
    "−95.9 kJ",
@@ -78999,15 +78999,15 @@
   ],
   "answer": "+4.7 kJ",
   "hint": "Use ΔG° = ΔH° − TΔS° with ΔS° converted to kJ K⁻¹.",
-  "explain": "ΔG° = −45.6 kJ − (400 K)(−0.1257 kJ K⁻¹) = −45.6 + 50.3 = +4.7 kJ. At 400 K this exothermic reaction with negative ΔS° is no longer spontaneous under standard conditions.",
+  "explain": "ΔG° = −45.6 kJ − (400. K)(−0.1257 kJ K⁻¹) = −45.6 + 50.3 = +4.7 kJ. At 400. K this exothermic reaction with negative ΔS° is no longer spontaneous under standard conditions.",
   "why": [
    "",
    "This adds TΔS° instead of subtracting it. Subtracting a negative term makes ΔG° larger.",
-   "This uses 298 K. The question asks about 400 K.",
+   "This uses 298 K. The question asks about 400. K.",
    "This leaves ΔS° in J K⁻¹ while ΔH° is in kJ. Convert ΔS° to kJ K⁻¹ first."
   ],
   "html": {
-   "prompt": "For the reaction shown, ΔH° = −45.6 kJ and ΔS° = −125.7 J K<sup>−1</sup>. Assuming both are independent of temperature, what is ΔG° at 400 K?",
+   "prompt": "For the reaction shown, ΔH° = −45.6 kJ and ΔS° = −125.7 J K<sup>−1</sup>. Assuming both are independent of temperature, what is ΔG° at 400. K?",
    "choices": [
     "+4.7 kJ",
     "−95.9 kJ",
@@ -79015,11 +79015,11 @@
     "+5.02×10<sup>4</sup> kJ"
    ],
    "hint": "Use ΔG° = ΔH° − TΔS° with ΔS° converted to kJ K<sup>−1</sup>.",
-   "explain": "ΔG° = −45.6 kJ − (400 K)(−0.1257 kJ K<sup>−1</sup>) = −45.6 + 50.3 = <b>+4.7 kJ</b>. At 400 K this exothermic reaction with negative ΔS° is no longer spontaneous under standard conditions.",
+   "explain": "ΔG° = −45.6 kJ − (400. K)(−0.1257 kJ K<sup>−1</sup>) = −45.6 + 50.3 = <b>+4.7 kJ</b>. At 400. K this exothermic reaction with negative ΔS° is no longer spontaneous under standard conditions.",
    "why": [
     "",
     "This adds TΔS° instead of subtracting it. Subtracting a negative term makes ΔG° larger.",
-    "This uses 298 K. The question asks about 400 K.",
+    "This uses 298 K. The question asks about 400. K.",
     "This leaves ΔS° in J K⁻¹ while ΔH° is in kJ. Convert ΔS° to kJ K⁻¹ first."
    ]
   },
@@ -80560,7 +80560,7 @@
   }
  },
  {
-  "id": "finalexam-d33dc9e5",
+  "id": "finalexam-0bc5b706",
   "skill": "finalexam.1b.electro",
   "courses": [
    "1B"
@@ -80576,14 +80576,14 @@
   "calc": true,
   "prompt": "The cell shown has a tin electrode (A) in 1.0 M Sn²⁺ and a lead electrode (B) in 0.0010 M Pb²⁺. Using the table and E = E° − 0.0592 V/n log Q, which electrode is the anode at 25 °C, and what does the voltmeter read?",
   "choices": [
-   "B is the anode; 0.079 V",
-   "A is the anode; 0.010 V",
-   "A is the anode; 0.099 V",
-   "B is the anode; 0.168 V"
+   "B is the anode; 0.08 V",
+   "A is the anode; 0.01 V",
+   "A is the anode; 0.10 V",
+   "B is the anode; 0.17 V"
   ],
-  "answer": "B is the anode; 0.079 V",
+  "answer": "B is the anode; 0.08 V",
   "hint": "Write the reaction with tin as the anode and find E with the Nernst equation. A negative E means the reaction actually runs the other way.",
-  "explain": "For Sn + Pb²⁺ → Sn²⁺ + Pb, E° = −0.13 − (−0.14) = +0.01 V and Q = [Sn²⁺]/[Pb²⁺] = 1.0/0.0010 = 1000. E = 0.01 − (0.0592/2)(3) = -0.079 V. The negative value means the reverse reaction is spontaneous: lead is oxidized, so B is the anode; 0.079 V. The small E° is easily overturned by the 1000-fold concentration ratio. 0.010 V ignores the concentrations, 0.099 V adds the Nernst term, and 0.168 V uses n = 1.",
+  "explain": "For Sn + Pb²⁺ → Sn²⁺ + Pb, E° = −0.13 − (−0.14) = +0.01 V and Q = [Sn²⁺]/[Pb²⁺] = 1.0/0.0010 = 1000. E = 0.01 − (0.0592/2)(3) = 0.01 − 0.0888 = −0.08 V (2 decimal places, like E°). The negative value means the reverse reaction is spontaneous: lead is oxidized, so B is the anode; 0.08 V. The small E° is easily overturned by the 1000-fold concentration ratio. 0.01 V ignores the concentrations, 0.10 V adds the Nernst term, and 0.17 V uses n = 1.",
   "why": [
    "",
    "This is the standard potential, but the Pb²⁺ concentration is far below 1 M. Apply the Nernst equation.",
@@ -80593,13 +80593,13 @@
   "html": {
    "prompt": "The cell shown has a tin electrode (A) in 1.0 M Sn<sup>2+</sup> and a lead electrode (B) in 0.0010 M Pb<sup>2+</sup>. Using the table and <span class=\"qeq\">E = E° − <span class=\"frac\"><span class=\"nu\">0.0592 V</span><span class=\"fs\">/</span><span class=\"de\">n</span></span> log Q,</span> which electrode is the anode at 25 °C, and what does the voltmeter read?",
    "choices": [
-    "B is the anode; 0.079 V",
-    "A is the anode; 0.010 V",
-    "A is the anode; 0.099 V",
-    "B is the anode; 0.168 V"
+    "B is the anode; 0.08 V",
+    "A is the anode; 0.01 V",
+    "A is the anode; 0.10 V",
+    "B is the anode; 0.17 V"
    ],
    "hint": "Write the reaction with tin as the anode and find E with the Nernst equation. A negative E means the reaction actually runs the other way.",
-   "explain": "For Sn + Pb<sup>2+</sup> → Sn<sup>2+</sup> + Pb, E° = −0.13 − (−0.14) = +0.01 V and Q = <span class=\"frac\"><span class=\"nu\">[Sn<sup>2+</sup>]</span><span class=\"fs\">/</span><span class=\"de\">[Pb<sup>2+</sup>]</span></span> = 1.0/0.0010 = 1000. E = 0.01 − (0.0592/2)(3) = -0.079 V. The negative value means the reverse reaction is spontaneous: lead is oxidized, so <b>B is the anode; 0.079 V</b>. The small E° is easily overturned by the 1000-fold concentration ratio. 0.010 V ignores the concentrations, 0.099 V adds the Nernst term, and 0.168 V uses n = 1.",
+   "explain": "For Sn + Pb<sup>2+</sup> → Sn<sup>2+</sup> + Pb, E° = −0.13 − (−0.14) = +0.01 V and Q = <span class=\"frac\"><span class=\"nu\">[Sn<sup>2+</sup>]</span><span class=\"fs\">/</span><span class=\"de\">[Pb<sup>2+</sup>]</span></span> = 1.0/0.0010 = 1000. E = 0.01 − (0.0592/2)(3) = 0.01 − 0.0888 = −0.08 V (2 decimal places, like E°). The negative value means the reverse reaction is spontaneous: lead is oxidized, so <b>B is the anode; 0.08 V</b>. The small E° is easily overturned by the 1000-fold concentration ratio. 0.01 V ignores the concentrations, 0.10 V adds the Nernst term, and 0.17 V uses n = 1.",
    "why": [
     "",
     "This is the standard potential, but the Pb²⁺ concentration is far below 1 M. Apply the Nernst equation.",
@@ -81273,11 +81273,11 @@
   ],
   "answer": "X; 255 kJ mol⁻¹",
   "hint": "Δ_o equals the energy of the light absorbed. Shorter wavelength means higher energy: E = hc/λ per ion, times N_A per mole.",
-  "explain": "X absorbs at the shorter wavelength (470 nm), so its photons carry more energy and X has the larger Δ_o. Δ_o = hcN_A/λ = (6.626×10⁻³⁴)(2.998×10⁸)(6.022×10²³)/(470×10⁻⁹ m) = 254522 J mol⁻¹, so X; 255 kJ mol⁻¹. 203 kJ mol⁻¹ is the value for Y’s 590 nm peak, the smaller splitting.",
+  "explain": "X absorbs at the shorter wavelength (470. nm), so its photons carry more energy and X has the larger Δ_o. Δ_o = hcN_A/λ = (6.626×10⁻³⁴)(2.998×10⁸)(6.022×10²³)/(470.×10⁻⁹ m) = 254522 J mol⁻¹, so X; 255 kJ mol⁻¹. 203 kJ mol⁻¹ is the value for Y’s 590. nm peak, the smaller splitting.",
   "why": [
    "",
    "Y absorbs at the longer wavelength, which is the lower energy, so its splitting is the smaller one.",
-   "The complex is right, but 203 kJ/mol comes from the 590 nm peak. Use the wavelength X absorbs.",
+   "The complex is right, but 203 kJ/mol comes from the 590. nm peak. Use the wavelength X absorbs.",
    "The energy is right for X’s peak, but the complex that absorbs there is not Y."
   ],
   "html": {
@@ -81289,11 +81289,11 @@
     "Y; 255 kJ mol<sup>−1</sup>"
    ],
    "hint": "Δ<sub>o</sub> equals the energy of the light absorbed. Shorter wavelength means higher energy: E = <span class=\"frac\"><span class=\"nu\">hc</span><span class=\"fs\">/</span><span class=\"de\">λ</span></span> per ion, times N<sub>A</sub> per mole.",
-   "explain": "X absorbs at the shorter wavelength (470 nm), so its photons carry more energy and X has the larger Δ<sub>o</sub>. Δ<sub>o</sub> = <span class=\"frac\"><span class=\"nu\">hcN<sub>A</sub></span><span class=\"fs\">/</span><span class=\"de\">λ</span></span> = (6.626×10<sup>−34</sup>)(2.998×10<sup>8</sup>)(6.022×10<sup>23</sup>)/(470×10<sup>−9</sup> m) = 254522 J mol<sup>−1</sup>, so <b>X; 255 kJ mol<sup>−1</sup></b>. 203 kJ mol<sup>−1</sup> is the value for Y’s 590 nm peak, the smaller splitting.",
+   "explain": "X absorbs at the shorter wavelength (470. nm), so its photons carry more energy and X has the larger Δ<sub>o</sub>. Δ<sub>o</sub> = <span class=\"frac\"><span class=\"nu\">hcN<sub>A</sub></span><span class=\"fs\">/</span><span class=\"de\">λ</span></span> = (6.626×10<sup>−34</sup>)(2.998×10<sup>8</sup>)(6.022×10<sup>23</sup>)/(470.×10<sup>−9</sup> m) = 254522 J mol<sup>−1</sup>, so <b>X; 255 kJ mol<sup>−1</sup></b>. 203 kJ mol<sup>−1</sup> is the value for Y’s 590. nm peak, the smaller splitting.",
    "why": [
     "",
     "Y absorbs at the longer wavelength, which is the lower energy, so its splitting is the smaller one.",
-    "The complex is right, but 203 kJ/mol comes from the 590 nm peak. Use the wavelength X absorbs.",
+    "The complex is right, but 203 kJ/mol comes from the 590. nm peak. Use the wavelength X absorbs.",
     "The energy is right for X’s peak, but the complex that absorbs there is not Y."
    ]
   },
@@ -81637,11 +81637,11 @@
      "vlines": [
       {
        "x": 470,
-       "label": "470 nm"
+       "label": "470. nm"
       },
       {
        "x": 590,
-       "label": "590 nm"
+       "label": "590. nm"
       }
      ],
      "grid": true
@@ -81823,7 +81823,7 @@
   }
  },
  {
-  "id": "finalexam-eba7e976",
+  "id": "finalexam-d74c7e2a",
   "skill": "finalexam.1b.nuclear",
   "courses": [
    "1B"
@@ -81839,14 +81839,14 @@
   "calc": true,
   "prompt": "The natural logarithm of the activity of a radioactive sample (in counts per minute) is plotted against time. What is the half-life of the isotope?",
   "choices": [
-   "30 min",
+   "30. min",
    "43 min",
    "15 min",
-   "60 min"
+   "60. min"
   ],
-  "answer": "30 min",
+  "answer": "30. min",
   "hint": "Radioactive decay is first order, so ln(activity) vs time is a straight line whose slope is −k. Then t_1/2 = 0.693/k.",
-  "explain": "Slope = (6.90 − 9.21)/(100 − 0) min = −0.0231 min⁻¹, so k = 0.0231 min⁻¹ and t_1/2 = 0.693/0.0231 = 30 min. 43 min is 1/k (it leaves out ln 2), 15 min is half of the half-life, and 60 min is the time for the activity to fall to one quarter.",
+  "explain": "Slope = (6.90 − 9.21)/(100. − 0) min = −0.0231 min⁻¹, so k = 0.0231 min⁻¹ and t_1/2 = 0.693/0.0231 = 30. min. 43 min is 1/k (it leaves out ln 2), 15 min is half of the half-life, and 60. min is the time for the activity to fall to one quarter.",
   "why": [
    "",
    "This is 1/k. The half-life is ln 2 divided by k.",
@@ -81856,13 +81856,13 @@
   "html": {
    "prompt": "The natural logarithm of the activity of a radioactive sample (in counts per minute) is plotted against time. What is the half-life of the isotope?",
    "choices": [
-    "30 min",
+    "30. min",
     "43 min",
     "15 min",
-    "60 min"
+    "60. min"
    ],
    "hint": "Radioactive decay is first order, so ln(activity) vs time is a straight line whose slope is −k. Then t<sub>1/2</sub> = <span class=\"frac\"><span class=\"nu\">0.693</span><span class=\"fs\">/</span><span class=\"de\">k</span></span>.",
-   "explain": "Slope = (6.90 − 9.21)/(100 − 0) min = −0.0231 min<sup>−1</sup>, so k = 0.0231 min<sup>−1</sup> and t<sub>1/2</sub> = 0.693/0.0231 = <b>30 min</b>. 43 min is <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">k</span></span> (it leaves out ln 2), 15 min is half of the half-life, and 60 min is the time for the activity to fall to one quarter.",
+   "explain": "Slope = (6.90 − 9.21)/(100. − 0) min = −0.0231 min<sup>−1</sup>, so k = 0.0231 min<sup>−1</sup> and t<sub>1/2</sub> = 0.693/0.0231 = <b>30. min</b>. 43 min is <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">k</span></span> (it leaves out ln 2), 15 min is half of the half-life, and 60. min is the time for the activity to fall to one quarter.",
    "why": [
     "",
     "This is <span class=\"frac\"><span class=\"nu\">1</span><span class=\"fs\">/</span><span class=\"de\">k</span></span>. The half-life is ln 2 divided by k.",
@@ -83803,12 +83803,12 @@
   ],
   "answer": "I < II < III",
   "hint": "Activity = kN, and k = 0.693/t_1/2. Compare N/t_1/2 for each sample.",
-  "explain": "Activity is proportional to N/t_1/2: I, 1.0/10 = 0.10; II, 4.0/20 = 0.20; III, 0.50/2.0 = 0.25 (mol per day). So I < II < III. Ranking by half-life alone gives II < I < III, ranking by amount alone gives III < I < II, and the last order treats a longer half-life as more active.",
+  "explain": "Activity is proportional to N/t_1/2: I, 1.0/10 = 0.10; II, 4.0/20 = 0.20; III, 0.50/2.0 = 0.25 (mol per day). So I < II < III. Ranking by half-life alone gives II < I < III, ranking by amount alone gives III < I < II, and III < II < I runs from most active to least active.",
   "why": [
    "",
    "This ranks by half-life only. Sample II has four times as many atoms as sample I.",
    "This ranks by amount only. A short half-life makes each atom far more likely to decay.",
-   "A longer half-life means slower decay, so this order runs the wrong way."
+   "Activity depends on both amount and half-life. Sample III has the fewest atoms, but it also has the shortest half-life."
   ],
   "html": {
    "prompt": "The table lists three samples of different radioisotopes. Rank them in order of INCREASING activity (decays per second).",
@@ -83819,12 +83819,12 @@
     "III &lt; II &lt; I"
    ],
    "hint": "Activity = kN, and k = <span class=\"frac\"><span class=\"nu\">0.693</span><span class=\"fs\">/</span><span class=\"de\">t<sub>1/2</sub></span></span>. Compare <span class=\"frac\"><span class=\"nu\">N</span><span class=\"fs\">/</span><span class=\"de\">t<sub>1/2</sub></span></span> for each sample.",
-   "explain": "Activity is proportional to <span class=\"frac\"><span class=\"nu\">N</span><span class=\"fs\">/</span><span class=\"de\">t<sub>1/2</sub></span></span>: I, 1.0/10 = 0.10; II, 4.0/20 = 0.20; III, 0.50/2.0 = 0.25 (mol per day). So <b>I &lt; II &lt; III</b>. Ranking by half-life alone gives II &lt; I &lt; III, ranking by amount alone gives III &lt; I &lt; II, and the last order treats a longer half-life as more active.",
+   "explain": "Activity is proportional to <span class=\"frac\"><span class=\"nu\">N</span><span class=\"fs\">/</span><span class=\"de\">t<sub>1/2</sub></span></span>: I, 1.0/10 = 0.10; II, 4.0/20 = 0.20; III, 0.50/2.0 = 0.25 (mol per day). So <b>I &lt; II &lt; III</b>. Ranking by half-life alone gives II &lt; I &lt; III, ranking by amount alone gives III &lt; I &lt; II, and III &lt; II &lt; I runs from most active to least active.",
    "why": [
     "",
     "This ranks by half-life only. Sample II has four times as many atoms as sample I.",
     "This ranks by amount only. A short half-life makes each atom far more likely to decay.",
-    "A longer half-life means slower decay, so this order runs the wrong way."
+    "Activity depends on both amount and half-life. Sample III has the fewest atoms, but it also has the shortest half-life."
    ]
   },
   "data": {

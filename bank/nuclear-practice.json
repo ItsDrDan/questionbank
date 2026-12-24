@@ -1482,7 +1482,7 @@
   }
  },
  {
-  "id": "nuclear-2ad0aea5",
+  "id": "nuclear-5f0c13cd",
   "skill": "nuclear.penetrating-power-shielding",
   "courses": [
    "3A"
@@ -1491,18 +1491,18 @@
    "3A-14"
   ],
   "type": "mc",
-  "prompt": "<div>A nurse prepares a dose of phosphorus-32, a beta emitter. What protection is enough?</div>",
+  "prompt": "<div>A nurse prepares a dose of phosphorus-32, a beta emitter. Which protection is the best choice?</div>",
   "hint": "Penetrating power: γ &gt; β &gt; α. Ionizing power is the reverse.",
-  "explain": "Beta particles are stopped by a few mm of material: clothing, a lab coat, gloves, aluminum, or plastic.",
+  "explain": "Phosphorus-32 gives off fast beta particles that pass through cloth and gloves. About 1 cm of plastic stops them. The coat and gloves keep the liquid off skin.",
   "choices": [
-   "Nothing: beta cannot get into skin",
+   "A lab coat and gloves only",
    "A sheet of paper",
-   "A lab coat and gloves",
+   "A clear plastic (acrylic) shield, plus a lab coat and gloves",
    "A thick concrete wall"
   ],
-  "answer": "A lab coat and gloves",
+  "answer": "A clear plastic (acrylic) shield, plus a lab coat and gloves",
   "why": [
-   "Beta particles can go a few millimeters into tissue.",
+   "They keep the liquid off skin, but these fast beta particles pass through cloth and thin gloves.",
    "Paper stops alpha particles but not most beta particles.",
    "",
    "Concrete is for gamma rays and neutrons; it is far more than beta needs."
@@ -1525,7 +1525,7 @@
   ],
   "type": "mc",
   "prompt": "<div>A radiology tech steps from 1 m to 2 m away from a gamma source. The dose rate becomes…</div>",
-  "hint": "Penetrating power: γ &gt; β &gt; α. Ionizing power is the reverse.",
+  "hint": "Twice the distance spreads the radiation over a larger area. How much larger?",
   "explain": "Inverse-square rule: twice as far → 1/2² = ¼. Distance is one of the three protections: time, distance, shielding.",
   "choices": [
    "The same",
@@ -1637,7 +1637,7 @@
    "",
    "Paper stops only alpha particles.",
    "Dense materials reduce gamma rays a lot.",
-   "A lab coat stops beta, not gamma."
+   "A lab coat stops only weak beta particles. Gamma rays pass right through it."
   ],
   "origin": "original",
   "from": {
@@ -1690,7 +1690,7 @@
   ],
   "type": "mc",
   "prompt": "<div>How does a Geiger counter detect radiation?</div>",
-  "hint": "Penetrating power: γ &gt; β &gt; α. Ionizing power is the reverse.",
+  "hint": "Think about what ionizing radiation does to a gas.",
   "explain": "Each particle that ionizes the gas makes a pulse of current. More clicks per minute = more radiation. It detects beta and gamma well.",
   "choices": [
    "It weighs the particles that hit it",
@@ -2776,6 +2776,8 @@
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
   "explain": "12.0 → 6.00 → 3.00 mg is 2 half-lives. 3.66 hours ÷ 2 = 1.83 hours. <p>Answer, to 3 significant figures: <b>1.83 hours</b></p>",
   "answer": 1.83,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "hours",
   "origin": "original",
   "from": {
@@ -2798,6 +2800,7 @@
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
   "explain": "1 → ½: 1 arrow, so 1 half-life. 1 × 5730 years = 5,730 years.",
   "answer": 5730,
+  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -2807,7 +2810,7 @@
   }
  },
  {
-  "id": "nuclear-7f84adf7",
+  "id": "nuclear-5be350e9",
   "skill": "nuclear.half-life-calculations",
   "courses": [
    "3A"
@@ -2816,10 +2819,12 @@
    "3A-14"
   ],
   "type": "number",
-  "prompt": "<div>After 121 days, 0.800 mg of thorium-234 is left. Its half-life is 24.1 days. How many mg were there at the start?</div>",
-  "hint": "n = 121 days ÷ 24.1 days. Work backward: double the mass n times.",
+  "prompt": "<div>After 120.5 days, 0.800 mg of thorium-234 is left. Its half-life is 24.1 days. How many mg were there at the start?</div>",
+  "hint": "n = 120.5 days ÷ 24.1 days. Work backward: double the mass n times.",
   "explain": "n = 5 half-lives. Work backward, doubling once per arrow: 0.800 → 1.60 → 3.20 → 6.40 → 12.8 → 25.6 mg. Check: halve 25.6 mg 5 times and you get 0.800 mg. <p>Answer, to 3 significant figures: <b>25.6 mg</b></p>",
   "answer": 25.6,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -2842,6 +2847,8 @@
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
   "explain": "36.0 → 18.0 → 9.00 → 4.50 → 2.25 mg is 4 half-lives. 296 days ÷ 4 = 74.0 days. <p>Answer, to 3 significant figures: <b>74.0 days</b></p>",
   "answer": 74,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -2851,7 +2858,7 @@
   }
  },
  {
-  "id": "nuclear-69875662",
+  "id": "nuclear-45848ece",
   "skill": "nuclear.half-life-calculations",
   "courses": [
    "3A"
@@ -2860,10 +2867,12 @@
    "3A-14"
   ],
   "type": "number",
-  "prompt": "<div>A 48.0-mg sample of cobalt-60 is used for radiation therapy. Its half-life is 5.27 years. How many mg are left after 21.1 years?</div>",
-  "hint": "n = 21.1 years ÷ 5.27 years. Then draw one halving arrow per half-life, starting at 48.0 mg.",
-  "explain": "n = 21.1 years ÷ 5.27 years = 4 half-lives. 48.0 → 24.0 → 12.0 → 6.00 → 3.00 mg: 4 arrows, so 3.00 mg is left. <p>Answer, to 3 significant figures: <b>3.00 mg</b></p>",
+  "prompt": "<div>A 48.0-mg sample of cobalt-60 is used for radiation therapy. Its half-life is 5.27 years. How many mg are left after 21.08 years?</div>",
+  "hint": "n = 21.08 years ÷ 5.27 years. Then draw one halving arrow per half-life, starting at 48.0 mg.",
+  "explain": "n = 21.08 years ÷ 5.27 years = 4 half-lives. 48.0 → 24.0 → 12.0 → 6.00 → 3.00 mg: 4 arrows, so 3.00 mg is left. <p>Answer, to 3 significant figures: <b>3.00 mg</b></p>",
   "answer": 3,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -2886,6 +2895,8 @@
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
   "explain": "16.0 → 8.00 → 4.00 → 2.00 mg is 3 half-lives. 5.49 hours ÷ 3 = 1.83 hours. <p>Answer, to 3 significant figures: <b>1.83 hours</b></p>",
   "answer": 1.83,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "hours",
   "origin": "original",
   "from": {
@@ -2908,6 +2919,8 @@
   "hint": "n = 39.0 hours ÷ 13.0 hours. Then draw one halving arrow per half-life, starting at 12.0 mg.",
   "explain": "n = 39.0 hours ÷ 13.0 hours = 3 half-lives. 12.0 → 6.00 → 3.00 → 1.50 mg: 3 arrows, so 1.50 mg is left. <p>Answer, to 3 significant figures: <b>1.50 mg</b></p>",
   "answer": 1.5,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -2928,8 +2941,9 @@
   "type": "number",
   "prompt": "<div>A scrap of linen has 1/16 of the carbon-14 found in living things. The half-life of carbon-14 is 5730 years. How old is it?</div>",
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
-  "explain": "1 → ½ → ¼ → ⅛ → 1/16: 4 arrows, so 4 half-lives. 4 × 5730 years = 22,920 years.",
+  "explain": "1 → ½ → ¼ → ⅛ → 1/16: 4 arrows, so 4 half-lives. 4 × 5730 years = 22,920 years, or about 22,900 years.",
   "answer": 22920,
+  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -2952,6 +2966,8 @@
   "hint": "Curies (activity) halve each half-life, just like mass.",
   "explain": "12.0 h ÷ 6.00 h = 2 half-lives. 40.0 → 20.0 → 10.0 mCi: 2 arrows, so 10.0 mCi is left. <p>Answer, to 3 significant figures: <b>10.0 mCi</b></p>",
   "answer": 10,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -2974,6 +2990,8 @@
   "hint": "n = 42.9 days ÷ 14.3 days. Then draw one halving arrow per half-life, starting at 24.0 mg.",
   "explain": "n = 42.9 days ÷ 14.3 days = 3 half-lives. 24.0 → 12.0 → 6.00 → 3.00 mg: 3 arrows, so 3.00 mg is left. <p>Answer, to 3 significant figures: <b>3.00 mg</b></p>",
   "answer": 3,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -2996,6 +3014,8 @@
   "hint": "Curies (activity) halve each half-life, just like mass.",
   "explain": "24.0 h ÷ 6.00 h = 4 half-lives. 20.0 → 10.0 → 5.00 → 2.50 → 1.25 mCi: 4 arrows, so 1.25 mCi is left. <p>Answer, to 3 significant figures: <b>1.25 mCi</b></p>",
   "answer": 1.25,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -3018,6 +3038,8 @@
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
   "explain": "40.0 → 20.0 → 10.0 mg is 2 half-lives. 57.6 years ÷ 2 = 28.8 years. <p>Answer, to 3 significant figures: <b>28.8 years</b></p>",
   "answer": 28.8,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -3040,6 +3062,8 @@
   "hint": "Curies (activity) halve each half-life, just like mass.",
   "explain": "12.0 h ÷ 6.00 h = 2 half-lives. 16.0 → 8.00 → 4.00 mCi: 2 arrows, so 4.00 mCi is left. <p>Answer, to 3 significant figures: <b>4.00 mCi</b></p>",
   "answer": 4,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -3062,6 +3086,7 @@
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
   "explain": "1 → ½: 1 arrow, so 1 half-life. 1 × 5730 years = 5,730 years.",
   "answer": 5730,
+  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -3071,7 +3096,7 @@
   }
  },
  {
-  "id": "nuclear-ef244b1e",
+  "id": "nuclear-47bf65a8",
   "skill": "nuclear.half-life-calculations",
   "courses": [
    "3A"
@@ -3080,10 +3105,12 @@
    "3A-14"
   ],
   "type": "number",
-  "prompt": "<div>After 11.5 days, 24.0 mg of radon-222 is left. Its half-life is 3.82 days. How many mg were there at the start?</div>",
-  "hint": "n = 11.5 days ÷ 3.82 days. Work backward: double the mass n times.",
+  "prompt": "<div>After 11.46 days, 24.0 mg of radon-222 is left. Its half-life is 3.82 days. How many mg were there at the start?</div>",
+  "hint": "n = 11.46 days ÷ 3.82 days. Work backward: double the mass n times.",
   "explain": "n = 3 half-lives. Work backward, doubling once per arrow: 24.0 → 48.0 → 96.0 → 192 mg. Check: halve 192 mg 3 times and you get 24.0 mg. <p>Answer, to 3 significant figures: <b>192 mg</b></p>",
   "answer": 192,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3104,8 +3131,9 @@
   "type": "number",
   "prompt": "<div>A seed from an ancient storage jar has 1/8 of the carbon-14 found in living things. The half-life of carbon-14 is 5730 years. How old is it?</div>",
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
-  "explain": "1 → ½ → ¼ → ⅛: 3 arrows, so 3 half-lives. 3 × 5730 years = 17,190 years.",
+  "explain": "1 → ½ → ¼ → ⅛: 3 arrows, so 3 half-lives. 3 × 5730 years = 17,190 years, or about 17,200 years.",
   "answer": 17190,
+  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -3128,6 +3156,8 @@
   "hint": "Halve 12.0 mg until you reach 0.750 mg and count the steps. Then multiply by 24.1 days.",
   "explain": "12.0 → 6.00 → 3.00 → 1.50 → 0.750 mg: 4 half-lives. 4 × 24.1 days = 96.4 days. <p>Answer, to 3 significant figures: <b>96.4 days</b></p>",
   "answer": 96.4,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -3150,6 +3180,7 @@
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
   "explain": "1 → ½: 1 arrow, so 1 half-life. 1 × 5730 years = 5,730 years.",
   "answer": 5730,
+  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -3172,6 +3203,8 @@
   "hint": "n = 32.0 days ÷ 8.00 days. Work backward: double the mass n times.",
   "explain": "n = 4 half-lives. Work backward, doubling once per arrow: 36.0 → 72.0 → 144 → 288 → 576 mg. Check: halve 576 mg 4 times and you get 36.0 mg. <p>Answer, to 3 significant figures: <b>576 mg</b></p>",
   "answer": 576,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3194,6 +3227,8 @@
   "hint": "n = 42.9 days ÷ 14.3 days. Work backward: double the mass n times.",
   "explain": "n = 3 half-lives. Work backward, doubling once per arrow: 16.0 → 32.0 → 64.0 → 128 mg. Check: halve 128 mg 3 times and you get 16.0 mg. <p>Answer, to 3 significant figures: <b>128 mg</b></p>",
   "answer": 128,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3216,6 +3251,8 @@
   "hint": "Halve 40.0 mg until you reach 5.00 mg and count the steps. Then multiply by 24.1 days.",
   "explain": "40.0 → 20.0 → 10.0 → 5.00 mg: 3 half-lives. 3 × 24.1 days = 72.3 days. <p>Answer, to 3 significant figures: <b>72.3 days</b></p>",
   "answer": 72.3,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -3238,6 +3275,8 @@
   "hint": "Curies (activity) halve each half-life, just like mass.",
   "explain": "18.0 h ÷ 6.00 h = 3 half-lives. 24.0 → 12.0 → 6.00 → 3.00 mCi: 3 arrows, so 3.00 mCi is left. <p>Answer, to 3 significant figures: <b>3.00 mCi</b></p>",
   "answer": 3,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -3260,6 +3299,8 @@
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
   "explain": "56.0 → 28.0 → 14.0 → 7.00 mg is 3 half-lives. 72.3 days ÷ 3 = 24.1 days. <p>Answer, to 3 significant figures: <b>24.1 days</b></p>",
   "answer": 24.1,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -3282,6 +3323,8 @@
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
   "explain": "72.0 → 36.0 → 18.0 → 9.00 → 4.50 mg is 4 half-lives. 24.0 hours ÷ 4 = 6.00 hours. <p>Answer, to 3 significant figures: <b>6.00 hours</b></p>",
   "answer": 6,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "hours",
   "origin": "original",
   "from": {
@@ -3304,6 +3347,8 @@
   "hint": "Curies (activity) halve each half-life, just like mass.",
   "explain": "24.0 h ÷ 6.00 h = 4 half-lives. 32.0 → 16.0 → 8.00 → 4.00 → 2.00 mCi: 4 arrows, so 2.00 mCi is left. <p>Answer, to 3 significant figures: <b>2.00 mCi</b></p>",
   "answer": 2,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -3326,6 +3371,8 @@
   "hint": "n = 370. days ÷ 74.0 days. Then draw one halving arrow per half-life, starting at 12.0 mg.",
   "explain": "n = 370. days ÷ 74.0 days = 5 half-lives. 12.0 → 6.00 → 3.00 → 1.50 → 0.750 → 0.375 mg: 5 arrows, so 0.375 mg is left. <p>Answer, to 3 significant figures: <b>0.375 mg</b></p>",
   "answer": 0.375,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3348,6 +3395,8 @@
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
   "explain": "4.00 → 2.00 → 1.00 mg is 2 half-lives. 148 days ÷ 2 = 74.0 days. <p>Answer, to 3 significant figures: <b>74.0 days</b></p>",
   "answer": 74,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -3368,8 +3417,9 @@
   "type": "number",
   "prompt": "<div>A wooden bowl has 1/4 of the carbon-14 found in living things. The half-life of carbon-14 is 5730 years. How old is it?</div>",
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
-  "explain": "1 → ½ → ¼: 2 arrows, so 2 half-lives. 2 × 5730 years = 11,460 years.",
+  "explain": "1 → ½ → ¼: 2 arrows, so 2 half-lives. 2 × 5730 years = 11,460 years, or about 11,500 years.",
   "answer": 11460,
+  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -3390,8 +3440,9 @@
   "type": "number",
   "prompt": "<div>A wooden bowl has 1/8 of the carbon-14 found in living things. The half-life of carbon-14 is 5730 years. How old is it?</div>",
   "hint": "1 → ½ → ¼ → ⅛ → 1/16. Count the arrows, then multiply by 5730 years.",
-  "explain": "1 → ½ → ¼ → ⅛: 3 arrows, so 3 half-lives. 3 × 5730 years = 17,190 years.",
+  "explain": "1 → ½ → ¼ → ⅛: 3 arrows, so 3 half-lives. 3 × 5730 years = 17,190 years, or about 17,200 years.",
   "answer": 17190,
+  "tolerance": 0.006,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -3414,6 +3465,8 @@
   "hint": "Halve 36.0 mg until you reach 4.50 mg and count the steps. Then multiply by 64.8 days.",
   "explain": "36.0 → 18.0 → 9.00 → 4.50 mg: 3 half-lives. 3 × 64.8 days = 194 days. <p>Answer, to 3 significant figures: <b>194 days</b></p>",
   "answer": 194,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -3436,6 +3489,8 @@
   "hint": "n = 48.2 days ÷ 24.1 days. Work backward: double the mass n times.",
   "explain": "n = 2 half-lives. Work backward, doubling once per arrow: 24.0 → 48.0 → 96.0 mg. Check: halve 96.0 mg 2 times and you get 24.0 mg. <p>Answer, to 3 significant figures: <b>96.0 mg</b></p>",
   "answer": 96,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3458,6 +3513,8 @@
   "hint": "Curies (activity) halve each half-life, just like mass.",
   "explain": "18.0 h ÷ 6.00 h = 3 half-lives. 20.0 → 10.0 → 5.00 → 2.50 mCi: 3 arrows, so 2.50 mCi is left. <p>Answer, to 3 significant figures: <b>2.50 mCi</b></p>",
   "answer": 2.5,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -3467,7 +3524,7 @@
   }
  },
  {
-  "id": "nuclear-9c139897",
+  "id": "nuclear-7a5eab83",
   "skill": "nuclear.half-life-calculations",
   "courses": [
    "3A"
@@ -3476,10 +3533,12 @@
    "3A-14"
   ],
   "type": "number",
-  "prompt": "<div>A 4.00-mg sample of strontium-85 is used for a bone scan. Its half-life is 64.8 days. How many mg are left after 130. days?</div>",
-  "hint": "n = 130. days ÷ 64.8 days. Then draw one halving arrow per half-life, starting at 4.00 mg.",
-  "explain": "n = 130. days ÷ 64.8 days = 2 half-lives. 4.00 → 2.00 → 1.00 mg: 2 arrows, so 1.00 mg is left. <p>Answer, to 3 significant figures: <b>1.00 mg</b></p>",
+  "prompt": "<div>A 4.00-mg sample of strontium-85 is used for a bone scan. Its half-life is 64.8 days. How many mg are left after 129.6 days?</div>",
+  "hint": "n = 129.6 days ÷ 64.8 days. Then draw one halving arrow per half-life, starting at 4.00 mg.",
+  "explain": "n = 129.6 days ÷ 64.8 days = 2 half-lives. 4.00 → 2.00 → 1.00 mg: 2 arrows, so 1.00 mg is left. <p>Answer, to 3 significant figures: <b>1.00 mg</b></p>",
   "answer": 1,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3502,6 +3561,8 @@
   "hint": "n = 96.4 days ÷ 24.1 days. Then draw one halving arrow per half-life, starting at 96.0 mg.",
   "explain": "n = 96.4 days ÷ 24.1 days = 4 half-lives. 96.0 → 48.0 → 24.0 → 12.0 → 6.00 mg: 4 arrows, so 6.00 mg is left. <p>Answer, to 3 significant figures: <b>6.00 mg</b></p>",
   "answer": 6,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3524,6 +3585,8 @@
   "hint": "n = 222 days ÷ 74.0 days. Then draw one halving arrow per half-life, starting at 16.0 mg.",
   "explain": "n = 222 days ÷ 74.0 days = 3 half-lives. 16.0 → 8.00 → 4.00 → 2.00 mg: 3 arrows, so 2.00 mg is left. <p>Answer, to 3 significant figures: <b>2.00 mg</b></p>",
   "answer": 2,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3533,7 +3596,7 @@
   }
  },
  {
-  "id": "nuclear-5e9c6a68",
+  "id": "nuclear-c4cd1994",
   "skill": "nuclear.half-life-calculations",
   "courses": [
    "3A"
@@ -3542,10 +3605,12 @@
    "3A-14"
   ],
   "type": "number",
-  "prompt": "<div>A 80.0-mg sample of strontium-85 decays to 5.00 mg in 259 days. What is its half-life?</div>",
+  "prompt": "<div>An 80.0-mg sample of strontium-85 decays to 5.00 mg in 259.2 days. What is its half-life?</div>",
   "hint": "Count how many times the mass halved (n). Half-life = time ÷ n.",
-  "explain": "80.0 → 40.0 → 20.0 → 10.0 → 5.00 mg is 4 half-lives. 259 days ÷ 4 = 64.8 days. <p>Answer, to 3 significant figures: <b>64.8 days</b></p>",
+  "explain": "80.0 → 40.0 → 20.0 → 10.0 → 5.00 mg is 4 half-lives. 259.2 days ÷ 4 = 64.8 days. <p>Answer, to 3 significant figures: <b>64.8 days</b></p>",
   "answer": 64.8,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -3568,6 +3633,8 @@
   "hint": "n = 32.0 days ÷ 8.00 days. Work backward: double the mass n times.",
   "explain": "n = 4 half-lives. Work backward, doubling once per arrow: 16.0 → 32.0 → 64.0 → 128 → 256 mg. Check: halve 256 mg 4 times and you get 16.0 mg. <p>Answer, to 3 significant figures: <b>256 mg</b></p>",
   "answer": 256,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3590,6 +3657,8 @@
   "hint": "Halve 96.0 mg until you reach 3.00 mg and count the steps. Then multiply by 14.3 days.",
   "explain": "96.0 → 48.0 → 24.0 → 12.0 → 6.00 → 3.00 mg: 5 half-lives. 5 × 14.3 days = 71.5 days. <p>Answer, to 3 significant figures: <b>71.5 days</b></p>",
   "answer": 71.5,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "days",
   "origin": "original",
   "from": {
@@ -3612,6 +3681,8 @@
   "hint": "Halve 16.0 mg until you reach 0.500 mg and count the steps. Then multiply by 28.8 years.",
   "explain": "16.0 → 8.00 → 4.00 → 2.00 → 1.00 → 0.500 mg: 5 half-lives. 5 × 28.8 years = 144 years. <p>Answer, to 3 significant figures: <b>144 years</b></p>",
   "answer": 144,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "years",
   "origin": "original",
   "from": {
@@ -3621,7 +3692,7 @@
   }
  },
  {
-  "id": "nuclear-7f37cf6d",
+  "id": "nuclear-b2393b4b",
   "skill": "nuclear.half-life-calculations",
   "courses": [
    "3A"
@@ -3630,10 +3701,12 @@
    "3A-14"
   ],
   "type": "number",
-  "prompt": "<div>After 130. days, 2.40 mg of strontium-85 is left. Its half-life is 64.8 days. How many mg were there at the start?</div>",
-  "hint": "n = 130. days ÷ 64.8 days. Work backward: double the mass n times.",
+  "prompt": "<div>After 129.6 days, 2.40 mg of strontium-85 is left. Its half-life is 64.8 days. How many mg were there at the start?</div>",
+  "hint": "n = 129.6 days ÷ 64.8 days. Work backward: double the mass n times.",
   "explain": "n = 2 half-lives. Work backward, doubling once per arrow: 2.40 → 4.80 → 9.60 mg. Check: halve 9.60 mg 2 times and you get 2.40 mg. <p>Answer, to 3 significant figures: <b>9.60 mg</b></p>",
   "answer": 9.6,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mg",
   "origin": "original",
   "from": {
@@ -3653,7 +3726,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Why can carbon-14 date a wooden bowl but not a stone tool?</div>",
-  "hint": "Each half-life halves what is left.",
+  "hint": "Think about how carbon-14 gets into an object in the first place.",
   "explain": "Living things keep a steady C-14 level by eating or breathing CO₂. After death, the C-14 decays with a half-life of 5730 years.",
   "choices": [
    "Wood is radioactive and stone is not",
@@ -3686,7 +3759,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Radiocarbon dating works only back to about 50,000 years. Why?</div>",
-  "hint": "Each half-life halves what is left.",
+  "hint": "Count the half-lives in 50,000 years, then halve that many times.",
   "explain": "50,000 ÷ 5730 ≈ 9 half-lives: 9 halving arrows (1 → ½ → ¼ → … → 1/512) leave about 1/500 of the original C-14.",
   "choices": [
    "After about 9 half-lives too little carbon-14 is left to measure",
@@ -3755,6 +3828,8 @@
   "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
   "explain": "30.0 mCi ÷ 12.0 mL = 2.50 mCi/mL. 7.50 mCi ÷ 2.50 mCi/mL = 3.00 mL. <p>Answer, to 3 significant figures: <b>3.00 mL</b></p>",
   "answer": 3,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mL",
   "origin": "original",
   "from": {
@@ -3777,6 +3852,8 @@
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
   "explain": "5.00 mCi × (37 MBq / 1 mCi) = 185 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>185 MBq</b></p>",
   "answer": 185,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
@@ -3799,6 +3876,8 @@
   "hint": "1 pCi = 0.037 Bq. Multiply pCi/L by 0.037 Bq/pCi.",
   "explain": "8.00 pCi/L × 0.037 Bq/pCi = 0.296 Bq/L. That is about one decay every 3 seconds in each liter of air. <p>Answer, to 3 significant figures: <b>0.296 Bq/L</b></p>",
   "answer": 0.296,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "Bq/L",
   "origin": "original",
   "from": {
@@ -3819,8 +3898,10 @@
   "type": "number",
   "prompt": "<div>A nuclear medicine technologist’s dosimeter shows 2.40 mSv for the year. The yearly limit for radiation workers is 50 mSv. What percent of the limit is that?</div>",
   "hint": "Percent = dose ÷ limit × 100%.",
-  "explain": "2.40 ÷ 50 × 100% = 4.80% of the limit. Dosimeters let workers prove they stay far below it. <p>Answer, to 3 significant figures: <b>4.80 %</b></p>",
+  "explain": "2.40 ÷ 50 × 100% = 4.80% of the limit. The 50 mSv limit is a set value, so it is exact. Dosimeters let workers prove they stay far below it. <p>Answer, to 3 significant figures: <b>4.80 %</b></p>",
   "answer": 4.8,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "%",
   "origin": "original",
   "from": {
@@ -3843,6 +3924,8 @@
   "hint": "1 pCi = 0.037 Bq. Multiply pCi/L by 0.037 Bq/pCi.",
   "explain": "10.0 pCi/L × 0.037 Bq/pCi = 0.370 Bq/L. That is about one decay every 3 seconds in each liter of air. <p>Answer, to 3 significant figures: <b>0.370 Bq/L</b></p>",
   "answer": 0.37,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "Bq/L",
   "origin": "original",
   "from": {
@@ -3865,6 +3948,8 @@
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
   "explain": "25.0 mCi × (37 MBq / 1 mCi) = 925 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>925 MBq</b></p>",
   "answer": 925,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
@@ -3887,6 +3972,8 @@
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
   "explain": "12.0 mCi × (37 MBq / 1 mCi) = 444 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>444 MBq</b></p>",
   "answer": 444,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
@@ -3909,6 +3996,8 @@
   "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
   "explain": "0.850 mSv × 100 = 85.0 mrem. <p>Answer, to 3 significant figures: <b>85.0 mrem</b></p>",
   "answer": 85,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mrem",
   "origin": "original",
   "from": {
@@ -3931,6 +4020,8 @@
   "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
   "explain": "0.125 mSv × 100 = 12.5 mrem. <p>Answer, to 3 significant figures: <b>12.5 mrem</b></p>",
   "answer": 12.5,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mrem",
   "origin": "original",
   "from": {
@@ -3953,6 +4044,8 @@
   "hint": "1 pCi = 0.037 Bq. Multiply pCi/L by 0.037 Bq/pCi.",
   "explain": "4.00 pCi/L × 0.037 Bq/pCi = 0.148 Bq/L. That is about one decay every 7 seconds in each liter of air. <p>Answer, to 3 significant figures: <b>0.148 Bq/L</b></p>",
   "answer": 0.148,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "Bq/L",
   "origin": "original",
   "from": {
@@ -3975,6 +4068,8 @@
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
   "explain": "5.00 mCi × (37 MBq / 1 mCi) = 185 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>185 MBq</b></p>",
   "answer": 185,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
@@ -3997,6 +4092,8 @@
   "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
   "explain": "33.0 lb ÷ 2.2046 lb/kg = 14.97 kg (keep an extra digit until the end). 14.97 kg × 0.250 mCi/kg = 3.74 mCi. <p>Answer, to 3 significant figures: <b>3.74 mCi</b></p>",
   "answer": 3.74,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -4019,6 +4116,8 @@
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
   "explain": "6.00 mCi × (37 MBq / 1 mCi) = 222 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>222 MBq</b></p>",
   "answer": 222,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
@@ -4039,8 +4138,10 @@
   "type": "number",
   "prompt": "<div>A nuclear medicine technologist’s dosimeter shows 1.20 mSv for the year. The yearly limit for radiation workers is 50 mSv. What percent of the limit is that?</div>",
   "hint": "Percent = dose ÷ limit × 100%.",
-  "explain": "1.20 ÷ 50 × 100% = 2.40% of the limit. Dosimeters let workers prove they stay far below it. <p>Answer, to 3 significant figures: <b>2.40 %</b></p>",
+  "explain": "1.20 ÷ 50 × 100% = 2.40% of the limit. The 50 mSv limit is a set value, so it is exact. Dosimeters let workers prove they stay far below it. <p>Answer, to 3 significant figures: <b>2.40 %</b></p>",
   "answer": 2.4,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "%",
   "origin": "original",
   "from": {
@@ -4063,6 +4164,8 @@
   "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
   "explain": "30.0 mCi ÷ 12.0 mL = 2.50 mCi/mL. 20.0 mCi ÷ 2.50 mCi/mL = 8.00 mL. <p>Answer, to 3 significant figures: <b>8.00 mL</b></p>",
   "answer": 8,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mL",
   "origin": "original",
   "from": {
@@ -4085,6 +4188,8 @@
   "hint": "1 mCi = 37 MBq. Put MBq on the bottom so it cancels: MBq × (1 mCi / 37 MBq).",
   "explain": "740 MBq × (1 mCi / 37 MBq) = 20.0 mCi. <p>Answer, to 3 significant figures: <b>20.0 mCi</b></p>",
   "answer": 20,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -4107,6 +4212,8 @@
   "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
   "explain": "0.400 mSv × 100 = 40.0 mrem. <p>Answer, to 3 significant figures: <b>40.0 mrem</b></p>",
   "answer": 40,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mrem",
   "origin": "original",
   "from": {
@@ -4129,6 +4236,8 @@
   "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
   "explain": "425 rad ÷ 100 = 4.25 Gy. <p>Answer, to 3 significant figures: <b>4.25 Gy</b></p>",
   "answer": 4.25,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "Gy",
   "origin": "original",
   "from": {
@@ -4151,6 +4260,8 @@
   "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
   "explain": "512 rad ÷ 100 = 5.12 Gy. <p>Answer, to 3 significant figures: <b>5.12 Gy</b></p>",
   "answer": 5.12,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "Gy",
   "origin": "original",
   "from": {
@@ -4173,6 +4284,8 @@
   "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
   "explain": "60.0 mCi ÷ 10.0 mL = 6.00 mCi/mL. 20.0 mCi ÷ 6.00 mCi/mL = 3.33 mL. <p>Answer, to 3 significant figures: <b>3.33 mL</b></p>",
   "answer": 3.33,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mL",
   "origin": "original",
   "from": {
@@ -4195,6 +4308,8 @@
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
   "explain": "8.00 mCi × (37 MBq / 1 mCi) = 296 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>296 MBq</b></p>",
   "answer": 296,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
@@ -4217,6 +4332,8 @@
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
   "explain": "5.00 mCi × (37 MBq / 1 mCi) = 185 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>185 MBq</b></p>",
   "answer": 185,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
@@ -4239,6 +4356,8 @@
   "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
   "explain": "132 lb ÷ 2.2046 lb/kg = 59.87 kg (keep an extra digit until the end). 59.87 kg × 0.150 mCi/kg = 8.98 mCi. <p>Answer, to 3 significant figures: <b>8.98 mCi</b></p>",
   "answer": 8.98,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -4261,6 +4380,8 @@
   "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
   "explain": "55.0 lb ÷ 2.2046 lb/kg = 24.95 kg (keep an extra digit until the end). 24.95 kg × 0.200 mCi/kg = 4.99 mCi. <p>Answer, to 3 significant figures: <b>4.99 mCi</b></p>",
   "answer": 4.99,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -4283,6 +4404,8 @@
   "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
   "explain": "0.420 mSv × 100 = 42.0 mrem. <p>Answer, to 3 significant figures: <b>42.0 mrem</b></p>",
   "answer": 42,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mrem",
   "origin": "original",
   "from": {
@@ -4305,6 +4428,8 @@
   "hint": "1 mCi = 37 MBq. Put MBq on the bottom so it cancels: MBq × (1 mCi / 37 MBq).",
   "explain": "555 MBq × (1 mCi / 37 MBq) = 15.0 mCi. <p>Answer, to 3 significant figures: <b>15.0 mCi</b></p>",
   "answer": 15,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -4327,6 +4452,8 @@
   "hint": "1 mCi = 37 MBq. Put MBq on the bottom so it cancels: MBq × (1 mCi / 37 MBq).",
   "explain": "185 MBq × (1 mCi / 37 MBq) = 5.00 mCi. <p>Answer, to 3 significant figures: <b>5.00 mCi</b></p>",
   "answer": 5,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -4347,8 +4474,10 @@
   "type": "number",
   "prompt": "<div>A nuclear medicine technologist’s dosimeter shows 4.50 mSv for the year. The yearly limit for radiation workers is 50 mSv. What percent of the limit is that?</div>",
   "hint": "Percent = dose ÷ limit × 100%.",
-  "explain": "4.50 ÷ 50 × 100% = 9.00% of the limit. Dosimeters let workers prove they stay far below it. <p>Answer, to 3 significant figures: <b>9.00 %</b></p>",
+  "explain": "4.50 ÷ 50 × 100% = 9.00% of the limit. The 50 mSv limit is a set value, so it is exact. Dosimeters let workers prove they stay far below it. <p>Answer, to 3 significant figures: <b>9.00 %</b></p>",
   "answer": 9,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "%",
   "origin": "original",
   "from": {
@@ -4371,6 +4500,8 @@
   "hint": "1 mCi = 37 MBq. Put MBq on the bottom so it cancels: MBq × (1 mCi / 37 MBq).",
   "explain": "444 MBq × (1 mCi / 37 MBq) = 12.0 mCi. <p>Answer, to 3 significant figures: <b>12.0 mCi</b></p>",
   "answer": 12,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -4393,6 +4524,8 @@
   "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
   "explain": "25.0 mCi ÷ 5.00 mL = 5.00 mCi/mL. 10.0 mCi ÷ 5.00 mCi/mL = 2.00 mL. <p>Answer, to 3 significant figures: <b>2.00 mL</b></p>",
   "answer": 2,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mL",
   "origin": "original",
   "from": {
@@ -4415,6 +4548,8 @@
   "hint": "1 pCi = 0.037 Bq. Multiply pCi/L by 0.037 Bq/pCi.",
   "explain": "2.00 pCi/L × 0.037 Bq/pCi = 0.0740 Bq/L. That is about one decay every 14 seconds in each liter of air. <p>Answer, to 3 significant figures: <b>0.0740 Bq/L</b></p>",
   "answer": 0.074,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "Bq/L",
   "origin": "original",
   "from": {
@@ -4437,6 +4572,8 @@
   "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
   "explain": "66.0 lb ÷ 2.2046 lb/kg = 29.94 kg (keep an extra digit until the end). 29.94 kg × 0.250 mCi/kg = 7.48 mCi. <p>Answer, to 3 significant figures: <b>7.48 mCi</b></p>",
   "answer": 7.48,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -4459,6 +4596,8 @@
   "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
   "explain": "44.0 lb ÷ 2.2046 lb/kg = 19.96 kg (keep an extra digit until the end). 19.96 kg × 0.200 mCi/kg = 3.99 mCi. <p>Answer, to 3 significant figures: <b>3.99 mCi</b></p>",
   "answer": 3.99,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -4481,6 +4620,8 @@
   "hint": "1 Gy = 100 rad and 1 Sv = 100 rem (so 1 mSv = 100 mrem).",
   "explain": "2.25 Gy × 100 = 225 rad. <p>Answer, to 3 significant figures: <b>225 rad</b></p>",
   "answer": 225,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "rad",
   "origin": "original",
   "from": {
@@ -4503,6 +4644,8 @@
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
   "explain": "6.00 mCi × (37 MBq / 1 mCi) = 222 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>222 MBq</b></p>",
   "answer": 222,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
@@ -4525,6 +4668,8 @@
   "hint": "1 mCi = 37 MBq. Put MBq on the bottom so it cancels: MBq × (1 mCi / 37 MBq).",
   "explain": "296 MBq × (1 mCi / 37 MBq) = 8.00 mCi. <p>Answer, to 3 significant figures: <b>8.00 mCi</b></p>",
   "answer": 8,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -4547,6 +4692,8 @@
   "hint": "1 mCi = 37 MBq (because 1 Ci = 3.7 × 10¹⁰ Bq). Set it up as mCi × (37 MBq / 1 mCi).",
   "explain": "4.00 mCi × (37 MBq / 1 mCi) = 148 MBq. The 37 comes from 1 Ci = 3.7 × 10¹⁰ Bq and is exact. <p>Answer, to 3 significant figures: <b>148 MBq</b></p>",
   "answer": 148,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "MBq",
   "origin": "original",
   "from": {
@@ -4569,6 +4716,8 @@
   "hint": "Concentration = mCi ÷ mL. Volume = dose ÷ concentration.",
   "explain": "40.0 mCi ÷ 8.00 mL = 5.00 mCi/mL. 15.0 mCi ÷ 5.00 mCi/mL = 3.00 mL. <p>Answer, to 3 significant figures: <b>3.00 mL</b></p>",
   "answer": 3,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mL",
   "origin": "original",
   "from": {
@@ -4589,8 +4738,10 @@
   "type": "number",
   "prompt": "<div>A nuclear medicine technologist’s dosimeter shows 0.600 mSv for the year. The yearly limit for radiation workers is 50 mSv. What percent of the limit is that?</div>",
   "hint": "Percent = dose ÷ limit × 100%.",
-  "explain": "0.600 ÷ 50 × 100% = 1.20% of the limit. Dosimeters let workers prove they stay far below it. <p>Answer, to 3 significant figures: <b>1.20 %</b></p>",
+  "explain": "0.600 ÷ 50 × 100% = 1.20% of the limit. The 50 mSv limit is a set value, so it is exact. Dosimeters let workers prove they stay far below it. <p>Answer, to 3 significant figures: <b>1.20 %</b></p>",
   "answer": 1.2,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "%",
   "origin": "original",
   "from": {
@@ -4613,6 +4764,8 @@
   "hint": "First kg = lb ÷ 2.2046. Then dose = kg × (mCi per kg).",
   "explain": "44.0 lb ÷ 2.2046 lb/kg = 19.96 kg (keep an extra digit until the end). 19.96 kg × 0.250 mCi/kg = 4.99 mCi. <p>Answer, to 3 significant figures: <b>4.99 mCi</b></p>",
   "answer": 4.99,
+  "tolerance": 0.006,
+  "sigfigs": 3,
   "unit": "mCi",
   "origin": "original",
   "from": {
@@ -4698,7 +4851,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Why can fission become a chain reaction?</div>",
-  "hint": "Fission splits heavy nuclei; fusion joins light ones.",
+  "hint": "Count the neutrons going in and coming out of each fission.",
   "explain": "One neutron in, 2 or 3 out: if enough hit more U-235, the number of fissions keeps growing.",
   "choices": [
    "Control rods add neutrons",
@@ -4731,7 +4884,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Critical mass is…</div>",
-  "hint": "Fission splits heavy nuclei; fusion joins light ones.",
+  "hint": "Think about what can happen to the neutrons in a very small lump of fuel.",
   "explain": "With less fuel, too many neutrons escape before they hit another nucleus.",
   "choices": [
    "The mass of a control rod",
@@ -4764,7 +4917,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Why is nuclear waste hard to store?</div>",
-  "hint": "Fission splits heavy nuclei; fusion joins light ones.",
+  "hint": "Think about what is left after uranium splits.",
   "explain": "Their half-lives are about 30 years, so they must be stored safely for centuries; some other wastes last much longer.",
   "choices": [
    "It turns back into uranium",
@@ -4797,7 +4950,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Why does fusion need temperatures of millions of degrees?</div>",
-  "hint": "Fission splits heavy nuclei; fusion joins light ones.",
+  "hint": "Think about the charge on every nucleus.",
   "explain": "High temperature means high speed, which lets nuclei overcome their repulsion.",
   "choices": [
    "Nuclei are positive and repel; only very fast ones get close enough to fuse",
@@ -4896,7 +5049,7 @@
   ],
   "type": "mc",
   "prompt": "<div>What do control rods do in a nuclear reactor?</div>",
-  "hint": "Fission splits heavy nuclei; fusion joins light ones.",
+  "hint": "Think about which particle keeps a chain reaction going.",
   "explain": "Lowering the rods absorbs more neutrons, so fewer fissions happen.",
   "choices": [
    "Carry heat to the turbine",
@@ -4929,7 +5082,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Food and surgical supplies are sterilized with gamma rays from cobalt-60. Do they become radioactive?</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "Think about what gamma rays are, and whether they can change a nucleus.",
   "explain": "Gamma rays deposit energy but do not change the nuclei of the food, so it does not become radioactive.",
   "choices": [
    "Yes, for a few days",
@@ -4962,7 +5115,7 @@
   ],
   "type": "mc",
   "prompt": "<div>In a PET scan, fluorine-18 (in FDG, a glucose look-alike) emits…</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "Fluorine-18 has too few neutrons for its protons. Which kind of decay fixes that?",
   "explain": "The positron and an electron annihilate, and their mass becomes two gamma rays flying in opposite directions; the ring of detectors catches both.",
   "choices": [
    "Only neutrons",
@@ -4995,7 +5148,7 @@
   ],
   "type": "mc",
   "prompt": "<div>What is usually the first thing ionizing radiation does in a cell?</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "Think about what the word “ionizing” means.",
   "explain": "Cells are mostly water. H₂O⁺ breaks into very reactive free radicals that damage proteins and DNA.",
   "choices": [
    "Makes the water radioactive",
@@ -5028,7 +5181,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Which three things protect you from a radiation source?</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "Think about what lowers your dose when you work near a source.",
   "explain": "ALARA (as low as reasonably achievable): limit your time near the source, stay far away, and put shielding between you and it.",
   "choices": [
    "Less time, more distance, more shielding",
@@ -5061,7 +5214,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Brachytherapy places a radioactive seed (such as iridium-192 or iodine-125) inside or next to a tumor. Why?</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "Think about how the dose changes with distance from the source.",
   "explain": "Radiation drops off quickly with distance, so a seed at the tumor delivers most of its dose there.",
   "choices": [
    "It speeds up the seed’s decay",
@@ -5094,7 +5247,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Iodine-131 treats an overactive thyroid and thyroid cancer because…</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "Think about what the thyroid normally does with iodine.",
   "explain": "The thyroid uses iodine to make hormones, so I-131 collects there and its beta particles destroy nearby thyroid tissue.",
   "choices": [
    "The thyroid pushes iodine out of the body",
@@ -5127,7 +5280,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Which unit measures activity: how many nuclei decay each second?</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "Ask what each unit measures: decays, absorbed energy, or harm to the body.",
   "explain": "1 Bq = 1 decay per second. The curie (Ci) also measures activity: 1 Ci = 3.7 × 10¹⁰ decays per second.",
   "choices": [
    "Gray (Gy)",
@@ -5160,7 +5313,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Why is technetium-99m used in most nuclear medicine scans?</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "A camera outside the patient makes the picture. What must the radiation be able to do, and how long should it last?",
   "explain": "The camera outside sees the gamma rays, and the activity is nearly gone in a day or two.",
   "choices": [
    "It gives off alpha particles that are easy to photograph",
@@ -5193,7 +5346,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Does an MRI scan use ionizing radiation?</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "Think about what the letters in MRI stand for.",
   "explain": "MRI gives images of soft tissue with no ionizing radiation. CT scans, X-rays and PET do use it.",
   "choices": [
    "Yes: X-rays",
@@ -5226,7 +5379,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Which unit takes into account how harmful each type of radiation is to the body?</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "Ask what each unit measures: decays, absorbed energy, or harm to the body.",
   "explain": "The sievert is the equivalent (biological) dose: absorbed dose adjusted for the type of radiation. 1 Sv = 100 rem.",
   "choices": [
    "Becquerel (Bq)",
@@ -5259,7 +5412,7 @@
   ],
   "type": "mc",
   "prompt": "<div>Why does radiation harm rapidly dividing cells most (bone marrow, skin, hair follicles, a fetus)?</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "Think about what a cell has to do before it can divide.",
   "explain": "Cells that divide often have little time to fix DNA damage. This is also why radiation can treat cancer, whose cells divide rapidly.",
   "choices": [
    "Damaged DNA is copied before the cell can repair it",
@@ -5292,7 +5445,7 @@
   ],
   "type": "mc",
   "prompt": "<div>What is the largest natural source of radiation for most people?</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "Two clues: it must be natural, and it must be ionizing.",
   "explain": "Radon-222 is an alpha emitter that seeps into basements. Breathing it in is the largest natural source of dose and a cause of lung cancer.",
   "choices": [
    "Radon gas from the ground",
@@ -5325,7 +5478,7 @@
   ],
   "type": "mc",
   "prompt": "<div>What is the main difference between X-rays and gamma rays?</div>",
-  "hint": "Think about which radiation leaves the body and how long the activity lasts.",
+  "hint": "Compare what each one is made of and where in the atom it starts.",
   "explain": "Both are high-energy, ionizing light. Gamma rays come from nuclei; X-rays are made by electrons, as in an X-ray tube.",
   "choices": [
    "X-rays are particles with mass",
