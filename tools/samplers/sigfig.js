@@ -15,7 +15,20 @@ const TOPICS = [
   { t: 'multi', skill: 'sigfig.multi-step' },
 ];
 const WANT = 30;
-const strip = s => String(s == null ? '' : s).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+// Plain text for the Daily 5, which has none of the game's colors: powers of ten become ⁻¹² characters, the one marked
+// digit in a rounded number stays underlined (<u>), other tags go without leaving gaps inside numbers, and the
+// "green digits / gray zeros" legend is said in words.
+const MARKED = /<(?:mark|u)(?: [^>]*)?>([^<]*)<\/(?:mark|u)>/g;
+const SUPS = { '−': '⁻', '-': '⁻', 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' };
+const strip = s => String(s == null ? '' : s)
+  .replace(/<sup>([^<]*)<\/sup>/g, (m, t) => [...t].map(c => SUPS[c] || c).join(''))
+  .replace(MARKED, '\u0001$1\u0002')
+  .replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, '')
+  .replace(/\u0001/g, '<u>').replace(/\u0002/g, '</u>')
+  .replace(/\s+/g, ' ')
+  .replace('Green digits count; gray leading zeros are placeholders.', 'Leading zeros are placeholders, so they don’t count.')
+  .replace('Green digits count; gray end zeros without a decimal point are placeholders.', 'End zeros without a decimal point are placeholders, so they don’t count.')
+  .replace(' Green digits count.', '').trim();
 
 module.exports = async (page, ctx) => {
   const items = [], seenAll = new Set();
