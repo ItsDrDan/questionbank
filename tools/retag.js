@@ -1,4 +1,4 @@
-// One-off / repeatable: re-tag the chapters of every bank item with tools/refine3b.js and rebuild index.json.
+// One-off / repeatable: re-tag the chapters of every bank item with tools/refine3b.js and refine3a.js and rebuild index.json.
 // (build.js does the same on every full rebuild; run this when only the tagging rules changed.)
 const fs = require('fs'), path = require('path');
 const { refine } = require('./refine3b');
@@ -15,5 +15,9 @@ for (const f of fs.readdirSync(path.join(OUT, 'bank')).filter(f => f.endsWith('.
     for (const ch of it.chapters) (index.chapters[ch] = index.chapters[ch] || {})[file] = (index.chapters[ch][file] || 0) + 1;
   }
 }
+// keep the key order of the last index, so a diff shows only real changes
+const old = JSON.parse(fs.readFileSync(path.join(OUT, 'index.json'), 'utf8')), like = (o, was) => Object.fromEntries(Object.keys(was || {}).filter(k => k in o).concat(Object.keys(o).filter(k => !(k in (was || {})))).map(k => [k, o[k]]));
+index.banks = like(index.banks, old.banks); index.skills = like(index.skills, old.skills); index.chapters = like(index.chapters, old.chapters);
+for (const c in index.chapters) index.chapters[c] = like(index.chapters[c], old.chapters[c]);
 fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(index, null, 1));
 console.log('retagged', changed, 'items');

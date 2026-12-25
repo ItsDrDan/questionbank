@@ -6,6 +6,7 @@
 // 3 aromatics, 4 alcohols/phenols/thiols/ethers, 5 aldehydes & ketones, 6 chirality,
 // 7 carboxylic acids & esters, 8 amines & amides, 9 carbohydrates.
 'use strict';
+const { refine3a } = require('./refine3a');
 
 const strip = s => String(s == null ? '' : s).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 
@@ -127,6 +128,7 @@ function refineMetabolism(q) {
 
 /* Returns the refined chapter list for a bank item, or the original list when nothing better is known. */
 function refine(item) {
+  if (item && Array.isArray(item.chapters) && /^finalexam\.3a\./.test(item.skill || '')) return refine3a(item);
   if (!item || !Array.isArray(item.chapters) || !(item.courses || []).includes('3B')) return item && item.chapters;
   const game = String(item.skill || '').split('.')[0];
   let units = null;
