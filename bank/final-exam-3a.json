@@ -55652,61 +55652,6 @@
   }
  },
  {
-  "id": "finalexam-3e975e21",
-  "skill": "finalexam.3a.solutions",
-  "courses": [
-   "3A"
-  ],
-  "chapters": [
-   "3A-9",
-   "3A-review"
-  ],
-  "origin": "original",
-  "made": "textbook-3A:c11-070",
-  "exam": "final",
-  "type": "mc",
-  "difficulty": 3,
-  "calc": true,
-  "prompt": "A solution is made by dissolving 1.45 g of MgCl₂ (95.21 g/mol) in 125.0 g of water. What is its osmolality in mOsm/kg, assuming complete dissociation?",
-  "choices": [
-   "366 mOsm/kg",
-   "122 mOsm/kg",
-   "244 mOsm/kg",
-   "0.366 mOsm/kg"
-  ],
-  "answer": "366 mOsm/kg",
-  "hint": "Molality first, then &times; i, then &times; 1000 mOsm/Osm.",
-  "explain": "Molality: 1.45 g &divide; 95.21 g/mol = 0.01523 mol; 0.01523 mol &divide; 0.1250 kg = 0.12184 m. MgCl₂ gives 3 ions (Mg²⁺ + 2 Cl^&minus;): 3 &times; 0.12184 = 0.3655 Osm/kg = 366 mOsm/kg.",
-  "why": [
-   "",
-   "This forgets i; MgCl₂ gives Mg²⁺ + 2 Cl^&minus;, three particles.",
-   "This uses i = 2; MgCl₂ gives three ions, not two.",
-   "This is the answer in Osm/kg; multiply by 1000 mOsm/Osm."
-  ],
-  "html": {
-   "prompt": "A solution is made by dissolving 1.45 g of MgCl<sub>2</sub> (95.21 g/mol) in 125.0 g of water. What is its osmolality in mOsm/kg, assuming complete dissociation?",
-   "choices": [
-    "366 mOsm/kg",
-    "122 mOsm/kg",
-    "244 mOsm/kg",
-    "0.366 mOsm/kg"
-   ],
-   "hint": "Molality first, then &times; i, then &times; 1000 mOsm/Osm.",
-   "explain": "Molality: 1.45 g &divide; 95.21 g/mol = 0.01523 mol; 0.01523 mol &divide; 0.1250 kg = 0.12184 m. MgCl<sub>2</sub> gives 3 ions (Mg<sup>2+</sup> + 2 Cl<sup>&minus;</sup>): 3 &times; 0.12184 = 0.3655 Osm/kg = <b>366 mOsm/kg</b>.",
-   "why": [
-    "",
-    "This forgets i; MgCl<sub>2</sub> gives Mg<sup>2+</sup> + 2 Cl<sup>&minus;</sup>, three particles.",
-    "This uses i = 2; MgCl<sub>2</sub> gives three ions, not two.",
-    "This is the answer in Osm/kg; multiply by 1000 mOsm/Osm."
-   ]
-  },
-  "from": {
-   "game": "finalexam",
-   "list": "BANK.3A",
-   "index": 747
-  }
- },
- {
   "id": "finalexam-f72a4269",
   "skill": "finalexam.3a.solutions",
   "courses": [
