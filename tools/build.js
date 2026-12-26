@@ -179,6 +179,7 @@ function mcFromArray(a, hasTitle) {
     for (const course of ['3A', '3B', '1A', '1B']) {
       const list = 'BANK.' + course;
       add('final-exam-' + course.toLowerCase(), (d.BANK[course] || []).map((q, i) => {
+        if (q.off) return null;   // retired in Final Boss: keep it out of the shared bank too
         if (q.src === 'canvas-quiz') { skipped++; return null; }
         const drawn = !!(q.s || q.cs || q.f) || q.c.some(c => String(c).startsWith('§'));
         const chapters = (CH[course][q.t] || []).map(n => course + '-' + n).concat(course === '3A' ? ['3A-review'] : []);
