@@ -3469,41 +3469,6 @@
   }
  },
  {
-  "id": "bondingtheories-bda1387b",
-  "skill": "bondingtheories.rotation",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div><div style=\"display:flex;margin:6px 0px 6px 0px;flex-direction:column;align-items:center\"><svg viewBox=\"0 0 320 170\" style=\"width:340px;font-family:Nunito, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif;font-size:16.5px;display:block;width:340px;max-width:100%;height:auto\" role=\"img\" aria-label=\"Ethene: the p orbitals on the two carbons overlap above and below the plane of the molecule\" xmlns=\"http://www.w3.org/2000/svg\"> <ellipse cx=\"160\" cy=\"45\" rx=\"70\" ry=\"26\" fill=\"#8fb8f0\" fill-opacity=\".75\" stroke=\"#346cc3\" stroke-width=\"2\"></ellipse><ellipse cx=\"160\" cy=\"125\" rx=\"70\" ry=\"26\" fill=\"#f6a99a\" fill-opacity=\".75\" stroke=\"#bf5266\" stroke-width=\"2\"></ellipse> <path d=\"M60 70l68 15M60 100l68-15M192 85l68-15M192 85l68 15M128 85h64\" stroke=\"#3d4a73\" stroke-width=\"3\" stroke-linecap=\"round\"></path> <circle cx=\"128\" cy=\"85\" r=\"13\" fill=\"#fff\" stroke=\"#3d4a73\" stroke-width=\"2\"></circle><circle cx=\"192\" cy=\"85\" r=\"13\" fill=\"#fff\" stroke=\"#3d4a73\" stroke-width=\"2\"></circle> <text x=\"128\" y=\"91\" text-anchor=\"middle\" font-weight=\"800\" font-size=\"15\">C</text><text x=\"192\" y=\"91\" text-anchor=\"middle\" font-weight=\"800\" font-size=\"15\">C</text> <text x=\"50\" y=\"72\" font-weight=\"700\" font-size=\"14\" fill=\"#55607a\">H</text><text x=\"50\" y=\"108\" font-weight=\"700\" font-size=\"14\" fill=\"#55607a\">H</text><text x=\"262\" y=\"72\" font-weight=\"700\" font-size=\"14\" fill=\"#55607a\">H</text><text x=\"262\" y=\"108\" font-weight=\"700\" font-size=\"14\" fill=\"#55607a\">H</text> </svg></div></div><div>Why can’t the two ends of a C=C double bond twist freely?</div>",
-  "answer": "Twisting breaks the side-by-side π overlap",
-  "hint": "Turning around a σ bond keeps the head-on overlap. Turning around a double bond would twist the side-by-side p orbitals apart and break the π bond.",
-  "explain": "π overlap needs the two p orbitals parallel. A twist destroys it, which costs a lot of energy.",
-  "origin": "original",
-  "choices": [
-   "The carbon atoms are too heavy to rotate",
-   "Twisting breaks the side-by-side π overlap",
-   "The H atoms on the two ends bump into each other",
-   "Twisting would stretch and break the σ bond"
-  ],
-  "why": [
-   "Mass is not the issue: C–C single bonds rotate freely.",
-   "",
-   "The hydrogens are not the reason. The side-by-side π overlap would be lost.",
-   "A σ bond is symmetric around the axis, so spinning doesn’t change its overlap. The π bond is the problem."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:rotation",
-   "index": 1
-  }
- },
- {
   "id": "bondingtheories-cb45f2b9",
   "skill": "bondingtheories.rotation",
   "courses": [
@@ -3521,16 +3486,51 @@
   "explain": "At 90° the p orbitals don’t overlap at all, so the π bond is broken.",
   "origin": "original",
   "choices": [
-   "Nothing changes; the π bond stays intact",
    "They end up perpendicular, so there is no π overlap",
+   "Nothing changes; the π bond stays intact",
    "They turn into hybrid orbitals",
    "They overlap even more, making the π bond stronger"
   ],
   "why": [
-   "The π overlap depends on the p orbitals being parallel. At 90° it’s gone.",
    "",
+   "The π overlap depends on the p orbitals being parallel. At 90° it’s gone.",
    "Twisting doesn’t change hybridization. It just pulls the p orbitals out of alignment.",
    "Overlap is best when the p orbitals are parallel. Twisting reduces it."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:rotation",
+   "index": 1
+  }
+ },
+ {
+  "id": "bondingtheories-bda1387b",
+  "skill": "bondingtheories.rotation",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div><div style=\"display:flex;margin:6px 0px 6px 0px;flex-direction:column;align-items:center\"><svg viewBox=\"0 0 320 170\" style=\"width:340px;font-family:Nunito, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif;font-size:16.5px;display:block;width:340px;max-width:100%;height:auto\" role=\"img\" aria-label=\"Ethene: the p orbitals on the two carbons overlap above and below the plane of the molecule\" xmlns=\"http://www.w3.org/2000/svg\"> <ellipse cx=\"160\" cy=\"45\" rx=\"70\" ry=\"26\" fill=\"#8fb8f0\" fill-opacity=\".75\" stroke=\"#346cc3\" stroke-width=\"2\"></ellipse><ellipse cx=\"160\" cy=\"125\" rx=\"70\" ry=\"26\" fill=\"#f6a99a\" fill-opacity=\".75\" stroke=\"#bf5266\" stroke-width=\"2\"></ellipse> <path d=\"M60 70l68 15M60 100l68-15M192 85l68-15M192 85l68 15M128 85h64\" stroke=\"#3d4a73\" stroke-width=\"3\" stroke-linecap=\"round\"></path> <circle cx=\"128\" cy=\"85\" r=\"13\" fill=\"#fff\" stroke=\"#3d4a73\" stroke-width=\"2\"></circle><circle cx=\"192\" cy=\"85\" r=\"13\" fill=\"#fff\" stroke=\"#3d4a73\" stroke-width=\"2\"></circle> <text x=\"128\" y=\"91\" text-anchor=\"middle\" font-weight=\"800\" font-size=\"15\">C</text><text x=\"192\" y=\"91\" text-anchor=\"middle\" font-weight=\"800\" font-size=\"15\">C</text> <text x=\"50\" y=\"72\" font-weight=\"700\" font-size=\"14\" fill=\"#55607a\">H</text><text x=\"50\" y=\"108\" font-weight=\"700\" font-size=\"14\" fill=\"#55607a\">H</text><text x=\"262\" y=\"72\" font-weight=\"700\" font-size=\"14\" fill=\"#55607a\">H</text><text x=\"262\" y=\"108\" font-weight=\"700\" font-size=\"14\" fill=\"#55607a\">H</text> </svg></div></div><div>Why can’t the two ends of a C=C double bond twist freely?</div>",
+  "answer": "Twisting breaks the side-by-side π overlap",
+  "hint": "Turning around a σ bond keeps the head-on overlap. Turning around a double bond would twist the side-by-side p orbitals apart and break the π bond.",
+  "explain": "π overlap needs the two p orbitals parallel. A twist destroys it, which costs a lot of energy.",
+  "origin": "original",
+  "choices": [
+   "Twisting breaks the side-by-side π overlap",
+   "The H atoms on the two ends bump into each other",
+   "The carbon atoms are too heavy to rotate",
+   "Twisting would stretch and break the σ bond"
+  ],
+  "why": [
+   "",
+   "The hydrogens are not the reason. The side-by-side π overlap would be lost.",
+   "Mass is not the issue: C–C single bonds rotate freely.",
+   "A σ bond is symmetric around the axis, so spinning doesn’t change its overlap. The π bond is the problem."
   ],
   "from": {
    "game": "bondingtheories",
@@ -5360,37 +5360,6 @@
   }
  },
  {
-  "id": "bondingtheories-2ad51e9b",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for O<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "σ2p below π2p (O₂ through Ne₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
-   ""
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 0
-  }
- },
- {
   "id": "bondingtheories-61e02ea5",
   "skill": "bondingtheories.ordering",
   "courses": [
@@ -5418,255 +5387,7 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:ordering",
-   "index": 1
-  }
- },
- {
-  "id": "bondingtheories-c0232ee8",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for F<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">+</sup> use?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "σ2p below π2p (O₂ through Ne₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
-   ""
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 2
-  }
- },
- {
-  "id": "bondingtheories-45cb09c3",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for N<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">+</sup> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 3
-  }
- },
- {
-  "id": "bondingtheories-67aa60a7",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for C<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">2−</sup> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 4
-  }
- },
- {
-  "id": "bondingtheories-1c30b3c6",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for Ne<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "σ2p below π2p (O₂ through Ne₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
-   ""
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 5
-  }
- },
- {
-  "id": "bondingtheories-894b1e8a",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for B<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">+</sup> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 6
-  }
- },
- {
-  "id": "bondingtheories-fe838d42",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for O<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">+</sup> use?</div>",
-  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "σ2p below π2p (O₂ through Ne₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
-   ""
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 7
-  }
- },
- {
-  "id": "bondingtheories-b210ec61",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for N<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">2−</sup> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 8
-  }
- },
- {
-  "id": "bondingtheories-1d8d9959",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for Be<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 9
+   "index": 0
   }
  },
  {
@@ -5697,7 +5418,69 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:ordering",
-   "index": 10
+   "index": 1
+  }
+ },
+ {
+  "id": "bondingtheories-894b1e8a",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for B<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">+</sup> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 2
+  }
+ },
+ {
+  "id": "bondingtheories-1d8d9959",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for Be<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 3
   }
  },
  {
@@ -5728,7 +5511,38 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:ordering",
-   "index": 11
+   "index": 4
+  }
+ },
+ {
+  "id": "bondingtheories-c0232ee8",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for F<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">+</sup> use?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "σ2p below π2p (O₂ through Ne₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   ""
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 5
   }
  },
  {
@@ -5759,7 +5573,162 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:ordering",
-   "index": 12
+   "index": 6
+  }
+ },
+ {
+  "id": "bondingtheories-67aa60a7",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for C<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">2−</sup> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 7
+  }
+ },
+ {
+  "id": "bondingtheories-fe838d42",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for O<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">+</sup> use?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "σ2p below π2p (O₂ through Ne₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   ""
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 8
+  }
+ },
+ {
+  "id": "bondingtheories-1c30b3c6",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for Ne<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "σ2p below π2p (O₂ through Ne₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   ""
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 9
+  }
+ },
+ {
+  "id": "bondingtheories-2ad51e9b",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for O<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
+  "answer": "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "σ2p below π2p (O₂ through Ne₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
+   ""
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 10
+  }
+ },
+ {
+  "id": "bondingtheories-b210ec61",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for N<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">2−</sup> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 11
   }
  },
  {
@@ -5790,38 +5759,7 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:ordering",
-   "index": 13
-  }
- },
- {
-  "id": "bondingtheories-de078a16",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for C<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 14
+   "index": 12
   }
  },
  {
@@ -5852,38 +5790,7 @@
   "from": {
    "game": "bondingtheories",
    "list": "sample:ordering",
-   "index": 15
-  }
- },
- {
-  "id": "bondingtheories-98348a71",
-  "skill": "bondingtheories.ordering",
-  "courses": [
-   "1A",
-   "1B"
-  ],
-  "chapters": [
-   "1A-8",
-   "1B-ready"
-  ],
-  "type": "mc",
-  "prompt": "<div>Which energy ordering does the MO diagram for B<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
-  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-  "hint": "Which element is it? The charge doesn’t change the ordering.",
-  "explain": "π2p below σ2p (Li₂ through N₂).",
-  "origin": "original",
-  "choices": [
-   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
-   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
-  ],
-  "why": [
-   "",
-   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
-  ],
-  "from": {
-   "game": "bondingtheories",
-   "list": "sample:ordering",
-   "index": 16
+   "index": 13
   }
  },
  {
@@ -5910,6 +5817,99 @@
   "why": [
    "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p.",
    ""
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 14
+  }
+ },
+ {
+  "id": "bondingtheories-45cb09c3",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for N<sub style=\"font-size:12.768px;line-height:0px\">2</sub><sup style=\"font-size:12.768px;line-height:0px\">+</sup> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 15
+  }
+ },
+ {
+  "id": "bondingtheories-de078a16",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for C<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
+  ],
+  "from": {
+   "game": "bondingtheories",
+   "list": "sample:ordering",
+   "index": 16
+  }
+ },
+ {
+  "id": "bondingtheories-98348a71",
+  "skill": "bondingtheories.ordering",
+  "courses": [
+   "1A",
+   "1B"
+  ],
+  "chapters": [
+   "1A-8",
+   "1B-ready"
+  ],
+  "type": "mc",
+  "prompt": "<div>Which energy ordering does the MO diagram for B<sub style=\"font-size:12.768px;line-height:0px\">2</sub> use?</div>",
+  "answer": "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+  "hint": "Which element is it? The charge doesn’t change the ordering.",
+  "explain": "π2p below σ2p (Li₂ through N₂).",
+  "origin": "original",
+  "choices": [
+   "π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (s–p mixing)",
+   "σ<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> below π<sub style=\"font-size:11.648px;line-height:0px\">2p</sub> (no s–p mixing)"
+  ],
+  "why": [
+   "",
+   "Li₂ through N₂: π2p sits below σ2p (s–p mixing). O₂ through Ne₂: σ2p sits below π2p."
   ],
   "from": {
    "game": "bondingtheories",
